@@ -45,13 +45,22 @@ export function listTtsModels() {
 }
 
 /** One line → an mp3 file (Gemini returns 24 kHz 16-bit mono PCM). Retries when rate-limited. */
-export function speak(text, { voice, style, model }, outFile) {
+const TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-1.5';
+export function speak(text, { voice, style, model }, outFile, { raw = false } = {}) {
   const prompt = style ? `${style}\n\n${text}` : text;
   for (let attempt = 0; attempt < 6; attempt++) {
-    const res = curl('POST', `${API}/models/${model}:generateContent`, {
+    let res;
+    try {
+      res = curl('POST', `${API}/models/${model}:generateContent`, {
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
-    });
+      });
+    } catch (e) {
+      // dropped connection: try again
+      process.stderr.write(`  ${e.message.slice(0, 80)}: retrying…\n`);
+      execFileSync('sleep', ['5']);
+      continue;
+    }
     if (res.error) {
       if (res.error.code === 429 || res.error.code >= 500) {
         const wait = 15000 * (attempt + 1);
@@ -66,11 +75,53 @@ export function speak(text, { voice, style, model }, outFile) {
     const pcm = outFile + '.pcm';
     writeFileSync(pcm, Buffer.from(data, 'base64'));
     // trim silence at both ends, normalise loudness a little, mp3 mono 64 kbit/s
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', pcm, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-1.5', '-ar', '24000', '-b:a', '64k', outFile]);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', pcm, ...(raw ? [] : ['-af', TRIM]), '-ar', '24000', '-b:a', '64k', outFile]);
     unlinkSync(pcm);
     return;
   }
   throw new Error('still rate-limited after several tries');
+}
+
+/**
+ * Several lines in ONE request (the free tier allows only a few requests a day): the model reads them with
+ * pauses, then the audio is cut at the longest silences into one mp3 per line. Returns false (and writes
+ * nothing) when the number of pieces does not match the number of lines, so the caller can retry smaller.
+ */
+export function speakBatch(lines, { voice, style, model }, outFiles) {
+  const text = `${(style ?? 'Read aloud clearly and warmly:').replace(/:\s*$/, '')}, with a long pause after each line:\n\n${lines.join('\n\n')}`;
+  const tmp = outFiles[0] + '.batch.mp3';
+  speak(text, { voice, model }, tmp, { raw: true });
+  try {
+    // usual pauses first; a voice that pauses briefly between lines gets a second, finer look
+    return cutBatch(tmp, lines.length, outFiles, 0.45) || cutBatch(tmp, lines.length, outFiles, 0.28);
+  } finally {
+    if (!process.env.KEEP_RAW && existsSync(tmp)) unlinkSync(tmp);
+  }
+}
+
+/** Cut a recording of n lines at its n-1 longest pauses (at least `minPause` s) into one mp3 per line. */
+export function cutBatch(src, n, outFiles, minPause = 0.45) {
+  const wav = src.replace(/\.mp3$/, '') + '.cut.wav';
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', src, wav]);
+  try {
+    const probe = spawnSync('ffmpeg', ['-i', wav, '-af', `silencedetect=noise=-42dB:d=${minPause}`, '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+    const ends = [...probe.matchAll(/silence_end: ([\d.]+) \| silence_duration: ([\d.]+)/g)].map((m) => ({ end: +m[1], dur: +m[2] }));
+    const gaps = ends.map((e) => ({ start: e.end - e.dur, end: e.end, dur: e.dur })).filter((g) => g.start > 0.3);
+    // the n-1 longest pauses separate the n lines (pauses inside a line, "This is a dog. … Woof!", are shorter)
+    const cuts = gaps.sort((a, b) => b.dur - a.dur).slice(0, n - 1).sort((a, b) => a.start - b.start);
+    if (cuts.length !== n - 1) return false;
+    const t = probe.match(/time=(\d+):(\d+):([\d.]+)/g)?.pop()?.match(/(\d+):(\d+):([\d.]+)/);
+    const total = t ? +t[1] * 3600 + +t[2] * 60 + +t[3] : 1e6;
+    for (const [i, out] of outFiles.entries()) {
+      // from just before the line starts to just after it ends (a little air on both sides)
+      const from = i === 0 ? 0 : Math.max(0, cuts[i - 1].end - 0.12);
+      const to = i === cuts.length ? total : cuts[i].start + 0.25;
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-ss', String(from), '-to', String(to), '-af', TRIM, '-ar', '24000', '-b:a', '64k', out]);
+    }
+    return true;
+  } finally {
+    if (existsSync(wav)) unlinkSync(wav);
+  }
 }
 
 /** All the lines the app speaks, with their file names (from voice-lines.mjs). */
@@ -113,14 +164,11 @@ if (args.includes('--models')) {
   mkdirSync(out, { recursive: true });
   const meta = { model, lines: SAMPLE_LINES, voices: SAMPLE_VOICES, files: {} };
   for (const v of SAMPLE_VOICES) {
-    for (const [k, text] of SAMPLE_LINES.entries()) {
-      const file = `${v.id}-${k + 1}.mp3`;
-      if (!existsSync(join(out, file))) {
-        process.stderr.write(`${file}: ${text}\n`);
-        speak(text, { voice: v.voice, style: v.style, model }, join(out, file));
-      }
-      meta.files[`${v.id}-${k + 1}`] = file;
-    }
+    const files = SAMPLE_LINES.map((_, k) => join(out, `${v.id}-${k + 1}.mp3`));
+    SAMPLE_LINES.forEach((_, k) => (meta.files[`${v.id}-${k + 1}`] = `${v.id}-${k + 1}.mp3`));
+    if (files.every((f) => existsSync(f))) continue;
+    process.stderr.write(`${v.id}: 8 lines in one request\n`);
+    if (!speakBatch(SAMPLE_LINES, { voice: v.voice, style: v.style, model }, files)) process.stderr.write(`  ${v.id}: could not cut into 8 lines, skipped\n`);
   }
   writeFileSync(join(out, 'samples.json'), JSON.stringify(meta, null, 2));
   console.log(`samples in ${out} (model ${model})`);
