@@ -85,3 +85,57 @@ export async function playRecordings(files: string[], rate: number, alive: () =>
   }
   return true;
 }
+
+/** The cache the service worker keeps recordings in (efk-audio-…), if any. */
+async function audioCache(): Promise<Cache | null> {
+  try {
+    const name = (await caches.keys()).find((k) => k.startsWith('efk-audio-'));
+    return name ? await caches.open(name) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** How many recordings are saved on this device for offline use (parent area). */
+export async function voiceCachedCount(): Promise<number> {
+  const c = await audioCache();
+  if (!c) return 0;
+  try {
+    return (await c.keys()).filter((r) => new URL(r.url).pathname.startsWith('/audio/')).length;
+  } catch {
+    return 0;
+  }
+}
+
+let prefetching = false;
+/**
+ * Download every recording quietly in the background, a few at a time, so Bix's voice works
+ * offline too. Skipped without a service worker, offline, or when the phone asks to save data.
+ * Files already saved are skipped; it can stop and continue on another day.
+ */
+export async function prefetchVoice(onProgress?: (done: number, total: number) => void): Promise<void> {
+  const files = [...new Set(Object.values(lines))];
+  const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  if (prefetching || !files.length || !enabled() || !navigator.onLine || conn?.saveData || !navigator.serviceWorker?.controller) return;
+  prefetching = true;
+  try {
+    const cache = await audioCache();
+    let done = 0;
+    const queue = [...files];
+    const worker = async () => {
+      for (let f = queue.shift(); f; f = queue.shift()) {
+        if (!navigator.onLine) return;
+        const url = `/audio/${f}`;
+        try {
+          if (!(cache && (await cache.match(url)))) await fetch(url); // the worker keeps a copy
+        } catch {
+          /* try again another time */
+        }
+        onProgress?.(++done, files.length);
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+  } finally {
+    prefetching = false;
+  }
+}

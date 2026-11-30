@@ -27,7 +27,16 @@ function serviceWorker(): Plugin {
     name: 'efk-service-worker',
     apply: 'build',
     generateBundle(_opts, bundle) {
-      const files = ['/', ...Object.keys(bundle).map((f) => '/' + f), ...publicFiles()].filter((f) => f !== '/index.html');
+      // voice recordings (thousands of small mp3) are not precached: they go to their own cache,
+      // fetched in the background and kept across app updates (see AUDIO in the worker)
+      const files = ['/', ...Object.keys(bundle).map((f) => '/' + f), ...publicFiles().filter((f) => !/^\/audio\/.+\.(mp3|m4a|ogg)$/.test(f))].filter((f) => f !== '/index.html');
+      let manifest = '';
+      try {
+        manifest = readFileSync('public/audio/manifest.json', 'utf8');
+      } catch {
+        /* no recordings */
+      }
+      const audioVersion = createHash('sha256').update(manifest).digest('hex').slice(0, 10);
       const hash = createHash('sha256');
       for (const [name, chunk] of Object.entries(bundle)) {
         hash.update(name);
@@ -37,7 +46,7 @@ function serviceWorker(): Plugin {
       this.emitFile({
         type: 'asset',
         fileName: 'sw.js',
-        source: SW_TEMPLATE.replace('__VERSION__', version).replace('__FILES__', JSON.stringify(files, null, 2)),
+        source: SW_TEMPLATE.replace('__VERSION__', version).replace('__AUDIO__', audioVersion).replace('__FILES__', JSON.stringify(files, null, 2)),
       });
     },
   };
@@ -45,6 +54,8 @@ function serviceWorker(): Plugin {
 
 const SW_TEMPLATE = `/* Generated at build time — do not edit. */
 const CACHE = 'efk-__VERSION__';
+// voice recordings: their own cache, named after the recordings manifest (a new voice → a new cache)
+const AUDIO = 'efk-audio-__AUDIO__';
 const PRECACHE = __FILES__;
 
 self.addEventListener('install', (event) => {
@@ -56,7 +67,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('efk-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('efk-') && k !== CACHE && k !== AUDIO).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -67,6 +78,23 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.searchParams.has('probe')) return; // "are we online?" checks go to the network, never cached
+
+  // Voice recordings: from their cache, else the network (and keep a copy)
+  if (/^\/audio\/.+\.(mp3|m4a|ogg)$/.test(url.pathname)) {
+    event.respondWith(
+      caches.open(AUDIO).then((c) =>
+        c.match(req, { ignoreVary: true }).then(
+          (hit) =>
+            hit ||
+            fetch(req).then((res) => {
+              if (res.ok && res.type === 'basic') c.put(req, res.clone());
+              return res;
+            }),
+        ),
+      ),
+    );
+    return;
+  }
 
   // App shell: serve the cached page instantly (works offline).
   if (req.mode === 'navigate') {

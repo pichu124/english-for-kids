@@ -23,6 +23,7 @@ const page = await ctx.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 const played = [];
+await ctx.addInitScript(() => localStorage.setItem('efk.test.voice', '1'));
 await ctx.route('**/audio/manifest.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify({ lines: { hello: 'hello.wav', "i'm bix": 'bix.wav', "let's play": 'play.wav', 'this is a dog': 'missing.wav', 'can you say dog': 'play.wav' } }) }));
 await ctx.route('**/audio/*.wav', (r) => {
   const name = r.request().url().split('/').pop();

@@ -4,6 +4,16 @@
   // the parents' first-run welcome is tested on its own (welcome.mjs clears this)
   try { localStorage.setItem('efk.welcome', '1'); } catch {}
   window.__voice = 'match';
+  // The app may ship recorded voice files (public/audio). Tests check the fake speech engine, so they
+  // see an empty recordings list, except tests that ask for recordings (voice.mjs sets efk.test.voice).
+  const realFetch = window.fetch.bind(window);
+  window.fetch = (input, init) => {
+    const url = typeof input === 'string' ? input : input?.url || '';
+    let keep = false;
+    try { keep = !!localStorage.getItem('efk.test.voice'); } catch {}
+    if (/\/audio\/manifest\.json/.test(url) && !keep) return Promise.resolve(new Response('{"lines":{}}', { headers: { 'Content-Type': 'application/json' } }));
+    return realFetch(input, init);
+  };
   window.__spoken = [];
   const fakeSynth = {
     speaking: false,

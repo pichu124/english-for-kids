@@ -186,15 +186,22 @@ Máy chưa có tiến độ nào thì app mở **màn chào cho bố mẹ** (`sr
 
 App kèm sẵn tệp `public/fonts/bix-emoji.woff2` (440 KB, chỉ các emoji app dùng, lấy từ **Noto Color Emoji** của Google, giấy phép SIL OFL 1.1 cho phép dùng thương mại, bản giấy phép kèm ở `public/fonts/LICENSE-bix-emoji.txt`), nên Samsung, Xiaomi hay máy Android cũ đều hiện cùng một hình, kể cả khi offline. Chrome 108+ và Firefox dùng tệp này; Safari (iPad/iPhone) vẫn dùng emoji của Apple. Thêm emoji mới vào nội dung thì tạo lại tệp: xem đầu `scripts/emoji-font.py` (bộ test `tests/emoji-font.test.ts` báo nếu quên).
 
-## Giọng người thật thu sẵn (tuỳ chọn)
+## Giọng đọc của Bix (Emma, tạo sẵn)
 
-Mặc định Bix dùng giọng đọc của máy. Muốn giọng người thật (nghe tự nhiên hơn, nhất là trên máy Android rẻ):
+Bix đọc bằng giọng **Emma** (Microsoft Azure, giọng HD Anh-Mỹ). Shin đã chọn giọng này trong 14 giọng nghe thử của Google Gemini và Microsoft Azure. Khoảng 4.100 câu/từ của app được tạo **một lần** thành tệp mp3 trong `public/audio/`; app chỉ phát các tệp này, nên khi bé dùng **không gửi gì đi đâu** và vẫn chạy khi không có mạng.
 
-1. `node scripts/voice-lines.mjs > voice-lines.csv`: danh sách khoảng 3.400 câu/từ cần thu, mỗi dòng kèm tên tệp.
-2. Người thu âm (người bản ngữ, giọng thân thiện, không nhạc nền) thu mỗi dòng thành một tệp mp3/m4a đúng tên, bỏ vào `public/audio/`.
-3. `node scripts/voice-lines.mjs --manifest`: tạo `public/audio/manifest.json`.
+- Câu có tệp thì phát tệp (câu dài phát từng câu nhỏ), câu chưa có thì dùng giọng đọc của máy. Nút 🐢 (chạm lần hai) phát chậm lại.
+- Khu bố mẹ → Giọng đọc & micro: bật/tắt giọng Emma (tắt để nghe giọng Anh-Anh của máy) và xem đã tải bao nhiêu câu để dùng offline.
+- Tệp giọng không nằm trong gói cài đặt của service worker: app tải dần trong nền khi có mạng (bỏ qua khi máy bật tiết kiệm dữ liệu) và giữ trong bộ nhớ riêng `efk-audio-…`, không tải lại mỗi lần app cập nhật.
 
-Câu nào có tệp thì phát tệp (câu dài phát từng câu nhỏ), câu nào chưa có thì vẫn dùng giọng máy, nên có thể thu dần. Bố mẹ tắt/bật ở khu bố mẹ → Giọng đọc & micro. Tệp thu được lưu sẵn để dùng offline (`src/lib/voice.ts`).
+**Khi thêm hoặc sửa câu trong nội dung**, tạo tệp cho câu mới rồi cập nhật danh sách:
+
+```bash
+node scripts/tts-azure.mjs --all --voice "en-US-Emma:DragonHDLatestNeural"   # chỉ tạo câu còn thiếu
+node scripts/voice-lines.mjs --manifest                                      # cập nhật public/audio/manifest.json
+```
+
+Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả app khoảng 84.000 ký tự): trên máy tính đặt `AZURE_SPEECH_KEY` (và `AZURE_SPEECH_REGION`, mặc định `southeastasia`). `scripts/tts-gemini.mjs` là công cụ tương tự cho Google Gemini (dùng để nghe thử). `node scripts/voice-lines.mjs > voice-lines.csv` liệt kê mọi câu kèm tên tệp, nếu sau này muốn thay bằng giọng người thu thật.
 
 ## Cách chấm điểm phần Nói
 

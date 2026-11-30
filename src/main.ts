@@ -18,7 +18,7 @@ import './styles/games3.css';
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';
 import { requestPersistence } from './lib/storage';
-import { loadVoice } from './lib/voice';
+import { loadVoice, prefetchVoice } from './lib/voice';
 import { startUsageClock } from './lib/usage';
 import { currentScreen, go, mount, onNavigate, register } from './router';
 import { circleScreen } from './screens/circle';
@@ -76,7 +76,8 @@ register('circle', circleScreen);
 register('placement', placementScreen);
 setOutfitSource(() => getState().outfit ?? {});
 
-void loadVoice(); // recorded lines, if the app ships any (public/audio)
+// recorded lines (public/audio); a little later, quietly save them all for offline use
+void loadVoice().then(() => setTimeout(() => void prefetchVoice(), 20000));
 readDeepLink(); // before the first screen: a teacher's link skips the parents' welcome
 mount(document.getElementById('app')!);
 requestPersistence();

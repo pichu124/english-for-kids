@@ -11,7 +11,7 @@ import { listenOnce, recognitionSupported } from '../lib/listen';
 import { canInstall, isInstalled, offlineReady, onInstallChange, promptInstall } from '../lib/pwa';
 import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, markBackedUp, restoreBackup, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
 import { allVoices, englishVoices, hasAccent, lastSpeech, pickVoice, say, ttsSupported } from '../lib/tts';
-import { recordedCount } from '../lib/voice';
+import { prefetchVoice, recordedCount, voiceCachedCount } from '../lib/voice';
 import { sfx } from '../lib/sfx';
 import { limitReached, minutesToday } from '../lib/usage';
 import type { Ctx } from '../router';
@@ -862,7 +862,15 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     if (recordedCount()) {
       const cb = h('input', { type: 'checkbox', checked: getState().settings.recorded !== false }) as HTMLInputElement;
       cb.addEventListener('change', () => update((st) => (st.settings.recorded = cb.checked)));
-      recBox.append(cb, h('span', {}, `Dùng giọng người thật thu sẵn (${recordedCount()} câu); câu nào chưa thu thì dùng giọng đọc của máy.`));
+      const offline = h('small', { class: 'p-muted p-voice-offline' }, 'Đang kiểm tra phần đã tải để dùng offline…');
+      recBox.append(
+        cb,
+        h('span', {}, `Dùng giọng Emma tạo sẵn (giọng Anh-Mỹ, ${recordedCount()} câu); câu nào chưa có thì dùng giọng đọc của máy. Tắt ô này nếu muốn giọng Anh-Anh của máy.`, h('br'), offline),
+      );
+      // how much of the voice is saved on this device (it downloads quietly in the background)
+      const showOffline = (n: number) => (offline.textContent = n >= recordedCount() ? `✓ Đã tải đủ để dùng khi không có mạng.` : `Đã tải ${n}/${recordedCount()} câu để dùng khi không có mạng (app tự tải dần khi có Wi-Fi).`);
+      void voiceCachedCount().then(showOffline);
+      void prefetchVoice((done) => done % 50 === 0 && void voiceCachedCount().then(showOffline)).then(() => voiceCachedCount().then(showOffline));
     } else recBox.append(h('span', { class: 'p-muted' }, 'App chưa kèm giọng thu sẵn: Bix dùng giọng đọc của máy.'));
 
     // Microphone check in two parts, so a parent can tell *which* part is broken:
