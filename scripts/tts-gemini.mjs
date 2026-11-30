@@ -17,6 +17,7 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 const args = process.argv.slice(2);
@@ -155,7 +156,11 @@ export const SAMPLE_VOICES = [
   { id: 'leda-teacher', voice: 'Leda', label: 'Leda + kiểu cô giáo mầm non', style: 'Say this like a kind, smiling preschool teacher reading to a six-year-old: warm, cheerful, slow and very clear:' },
 ];
 
-if (args.includes('--models')) {
+// only when run as a command (tts-azure.mjs imports SAMPLE_LINES from here)
+const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+if (!isMain) {
+  // imported: nothing to run
+} else if (args.includes('--models')) {
   console.log(listTtsModels().join('\n') || '(no TTS model found)');
 } else if (args.includes('--samples')) {
   const out = opt('--samples', 'voice-samples');
