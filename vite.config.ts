@@ -43,11 +43,11 @@ function serviceWorker(): Plugin {
         hash.update(chunk.type === 'chunk' ? chunk.code : typeof chunk.source === 'string' ? chunk.source : Buffer.from(chunk.source));
       }
       const version = hash.digest('hex').slice(0, 10);
-      this.emitFile({
-        type: 'asset',
-        fileName: 'sw.js',
-        source: SW_TEMPLATE.replace('__VERSION__', version).replace('__AUDIO__', audioVersion).replace('__FILES__', JSON.stringify(files, null, 2)),
-      });
+      const source = SW_TEMPLATE.replace('__VERSION__', version).replace('__AUDIO__', audioVersion).replace('__FILES__', JSON.stringify(files, null, 2));
+      // a service worker that does not parse never installs (no offline, no updates): stop the build instead
+      // (the template is a template literal, so a backslash written in it is silently dropped)
+      new Function(source);
+      this.emitFile({ type: 'asset', fileName: 'sw.js', source });
     },
   };
 }
@@ -80,7 +80,7 @@ self.addEventListener('fetch', (event) => {
   if (url.searchParams.has('probe')) return; // "are we online?" checks go to the network, never cached
 
   // Voice recordings: from their cache, else the network (and keep a copy)
-  if (/^\/audio\/.+\.(mp3|m4a|ogg)$/.test(url.pathname)) {
+  if (url.pathname.startsWith('/audio/') && /[.](mp3|m4a|ogg)$/.test(url.pathname)) {
     event.respondWith(
       caches.open(AUDIO).then((c) =>
         c.match(req, { ignoreVary: true }).then(
