@@ -1,16 +1,43 @@
 # Bản tham chiếu của /etc/caddy/sites/bix-english.caddy trên VPS.
-# Cách tạo tệp này trên máy: xem docs/TRIEN-KHAI-VPS.md, mục 3.
+# Cách đưa tệp này lên máy: docs/TRIEN-KHAI-VPS.md, mục 3.
+# Đổi tên miền: chỉ sửa dòng đầu (xem mục "Đổi sang tên miền của trường").
+# Đã thử với Caddy 2.6.2 (bản của Ubuntu 24.04).
 bix-english.duckdns.org {
+    # /var/www/bix-english là liên kết tới bản phát hành đang chạy (/var/www/bix-releases/hien-tai).
     root * /var/www/bix-english
+
+    # Chỉ nén chữ (html, js, css, json, svg). Caddy 2.6 mặc định không nén mp3, png, woff2:
+    # các tệp đó đã nén sẵn, nén lại chỉ tốn CPU.
     encode zstd gzip
     file_server
+
     header Permissions-Policy "microphone=(self), camera=(), geolocation=()"
     header Referrer-Policy "no-referrer"
     header X-Content-Type-Options "nosniff"
     # Chỉ tải mã, kiểu chữ, hình từ chính trang này; không nhúng vào trang khác.
     header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
     header Strict-Transport-Security "max-age=31536000"
-    header /sw.js Cache-Control "no-cache"
-    header /assets/* Cache-Control "public, max-age=31536000, immutable"
     header /manifest.webmanifest Content-Type "application/manifest+json"
+
+    # Các tệp đổi nội dung mà giữ nguyên tên: lần nào cũng hỏi lại máy chủ (không đổi thì máy chủ trả 304, rất nhẹ).
+    @hoi_lai path / /index.html /sw.js /catalog.json /audio/manifest.json
+    header @hoi_lai Cache-Control "no-cache"
+
+    # Tên tệp trong assets/ đổi theo nội dung mỗi lần build: cache một năm không bao giờ ra bản cũ.
+    # `file`: chỉ khi tệp có thật, để một lỗi 404 không bị nhớ cả năm.
+    @ma_nguon {
+        path /assets/*
+        file
+    }
+    header @ma_nguon Cache-Control "public, max-age=31536000, immutable"
+
+    # Giọng đọc: cache một tuần (tên tệp chưa chắc đổi theo nội dung). Không cho trang khác nhúng.
+    @giong_doc {
+        path /audio/*.mp3
+        file
+    }
+    header @giong_doc Cache-Control "public, max-age=604800"
+    header @giong_doc Cross-Origin-Resource-Policy "same-origin"
+
+    # Không ghi nhật ký truy cập (không có dòng `log`): không lưu IP của các gia đình.
 }

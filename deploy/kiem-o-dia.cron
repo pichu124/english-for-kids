@@ -1,0 +1,7 @@
+# Báo khi ổ đĩa VPS đầy quá 85% (hoặc khi máy chủ tắt). Cách cài: docs/TRIEN-KHAI-VPS.md, mục "Theo dõi".
+# Chép vào /etc/cron.d/kiem-o-dia (tên KHÔNG có dấu chấm, cron bỏ qua tệp có dấu chấm trong tên),
+# rồi thay <địa chỉ ping> bằng địa chỉ ping lấy từ healthchecks.io (miễn phí).
+# Cách hoạt động: 30 phút một lần, ổ đĩa còn dưới 85% thì "điểm danh" với healthchecks.io.
+# Quá 85%, hoặc máy chủ tắt, thì không điểm danh, và healthchecks.io gửi thư báo.
+# Chạy bằng người dùng `nobody`: chỉ đọc dung lượng ổ, không đọc được tệp của ai.
+*/30 * * * * nobody [ "$(df --output=pcent / /var | tail -n +2 | tr -dc "0-9\n" | sort -n | tail -n 1)" -lt 85 ] && curl -fsS -m 10 --retry 3 -o /dev/null <địa chỉ ping>
