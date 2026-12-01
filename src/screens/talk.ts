@@ -14,6 +14,7 @@ import { micTurn } from './mic';
 import { confetti, homeButton } from './widgets';
 import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
+import { sayNumber } from '../lib/numbers';
 
 /**
  * Talk with Bix — everything runs on the device (no AI service, nothing sent anywhere):
@@ -222,7 +223,7 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
       const diffs = sc.items.filter((it) => it.b);
       const task = h('div', { class: 'talk-task talk-two', 'data-task': 'differences', 'data-left': String(diffs.length) }, h('div', { class: 'talk-pic' }, h('span', { class: 'talk-pic-n' }, '1'), a.el), h('div', { class: 'talk-pic' }, h('span', { class: 'talk-pic-n' }, '2'), b.el));
       stage.replaceChildren(task);
-      await bix.talk(`Look at the two pictures. They are different. Find ${diffs.length} differences in picture two!`, 'idle', `🔍 ${diffs.length}`);
+      await bix.talk(`Look at the two pictures. They are different. Find ${sayNumber(diffs.length)} differences in picture two!`, 'idle', `🔍 ${diffs.length}`);
       let left = diffs.length;
       while (left > 0) {
         const t = await tapOne(b.items.filter((x) => !x.classList.contains('is-found')));

@@ -2,7 +2,7 @@ import { Bix } from '../art/bix';
 import { h } from '../lib/dom';
 import { say } from '../lib/tts';
 import type { Ctx } from '../router';
-import { parentButton } from './widgets';
+import { parentButton, whoButton } from './widgets';
 
 /** Shown when today's time limit is used up. */
 export function restScreen(ctx: Ctx): HTMLElement {
@@ -15,6 +15,7 @@ export function restScreen(ctx: Ctx): HTMLElement {
     'main',
     { class: 'rest' },
     parentButton(ctx),
+    whoButton(ctx),
     h('div', { class: 'rest-wrap' }, bix.el),
     h('p', { class: 'parent-note' }, 'Hết giờ học hôm nay. Bố mẹ có thể thêm giờ trong khu vực bố mẹ.'),
   );

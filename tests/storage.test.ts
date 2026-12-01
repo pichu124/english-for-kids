@@ -39,3 +39,15 @@ describe('saved progress is cleaned before use', () => {
     }
   });
 });
+
+describe('damaged settings are brought back in range', () => {
+  it('clamps the daily limit, speed and level', () => {
+    const s = sanitizeState({ settings: { dailyLimitMin: -5, rate: 99, level: 'L9', music: 42 }, tests: [{ day: 'x', score: { listening: ['a'] } }] });
+    expect(s.settings.dailyLimitMin).toBe(0);
+    expect(s.settings.rate).toBe(1.5);
+    expect(s.settings.level).toBeUndefined();
+    expect(s.settings.music).toBeUndefined();
+    expect(s.tests ?? []).toEqual([]);
+    expect(sanitizeState({ settings: { dailyLimitMin: 30, level: 'L2' } }).settings).toMatchObject({ dailyLimitMin: 30, level: 'L2' });
+  });
+});

@@ -255,3 +255,13 @@ h1, h2, h3, p { margin: 0; }
 /* 🐢 a second tap says it slowly (src/lib/tts.ts) */
 .slow-turtle { position: fixed; z-index: 50; font-size: 40px; pointer-events: none; transform: translate(-50%, -110%); animation: slow-turtle 1.4s ease-out forwards; }
 @keyframes slow-turtle { 0% { opacity: 0; transform: translate(-50%, -80%) scale(.6); } 20% { opacity: 1; transform: translate(-50%, -120%) scale(1); } 100% { opacity: 0; transform: translate(-30%, -150%) scale(1); } }
+
+/* "Who is playing?": the current child's animal, to go back and pick another child */
+.btn-who {
+  font: inherit; font-size: clamp(30px, 6vmin, 44px); line-height: 1; color: var(--ink);
+  display: inline-flex; align-items: center; gap: 2px; min-width: 64px; min-height: 64px; padding: 0 10px;
+  background: #fff; border: 3px solid var(--ink); border-radius: 20px; box-shadow: 0 5px 0 rgba(29, 36, 64, .2); cursor: pointer;
+  margin-top: 52px; /* under the parent button */
+}
+.btn-who-arrows { font-size: .5em; color: var(--ink-soft); }
+.rest .btn-who { position: absolute; top: 12px; left: 12px; margin: 0; }

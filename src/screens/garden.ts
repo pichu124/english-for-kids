@@ -6,6 +6,7 @@ import { getState, today, update } from '../lib/storage';
 import { say } from '../lib/tts';
 import type { Ctx } from '../router';
 import { homeButton } from './widgets';
+import { sayNumber } from '../lib/numbers';
 
 /**
  * "My Garden": one plant for every day the child finished a lesson.
@@ -81,7 +82,7 @@ export function gardenScreen(ctx: Ctx): HTMLElement {
   setTimeout(() => {
     if (!ctx.alive()) return;
     if (isNew) void bix.talk('Look! A new plant! You learned today!', 'happy', 'A new plant!');
-    else if (n) void bix.talk(`Your garden has ${n} ${n === 1 ? 'plant' : 'plants'}!`, 'happy');
+    else if (n) void bix.talk(`Your garden has ${sayNumber(n)} ${n === 1 ? 'plant' : 'plants'}!`, 'happy');
     else void bix.talk('Finish a lesson to plant your first flower!', 'idle', 'Plant a flower!');
   }, 400);
 

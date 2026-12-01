@@ -8,6 +8,7 @@ import { say } from '../lib/tts';
 import type { Ctx } from '../router';
 import { actOut, wordPicture } from './lesson/shared';
 import { homeButton } from './widgets';
+import { sayNumber } from '../lib/numbers';
 
 /** "My Words": a sticker album — every word the child has learned, by unit. */
 export function bookScreen(ctx: Ctx): HTMLElement {
@@ -65,7 +66,7 @@ export function bookScreen(ctx: Ctx): HTMLElement {
   );
 
   setTimeout(() => {
-    if (ctx.alive()) void say(got ? `You have ${got} stickers! Tap one!` : 'Learn words and collect stickers!');
+    if (ctx.alive()) void say(got ? `You have ${sayNumber(got)} ${got === 1 ? 'sticker' : 'stickers'}! Tap one!` : 'Learn words and collect stickers!');
   }, 400);
 
   return h(

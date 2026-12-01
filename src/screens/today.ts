@@ -11,6 +11,7 @@ import type { Ctx } from '../router';
 import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
 import { confetti, homeButton } from './widgets';
+import { sayNumber } from '../lib/numbers';
 
 const GAME_NAME: Record<string, string> = { memory: 'Memory', balloons: 'Balloons', colour: 'Colour', who: 'Who Is Who?', riddle: 'Riddles', pairs: 'Which one?', clock: 'What time?', tower: "Bix's Tower", maths: 'Maths', sort: 'Sort it!', grammar: 'Grammar' };
 
@@ -100,7 +101,7 @@ export function todayScreen(ctx: Ctx): HTMLElement {
         confetti(document.body, 60);
       }
       const days = getState().todayDays ?? 1;
-      await bix.talk(justFinished ? `Hooray! You did everything today! That is ${days} ${days === 1 ? 'day' : 'days'}! See you tomorrow!` : 'You did everything today! Super!', 'happy', justFinished ? '🌟 You did it!' : '🌟 Done!');
+      await bix.talk(justFinished ? `Hooray! You did everything today! That is ${sayNumber(days)} ${days === 1 ? 'day' : 'days'}! See you tomorrow!` : 'You did everything today! Super!', 'happy', justFinished ? '🌟 You did it!' : '🌟 Done!');
       return;
     }
     const l = label({ ...plan.steps[i], id: plan.steps[i].id ?? (plan.steps[i].kind === 'fun' ? resolveFun(plan) : undefined) });

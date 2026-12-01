@@ -1,5 +1,7 @@
 import { h } from '../lib/dom';
 import { sfx } from '../lib/sfx';
+import { profileAnimal, profiles } from '../lib/storage';
+import { stopSpeaking } from '../lib/tts';
 import type { Ctx } from '../router';
 
 export function homeButton(ctx: Ctx, onLeave?: () => void): HTMLElement {
@@ -25,6 +27,18 @@ export function parentButton(ctx: Ctx): HTMLElement {
     { class: 'btn-parent', 'aria-label': 'Khu bố mẹ', onclick: () => ctx.go('parent') },
     '🔒 Bố mẹ',
   );
+}
+
+/**
+ * "Who is playing?" (several children on this device): the current child's animal; a tap goes back
+ * to the start screen where each child taps their own animal. No reading, no parent gate, so a
+ * brother or sister never plays on in someone else's progress. Nothing when there is one child.
+ */
+export function whoButton(ctx: Ctx): HTMLElement | null {
+  const kids = profiles();
+  if (kids.length < 2) return null;
+  const me = kids.find((k) => k.active);
+  return h('button', { class: 'btn-who', 'aria-label': 'Who is playing?', onclick: () => (stopSpeaking(), ctx.go('start')) }, h('span', { 'aria-hidden': 'true' }, me ? profileAnimal(me.id) : '🙂'), h('span', { class: 'btn-who-arrows', 'aria-hidden': 'true' }, '⇄'));
 }
 
 /** Bursts of little squares for celebrations (skipped with reduced motion). */

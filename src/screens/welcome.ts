@@ -5,7 +5,7 @@ import { browserAdvice } from '../lib/env';
 import { setLevel } from '../lib/level';
 import { listenOnce, recognitionSupported } from '../lib/listen';
 import { sfx } from '../lib/sfx';
-import { getState, markWelcomed, SR_MODES, update, type SrMode } from '../lib/storage';
+import { checkBackup, getState, markWelcomed, restoreBackup, SR_MODES, update, type Backup, type SrMode } from '../lib/storage';
 import { primeSpeech, say, ttsSupported } from '../lib/tts';
 import type { Ctx } from '../router';
 
@@ -93,7 +93,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
         { class: 'wl-points' },
         h('li', {}, '🎮 Bé tự chơi được: nghe, nhắc lại, chạm hình, đọc truyện. Bix không bao giờ chê “sai”.'),
         h('li', {}, '📚 Bài học từ mức 3 tuổi đến trình độ Starters, Movers, Flyers (theo khung Cambridge; app không liên kết với Cambridge).'),
-        h('li', {}, '🔒 Không quảng cáo. App không thu thập dữ liệu: tiến độ của bé chỉ lưu trên máy này.'),
+        h('li', {}, '🔒 Không quảng cáo, không gửi dữ liệu của bé đi đâu: tên và tiến độ chỉ lưu trên máy này. (Khi bé nói vào micro, trình duyệt gửi tiếng nói tới dịch vụ nhận giọng nói của Google/Apple để đổi thành chữ.)'),
       ),
       h('p', { class: 'p-muted' }, 'Cài đặt mất khoảng 1 phút. Mọi thứ đều đổi lại được trong khu bố mẹ.'),
       h(
@@ -104,8 +104,47 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
         ' · ',
         h('button', { class: 'wl-link', 'data-legal': 'terms', onclick: () => ctx.go('legal', { doc: 'terms', from: 'welcome' }) }, 'Điều khoản sử dụng'),
       ),
-      nav(child, 'Bắt đầu ▶'),
+      consentRow,
+      restoreRow,
+      nav(() => {
+        if (consent.checked) return child();
+        consentRow.classList.remove('shake');
+        void consentRow.offsetWidth;
+        consentRow.classList.add('shake', 'is-needed');
+      }, 'Bắt đầu ▶'),
     );
+  // Children's data needs a parent's consent (Decree 13/2023): asked once, before the name is saved.
+  const consent = h('input', { type: 'checkbox', 'data-wl': 'consent' }) as HTMLInputElement;
+  const consentRow = h('label', { class: 'wl-consent' }, consent, h('span', {}, 'Tôi là bố/mẹ hoặc người giám hộ của bé (hoặc nhà trường đã được bố mẹ đồng ý), và đồng ý với chính sách quyền riêng tư.'));
+  // a family moving to a new phone, or a browser that lost its data: bring the progress back first
+  const restoreRow = h(
+    'p',
+    { class: 'p-muted wl-restore' },
+    'Đã có file sao lưu của Bix English? ',
+    h('button', { class: 'wl-link', 'data-wl': 'restore', onclick: () => restoreFile() }, 'Khôi phục tiến độ'),
+  );
+  const restoreFile = () => {
+    const input = h('input', { type: 'file', accept: '.json,application/json' }) as HTMLInputElement;
+    input.addEventListener('change', async () => {
+      const f = input.files?.[0];
+      if (!f) return;
+      let data: unknown = null;
+      try {
+        data = JSON.parse(await f.text());
+      } catch {
+        /* not JSON */
+      }
+      const problem = data ? checkBackup(data) : 'File này không đọc được.';
+      if (problem) {
+        restoreRow.replaceChildren(`⚠️ ${problem} `, h('button', { class: 'wl-link', onclick: () => restoreFile() }, 'Chọn file khác'));
+        return;
+      }
+      restoreBackup(data as Backup);
+      markWelcomed();
+      location.replace('/'); // start again with the restored children
+    });
+    input.click();
+  };
 
   // 2. Name and age → level
   const child = () => {

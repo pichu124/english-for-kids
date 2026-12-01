@@ -32,6 +32,12 @@ for (const vp of [{ width: 1280, height: 800 }, { width: 640, height: 320 }, { w
     if (shots) await page.screenshot({ path: `${shots}/welcome-${tag}-${where}.png` });
   };
   await cut('hello');
+  // the parent's consent comes first
+  await page.locator('[data-wl="next"]').click();
+  await page.waitForTimeout(200);
+  if (await page.locator('[data-step="1"]').count()) fail('the welcome goes on without the parent\'s consent');
+  if (!(await page.locator('.wl-consent.is-needed').count())) fail('the consent box is pointed out');
+  await page.locator('[data-wl="consent"]').check();
   await page.locator('[data-wl="next"]').click();
   await page.waitForSelector('[data-step="1"]');
   await page.locator('.wl-name').fill('Su');

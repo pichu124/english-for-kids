@@ -17,7 +17,7 @@ import './styles/games3.css';
 
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';
-import { requestPersistence, today } from './lib/storage';
+import { profiles, requestPersistence, today } from './lib/storage';
 import { loadVoice, prefetchVoice } from './lib/voice';
 import { startUsageClock } from './lib/usage';
 import { say } from './lib/tts';
@@ -109,6 +109,15 @@ const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories',
 onNavigate((name) => name !== 'parent' && name !== 'report' && name !== 'worksheet' && name !== 'legal' && lockParent());
 onNavigate((name) => setBackground(MUSIC_SCREENS.includes(name) && !document.hidden));
 document.addEventListener('visibilitychange', () => setBackground(!document.hidden && MUSIC_SCREENS.includes(currentScreen() ?? '')));
+// Several children on one device: back after 10 minutes away → "who is playing?" (the next child
+// should not carry on in the previous child's progress)
+{
+  let hiddenAt = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) hiddenAt = Date.now();
+    else if (hiddenAt && Date.now() - hiddenAt > 10 * 60_000 && profiles().length > 1 && !['start', 'parent', 'report', 'worksheet', 'legal', 'welcome', 'placement'].includes(currentScreen() ?? '')) go('start');
+  });
+}
 // Phones held upright: kid screens ask to turn the phone (they are made for landscape);
 // the parent area works either way.
 {

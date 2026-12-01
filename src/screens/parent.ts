@@ -2,6 +2,7 @@
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
 import { levelDone, levelProgress, unitBadge, weekReport } from '../lib/progress';
 import { currentLevel, setLevel } from '../lib/level';
+import { levelForAge } from './welcome';
 import phonicsData from '../../content/phonics.json';
 import talkData from '../../content/talk.json';
 import { phonicsAllDone } from './certificate';
@@ -9,7 +10,7 @@ import { h } from '../lib/dom';
 import { browserAdvice, browserLabel } from '../lib/env';
 import { listenOnce, recognitionSupported } from '../lib/listen';
 import { canInstall, isInstalled, offlineReady, onInstallChange, promptInstall } from '../lib/pwa';
-import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, markBackedUp, restoreBackup, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
+import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, markBackedUp, restoreBackup, storageProblem, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
 import { allVoices, englishVoices, hasAccent, lastSpeech, pickVoice, say, ttsSupported } from '../lib/tts';
 import { onWifi, prefetchVoice, recordedCount, voiceCachedCount, voiceDownloadChosen } from '../lib/voice';
 import { sfx } from '../lib/sfx';
@@ -44,6 +45,8 @@ export function parentScreen(ctx: Ctx): HTMLElement {
 }
 
 // ---------------------------------------------------------------- gate
+let gateMisses = 0;
+let gateLockedUntil = 0;
 function gate(ctx: Ctx, onPass: () => void): HTMLElement {
   let a = 0;
   let b = 0;
@@ -52,7 +55,8 @@ function gate(ctx: Ctx, onPass: () => void): HTMLElement {
   const shown = h('div', { class: 'gate-answer' });
   const hint = h('p', { class: 'gate-hint' }, 'Khu vực dành cho bố mẹ. Hãy trả lời phép tính:');
   const fresh = () => {
-    a = 3 + Math.floor(Math.random() * 7);
+    // two digits × one digit: easy for a parent, not for the 8–10-year-olds who also use the app
+    a = 12 + Math.floor(Math.random() * 8);
     b = 3 + Math.floor(Math.random() * 7);
     typed = '';
     q.textContent = `${a} × ${b} = ?`;
@@ -61,8 +65,18 @@ function gate(ctx: Ctx, onPass: () => void): HTMLElement {
   const press = (k: string) => {
     if (k === '⌫') typed = typed.slice(0, -1);
     else if (k === 'OK') {
-      if (Number(typed) === a * b) return onPass();
-      hint.textContent = 'Chưa đúng, thử phép tính khác nhé:';
+      if (Date.now() < gateLockedUntil) return;
+      if (Number(typed) === a * b) {
+        gateMisses = 0;
+        return onPass();
+      }
+      // a few wrong answers in a row (a child guessing): wait half a minute
+      if (++gateMisses >= 3) {
+        gateMisses = 0;
+        gateLockedUntil = Date.now() + 30_000;
+        hint.textContent = 'Sai 3 lần. Đợi 30 giây rồi thử lại nhé.';
+        setTimeout(() => (hint.textContent = 'Khu vực dành cho bố mẹ. Hãy trả lời phép tính:'), 30_000);
+      } else hint.textContent = 'Chưa đúng, thử phép tính khác nhé:';
       fresh();
       return;
     } else if (typed.length < 3) typed += k;
@@ -106,6 +120,9 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       h('h1', {}, 'Khu bố mẹ'),
       h('button', { class: 'p-btn p-btn-main', onclick: () => ctx.go(limitReached() ? 'rest' : 'home') }, 'Xong, quay lại cho bé →'),
     ),
+    storageProblem()
+      ? h('div', { class: 'p-notice p-notice-bad', role: 'alert' }, '⚠️ Bộ nhớ của trình duyệt đã đầy: tiến độ mới của bé KHÔNG lưu được. Hãy Sao lưu ngay (bên dưới), rồi xoá bớt hồ sơ bé không dùng hoặc dữ liệu web khác trên máy.')
+      : null,
     backupDue()
       ? h('a', { class: 'p-notice', href: '#p-backup', onclick: (e: Event) => (e.preventDefault(), document.getElementById('p-backup')?.scrollIntoView({ behavior: 'smooth' })) }, lastBackup() ? '💾 Đã hơn 7 ngày chưa sao lưu tiến độ của bé. Bấm để sao lưu (chỉ mất vài giây).' : '💾 Chưa sao lưu tiến độ của bé lần nào. Bấm để sao lưu (chỉ mất vài giây).')
       : null,
@@ -581,7 +598,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       del?.addEventListener('click', () => {
         if (!armed) {
           armed = true;
-          del.textContent = 'Bấm lần nữa để xoá';
+          del.textContent = 'Xoá hẳn? Bấm lần nữa (không lấy lại được, nên Sao lưu trước)';
           setTimeout(() => ((armed = false), (del.textContent = 'Xoá')), 4000);
           return;
         }
@@ -598,6 +615,8 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       );
     });
     const input = h('input', { class: 'p-input p-new-kid', type: 'text', maxlength: 20, placeholder: 'Tên bé mới' }) as HTMLInputElement;
+    // the new child's age chooses their level (as in the welcome), not the current child's level
+    const age = h('select', { class: 'p-input p-new-age', 'aria-label': 'Tuổi của bé mới' }, h('option', { value: '' }, 'Tuổi…'), ...[3, 4, 5, 6, 7, 8, 9, 10].map((n) => h('option', { value: String(n) }, `${n} tuổi`))) as HTMLSelectElement;
     const add = h('button', { class: 'p-btn', 'aria-label': 'Thêm bé' }, '+ Thêm bé');
     add.addEventListener('click', () => {
       if (!input.value.trim()) {
@@ -605,16 +624,22 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         input.focus();
         return;
       }
+      if (!age.value) {
+        age.focus();
+        age.classList.add('shake');
+        return;
+      }
       const id = addProfile(input.value);
       if (!id) return;
       switchProfile(id);
+      setLevel(levelForAge(Number(age.value)));
       rerender();
     });
     return h(
       'div',
       {},
       h('ul', { class: 'p-kids' }, rows),
-      kids.length < MAX_PROFILES ? h('div', { class: 'p-row' }, input, add) : h('p', { class: 'p-muted' }, `Tối đa ${MAX_PROFILES} bé trên một máy.`),
+      kids.length < MAX_PROFILES ? h('div', { class: 'p-row' }, input, age, add) : h('p', { class: 'p-muted' }, `Tối đa ${MAX_PROFILES} bé trên một máy.`),
       h('p', { class: 'p-muted' }, 'Mỗi bé có tiến độ, sticker, tủ đồ, vườn và giới hạn giờ riêng. Khi có từ 2 bé, màn hình đầu tiên sẽ cho bé chạm vào con vật của mình. Các phần dưới đây là của bé đang dùng.'),
     );
   }

@@ -48,7 +48,9 @@ export const hasPendingLink = (): boolean => !!(pendingUnit || pendingLevel);
  * devices that is after they picked their animal, so it lands on the right child.
  */
 export function applyPendingLevel(): void {
-  if (pendingLevel) setLevel(pendingLevel);
+  // only for a child who has no level yet (a new device): a teacher's link to one unit must not move a
+  // child's whole map to another level for good (the linked lesson opens either way)
+  if (pendingLevel && !getState().settings.level) setLevel(pendingLevel);
   pendingLevel = null;
 }
 

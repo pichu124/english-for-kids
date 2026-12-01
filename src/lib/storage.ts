@@ -289,7 +289,17 @@ export function sanitizeState(raw: unknown): State {
   const s: State = {
     ...base,
     childName: typeof p.childName === 'string' ? p.childName.slice(0, 40) : '',
-    settings: { ...base.settings, ...settings, dailyLimitMin: num(settings.dailyLimitMin, 0), rate: num(settings.rate, base.settings.rate) },
+    settings: {
+      ...base.settings,
+      ...settings,
+      // in range: a damaged file must not lock the child out (negative limit) or make Bix unusable
+      dailyLimitMin: Math.min(240, Math.max(0, Math.round(num(settings.dailyLimitMin, 0)))),
+      rate: Math.min(1.5, Math.max(0.3, num(settings.rate, base.settings.rate))),
+      level: typeof settings.level === 'string' && /^L[0-4]$/.test(settings.level) ? settings.level : undefined,
+      music: ['off', 'chant', 'all'].includes(settings.music) ? settings.music : undefined,
+      accent: settings.accent === 'en-GB' || settings.accent === 'en-US' ? settings.accent : undefined,
+      recorded: typeof settings.recorded === 'boolean' ? settings.recorded : undefined,
+    },
     topics: entries(p.topics, (x) => isObj(x) && (x.completed === undefined || typeof x.completed === 'number')),
     words: entries(p.words, isObj),
     blocks: {
@@ -321,7 +331,7 @@ export function sanitizeState(raw: unknown): State {
   keep('adapt', (x) => isObj(x) && Array.isArray(x.recent));
   keep('today', (x) => isObj(x) && typeof x.day === 'string' && Array.isArray(x.steps) && x.steps.every(isObj));
   keep('todayDays', (x) => typeof x === 'number');
-  keep('tests', (x) => Array.isArray(x) && x.every((t: unknown) => isObj(t) && typeof t.day === 'string' && isObj(t.score)));
+  keep('tests', (x) => Array.isArray(x) && x.every((t: unknown) => isObj(t) && typeof t.day === 'string' && /^\d{4}-\d\d-\d\d$/.test(t.day) && isObj(t.score) && Object.values(t.score).every((v) => Array.isArray(v) && v.length === 2 && v.every((n) => typeof n === 'number' && n >= 0))));
   keep('letters', isObj);
   keep('storiesRead', isObj);
   keep('gardenSeen', (x) => typeof x === 'string');
@@ -340,11 +350,17 @@ export function getState(): State {
   return state;
 }
 
+let saveFailed = false;
+/** True when the last save did not work (storage full or blocked): progress is only in memory. */
+export const storageProblem = () => saveFailed;
+
 export function save(): void {
   try {
     localStorage.setItem(keyFor(index.active), JSON.stringify(state));
+    saveFailed = false;
   } catch {
-    /* storage full or blocked — keep going in memory */
+    // storage full or blocked — keep going in memory, and tell the parents (parent area, start screen)
+    saveFailed = true;
   }
 }
 

@@ -44,14 +44,8 @@ function wordsUpTo(lv: number): Word[] {
   return [...shuffle(learned), ...shuffle(rest)];
 }
 
-const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
-const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
-/** 7 → "seven", 42 → "forty-two", 100 → "a hundred". */
-export function numWord(n: number): string {
-  if (n >= 100) return 'a hundred';
-  if (n < 20) return NUM[n];
-  return TENS[Math.floor(n / 10)] + (n % 10 ? `-${NUM[n % 10]}` : '');
-}
+import { numWord } from '../lib/numbers';
+export { numWord };
 
 const shake = (el: HTMLElement) => {
   el.classList.remove('shake');

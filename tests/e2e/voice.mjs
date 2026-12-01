@@ -33,6 +33,7 @@ await ctx.route('**/audio/*.wav', (r) => {
 await page.addInitScript(readFileSync(new URL('./fakes.js', import.meta.url), 'utf8'));
 await page.addInitScript(() => localStorage.removeItem('efk.welcome')); // the welcome's sound check says "Hello! I'm Bix. Let's play!"
 await page.goto(base);
+await page.locator('[data-wl="consent"]').check();
 await page.locator('[data-wl="next"]').click();
 await page.locator('[data-wl="next"]').click();
 await page.locator('[data-wl="next"]').click();

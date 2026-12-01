@@ -13,6 +13,7 @@ import { pick, PRAISE, wordPicture } from './lesson/shared';
 import { confetti, homeButton } from './widgets';
 import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
+import { sayNumber } from '../lib/numbers';
 
 /**
  * More games (Games screen):
@@ -87,7 +88,7 @@ export function tower(ctx: Ctx): HTMLElement {
 
   const round = async (r: number) => {
     if (!ctx.alive()) return;
-    if (r >= words.length) return finish(ctx, host, bix, 'tower', `Look at your tower! ${placed} blocks! Play again?`);
+    if (r >= words.length) return finish(ctx, host, bix, 'tower', `Look at your tower! ${sayNumber(placed)} ${placed === 1 ? 'block' : 'blocks'}! Play again?`);
     const w = words[r];
     const word = w.text.toLowerCase();
     const slots = [...word].map(() => h('span', { class: 'spell-slot tw-slot' }));

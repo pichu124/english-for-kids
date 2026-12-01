@@ -6,7 +6,7 @@ import type { Ctx } from '../router';
  * first-run welcome) and by link: https://…/?legal=privacy or ?legal=terms (for app stores).
  * Keep them true to what the app does; update UPDATED when the text changes.
  */
-const UPDATED = '27/11/2026';
+const UPDATED = '01/12/2026';
 /** Contact for parents (privacy questions, deleting data, problems). Fill in before publishing. */
 export const CONTACT_EMAIL = '';
 const contact = () =>
@@ -46,20 +46,22 @@ const PRIVACY: Section[] = [
     [
       'App không ghi âm, không lưu âm thanh và không gửi bản ghi âm đi đâu.',
       'Khi bé bấm micro, trình duyệt gửi âm thanh tới dịch vụ nhận dạng giọng nói của nó để chuyển thành chữ: Chrome dùng dịch vụ của Google, Safari dùng dịch vụ của Apple. Việc này theo chính sách quyền riêng tư của Google hoặc Apple. App chỉ nhận lại phần chữ (ví dụ “dog”) để chấm ngay, và chỉ giữ lại việc bé đã nói được từ nào.',
-      'Giọng Bix đọc là giọng đọc có sẵn trong máy. Một số giọng có ghi “cần mạng” thì do dịch vụ của trình duyệt đọc qua Internet.',
+      'Giọng Bix là các tệp âm thanh đọc sẵn (giọng “Emma”, tạo trước bằng công cụ chuyển văn bản thành giọng nói), tải từ máy chủ của app như mọi phần khác của app: app không gửi gì của bé để tạo giọng. Khi có Wi-Fi (hoặc khi bố mẹ bấm “Tải giọng Bix”), app tải dần khoảng 120 MB giọng về máy để dùng được khi không có mạng.',
+      'Câu nào chưa có tệp đọc sẵn (ví dụ có tên của bé) thì giọng đọc của máy đọc. Nếu bố mẹ chọn một giọng có ghi “cần mạng”, chữ của câu đó (có thể gồm tên gọi của bé) được gửi tới dịch vụ đọc của trình duyệt qua Internet.',
       'Không có micro hoặc không muốn dùng micro: bố mẹ bấm “✓ Bé đã nói” để chấm, mọi bài vẫn học được.',
     ],
   ],
   [
     '4. Sao lưu',
-    'Tệp sao lưu do bố mẹ tự bấm tải về máy. App không gửi tệp này đi đâu. Bố mẹ giữ tệp ở nơi an toàn, vì trong đó có tên gọi và tiến độ của bé.',
+    'Tệp sao lưu do bố mẹ tự bấm tạo, chứa tên gọi, tiến độ và nhật ký học của mọi bé trên máy. App không tự gửi tệp đi đâu. Nếu bố mẹ chọn “Gửi file” (Zalo, Drive, Gmail…), tệp đi tới dịch vụ bố mẹ chọn, theo chính sách của dịch vụ đó. Hãy giữ tệp ở nơi an toàn.',
   ],
   [
     '5. Trẻ em',
     [
       'App làm cho trẻ em học cùng hoặc dưới sự trông nom của bố mẹ hay thầy cô.',
       'Phần của bé không có quảng cáo, không mua bán, không trò chuyện với người lạ và không có đường dẫn ra trang web khác.',
-      'Khu bố mẹ có một phép tính nhỏ để bé không tự vào đổi cài đặt.',
+      'Khu bố mẹ có một phép tính (hai chữ số nhân một chữ số) để bé không tự vào đổi cài đặt; sai 3 lần phải đợi 30 giây.',
+      'Trước khi lưu tên gọi của bé, màn chào hỏi bố mẹ (hoặc nhà trường đã được bố mẹ đồng ý) có đồng ý với chính sách này không.',
     ],
   ],
   [
@@ -80,7 +82,7 @@ const PRIVACY: Section[] = [
 ];
 
 const TERMS: Section[] = [
-  ['1. Đồng ý điều khoản', 'Khi dùng Bix English, bạn đồng ý với các điều khoản này. Bố mẹ hoặc thầy cô đồng ý thay cho bé.'],
+  ['1. Đồng ý điều khoản', 'Khi dùng Bix English, bạn đồng ý với các điều khoản này. Bố mẹ hoặc người giám hộ đồng ý thay cho bé; ở trường, nhà trường cần có sự đồng ý của bố mẹ trước khi cho bé dùng.'],
   [
     '2. Mục đích',
     'Bix English là app học tiếng Anh cho trẻ em, dùng cho gia đình và lớp học. App bổ trợ, không thay thế thầy cô hay việc học ở trường.',

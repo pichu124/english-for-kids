@@ -15,7 +15,7 @@ import { gardenHasNew } from './garden';
 import { storyOpen } from './stories';
 import { storiesOfLevel } from '../content';
 import { unlockedItems } from '../art/outfit';
-import { confetti, parentButton } from './widgets';
+import { confetti, parentButton, whoButton } from './widgets';
 import { hasTest, TEST_NAME } from '../lib/mocktest';
 import { fixEmoji } from '../lib/emoji';
 import { answerChat, chatToday, greeting, levelToCelebrate, markCelebrated } from '../lib/memory';
@@ -154,7 +154,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     'main',
     { class: 'home' },
     todayBtn,
-    h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), dock, parentButton(ctx)),
+    h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), dock, whoButton(ctx), parentButton(ctx)),
     h('section', { class: `map map-n${Math.min(topics.length, 6)} ${islands.length >= 8 ? 'map-many' : ''}`, 'aria-label': 'Topics', style: `--n:${islands.length}` }, h('div', { class: 'map-path', 'aria-hidden': 'true' }), islands),
     h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name),
   );
