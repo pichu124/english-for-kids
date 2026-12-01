@@ -188,7 +188,7 @@ App kèm sẵn tệp `public/fonts/bix-emoji.woff2` (440 KB, chỉ các emoji ap
 
 ## Giọng đọc của Bix (Emma, tạo sẵn)
 
-Bix đọc bằng giọng **Emma** (Microsoft Azure, giọng HD Anh-Mỹ). Shin đã chọn giọng này trong 14 giọng nghe thử của Google Gemini và Microsoft Azure. Khoảng 9.000 câu/từ của app (cả câu trong nội dung lẫn câu app tự ghép như “Where is the ruler?”, ngày, giờ, ngữ pháp, toán) được tạo **một lần** thành tệp mp3 trong `public/audio/`; app chỉ phát các tệp này, nên khi bé dùng **không gửi gì đi đâu** và vẫn chạy khi không có mạng.
+Bix đọc bằng giọng **Emma** (Microsoft Azure, giọng HD Anh-Mỹ). Shin đã chọn giọng này trong 14 giọng nghe thử của Google Gemini và Microsoft Azure. Khoảng 14.000 câu/từ của app (cả câu trong nội dung lẫn câu app tự ghép như “Where is the ruler?”, ngày, giờ, ngữ pháp, toán) được tạo **một lần** thành tệp mp3 trong `public/audio/`; app chỉ phát các tệp này, nên khi bé dùng **không gửi gì đi đâu** và vẫn chạy khi không có mạng.
 
 - Câu có tệp thì phát tệp (câu dài phát từng câu nhỏ). Phần nào chưa có tệp (ví dụ tên bé trong “How are you today, Shin?”) thì giọng đọc của máy nói phần đó, nên Bix không bao giờ im lặng. Nút “🤖 Thử giọng của máy” trong khu bố mẹ kiểm tra máy có giọng đọc tiếng Anh không. Nút 🐢 (chạm lần hai) phát chậm lại.
 - Khu bố mẹ → Giọng đọc & micro: bật/tắt giọng Emma (tắt để nghe giọng Anh-Anh của máy) và xem đã tải bao nhiêu câu để dùng offline.
@@ -201,7 +201,7 @@ node scripts/tts-azure.mjs --all --voice "en-US-Emma:DragonHDLatestNeural" --bat
 node scripts/voice-lines.mjs --manifest                                      # cập nhật public/audio/manifest.json
 ```
 
-Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả app khoảng 200.000 ký tự): trên máy tính đặt `AZURE_SPEECH_KEY` (và `AZURE_SPEECH_REGION`, mặc định `southeastasia`). `scripts/tts-gemini.mjs` là công cụ tương tự cho Google Gemini (dùng để nghe thử). `node scripts/voice-lines.mjs > voice-lines.csv` liệt kê mọi câu kèm tên tệp (câu app tự ghép lấy từ `scripts/voice-code-lines.mjs`, chạy chính mã của app trong trình duyệt ẩn nên cần Playwright), nếu sau này muốn thay bằng giọng người thu thật.
+Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả app khoảng 330.000 ký tự): trên máy tính đặt `AZURE_SPEECH_KEY` (và `AZURE_SPEECH_REGION`, mặc định `southeastasia`). `scripts/tts-gemini.mjs` là công cụ tương tự cho Google Gemini (dùng để nghe thử). `node scripts/voice-lines.mjs > voice-lines.csv` liệt kê mọi câu kèm tên tệp (câu app tự ghép lấy từ `scripts/voice-code-lines.mjs`, chạy chính mã của app trong trình duyệt ẩn nên cần Playwright), nếu sau này muốn thay bằng giọng người thu thật.
 
 ## Cách chấm điểm phần Nói
 

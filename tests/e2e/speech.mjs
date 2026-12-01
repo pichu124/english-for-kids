@@ -37,6 +37,8 @@ await page.addInitScript(() => {
   window.SpeechSynthesisUtterance = function (text) { this.text = text; this.volume = 1; };
 });
 
+// this test is about the device's speech engine: no recorded voice (every line goes to the engine)
+await page.route('**/audio/manifest.json', (r) => r.fulfill({ contentType: 'application/json', body: '{"lines":{}}' }));
 await page.goto(base);
 await page.locator('.btn-play').click({ force: true });
 await page.waitForSelector('.home');
