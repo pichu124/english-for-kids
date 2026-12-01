@@ -10,7 +10,6 @@ import type { Ctx } from '../router';
 import { once } from './games2';
 import { wordPicture } from './lesson/shared';
 import { homeButton } from './widgets';
-import { limitReached } from '../lib/usage';
 
 /**
  * Placement quiz (parent area → "Bé nên học bậc nào?", about 3 minutes, played by the child):
@@ -65,10 +64,7 @@ export function levelUpReason(levelId: string): { next: string; why: string } | 
 }
 
 export function placementScreen(ctx: Ctx): HTMLElement {
-  if (limitReached()) {
-    queueMicrotask(() => ctx.go('rest'));
-    return h('main');
-  }
+  // started by a parent from the parent area: not stopped by the child's daily time limit
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('hello');
   const stage = h('div', { class: 'pl-stage' });
   const dots = h('div', { class: 'play-stars pl-dots', 'aria-hidden': 'true' });

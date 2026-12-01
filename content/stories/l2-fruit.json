@@ -14,7 +14,7 @@
       "scene": "🍍"
     },
     {
-      "text": "Here is a green watermelon.",
+      "text": "Here is a watermelon. It is red inside.",
       "scene": "🍉"
     },
     {
@@ -41,8 +41,8 @@
       "answer": "lemon"
     },
     {
-      "ask": "Which fruit is big?",
-      "answer": "pineapple"
+      "ask": "Which fruit is red inside?",
+      "answer": "watermelon"
     },
     {
       "ask": "Which fruit is purple?",

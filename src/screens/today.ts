@@ -88,7 +88,9 @@ export function todayScreen(ctx: Ctx): HTMLElement {
 
   const go = finished
     ? h('button', { class: 'btn btn-good today-go', 'aria-label': 'Home', onclick: () => (sfx.tap(), ctx.go('home')) }, h('span', { class: 'icon-home', style: 'width:40px' }), 'Home')
-    : h('button', { class: 'btn btn-good today-go', 'aria-label': 'Go', onclick: start }, '▶ Go!');
+    : h('button', { class: 'btn btn-good today-go', 'aria-label': 'Go', onclick: () => Date.now() - shownAt > 600 && start() }, '▶ Go!');
+  // a quick double tap on the previous "▶ Next" (same place) must not start the next activity unseen
+  const shownAt = Date.now();
 
   setTimeout(async () => {
     if (!ctx.alive()) return;

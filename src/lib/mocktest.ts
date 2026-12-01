@@ -8,6 +8,7 @@ import { describeKid, makeKids, type Kid } from '../art/kids';
 import { shuffle } from './dom';
 import { isLearned } from './progress';
 import { getState, today, update, wordKey } from './storage';
+import { pictureKey } from './review';
 
 export type Part = 'listening' | 'spelling' | 'writing' | 'reading';
 export type Question =
@@ -26,7 +27,7 @@ export const TEST_NAME: Record<string, string> = { L2: 'Starters Test', L3: 'Mov
 export const hasTest = (level: string) => level in TEST_PARTS;
 export const PASS = 0.8;
 
-type Item = { topic: Topic; word: Word };
+export type Item = { topic: Topic; word: Word };
 const article = (x: string) => (/^[aeiou]/i.test(x) ? 'an' : 'a');
 const picturable = (w: Word) => !!(w.image.emoji || w.image.color);
 
@@ -46,11 +47,22 @@ function pool(level: string): Item[] {
   return [...shuffle(learned), ...shuffle(rest)];
 }
 
-/** Other words of the same unit first (harder, like the real test), then any. */
-function distractors(it: Item, all: Item[], n: number, ok: (w: Word) => boolean = () => true): Word[] {
-  const same = shuffle(it.topic.words.filter((w) => w.text !== it.word.text && picturable(w) && ok(w)));
-  const any = shuffle(all.map((x) => x.word).filter((w) => w.text !== it.word.text && ok(w) && !same.includes(w)));
-  return [...same, ...any].slice(0, n);
+/** Other words of the same unit first (harder, like the real test), then any. Never two
+ *  options with the same spelling or the same picture (mum / woman 👩): both would be right. */
+export function distractors(it: Item, all: Item[], n: number, ok: (w: Word) => boolean = () => true): Word[] {
+  const same = shuffle(it.topic.words.filter((w) => picturable(w) && ok(w)));
+  const any = shuffle(all.map((x) => x.word).filter((w) => ok(w) && !same.includes(w)));
+  const texts = new Set([it.word.text]);
+  const pics = new Set([pictureKey(it.word)]);
+  const out: Word[] = [];
+  for (const w of [...same, ...any]) {
+    if (out.length >= n) break;
+    if (texts.has(w.text) || pics.has(pictureKey(w))) continue;
+    texts.add(w.text);
+    pics.add(pictureKey(w));
+    out.push(w);
+  }
+  return out;
 }
 
 export function buildTest(level = 'L2'): Question[] {

@@ -110,8 +110,8 @@ const FIXED: Record<string, [string, string, string, string, string][]> = {
     ['🐢🐇', 'A tortoise is', 'slower', 'faster', 'than a rabbit.'], ['✈️🚲', 'A plane is', 'faster', 'slower', 'than a bike.'], ['☀️🌙', 'The sun is', 'hotter', 'colder', 'than the moon.'],
   ],
   future: [
-    ['🏖️', 'Tomorrow we', 'will', 'were', 'go to the beach.'], ['🎂', 'Next year I', 'will', 'was', 'be eight.'], ['🌧️', 'If it rains, I', 'will', 'was', 'stay at home.'],
-    ['🚀', 'One day I', 'will', 'did', 'fly to the moon.'], ['🛝', 'Yesterday we', 'went', 'will go', 'to the park.'],
+    ['🏖️', 'Tomorrow we', 'will go', 'went', 'to the beach.'], ['🎂', 'Next year I', 'will be', 'was', 'eight.'], ['🌧️', 'If it rains tomorrow, I', 'will stay', 'stayed', 'at home.'],
+    ['🚀', 'One day I', 'will fly', 'flew', 'to the moon.'], ['🛝', 'Yesterday we', 'went', 'will go', 'to the park.'],
   ],
   ever: [
     ['🐫', 'Have you ever', 'ridden', 'rode', 'a camel?'], ['🐋', 'Have you ever', 'seen', 'saw', 'a whale?'], ['🍕', 'I have never', 'eaten', 'ate', 'pizza for breakfast.'],
@@ -386,7 +386,7 @@ export function mathsGame(ctx: Ctx): HTMLElement {
 type Cat = { id: string; icon: string; name: string; many: string; topics: string[] };
 export const CATS: Cat[] = [
   { id: 'animals', icon: '🐾', name: 'Animals', many: 'animals', topics: ['animals', 'animals2', 'animals3', 'zoo', 'farm', 'wild'] },
-  { id: 'food', icon: '🍽️', name: 'Food', many: 'food', topics: ['food', 'food2', 'food3', 'food4', 'fruit', 'meals'] },
+  { id: 'food', icon: '🍽️', name: 'Food', many: 'food and drinks', topics: ['food', 'food2', 'food3', 'food4', 'fruit', 'meals'] },
   { id: 'clothes', icon: '👕', name: 'Clothes', many: 'clothes', topics: ['clothes', 'clothes2', 'clothes3'] },
   { id: 'toys', icon: '🧸', name: 'Toys', many: 'toys', topics: ['toys', 'toys2'] },
   { id: 'transport', icon: '🚦', name: 'Transport', many: 'transport', topics: ['transport', 'transport3'] },

@@ -26,7 +26,7 @@ type BlendWord = { w: string; parts: string[]; emoji: string };
 type Book = { title: string; pages: { text: string; emoji: string }[] };
 type PhonicsSet = { id: string; title: string; color: string; sounds: Sound[]; words: BlendWord[]; reader: Book; /** more little books for the Little Books shelf */ more?: Book[]; /** tricky words to know by sight (no blending) */ tricky?: boolean };
 const SETS = data.sets as PhonicsSet[];
-const TRICKY = new Set(data.tricky);
+const TRICKY = new Set(data.tricky.map((w: string) => w.toLowerCase())); // "No" at the start of a sentence is still "no"
 const SAY: Record<string, string> = Object.fromEntries(SETS.flatMap((st) => st.sounds.map((x) => [x.s, x.say])));
 const taughtUpTo = (i: number) => SETS.slice(0, i + 1).filter((st) => !st.tricky).flatMap((st) => st.sounds);
 const wordsUpTo = (i: number) => SETS.slice(0, i + 1).flatMap((st) => st.words);
@@ -294,7 +294,7 @@ async function readBook(ctx: Ctx, stage: HTMLElement, book: Book, tap: <T extend
       if (!alive()) return readByChild;
       const words = page.text.split(/\s+/).map((t) => {
         const plain = t.replace(/[^A-Za-z]/g, '');
-        return h('button', { class: `ph-rword ${TRICKY.has(plain) ? 'is-tricky' : ''}`, lang: 'en', onclick: () => void say(plain || t) }, t);
+        return h('button', { class: `ph-rword ${TRICKY.has(plain.toLowerCase()) ? 'is-tricky' : ''}`, lang: 'en', onclick: () => void say(plain || t) }, t);
       });
       const toMe = h('button', { class: 'btn btn-sun ph-read-me', 'aria-label': 'Read to me' }, '🔊 Read to me');
       const next = nextBtn();

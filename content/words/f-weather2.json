@@ -58,6 +58,21 @@
         "thunders"
       ],
       "def": "You hear this loud noise in a storm."
+    },
+    {
+      "id": "temperature-weather",
+      "text": "temperature",
+      "vi": "nhiệt độ",
+      "topic": "weather2",
+      "image": {
+        "emoji": "🌡️"
+      },
+      "sentence": "The temperature today is thirty degrees.",
+      "accept": [
+        "temprature",
+        "temperatures"
+      ],
+      "def": "This number tells you how hot or cold it is."
     }
   ]
 }

@@ -72,5 +72,54 @@
       }
     ]
   },
-  "gap": true
+  "gaps": [
+    {
+      "s": "I go up the ___ to my bedroom.",
+      "answer": "stairs",
+      "options": [
+        "towel",
+        "toothpaste"
+      ]
+    },
+    {
+      "s": "The rain falls on the ___.",
+      "answer": "roof",
+      "options": [
+        "toothbrush",
+        "toothpaste"
+      ]
+    },
+    {
+      "s": "I'm wet after my bath. Can I have a ___, please?",
+      "answer": "towel",
+      "options": [
+        "roof",
+        "stairs"
+      ]
+    },
+    {
+      "s": "It's cold in bed. I need a ___.",
+      "answer": "blanket",
+      "options": [
+        "toothbrush",
+        "roof"
+      ]
+    },
+    {
+      "s": "I brush my teeth with my ___.",
+      "answer": "toothbrush",
+      "options": [
+        "roof",
+        "blanket"
+      ]
+    },
+    {
+      "s": "Put some ___ on your toothbrush.",
+      "answer": "toothpaste",
+      "options": [
+        "roof",
+        "stairs"
+      ]
+    }
+  ]
 }

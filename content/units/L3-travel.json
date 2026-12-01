@@ -33,5 +33,46 @@
     "yes": "Choo, choo! Me too!",
     "no": "Okay! Taxis are fast!"
   },
-  "gap": true
+  "gaps": [
+    {
+      "s": "I need a ___ for the train.",
+      "answer": "ticket",
+      "options": [
+        "tractor",
+        "station"
+      ]
+    },
+    {
+      "s": "The farmer drives a ___ on the farm.",
+      "answer": "tractor",
+      "options": [
+        "ticket",
+        "station"
+      ]
+    },
+    {
+      "s": "The train is at the ___.",
+      "answer": "station",
+      "options": [
+        "tractor",
+        "ticket"
+      ]
+    },
+    {
+      "s": "We wait for the bus at the ___.",
+      "answer": "bus stop",
+      "options": [
+        "ticket",
+        "tractor"
+      ]
+    },
+    {
+      "s": "It's raining. Let's take a ___ home.",
+      "answer": "taxi",
+      "options": [
+        "station",
+        "bus stop"
+      ]
+    }
+  ]
 }

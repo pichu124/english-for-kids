@@ -17,9 +17,10 @@ import './styles/games3.css';
 
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';
-import { requestPersistence } from './lib/storage';
+import { requestPersistence, today } from './lib/storage';
 import { loadVoice, prefetchVoice } from './lib/voice';
 import { startUsageClock } from './lib/usage';
+import { say } from './lib/tts';
 import { currentScreen, go, mount, onNavigate, register } from './router';
 import { circleScreen } from './screens/circle';
 import { placementScreen } from './screens/placement';
@@ -83,10 +84,24 @@ readDeepLink(); // before the first screen: a teacher's link skips the parents' 
 mount(document.getElementById('app')!);
 requestPersistence();
 initPWA();
-startUsageClock(() => {
-  const s = currentScreen();
-  return !!s && ['home', 'lesson', 'world', 'book', 'wardrobe', 'garden', 'games', 'stories', 'story', 'abc', 'today', 'test', 'phonics', 'talk'].includes(s);
-});
+// free play: stopped as soon as today's time is up; activities (a lesson, a story…) finish first
+const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'stories', 'abc'];
+let warned = '';
+startUsageClock(
+  () => {
+    const s = currentScreen();
+    return !!s && [...FREE_PLAY, 'lesson', 'story', 'today', 'test', 'phonics', 'talk', 'circle', 'certificate'].includes(s);
+  },
+  (left) => {
+    const s = currentScreen() ?? '';
+    if (left <= 0 && FREE_PLAY.includes(s)) return go('rest');
+    // once a day, two minutes before the end, on a calm screen (never over a question)
+    if (left <= 120 && left > 0 && warned !== today() && FREE_PLAY.includes(s)) {
+      warned = today();
+      void say('Two more minutes! Then Bix needs a rest.');
+    }
+  },
+);
 // Soft background music (only if a parent turned it on) on the calm screens — never while
 // Bix teaches, reads a story or listens to the microphone.
 const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'certificate'];

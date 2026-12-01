@@ -6,6 +6,8 @@
 .mic-btn .mic-icon { font-size: clamp(30px, 6vmin, 48px); line-height: 1; }
 .mic-btn.is-hint { animation: pulse 1.2s ease-in-out infinite; box-shadow: 0 7px 0 #b5294e, 0 7px 0 3px var(--ink), 0 0 0 8px #ffd166; }
 .mic-btn.is-listening { animation: pulse 1s ease-in-out infinite; background: #ff8fab; }
+.mic-next { font-size: clamp(28px, 5vmin, 40px); color: #fff; }
+.mic-next.is-hint { animation: pulse 1.2s ease-in-out infinite; }
 .mic-status { margin: 0; min-height: 1.2em; font-size: 22px; }
 .mic-parent { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; background: #fff8e1; border: 2px dashed #e0a800; border-radius: 14px; padding: 8px 12px; max-width: 520px; }
 .mic-parent[hidden] { display: none; }

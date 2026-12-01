@@ -85,7 +85,7 @@ export function testScreen(ctx: Ctx): HTMLElement {
       return (await choose(cards)).dataset.word === q.target.text;
     }
     if (q.kind === 'type-word') {
-      // First try counts: correct only if typed with no slip (a wrong key types nothing, no hints).
+      // First try counts: correct only if typed with no slip (a wrong key types nothing; after 3 slips the key glows).
       const word = q.target.text.toLowerCase();
       const boxes = word.split('').map(() => h('span', { class: 'spell-slot wr-box' }));
       const keys = 'abcdefghijklmnopqrstuvwxyz'.split('').map((c) => h('button', { class: 'wr-key', 'data-key': c, 'aria-label': c, lang: 'en' }, c));
@@ -106,7 +106,10 @@ export function testScreen(ctx: Ctx): HTMLElement {
           k.classList.remove('shake');
           void k.offsetWidth;
           k.classList.add('shake');
+          // the answer already counts as missed: after 3 slips show the key, so nobody is stuck tapping at random
+          if (slips >= 3) keys.find((b) => b.dataset.key === word[i])?.classList.add('is-hint');
         }
+        keys.forEach((b) => b.dataset.key !== word[i] && b.classList.remove('is-hint'));
       }
       return slips === 0;
     }

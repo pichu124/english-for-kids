@@ -16,6 +16,25 @@
           "type": "choice",
           "options": [
             {
+              "say": "three",
+              "emoji": "3️⃣",
+              "words": [
+                "three",
+                "3"
+              ],
+              "reply": "Three! Wow!"
+            },
+            {
+              "say": "four",
+              "emoji": "4️⃣",
+              "words": [
+                "four",
+                "4",
+                "for"
+              ],
+              "reply": "Four! Wow!"
+            },
+            {
               "say": "five",
               "emoji": "5️⃣",
               "words": [
@@ -52,7 +71,7 @@
               "reply": "Eight! Wow!"
             }
           ],
-          "fallback": "Let's talk about something else!"
+          "fallback": "That's great! Let's talk some more!"
         },
         {
           "bix": "What's your favourite colour?",
@@ -1402,7 +1421,7 @@
               "reply": "Walking is good for you!"
             }
           ],
-          "fallback": "Let's talk about something else!"
+          "fallback": "That's a great way to go to school!"
         },
         {
           "bix": "What did you do yesterday?",
@@ -1710,7 +1729,7 @@
           "reply": "Hello, doctor! Thank you for helping me!"
         },
         {
-          "bix": "Atchoo! I don't feel well. What's the matter with me, doctor?",
+          "bix": "Atishoo! I don't feel well. What's the matter with me, doctor?",
           "type": "choice",
           "options": [
             {
@@ -1721,7 +1740,7 @@
                 "colds",
                 "a cold"
               ],
-              "reply": "A cold! Atchoo! Oh dear!"
+              "reply": "A cold! Atishoo! Oh dear!"
             },
             {
               "say": "a headache",
@@ -2278,9 +2297,9 @@
               "emoji": "🦀",
               "x": 25,
               "y": 78,
-              "b": "🐢",
+              "b": "🐕",
               "a": "In picture one, there is a crab.",
-              "bSay": "In picture two, there is a turtle."
+              "bSay": "In picture two, there is a dog."
             },
             {
               "word": "ice cream",

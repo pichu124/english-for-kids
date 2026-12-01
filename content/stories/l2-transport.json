@@ -1,7 +1,7 @@
 {
   "id": "story-l2-transport",
   "unit": "l2-transport",
-  "title": "Going to Grandma",
+  "title": "Going to Grandma's",
   "icon": "🚌",
   "pages": [
     {
@@ -24,7 +24,7 @@
       "scene": "🚁"
     },
     {
-      "text": "Bix rides a bike to Grandma. Hello, Grandma!",
+      "text": "Bix rides a bike to Grandma's. Hello, Grandma!",
       "scene": "🚲👵",
       "bix": true
     }

@@ -187,7 +187,7 @@
 .tip-body p + p { margin-top: 6px; }
 .tip-hear { font-size: 20px; background: #fff; border: 2px solid #e6dcb2; border-radius: 10px; min-width: 44px; min-height: 40px; cursor: pointer; }
 .reward { position: relative; }
-.reward .tip-card { position: absolute; left: 0; top: 0; z-index: 2; max-width: min(440px, 44vw); opacity: .95; }
+.reward .tip-card { position: absolute; left: 0; top: 0; z-index: 8; max-width: min(440px, 44vw); opacity: .95; }
 .p-tips { display: flex; flex-direction: column; gap: 10px; }
 
 /* ---------- Stories ---------- */

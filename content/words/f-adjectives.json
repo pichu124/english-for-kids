@@ -13,7 +13,7 @@
       "accept": [
         "danger"
       ],
-      "def": "Something that can hurt you is this."
+      "def": "This can hurt you."
     },
     {
       "id": "famous",
@@ -27,19 +27,19 @@
       "accept": [
         "fame"
       ],
-      "def": "Lots of people know who this person is."
+      "def": "Lots of people know this person."
     },
     {
       "id": "exciting",
       "text": "exciting",
-      "vi": "thú vị, hào hứng",
+      "vi": "hào hứng, sôi động",
       "topic": "adjectives",
       "image": {
         "emoji": "🎢"
       },
       "sentence": "The big roller coaster was very exciting!",
       "accept": [],
-      "def": "Something that makes you feel very happy and full of energy is this."
+      "def": "This makes you feel very happy and full of energy."
     },
     {
       "id": "boring",
@@ -51,7 +51,7 @@
       },
       "sentence": "This film is boring. Let's go outside.",
       "accept": [],
-      "def": "Something that is not interesting is this."
+      "def": "This is not interesting at all."
     },
     {
       "id": "interesting",
@@ -63,7 +63,7 @@
       },
       "sentence": "This book about dinosaurs is very interesting.",
       "accept": [],
-      "def": "You want to know more about something that is this."
+      "def": "You want to know more about this."
     }
   ]
 }

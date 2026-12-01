@@ -38,6 +38,25 @@ export function recordReview(key: string, firstTry: boolean): void {
   });
 }
 
+/** What a word looks like in a picture round: two words with the same picture
+ *  (mum / woman 👩, glass / milk) would both be right answers. */
+export const pictureKey = (w: Word) => JSON.stringify(w.image);
+
+/** Keep the first item for each spelling and each picture, so a round never shows two
+ *  options that look the same or sound the same. */
+export function onePerWordAndPicture<T>(items: T[], word: (x: T) => Word): T[] {
+  const texts = new Set<string>();
+  const pics = new Set<string>();
+  return items.filter((x) => {
+    const w = word(x);
+    const pic = pictureKey(w);
+    if (texts.has(w.text) || pics.has(pic)) return false;
+    texts.add(w.text);
+    pics.add(pic);
+    return true;
+  });
+}
+
 type Due = { key: string; topic: Topic; word: Word; due: string };
 
 /** Words of this level whose review is due, oldest first. */
@@ -61,10 +80,10 @@ export function dueWords(level: LevelId): Due[] {
  */
 export function buildReview(level: LevelId): { topic: Topic; keys: Map<string, string> } | null {
   const due = dueWords(level);
-  // one entry per spelling: the same word can be due from two units, and two words can
-  // share a spelling (orange the colour / the fruit) — both pictures would then be right
-  const seen = new Set<string>();
-  const pickd = due.filter((d) => (seen.has(d.word.text) ? false : (seen.add(d.word.text), true))).slice(0, MAX_WORDS);
+  // one entry per spelling and per picture: the same word can be due from two units, two
+  // words can share a spelling (orange the colour / the fruit) or a picture (mum / woman 👩)
+  // — both options would then be right
+  const pickd = onePerWordAndPicture(due, (d) => d.word).slice(0, MAX_WORDS);
   if (pickd.length < MIN_WORDS) return null;
   const keys = new Map(pickd.map((d) => [d.word.id, d.key]));
   const topic: Topic = {
@@ -95,7 +114,6 @@ export function buildReview(level: LevelId): { topic: Topic; keys: Map<string, s
 export const PREP_ID = 'prep';
 export function buildPrep(level: LevelId): { topic: Topic; keys: Map<string, string> } | null {
   const s = getState();
-  const seen = new Set<string>();
   const items: { key: string; topic: Topic; word: Word; score: number }[] = [];
   for (const t of topicsOfLevel(level)) {
     const finished = (s.topics[t.id]?.completed ?? 0) > 0;
@@ -109,7 +127,7 @@ export function buildPrep(level: LevelId): { topic: Topic; keys: Map<string, str
     }
   }
   items.sort((a, b) => b.score - a.score);
-  const pickd = items.filter((d) => (seen.has(d.word.text) ? false : (seen.add(d.word.text), true))).slice(0, 8);
+  const pickd = onePerWordAndPicture(items, (d) => d.word).slice(0, 8);
   if (pickd.length < MIN_WORDS) return null;
   const topic: Topic = {
     id: PREP_ID,

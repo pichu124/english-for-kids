@@ -25,7 +25,12 @@
       "bix": true
     },
     {
-      "text": "In the evening, Bix saw the moon. Good night!",
+      "text": "In the evening, Bix swam in the pool with Dad.",
+      "scene": "🏊",
+      "bix": true
+    },
+    {
+      "text": "At night, Bix saw the moon. Good night!",
       "scene": "🌙😴",
       "bix": true
     }
@@ -37,7 +42,7 @@
     },
     {
       "ask": "What did Bix do in the evening?",
-      "answer": "saw"
+      "answer": "swam"
     }
   ]
 }

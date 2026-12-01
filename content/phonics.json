@@ -15,7 +15,9 @@
     "my",
     "of",
     "are",
-    "all"
+    "all",
+    "no",
+    "No"
   ],
   "sets": [
     {
@@ -784,7 +786,7 @@
               "emoji": "🐝"
             },
             {
-              "text": "The bug wants jam.",
+              "text": "The bug sits on the jam.",
               "emoji": "🐝🍯"
             },
             {

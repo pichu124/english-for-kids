@@ -290,3 +290,16 @@
   .play-side { gap: 14px; }
   .play-stars { font-size: 24px; }
 }
+/* phones held sideways: everything a child taps at least 56–64 px (review of the child's role) */
+@media (orientation: landscape) and (max-height: 500px) {
+  .crayon { height: 64px; min-height: 64px; }
+  .tx-opt { min-height: 64px; }
+  .gap-opt { min-height: 64px; }
+  .talk-find { min-height: 64px; }
+  .talk-item { min-width: 56px; min-height: 56px; }
+  .trace .btn.tr-mode { min-height: 60px; min-width: 60px; }
+  .story-word { min-height: 48px; }
+  /* many conversations (Movers, Flyers): the cards scroll inside their row, the page does not */
+  .talk-menu { overflow-x: auto; justify-content: flex-start; max-width: 100%; padding-bottom: 6px; }
+  .talk-card { flex: 0 0 auto; min-width: 84px; }
+}

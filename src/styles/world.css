@@ -3,7 +3,7 @@
 .world-title { font-size: clamp(30px, 6vmin, 56px); color: #fff; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 0 4px 0 var(--ink); }
 .world-bix { margin-left: auto; margin-right: 26vmin; align-self: flex-end; }
 .world-bix .bix-svg { height: clamp(90px, 16vmin, 140px); }
-.world-bix .bix-bubble { white-space: nowrap; }
+.world-bix .bix-bubble { white-space: normal; max-width: min(320px, 40vw); } /* long lines wrap, never off-screen */
 
 .world-area { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 1vmin 2vmin; }
 .world-frame { position: relative; }

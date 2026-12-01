@@ -105,15 +105,19 @@ async function speakWord(ui: LessonUI, w: Word): Promise<void> {
       continue;
     }
 
-    // No voice at all — rely on the parent.
+    // No voice at all (mic blocked, no speech service): a parent can judge; a child alone hears the
+    // word once more, says it with Bix, and goes on — never stuck on a silent screen.
     record(ui.topic.id, w, result, 'novoice');
     ui.bix.setMood('idle');
-    ui.bix.show('');
     showParentBar(ui, NOVOICE_MSG[result.reason], ok, retry, true);
-    const t = await ui.tapAny<HTMLElement>([ok, retry, mic]);
+    const canRetry = result.reason !== 'denied' && result.reason !== 'unsupported' && result.reason !== 'nomic';
+    if (canRetry) mic.classList.add('is-ready');
+    await ui.talk(`Say: ${w.text}!`, 'idle');
+    const t = await raceTap(ui, canRetry ? [ok, retry, mic] : [ok, retry], 6000);
+    mic.classList.remove('is-ready');
     if (t === ok) return celebrate(ui, w, card, 'parent', '');
     tries++;
-    if (tries >= 2) return moveOn(ui);
+    if (!t || tries >= 2 || !canRetry) return moveOn(ui);
     ui.parentBar.replaceChildren();
     if (t === mic) autoStart = true;
     else await ui.talk(`Try again! Say: ${w.text}!`, 'encourage', 'Try again!');

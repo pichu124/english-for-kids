@@ -18,7 +18,7 @@
     {
       "id": "queen",
       "text": "queen",
-      "vi": "hoàng hậu",
+      "vi": "hoàng hậu, nữ hoàng",
       "topic": "tales",
       "image": {
         "emoji": "👸"
@@ -60,7 +60,7 @@
     {
       "id": "wizard",
       "text": "wizard",
-      "vi": "phù thủy",
+      "vi": "pháp sư, phù thủy",
       "topic": "tales",
       "image": {
         "emoji": "🧙"

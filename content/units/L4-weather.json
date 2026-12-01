@@ -19,14 +19,7 @@
     "storm",
     "lightning",
     "thunder",
-    {
-      "id": "temperature",
-      "sentence": "The temperature today is thirty degrees.",
-      "def": "This number tells you how hot or cold it is.",
-      "image": {
-        "emoji": "🌡️"
-      }
-    }
+    "temperature-weather"
   ],
   "parentTip": {
     "vi": "Xem dự báo thời tiết cùng con: \"What's the temperature today? Is there going to be a storm?\"",
