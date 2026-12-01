@@ -1,6 +1,6 @@
 /** Text-to-speech via the browser's speechSynthesis (en-US). */
 import { getState } from './storage';
-import { playRecordings, recordingsFor, stopRecording } from './voice';
+import { playRecordings, stopRecording, voicePlan, type VoicePart } from './voice';
 
 const synth: SpeechSynthesis | undefined =
   typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : undefined;
@@ -117,7 +117,7 @@ export function primeSpeech(): void {
  * devices `onend` never fires, so a length-based timeout backs it up.
  * If a line has not started after ~1.5 s (the engine dropped it), it is sent once more.
  */
-type SayOpts = { rate?: number; pitch?: number; onWord?: (charIndex: number) => void };
+type SayOpts = { rate?: number; pitch?: number; onWord?: (charIndex: number) => void; /** the speech engine even when there is a recording (parent area test) */ engine?: boolean };
 
 /**
  * 🐢 Slow repeat: when the child taps to hear the same thing again (a word, "listen again"),
@@ -146,25 +146,37 @@ function slowRepeat(text: string): boolean {
 export function say(text: string, opts: SayOpts = {}): Promise<void> {
   const myGen = ++generation;
   if (opts.rate === undefined && slowRepeat(text)) opts = { ...opts, rate: Math.max(0.45, (getState().settings.rate ?? 0.8) * 0.65) };
-  // a real person's recording of this line, when there is one (src/lib/voice.ts)
-  const rec = recordingsFor(text);
-  if (rec) {
+  // a real person's recording of this line (or of its parts), when there is one (src/lib/voice.ts)
+  const plan = opts.engine ? null : voicePlan(text);
+  if (plan) {
     try {
       if (synth && (synth.speaking || synth.pending) && !onlyPrimer()) synth.cancel();
     } catch {
       /* ignore */
     }
-    lastSpeech.text = text;
-    lastSpeech.voice = 'giọng thu sẵn';
-    return playRecordings(rec, opts.rate ?? getState().settings.rate ?? 0.8, () => myGen === generation).then((ok) => {
-      if (ok || myGen !== generation) {
-        lastSpeech.result = '✓ Đã phát bản thu';
-        return;
-      }
-      return speakEngine(text, opts, myGen); // the file would not play: the speech engine says it
-    });
+    return playPlan(text, plan, opts, myGen);
   }
   return speakEngine(text, opts, myGen);
+}
+
+/** Recordings one after the other; a piece with no recording, or one that will not play, goes to the speech engine. */
+async function playPlan(text: string, plan: VoicePart[], opts: SayOpts, myGen: number): Promise<void> {
+  const rate = opts.rate ?? getState().settings.rate ?? 0.8;
+  let engine = false;
+  for (const p of plan) {
+    if (myGen !== generation) return;
+    if (p.file) {
+      lastSpeech.text = text;
+      lastSpeech.voice = 'giọng thu sẵn';
+      if (await playRecordings([p.file], rate, () => myGen === generation)) continue;
+      if (myGen !== generation) return;
+    }
+    engine = true;
+    await speakEngine(p.text, opts, myGen);
+  }
+  if (myGen !== generation) return;
+  lastSpeech.text = text;
+  lastSpeech.result = engine ? '✓ Bản thu + giọng máy cho phần chưa thu' : '✓ Đã phát bản thu';
 }
 
 function speakEngine(text: string, opts: SayOpts, myGen: number): Promise<void> {

@@ -71,7 +71,7 @@ const group = (e: string, n: number, cls = '') =>
 
 type GItem = { kind: string; pic: HTMLElement; before: string; after: string; options: string[]; answer: string };
 
-const sentence = (before: string, word: string, after: string) => [before, word, after].filter(Boolean).join(' ').replace(/ ([.,!?])/g, '$1');
+export const sentence = (before: string, word: string, after: string) => [before, word, after].filter(Boolean).join(' ').replace(/ ([.,!?])/g, '$1');
 
 /** Nouns that make a plural with -s / -es and take "a" or "an". */
 const NOUN_TOPICS = ['animals', 'animals2', 'animals3', 'zoo', 'farm', 'wild', 'food', 'food2', 'food3', 'food4', 'fruit', 'meals', 'toys', 'toys2', 'transport', 'transport3', 'school', 'home', 'home2', 'kitchen', 'clothes', 'clothes2', 'clothes3'];
@@ -231,7 +231,7 @@ export function grammarGame(ctx: Ctx): HTMLElement {
 /* ================================================================== Maths */
 
 type Thing = { e: string; one: string; many: string; away: string };
-const THINGS: Thing[] = [
+export const THINGS: Thing[] = [
   { e: '🍎', one: 'apple', many: 'apples', away: 'Bix eats' },
   { e: '🍌', one: 'banana', many: 'bananas', away: 'Bix eats' },
   { e: '🧁', one: 'cake', many: 'cakes', away: 'Bix eats' },
@@ -247,9 +247,9 @@ const THINGS: Thing[] = [
   { e: '⚽', one: 'ball', many: 'balls', away: '' },
   { e: '🌸', one: 'flower', many: 'flowers', away: '' },
 ];
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-const some = (n: number, t: Thing) => `${numWord(n)} ${n === 1 ? t.one : t.many}`;
-const goesAway = (k: number, t: Thing) => (t.away.startsWith('Bix') ? `${t.away} ${numWord(k)}!` : `${cap(numWord(k))} ${t.away}!`);
+export const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+export const some = (n: number, t: Thing) => `${numWord(n)} ${n === 1 ? t.one : t.many}`;
+export const goesAway = (k: number, t: Thing) => (t.away.startsWith('Bix') ? `${t.away} ${numWord(k)}!` : `${cap(numWord(k))} ${t.away}!`);
 
 /** Kinds of question by level: count (3–4 years) … add, take away, 13 or 30? (Movers on). */
 export const mathKinds = (lv: number): string[] =>

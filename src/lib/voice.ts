@@ -4,9 +4,11 @@
  *
  * public/audio/manifest.json maps each recorded line (normalised text) to its file:
  *   { "lines": { "this is a dog": "this-is-a-dog-1a2b.mp3", … } }
- * A line made of several sentences is played sentence by sentence when every sentence has a
- * recording; otherwise the whole line goes to the speech engine as before. With an empty
- * manifest (the default) nothing changes. List of lines to record: scripts/voice-lines.mjs.
+ * A line is played sentence by sentence. A sentence with no recording is tried in parts between
+ * commas ("How are you today, Shin?" → the recording of "How are you today" + "Shin" by the
+ * engine); what is still missing is said by the speech engine, so Bix is never silent. A line with
+ * no recording at all goes to the speech engine as before. With an empty manifest (the default)
+ * nothing changes. List of lines to record: scripts/voice-lines.mjs.
  */
 import { getState } from './storage';
 
@@ -43,11 +45,31 @@ export function loadVoice(): Promise<void> {
 export const recordedCount = () => Object.keys(lines).length;
 const enabled = () => getState().settings.recorded !== false && recordedCount() > 0;
 
-/** The recordings for every sentence of `text`, or null if one is missing (then the engine speaks it). */
-export function recordingsFor(text: string): string[] | null {
+/** One piece of a line: a recording to play, or (no `file`) text for the speech engine. */
+export type VoicePart = { text: string; file?: string };
+
+/** The line in pieces to play one after the other, or null when nothing in it is recorded. */
+export function voicePlan(text: string): VoicePart[] | null {
   if (!enabled()) return null;
-  const files = splitSentences(text).map((s) => lines[normalizeLine(s)]);
-  return files.length && files.every(Boolean) ? files.map((f) => `/audio/${f}`) : null;
+  const parts: VoicePart[] = [];
+  const add = (p: VoicePart) => {
+    const last = parts[parts.length - 1];
+    // pieces without a recording next to each other are said in one go (sounds more natural)
+    if (!p.file && last && !last.file) last.text += ` ${p.text}`;
+    else parts.push(p);
+  };
+  for (const s of splitSentences(text)) {
+    const f = lines[normalizeLine(s)];
+    if (f) {
+      add({ text: s, file: `/audio/${f}` });
+      continue;
+    }
+    const clauses = s.split(/,\s+/).filter((c) => normalizeLine(c));
+    const found = clauses.map((c) => lines[normalizeLine(c)]);
+    if (clauses.length < 2 || !found.some(Boolean)) add({ text: s });
+    else clauses.forEach((c, i) => add(found[i] ? { text: c, file: `/audio/${found[i]}` } : { text: c }));
+  }
+  return parts.some((p) => p.file) ? parts : null;
 }
 
 let playing: HTMLAudioElement | null = null;

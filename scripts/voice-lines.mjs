@@ -7,6 +7,8 @@
 // 2. Put the files in public/audio/ and build the manifest the app reads:
 //      node scripts/voice-lines.mjs --manifest
 //    Lines with no file keep using the phone's speech engine, so this can be done a bit at a time.
+//    The list includes the lines the app's code builds (scripts/voice-code-lines.mjs, needs Playwright);
+//    add --no-code to list only the lines written in content/*.json.
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
@@ -34,6 +36,11 @@ for (const f of files(join(root, 'content'))) walk(JSON.parse(readFileSync(f, 'u
 // what Bix says in every lesson (src/screens/lesson/shared.ts and the mic turn)
 for (const s of ['Great job!', 'Super!', 'Wow!', 'Awesome!', 'Well done!', 'Yes! You did it!', 'Fantastic!', 'Try again!', 'Good try!', "Let's go on.", 'Your turn!', 'Tap and read.', 'Listen!', 'What is it?', 'Start at the green dot!', 'Keep going from the green dot!', "Hello! I'm Bix.", "Let's play!", 'Good night!', 'See you tomorrow!'])
   for (const x of sentences(s)) found.add(x);
+// lines the app's code builds ("Where is the ruler?", the days, the time…): scripts/voice-code-lines.mjs
+if (!process.argv.includes('--no-code')) {
+  const { codeLines } = await import('./voice-code-lines.mjs');
+  for (const l of await codeLines()) if (english(l)) for (const x of sentences(l)) found.add(x);
+}
 
 const list = [...found].sort((a, b) => a.localeCompare(b));
 if (process.argv[2] === '--manifest') {

@@ -856,6 +856,15 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       testBtn.removeAttribute('disabled');
       showDiag(`Kết quả: ${lastSpeech.result || '—'} · giọng: ${lastSpeech.voice || '—'}`);
     });
+    // the phone's own speech engine says what has no recording yet: check it works on this device
+    const engineBtn = h('button', { class: 'p-btn' }, '🤖 Thử giọng của máy');
+    engineBtn.addEventListener('click', async () => {
+      engineBtn.setAttribute('disabled', '');
+      showDiag('Giọng của máy đang đọc: “Where is the ruler?”…');
+      await say('Where is the ruler?', { engine: true });
+      engineBtn.removeAttribute('disabled');
+      showDiag(`Giọng của máy: ${lastSpeech.result || '—'} · ${lastSpeech.voice || '—'}. Không nghe thấy gì thì máy chưa có giọng đọc tiếng Anh: vào Cài đặt → Ngôn ngữ → Đầu ra chuyển văn bản thành giọng nói, tải giọng tiếng Anh.`);
+    });
     const beepBtn = h('button', { class: 'p-btn', onclick: () => { sfx.unlock(); sfx.success(); } }, '🔔 Thử loa (tiếng chuông)');
     // real recordings (public/audio): on by default when the app has some
     const recBox = h('label', { class: 'p-row p-recorded' });
@@ -1046,7 +1055,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       h('label', { class: 'p-row' }, 'Tốc độ đọc', rate, rateLabel),
       accentBox,
       h('label', { class: 'p-row' }, 'Giọng đọc', voiceSel),
-      h('div', { class: 'p-row' }, testBtn, beepBtn),
+      h('div', { class: 'p-row' }, testBtn, recordedCount() ? engineBtn : null, beepBtn),
       recBox,
       diag,
       envInfo,
