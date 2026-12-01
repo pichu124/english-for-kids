@@ -21,7 +21,7 @@ CAU_HINH="${CAU_HINH:-/etc/bix-english.conf}"
 if [ -z "${TEN_MIEN:-}" ] && [ -r "$CAU_HINH" ]; then
   TEN_MIEN="$(sed -n 's/^[[:space:]]*TEN_MIEN=[[:space:]]*//p' "$CAU_HINH" | tail -n 1 | tr -d "\"' \r")"
 fi
-TEN_MIEN="${TEN_MIEN:-bix-english.duckdns.org}"
+TEN_MIEN="${TEN_MIEN:-english.casadeibambini.edu.vn}"
 MA="${MA:-/opt/bix-english}"              # kho mã (git clone), thuộc bix
 KHO="${KHO:-/var/www/bix-releases}"       # các bản phát hành, thuộc bix
 WEB="${WEB:-/var/www/bix-english}"        # liên kết Caddy phục vụ → $KHO/hien-tai
