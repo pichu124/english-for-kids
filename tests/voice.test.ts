@@ -18,7 +18,9 @@ describe('playing a line with recordings', () => {
     const lines = { 'great job': 'great.mp3', 'how are you today': 'how.mp3', 'where is the ruler': 'ruler.mp3' };
     const realFetch = globalThis.fetch;
     globalThis.fetch = (async () => new Response(JSON.stringify({ lines }))) as typeof fetch;
-    const { loadVoice, voicePlan } = await import('../src/lib/voice');
+    const { loadVoice, voicePlan: plan } = await import('../src/lib/voice');
+    // the pieces without their position in the line (checked separately below)
+    const voicePlan = (t: string) => plan(t)?.map(({ at: _at, ...p }) => p) ?? null;
     await loadVoice();
     globalThis.fetch = realFetch;
     // every sentence recorded
@@ -39,5 +41,8 @@ describe('playing a line with recordings', () => {
     ]);
     // nothing recorded: the engine says the whole line, as before
     expect(voicePlan('Colour the ball red!')).toBeNull();
+    // where each piece starts in the line (to highlight the word being said)
+    expect(plan('Great job! Colour the ball red! Where is the ruler?')?.map((p) => p.at)).toEqual([0, 11, 32]);
+    expect(plan('How are you today, Shin?')?.map((p) => p.at)).toEqual([0, 19]);
   });
 });

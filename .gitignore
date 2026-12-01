@@ -6,3 +6,7 @@ dist
 
 # Claude Code agent worktrees (temporary copies of this repo)
 .claude/worktrees/
+
+# temporary files of the voice generator
+public/audio/*.batch.*
+public/audio/*.wav

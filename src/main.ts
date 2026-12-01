@@ -77,7 +77,8 @@ register('placement', placementScreen);
 setOutfitSource(() => getState().outfit ?? {});
 
 // recorded lines (public/audio); a little later, quietly save them all for offline use
-void loadVoice().then(() => setTimeout(() => void prefetchVoice(), 20000));
+// the voice for offline use: a few minutes after opening (spread out, so a whole class does not start at once)
+void loadVoice().then(() => setTimeout(() => void prefetchVoice(), 60000 + Math.random() * 240000));
 readDeepLink(); // before the first screen: a teacher's link skips the parents' welcome
 mount(document.getElementById('app')!);
 requestPersistence();

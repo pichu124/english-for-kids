@@ -145,6 +145,7 @@ function slowRepeat(text: string): boolean {
 
 export function say(text: string, opts: SayOpts = {}): Promise<void> {
   const myGen = ++generation;
+  stopRecording(); // never two voices at once
   if (opts.rate === undefined && slowRepeat(text)) opts = { ...opts, rate: Math.max(0.45, (getState().settings.rate ?? 0.8) * 0.65) };
   // a real person's recording of this line (or of its parts), when there is one (src/lib/voice.ts)
   const plan = opts.engine ? null : voicePlan(text);
@@ -168,11 +169,21 @@ async function playPlan(text: string, plan: VoicePart[], opts: SayOpts, myGen: n
     if (p.file) {
       lastSpeech.text = text;
       lastSpeech.voice = 'giọng thu sẵn';
-      if (await playRecordings([p.file], rate, () => myGen === generation)) continue;
+      // word highlighting (stories, little books): spread the words over the recording
+      const onStart = opts.onWord
+        ? (secs: number) => {
+            for (const m of p.text.matchAll(/\S+/g)) {
+              const t = secs * 1000 * ((m.index ?? 0) / Math.max(1, p.text.length));
+              setTimeout(() => myGen === generation && opts.onWord?.(p.at + (m.index ?? 0)), t);
+            }
+          }
+        : undefined;
+      if (await playRecordings([p.file], rate, () => myGen === generation, onStart)) continue;
       if (myGen !== generation) return;
     }
     engine = true;
-    await speakEngine(p.text, opts, myGen);
+    const onWord = opts.onWord;
+    await speakEngine(p.text, { ...opts, onWord: onWord ? (i) => onWord(p.at + i) : undefined }, myGen);
   }
   if (myGen !== generation) return;
   lastSpeech.text = text;

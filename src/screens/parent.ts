@@ -11,7 +11,7 @@ import { listenOnce, recognitionSupported } from '../lib/listen';
 import { canInstall, isInstalled, offlineReady, onInstallChange, promptInstall } from '../lib/pwa';
 import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, markBackedUp, restoreBackup, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
 import { allVoices, englishVoices, hasAccent, lastSpeech, pickVoice, say, ttsSupported } from '../lib/tts';
-import { prefetchVoice, recordedCount, voiceCachedCount } from '../lib/voice';
+import { onWifi, prefetchVoice, recordedCount, voiceCachedCount, voiceDownloadChosen } from '../lib/voice';
 import { sfx } from '../lib/sfx';
 import { limitReached, minutesToday } from '../lib/usage';
 import type { Ctx } from '../router';
@@ -868,6 +868,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const beepBtn = h('button', { class: 'p-btn', onclick: () => { sfx.unlock(); sfx.success(); } }, '🔔 Thử loa (tiếng chuông)');
     // real recordings (public/audio): on by default when the app has some
     const recBox = h('label', { class: 'p-row p-recorded' });
+    let dl: HTMLElement | null = null; // "download the voice" (outside the label, so it does not tick the box)
     if (recordedCount()) {
       const cb = h('input', { type: 'checkbox', checked: getState().settings.recorded !== false }) as HTMLInputElement;
       cb.addEventListener('change', () => update((st) => (st.settings.recorded = cb.checked)));
@@ -877,9 +878,22 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h('span', {}, `Dùng giọng Emma tạo sẵn (giọng Anh-Mỹ, ${recordedCount()} câu); câu nào chưa có thì dùng giọng đọc của máy. Tắt ô này nếu muốn giọng Anh-Anh của máy.`, h('br'), offline),
       );
       // how much of the voice is saved on this device (it downloads quietly in the background)
-      const showOffline = (n: number) => (offline.textContent = n >= recordedCount() ? `✓ Đã tải đủ để dùng khi không có mạng.` : `Đã tải ${n}/${recordedCount()} câu để dùng khi không có mạng (app tự tải dần khi có Wi-Fi).`);
+      const btn = (dl = h('button', { class: 'p-btn p-voice-dl', hidden: true }, '⬇️ Tải giọng Bix về máy'));
+      const showOffline = (n: number) => {
+        const all = n >= recordedCount();
+        offline.textContent = all
+          ? '✓ Đã tải đủ để dùng khi không có mạng.'
+          : `Đã tải ${n}/${recordedCount()} câu để dùng khi không có mạng. Khi có mạng, câu chưa tải vẫn phát được. ${voiceDownloadChosen() || onWifi() ? 'App tự tải dần (một câu một lúc).' : 'Bấm nút dưới để tải hết (khoảng 120 MB, nên dùng Wi-Fi).'}`;
+        btn.hidden = all;
+      };
+      const progress = (done: number) => done % 50 === 0 && void voiceCachedCount().then(showOffline);
+      btn.addEventListener('click', () => {
+        btn.setAttribute('disabled', '');
+        btn.textContent = 'Đang tải…';
+        void prefetchVoice(progress, true).then(() => voiceCachedCount().then(showOffline));
+      });
       void voiceCachedCount().then(showOffline);
-      void prefetchVoice((done) => done % 50 === 0 && void voiceCachedCount().then(showOffline)).then(() => voiceCachedCount().then(showOffline));
+      void prefetchVoice(progress).then(() => voiceCachedCount().then(showOffline));
     } else recBox.append(h('span', { class: 'p-muted' }, 'App chưa kèm giọng thu sẵn: Bix dùng giọng đọc của máy.'));
 
     // Microphone check in two parts, so a parent can tell *which* part is broken:
@@ -1010,7 +1024,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         const regs = (await navigator.serviceWorker?.getRegistrations?.()) ?? [];
         await Promise.all(regs.map((r) => r.unregister()));
         const keys = (await caches?.keys?.()) ?? [];
-        await Promise.all(keys.filter((k) => k.startsWith('efk-')).map((k) => caches.delete(k)));
+        await Promise.all(keys.filter((k) => k.startsWith('efk-') && k !== 'efk-audio').map((k) => caches.delete(k))); // keep the downloaded voice
       } catch {
         /* reload anyway */
       }
@@ -1057,6 +1071,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       h('label', { class: 'p-row' }, 'Giọng đọc', voiceSel),
       h('div', { class: 'p-row' }, testBtn, recordedCount() ? engineBtn : null, beepBtn),
       recBox,
+      dl,
       diag,
       envInfo,
       h('div', { class: 'p-row' }, micBtn, micOut),
