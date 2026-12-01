@@ -2,7 +2,7 @@
 # Cách đưa tệp này lên máy: docs/TRIEN-KHAI-VPS.md, mục 3.
 # Đổi tên miền: chỉ sửa dòng đầu (xem mục "Đổi sang tên miền của trường").
 # Đã thử với Caddy 2.6.2 (bản của Ubuntu 24.04).
-bix-english.duckdns.org {
+bix-english.duckdns.org, english.casadeibambini.edu.vn {
     # /var/www/bix-english là liên kết tới bản phát hành đang chạy (/var/www/bix-releases/hien-tai).
     root * /var/www/bix-english
 

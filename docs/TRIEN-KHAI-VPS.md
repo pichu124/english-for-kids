@@ -252,25 +252,25 @@ Lỗi chứng chỉ thì xem `sudo journalctl -u caddy -n 30 --no-pager`.
 
 ## 7. Đổi sang tên miền của trường (làm TRƯỚC khi phát rộng)
 
-App sẽ chạy ở một **tên miền con** của trường, ví dụ `bix.<tên miền trường>` (tên cụ thể chọn sau).
+App chạy ở tên miền con của trường: **`english.casadeibambini.edu.vn`** (chốt 01/12/2026). DNS của `casadeibambini.edu.vn` quản lý tại ZoneDNS.vn; tên miền gốc hiện vẫn trỏ về site WordPress cũ, không liên quan tới bản ghi `english` này.
 
-> **Quan trọng:** trình duyệt cất tiến độ của bé **theo tên miền**. Cùng một tablet, `bix-english.duckdns.org` và `bix.<tên miền trường>` là hai nơi riêng: mở tên mới thì bé bắt đầu lại từ đầu. Vì vậy đổi tên miền **trước khi** phát cho các gia đình. Đổi sau thì từng nhà phải tự sao lưu ở tên cũ rồi khôi phục ở tên mới (bước 6 dưới đây), không có cách nào chuyển hộ từ máy chủ, vì máy chủ không giữ tiến độ.
+> **Quan trọng:** trình duyệt cất tiến độ của bé **theo tên miền**. Cùng một tablet, `bix-english.duckdns.org` và `english.casadeibambini.edu.vn` là hai nơi riêng: mở tên mới thì bé bắt đầu lại từ đầu. Vì vậy đổi tên miền **trước khi** phát cho các gia đình. Đổi sau thì từng nhà phải tự sao lưu ở tên cũ rồi khôi phục ở tên mới (bước 6 dưới đây), không có cách nào chuyển hộ từ máy chủ, vì máy chủ không giữ tiến độ.
 
-1. Người quản lý tên miền của trường thêm một bản ghi DNS loại **A**: tên `bix` (tên con đã chọn), giá trị `<IP máy chủ>`. Không đụng bản ghi nào khác của trường.
+1. Người quản lý tên miền của trường (tài khoản ZoneDNS.vn) thêm một bản ghi DNS loại **A**: host `english`, giá trị `<IP máy chủ>` (IP của VPS InterData), TTL 300. Không đụng bản ghi nào khác của trường (đặc biệt bản ghi `@`, `www`, `mail` và MX của email).
 2. Kiểm (chờ vài phút tới vài giờ tuỳ nhà cung cấp tên miền):
 
    ```bash
-   getent hosts bix.<tên miền trường>
+   getent hosts english.casadeibambini.edu.vn
    ```
 
-   Phải in `<IP máy chủ>  bix.<tên miền trường>`.
+   Phải in `<IP máy chủ>  english.casadeibambini.edu.vn`.
 3. Sửa dòng đầu của tệp Caddy cho **cả hai tên** cùng chạy trong thời gian chuyển:
 
    ```bash
    sudo nano /etc/caddy/sites/bix-english.caddy
    ```
 
-   Dòng đầu thành: `bix-english.duckdns.org, bix.<tên miền trường> {`. Lưu, thoát, rồi:
+   Dòng đầu thành: `bix-english.duckdns.org, english.casadeibambini.edu.vn {` (tệp `deploy/bix-english.caddy` trong kho mã đã có sẵn dòng này: có thể chép đè như mục 3 thay vì sửa tay). Lưu, thoát, rồi:
 
    ```bash
    sudo caddy validate --config /etc/caddy/Caddyfile
@@ -281,18 +281,18 @@ App sẽ chạy ở một **tên miền con** của trường, ví dụ `bix.<t�
 4. Cho script cập nhật biết tên mới (tệp thuộc root, script đọc mỗi lần chạy):
 
    ```bash
-   echo 'TEN_MIEN=bix.<tên miền trường>' | sudo tee /etc/bix-english.conf
+   echo 'TEN_MIEN=english.casadeibambini.edu.vn' | sudo tee /etc/bix-english.conf
    sudo -u bix -H cap-nhat-bix --kiem
    ```
 
    Phải ra ba dấu ✓ với tên mới. Trong kho mã, sửa dòng đầu `deploy/bix-english.caddy` cho khớp, để lần sau chép không bị lùi về tên cũ.
 5. Đổi mọi chỗ trỏ tới Bix sang tên mới: link gửi phụ huynh, mã QR, liên kết từ casa-mamnon (đường dẫn `/?unit=…`, nhờ người lo casa-mamnon), mục 5 và 6 của tài liệu này.
-6. Gia đình **đã** dùng tên cũ: trên tablet, mở app cũ → **Khu bố mẹ → Sao lưu** → tải tệp sao lưu. Mở `https://bix.<tên miền trường>` → cài app → **Khu bố mẹ → Sao lưu** → khôi phục từ tệp vừa tải. Rồi gỡ app cũ khỏi màn hình chính.
+6. Gia đình **đã** dùng tên cũ: trên tablet, mở app cũ → **Khu bố mẹ → Sao lưu** → tải tệp sao lưu. Mở `https://english.casadeibambini.edu.vn` → cài app → **Khu bố mẹ → Sao lưu** → khôi phục từ tệp vừa tải. Rồi gỡ app cũ khỏi màn hình chính.
 7. Khi chắc mọi nhà đã chuyển (nên đợi hết một học kỳ), bỏ tên cũ khỏi dòng đầu tệp Caddy. Muốn ai gõ tên cũ được đưa sang tên mới thì thêm một khối riêng ở cuối tệp:
 
    ```
    bix-english.duckdns.org {
-       redir https://bix.<tên miền trường>{uri}
+       redir https://english.casadeibambini.edu.vn{uri}
    }
    ```
 
