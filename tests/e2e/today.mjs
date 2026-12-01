@@ -109,6 +109,7 @@ const playUntilNext = async () => {
 };
 
 // 0) Hello! (day, weather, how are you)
+await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
 await page.locator('.today-go').click({ force: true });
 await page.waitForSelector('.circle');
 for (let i = 0; i < 400 && !(await page.locator('.today-next').count()); i++) {
@@ -121,6 +122,7 @@ await page.waitForSelector('.today-card[data-kind="hello"].is-done');
 step('Hello! → ▶ Next → back to the plan with ✓');
 
 // 1) review
+await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
 await page.locator('.today-go').click({ force: true });
 await page.waitForSelector('.lesson');
 await playUntilNext();
@@ -130,6 +132,7 @@ await page.waitForSelector('.today-card[data-kind="review"].is-done');
 step('review done → ▶ Next → back to the plan with ✓');
 
 // 2) lesson (Animals part 2)
+await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
 await page.locator('.today-go').click({ force: true });
 await page.waitForSelector('.lesson');
 await playUntilNext();
@@ -142,6 +145,7 @@ step('Read & Write of Animals done → block etc. as usual, then ▶ Next');
 
 // 3) speaking moment: a Starters child gets the next phonics set
 if (!(await page.locator('.today-card[data-kind="talk"]').textContent()).includes('Sounds 1')) fail('Today suggests the next phonics set (Sounds 1)');
+await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
 await page.locator('.today-go').click({ force: true });
 await page.waitForSelector('.phonics');
 await playUntilNext();
@@ -152,6 +156,7 @@ step('speaking moment: Sounds 1 (phonics) → ▶ Next');
 
 // 3) fun: the Animals story is open and unread → story
 const funLabel = await page.locator('.today-card[data-kind="fun"]').textContent();
+await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
 await page.locator('.today-go').click({ force: true });
 await page.waitForFunction(() => document.querySelector('.story, .games, .game'));
 const isStory = await page.locator('.story').count();

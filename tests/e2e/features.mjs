@@ -382,8 +382,14 @@ await page.waitForSelector('.p-kids');
 // ---------- B10: several children on one device ----------
 // (still in the parent area) add "Mia" → she becomes the active child with a fresh start.
 await page.fill('.p-new-kid', 'Mia');
+// her age first (it chooses her level, not the first child's)
+await page.locator('.p-btn[aria-label="Thêm bé"]').click({ force: true });
+await page.waitForTimeout(200);
+if (await page.locator('.p-kid[data-profile="p2"]').count()) fail('adding a child asks their age first');
+await page.selectOption('.p-new-age', '4');
 await page.locator('.p-btn[aria-label="Thêm bé"]').click({ force: true });
 await page.waitForSelector('.p-kid.is-active[data-profile="p2"]');
+if ((await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1.p2')).settings.level)) !== 'L1') fail('a 4-year-old starts at Pre-Starters 2 (L1)');
 const mia = await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1.p2')));
 if (mia.childName !== 'Mia' || Object.keys(mia.topics).length) fail('new child should start fresh with her name');
 const firstKid = await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1')));

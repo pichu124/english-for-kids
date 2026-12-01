@@ -47,7 +47,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
   };
   /** What the current card keeps when the parent skips the rest (a name already typed). */
   let keepOnSkip: (() => void) | null = null;
-  const skip = () => h('button', { class: 'p-btn wl-skip', 'data-wl': 'skip', onclick: () => (sfx.tap(), keepOnSkip?.(), finish()) }, 'Bỏ qua, cài sau');
+  const skip = () => h('button', { class: 'p-btn wl-skip', 'data-wl': 'skip', onclick: () => (sfx.tap(), step === 0 && !consent.checked ? askConsent() : (keepOnSkip?.(), finish())) }, 'Bỏ qua, cài sau');
   // ◀ and the Android back button go to the card before (each card after the first gets a history entry)
   let step = 0;
   let goingBack = false;
@@ -106,15 +106,15 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
       ),
       consentRow,
       restoreRow,
-      nav(() => {
-        if (consent.checked) return child();
-        consentRow.classList.remove('shake');
-        void consentRow.offsetWidth;
-        consentRow.classList.add('shake', 'is-needed');
-      }, 'Bắt đầu ▶'),
+      nav(() => (consent.checked ? child() : askConsent()), 'Bắt đầu ▶'),
     );
   // Children's data needs a parent's consent (Decree 13/2023): asked once, before the name is saved.
   const consent = h('input', { type: 'checkbox', 'data-wl': 'consent' }) as HTMLInputElement;
+  const askConsent = () => {
+    consentRow.classList.remove('shake');
+    void consentRow.offsetWidth;
+    consentRow.classList.add('shake', 'is-needed');
+  };
   const consentRow = h('label', { class: 'wl-consent' }, consent, h('span', {}, 'Tôi là bố/mẹ hoặc người giám hộ của bé (hoặc nhà trường đã được bố mẹ đồng ý), và đồng ý với chính sách quyền riêng tư.'));
   // a family moving to a new phone, or a browser that lost its data: bring the progress back first
   const restoreRow = h(

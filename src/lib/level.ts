@@ -21,6 +21,8 @@ export function setLevel(id: string): void {
 let pendingUnit: string | null = null;
 let pendingPart: string | null = null;
 let pendingLevel: string | null = null;
+/** ?level=… chooses the level on purpose; ?unit=… only opens one lesson. */
+let levelChosen = false;
 
 export function readDeepLink(): void {
   try {
@@ -33,6 +35,7 @@ export function readDeepLink(): void {
       pendingLevel = topicById(unit)!.level;
     } else if (level && levelById(level)) {
       pendingLevel = level;
+      levelChosen = true;
     }
     if (unit || level) history.replaceState(null, '', location.pathname);
   } catch {
@@ -48,10 +51,11 @@ export const hasPendingLink = (): boolean => !!(pendingUnit || pendingLevel);
  * devices that is after they picked their animal, so it lands on the right child.
  */
 export function applyPendingLevel(): void {
-  // only for a child who has no level yet (a new device): a teacher's link to one unit must not move a
-  // child's whole map to another level for good (the linked lesson opens either way)
-  if (pendingLevel && !getState().settings.level) setLevel(pendingLevel);
+  // ?level=… sets the level; a link to one unit only sets it for a child who has none yet (a new device):
+  // it must not move a child's whole map to another level for good (the linked lesson opens either way)
+  if (pendingLevel && (levelChosen || !getState().settings.level)) setLevel(pendingLevel);
   pendingLevel = null;
+  levelChosen = false;
 }
 
 /** The unit (and part, for ?part=2) a link asked for (once). */

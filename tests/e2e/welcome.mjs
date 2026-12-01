@@ -94,6 +94,7 @@ for (const vp of [{ width: 1280, height: 800 }, { width: 640, height: 320 }, { w
   await page.addInitScript(FAKES);
   await page.addInitScript(() => localStorage.removeItem('efk.welcome'));
   await page.goto(base);
+  await page.locator('[data-wl="consent"]').check();
   await page.locator('[data-wl="next"]').click();
   await page.locator('.wl-name').fill('Bin');
   await page.locator('[data-wl="skip"]').click();

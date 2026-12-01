@@ -293,7 +293,6 @@
 /* phones held sideways: everything a child taps at least 56–64 px (review of the child's role) */
 @media (orientation: landscape) and (max-height: 500px) {
   .crayon { height: 64px; min-height: 64px; }
-  .tx-opt { min-height: 64px; }
   .gap-opt { min-height: 64px; }
   .talk-find { min-height: 64px; }
   .talk-item { min-width: 56px; min-height: 56px; }

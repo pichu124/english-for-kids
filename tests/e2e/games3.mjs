@@ -173,6 +173,7 @@ for (const level of ['L0', 'L2']) {
   const page = await open('L2', { games: false });
   await page.locator('.today-btn, [aria-label="Today"]').first().click({ force: true });
   await page.waitForSelector('.today-card[data-kind="hello"].is-now');
+  await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
   await page.locator('.today-go').click();
   await page.waitForSelector('.cc-day.is-hint');
   await page.waitForTimeout(450);
@@ -217,6 +218,7 @@ for (const level of ['L0', 'L2']) {
   await page.goto(base);
   await page.locator('.btn-play').click({ force: true });
   await page.locator('.home-today').click({ force: true });
+  await page.waitForTimeout(650); // Go ignores a double tap carried over from the screen before
   await page.locator('.today-go').click({ force: true });
   await page.waitForFunction(() => window.__spoken.some((t) => /^Good /.test(t)));
   await page.locator('[aria-label="Home"]').first().click({ force: true });
