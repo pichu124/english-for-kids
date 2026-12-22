@@ -321,6 +321,7 @@ for (let i = 0; i < 200 && !(await chatPage.locator('[data-part="chat"]').count(
 }
 await chatPage.waitForSelector('[data-part="chat"][data-unit="animals"]', { timeout: 5000 });
 if (shots) await chatPage.screenshot({ path: `${shots}/chat.png` });
+await chatPage.waitForTimeout(500); // taps in the first 0.4 s are ignored (meant for the screen before)
 await chatPage.locator('.chat-yes').click({ force: true });
 await chatPage.waitForFunction(() => window.__spoken.includes('Woof! Dogs are great!'), null, { timeout: 5000 });
 if (!(await chatPage.evaluate(() => window.__spoken.includes('Do you like dogs?')))) fail('Bix should ask the Animals chat question');
@@ -375,7 +376,7 @@ if (shots) await page.screenshot({ path: `${shots}/badges.png` });
 await page.locator('.trophy[data-level="L0"]').click({ force: true });
 await page.waitForSelector('.cert');
 const certText = await page.locator('.cert').textContent();
-if (!certText.includes('Su') || !certText.includes('Little Bix') || !certText.includes('6 islands')) fail('certificate text: ' + certText);
+if (!certText.includes('Su') || !certText.includes('Little Bix') || !certText.includes('8 islands')) fail('certificate text: ' + certText);
 await page.evaluate(() => (window.print = () => (window.__printed = true)));
 await page.locator('.cert-print').click({ force: true });
 if (!(await page.evaluate(() => window.__printed))) fail('print button should open printing');
