@@ -2,7 +2,7 @@
 import { cancelListening } from './lib/listen';
 import { stopSpeaking } from './lib/tts';
 
-export type ScreenName = 'start' | 'home' | 'lesson' | 'world' | 'parent' | 'rest' | 'book' | 'wardrobe' | 'garden' | 'stories' | 'story' | 'games' | 'certificate' | 'abc' | 'today' | 'report' | 'test' | 'phonics' | 'talk' | 'worksheet' | 'welcome' | 'legal' | 'circle' | 'placement';
+export type ScreenName = 'start' | 'home' | 'lesson' | 'world' | 'parent' | 'rest' | 'book' | 'wardrobe' | 'garden' | 'stories' | 'story' | 'games' | 'certificate' | 'abc' | 'today' | 'report' | 'test' | 'phonics' | 'talk' | 'worksheet' | 'welcome' | 'inapp' | 'legal' | 'circle' | 'placement';
 
 export type Ctx = {
   /** False once the user has left this screen — stop async sequences. */
@@ -72,7 +72,7 @@ export function go(name: ScreenName, params: Record<string, string> = {}): void 
   window.scrollTo(0, 0);
   // Android back button: screens other than home get a history entry, so "back"
   // returns to the home map instead of closing the app.
-  if (name !== 'home' && name !== 'start' && name !== 'welcome' && !history.state?.bix) {
+  if (name !== 'home' && name !== 'start' && name !== 'welcome' && name !== 'inapp' && !history.state?.bix) {
     try {
       history.pushState({ bix: 1 }, '');
     } catch {
@@ -84,7 +84,7 @@ export function go(name: ScreenName, params: Record<string, string> = {}): void 
 
 window.addEventListener('popstate', () => {
   // (the parents' first-run welcome stays put: it must end on the Play screen, which starts the day)
-  if (!current || current.name === 'home' || current.name === 'start' || current.name === 'welcome') return;
+  if (!current || current.name === 'home' || current.name === 'start' || current.name === 'welcome' || current.name === 'inapp') return;
   // pages opened from the parent area go back there (without the maths question again)
   if (current.name === 'report' || current.name === 'worksheet' || (current.name === 'legal' && current.params.from === 'parent')) return go('parent', { back: current.name });
   if (current.name === 'legal') return go(current.params.from === 'welcome' ? 'welcome' : 'start');

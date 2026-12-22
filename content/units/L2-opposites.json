@@ -34,7 +34,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Stretch up! Be big!",
+      "emoji": "🐘"
+    },
+    {
+      "say": "Shake like a small mouse!",
+      "emoji": "🐭"
+    },
+    {
+      "say": "Open your arms! Make a long line!",
+      "emoji": "📏"
+    }
   ],
   "chant": {
     "title": "Big Elephant, Small Mouse",

@@ -31,7 +31,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Jump like a frog!",
+      "emoji": "🐸"
+    },
+    {
+      "say": "Shake like a scared mouse!",
+      "emoji": "🐭"
+    },
+    {
+      "say": "Open your mouth like a hippo!",
+      "emoji": "🦛"
+    }
   ],
   "chant": {
     "title": "Animal Chant 2",

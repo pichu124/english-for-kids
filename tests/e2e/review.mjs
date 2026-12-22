@@ -21,7 +21,8 @@ await page.waitForSelector('.listen .pic-text');
 if (shots) await page.screenshot({ path: `${shots}/numbers2-listen.png` });
 step('numbers 11–20 show big number pictures');
 for (let i = 0; i < 800 && !(await page.locator('.reward-actions:not([hidden])').count()); i++) {
-  if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+  if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
   else if (await page.locator('.btn-next:not([hidden])').count()) await page.locator('.btn-next:not([hidden])').click({ force: true });
   else if (await page.locator('.btn-mic.is-ready').count()) await page.locator('.btn-mic.is-ready').click({ force: true });
   else if (await page.locator('.play').count()) {
@@ -71,7 +72,7 @@ for (let i = 0; i < 400 && !(await page.locator('.review-star').count()); i++) {
       if (said.endsWith(` ${label}?`)) target = k; else other = k;
     }
     if (target >= 0) {
-      if (round === 0 && other >= 0) { await cards.nth(other).click({ force: true }); await page.waitForTimeout(400); }
+      if (round === 0 && other >= 0) { await page.waitForTimeout(950); /* a tap before the word is heard does not count */ await cards.nth(other).click({ force: true }); await page.waitForTimeout(400); }
       await cards.nth(target).click({ force: true });
       round++;
       await page.waitForTimeout(500);

@@ -74,7 +74,7 @@ async function open(init) {
   await page.locator('.talk-card[data-talk="hello"]').click({ force: true });
   let nexts = 0;
   for (let i = 0; i < 400 && !(await page.locator('.talk-done').count()); i++) {
-    if (await page.locator('.mic-next:not([hidden])').count()) {
+    if (await page.locator('.mic-next:visible').count()) {
       const b = await page.locator('.mic-next').boundingBox();
       if (b && (b.width < 64 || b.height < 64)) fail('the ▶ is at least 64 px');
       await page.locator('.mic-next').click({ force: true });

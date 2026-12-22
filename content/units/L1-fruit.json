@@ -1,0 +1,105 @@
+{
+  "id": "l1-fruit",
+  "level": "L1",
+  "topic": "fruit",
+  "order": 10,
+  "title": "Fruit and Vegetables",
+  "titleVi": "Rau củ quả",
+  "icon": "🥕",
+  "color": "#a6dd5c",
+  "intro": "Yum! Let's go to the market!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Carrot block",
+    "style": "plain",
+    "color": "#ff9f1c"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Food",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "apple",
+      "sentence": "This is an apple. Crunch, crunch!",
+      "play": "Where's the apple?"
+    },
+    {
+      "id": "banana",
+      "sentence": "This is a banana. It is yellow!"
+    },
+    {
+      "id": "mango",
+      "sentence": "This is a mango. It is sweet!"
+    },
+    {
+      "id": "watermelon",
+      "sentence": "This is a watermelon. It is big!"
+    },
+    {
+      "id": "carrot",
+      "sentence": "This is a carrot. It is orange!"
+    },
+    {
+      "id": "tomato",
+      "sentence": "This is a tomato. It is red!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Peel a banana. Peel, peel!",
+      "emoji": "🍌"
+    },
+    {
+      "say": "Pull up a carrot. Pull!",
+      "emoji": "🥕"
+    },
+    {
+      "say": "Carry a big, big watermelon!",
+      "emoji": "🍉"
+    },
+    {
+      "say": "Bite the apple. Crunch!",
+      "emoji": "🍎"
+    }
+  ],
+  "chant": {
+    "title": "Market Chant",
+    "lines": [
+      {
+        "text": "Apple, banana, one, two, three!",
+        "emoji": "🍎"
+      },
+      {
+        "text": "A big watermelon, you and me!",
+        "emoji": "🍉"
+      },
+      {
+        "text": "Mango, mango, sweet and yellow!",
+        "emoji": "🥭"
+      },
+      {
+        "text": "Tomato, carrot, hello, hello!",
+        "emoji": "🥕"
+      }
+    ],
+    "tune": "oldmac"
+  },
+  "parentTip": {
+    "vi": "Đi chợ hoặc lúc nhặt rau, đưa một quả và hỏi con. Lần sau cầm nhầm quả khác để con cười và sửa.",
+    "say": "Is this a carrot?"
+  },
+  "chat": {
+    "ask": "Do you like carrots?",
+    "yes": "Crunch, crunch! Me too!",
+    "no": "Okay! Mangoes are sweet!"
+  }
+}

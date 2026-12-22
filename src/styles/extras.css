@@ -11,7 +11,9 @@
 .dock-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(29, 36, 64, .25); }
 .dock-icon { font-size: clamp(30px, 6vmin, 50px); line-height: 1; }
 .dock-btn .badge { top: -10px; right: -10px; min-width: 30px; height: 30px; font-size: 15px; }
-.dock-btn.is-new { animation: pulse 1.2s ease-in-out infinite; }
+.dock-btn { position: relative; }
+/* something new behind this door: a quiet gold dot (only the Today button moves on this screen) */
+.dock-btn.is-new::after { content: ''; position: absolute; top: -7px; right: -7px; width: 20px; height: 20px; border-radius: 50%; background: #ffca3a; border: 3px solid var(--ink); }
 
 /* ---------- Word Book ---------- */
 .screen-book { overflow-y: auto; touch-action: pan-y; }
@@ -187,7 +189,6 @@
 .tip-body p + p { margin-top: 6px; }
 .tip-hear { font-size: 20px; background: #fff; border: 2px solid #e6dcb2; border-radius: 10px; min-width: 44px; min-height: 40px; cursor: pointer; }
 .reward { position: relative; }
-.reward .tip-card { position: absolute; left: 0; top: 0; z-index: 8; max-width: min(440px, 44vw); opacity: .95; }
 .p-tips { display: flex; flex-direction: column; gap: 10px; }
 
 /* ---------- Stories ---------- */
@@ -225,16 +226,22 @@
 .story-nav { font-size: clamp(28px, 5vmin, 44px); }
 .story-nav[disabled] { opacity: .35; }
 .story-quiz { display: flex; align-items: center; gap: 3vmin; }
+.story-quiz-main { display: flex; flex-direction: column; align-items: center; gap: 3vmin; }
+.story-ask { font-weight: 800; font-size: clamp(22px, 4.4vmin, 40px); line-height: 1.15; text-align: center; background: #fff; border: 4px solid var(--ink); border-radius: 22px; padding: .3em .8em; }
+/* "Tối nay…": one sentence for the parents (end of Today, rest screen) */
+.tonight { background: #fffdf3; border: 2px solid #e6dcb2; border-radius: 16px; padding: 10px 16px; max-width: min(620px, 88vw); font-size: 16px; line-height: 1.35; text-align: left; }
+.mission { display: flex; align-items: center; gap: 12px; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 2px dashed #e6dcb2; font-size: 20px; }
+.mission-hear { width: 64px; height: 64px; flex: none; font-size: 36px; background: #fff; border: 3px solid var(--ink); border-radius: 18px; box-shadow: 0 4px 0 rgba(29, 36, 64, .2); }
+.mission .tonight-tip { font-size: 16px; margin: 0; }
+.tonight-head small { color: var(--ink-soft); font-size: 15px; }
+.tonight-say { display: flex; align-items: center; gap: 10px; font-size: 20px; margin: 4px 0; }
+.tonight-hear { width: 56px; height: 48px; flex: none; font-size: 24px; background: #fff; border: 2px solid #e6dcb2; border-radius: 14px; }
+.tonight-tip { color: var(--ink-soft); }
 .story-quiz-bix .bix-svg { height: clamp(110px, 22vmin, 190px); }
 .story-end { display: flex; flex-direction: column; align-items: center; gap: 2vmin; }
 
 /* ---------- Bix's yes/no chat ---------- */
 .home-top { position: relative; }
-.chat-box { position: absolute; left: clamp(140px, 24vmin, 230px); top: clamp(80px, 14vmin, 130px); z-index: 4; display: flex; gap: 2vmin; }
-.chat-btn { font-size: clamp(40px, 8vmin, 64px); width: clamp(80px, 14vmin, 112px); aspect-ratio: 1; background: #fff; border: 4px solid var(--ink); border-radius: 26px; box-shadow: 0 6px 0 rgba(29, 36, 64, .25); cursor: pointer; }
-.chat-yes { background: #d9f7c7; }
-.chat-no { background: #ffe1e1; }
-.chat-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(29, 36, 64, .25); }
 
 /* ---------- Who is playing? (several children on one device) ---------- */
 .who { display: flex; flex-wrap: wrap; gap: 3vmin; justify-content: center; max-width: 52vw; }

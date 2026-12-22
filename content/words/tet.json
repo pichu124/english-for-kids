@@ -1,0 +1,63 @@
+{
+  "topic": "tet",
+  "words": [
+    {
+      "id": "lucky-money",
+      "text": "lucky money",
+      "vi": "tiền lì xì",
+      "image": {
+        "emoji": "🧧"
+      },
+      "sentence": "This is lucky money. Happy New Year!",
+      "accept": [
+        "lucky monkey",
+        "lucky man",
+        "the lucky money"
+      ],
+      "anim": "shine"
+    },
+    {
+      "id": "rice-cake",
+      "text": "rice cake",
+      "vi": "bánh chưng, bánh tét",
+      "image": {
+        "icon": "rice-cake"
+      },
+      "sentence": "This is a rice cake. It is green!",
+      "accept": [
+        "rice cakes",
+        "rise cake",
+        "nice cake"
+      ],
+      "anim": "bounce"
+    },
+    {
+      "id": "lantern",
+      "text": "lantern",
+      "vi": "đèn lồng",
+      "image": {
+        "emoji": "🏮"
+      },
+      "sentence": "This is a red lantern. It is bright!",
+      "accept": [
+        "lanterns",
+        "lantana"
+      ],
+      "anim": "sway"
+    },
+    {
+      "id": "fireworks",
+      "text": "fireworks",
+      "vi": "pháo hoa",
+      "image": {
+        "emoji": "🎆"
+      },
+      "sentence": "Look at the fireworks! Boom! Pop!",
+      "accept": [
+        "firework",
+        "fire works"
+      ],
+      "anim": "shine"
+    }
+  ]
+}

@@ -32,8 +32,6 @@
   .dock-icon { font-size: 26px; }
   .dock-btn .badge { top: -8px; right: -8px; min-width: 24px; height: 24px; font-size: 12px; }
   .btn-parent { top: 6px; right: 8px; min-height: 40px; font-size: 13px; }
-  .chat-box { left: 100px; top: auto; bottom: -70px; gap: 10px; }
-  .chat-btn { width: 64px; font-size: 34px; border-radius: 18px; }
   .cert-btn { width: 72px; font-size: 40px; }
   .map-many { --isl: clamp(120px, 18vw, 170px); }
 
@@ -67,14 +65,20 @@
   .btn-chant-done .did-check, .btn-did .did-check { font-size: 40px; }
   .doit-card { width: clamp(150px, 46vh, 220px); font-size: clamp(80px, 28vh, 130px); }
 
-  /* reward: chest and buttons side by side; the parents' tip lives in the parent area */
+  /* reward: chest and buttons side by side */
   .reward { display: grid; grid-template-columns: auto auto; grid-template-areas: 'stage name' 'stage actions'; align-items: center; column-gap: 20px; row-gap: 12px; }
   .reward-stage { grid-area: stage; width: clamp(150px, 50vh, 220px); height: clamp(150px, 50vh, 220px); }
   .reward-name { grid-area: name; font-size: 22px; justify-self: center; }
   .reward-actions { grid-area: actions; flex-direction: column; gap: 12px; }
   .reward-actions .btn { min-height: 64px; font-size: 18px; padding: 0 18px; }
-  .reward .tip-card { display: none; }
   .review-star { font-size: 70px; }
+  .tonight { font-size: 14px; padding: 6px 12px; max-width: 62vw; }
+  .tonight-say { font-size: 16px; margin: 2px 0; }
+  .mission { font-size: 16px; gap: 8px; padding-bottom: 4px; margin-bottom: 4px; }
+  .mission-hear { width: 56px; height: 56px; font-size: 28px; }
+  .mission .tonight-tip { font-size: 13px; }
+  .tonight-hear { height: 40px; }
+  .rest .tonight { max-width: 50vw; }
 
   /* other kid screens */
   .book-top { padding: 4px 12px; gap: 10px; }
@@ -95,6 +99,13 @@
   .story-stage { gap: 8px; padding-bottom: 8px; }
   .story-controls .btn-round { width: 64px; height: 64px; }
   .story-shelf { padding-top: 8px; }
+  /* the question and all four pictures on one screen: pictures in one row */
+  .story-quiz { gap: 10px; }
+  .story-quiz-main { gap: 10px; }
+  .story-ask { font-size: 20px; border-radius: 16px; padding: 4px 16px; }
+  .story-quiz .play-cards { grid-template-columns: repeat(4, auto); }
+  .story-quiz .word-card-play { width: min(17vw, 42vh); height: auto; }
+  .story-quiz-bix .bix-svg { height: 90px; }
   .story-book { width: clamp(120px, 40vh, 170px); }
   .mem-card { width: clamp(64px, 22vh, 96px); }
   .mem-grid { gap: 8px; }
@@ -133,9 +144,7 @@
   .home-top { flex-wrap: wrap; }
   .home-dock { order: 3; width: 100%; max-width: none; margin: 0 0 8px; justify-content: center; flex-wrap: wrap; gap: 6px; }
   .home-dock .dock-btn { min-width: 0; padding-left: 6px; padding-right: 6px; }
-  .chat-box { top: auto; bottom: -96px; left: 50%; transform: translateX(-50%); }
   .lesson-bix .bix-bubble { left: 62%; max-width: 44vw; }
-  .reward .tip-card { position: static; order: 9; max-width: 90vw; }
 }
 @media (orientation: landscape) and (max-height: 500px) {
   .read { gap: 16px; }

@@ -106,9 +106,34 @@ for (const vp of [{ width: 1280, height: 800 }, { width: 640, height: 320 }, { w
   await p2.addInitScript(FAKES);
   await p2.addInitScript(() => localStorage.removeItem('efk.welcome'));
   await p2.goto(base + '/?unit=animals');
+  // a teacher's link: one short card (consent, age, daily time), then Play and the lesson
+  await p2.waitForSelector('[data-step="link"]');
+  if (!(await p2.locator('.wl-lead').textContent()).includes('Động vật') && !(await p2.locator('.wl-lead').textContent()).includes('“')) fail('the card names the lesson');
+  await p2.locator('[data-wl="link-go"]').click();
+  await p2.waitForSelector('.wl-consent.is-needed');
+  await p2.locator('[data-wl="consent"]').check();
+  await p2.locator('[data-age="5"]').click();
+  await p2.locator('[data-wl="link-go"]').click();
   await p2.waitForSelector('.btn-play');
-  if (await p2.locator('.welcome').count()) fail('a unit link skips the welcome');
+  const ls = await p2.evaluate(() => JSON.parse(localStorage.getItem('efk.v1')));
+  if (ls.settings.dailyLimitMin !== 15 || ls.settings.level !== 'L2') fail('link card: 15 minutes and the level for the age: ' + JSON.stringify(ls.settings));
+  await p2.locator('.btn-play').click({ force: true });
+  await p2.waitForSelector('.lesson');
   await p2.close();
+  // opened inside Zalo: "open in Chrome" first, with the lesson kept in the link
+  const zc = await browser.newContext({ viewport: { width: 400, height: 800 }, userAgent: 'Mozilla/5.0 (Linux; Android 13; SM-A135F; wv) AppleWebKit/537.36 Chrome/120.0 Mobile Safari/537.36 Zalo android/23' });
+  const pz = await zc.newPage();
+  await pz.addInitScript(FAKES);
+  await pz.goto(base + '/?unit=animals');
+  await pz.waitForSelector('[data-step="inapp"]');
+  const href = await pz.locator('[data-inapp="chrome"]').getAttribute('href');
+  if (!/^intent:\/\/.*unit=animals#Intent;scheme=https;package=com\.android\.chrome/.test(href)) fail('Chrome link keeps the lesson: ' + href);
+  if (await pz.evaluate(() => { const r = document.querySelector('.rotate'); return r && getComputedStyle(r).display !== 'none'; })) fail('the card reads upright');
+  if (shots) await pz.screenshot({ path: `${shots}/welcome-inapp.png` });
+  await pz.locator('[data-inapp="stay"]').click();
+  await pz.waitForSelector('.btn-play');
+  await zc.close();
+  step('teacher link → one short card → lesson; inside Zalo → "open in Chrome" with the lesson kept');
   // a device with progress from before (no welcome flag) never sees it
   const p3 = await browser.newPage({ viewport: { width: 1280, height: 800 } });
   await p3.addInitScript(FAKES);

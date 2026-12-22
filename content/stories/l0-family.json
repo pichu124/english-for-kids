@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-family",
+  "unit": "l0-family",
+  "title": "Good Night, Bix",
+  "icon": "🌙",
+  "pages": [
+    {
+      "text": "It is night. Bix is sleepy.",
+      "scene": "🌙",
+      "bix": true
+    },
+    {
+      "text": "Good night, Mum! A kiss.",
+      "scene": "👩"
+    },
+    {
+      "text": "Good night, Dad! A hug.",
+      "scene": "👨"
+    },
+    {
+      "text": "Shh! Good night, baby.",
+      "scene": "👶"
+    },
+    {
+      "text": "Good night, Bix. Sweet dreams!",
+      "scene": "🌙⭐",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who gives Bix a kiss?",
+      "answer": "mum"
+    },
+    {
+      "ask": "Shh! Who is sleeping?",
+      "answer": "baby"
+    }
+  ]
+}

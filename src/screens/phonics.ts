@@ -413,6 +413,7 @@ function bookScreen(ctx: Ctx, id: string): HTMLElement {
       s.storiesRead = { ...(s.storiesRead ?? {}), [`book-${id}`]: (s.storiesRead?.[`book-${id}`] ?? 0) + 1 };
       if (byChild) s.readAloud = { ...(s.readAloud ?? {}), [`book-${id}`]: (s.readAloud?.[`book-${id}`] ?? 0) + byChild };
       dayLog().read = (dayLog().read ?? 0) + byChild;
+      dayLog().acts = (dayLog().acts ?? 0) + 1;
     });
     sfx.reward();
     confetti(document.body, 30);

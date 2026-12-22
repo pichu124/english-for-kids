@@ -4,7 +4,7 @@ import { LEVELS, writable, type Word } from '../content';
 import { fromHTML, h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { spellOut } from '../lib/letters';
-import { practicePool } from '../lib/progress';
+import { countActivity, practicePool } from '../lib/progress';
 import { sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
 import { update } from '../lib/storage';
@@ -36,6 +36,7 @@ export function shell(ctx: Ctx, cls: string, title: string, body: HTMLElement, b
 
 export function finish(ctx: Ctx, host: HTMLElement, bix: Bix, game: string, line = 'You did it! Play again?'): void {
   host.classList.add('is-finished');
+  countActivity();
   update((s) => (s.gamesPlayed = { ...(s.gamesPlayed ?? {}), [game]: (s.gamesPlayed?.[game] ?? 0) + 1 }));
   sfx.reward();
   confetti(document.body, 40);

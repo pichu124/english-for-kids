@@ -1,8 +1,9 @@
 import { Bix } from '../art/bix';
 import { LEVELS } from '../content';
 import { h } from '../lib/dom';
-import { browserAdvice } from '../lib/env';
-import { setLevel } from '../lib/level';
+import { browserAdvice, isIOS } from '../lib/env';
+import { hasPendingLink, linkChoosesLevel, pendingLinkUnit, setLevel } from '../lib/level';
+import { canInstall, isInstalled, promptInstall } from '../lib/pwa';
 import { listenOnce, recognitionSupported } from '../lib/listen';
 import { sfx } from '../lib/sfx';
 import { checkBackup, getState, markWelcomed, restoreBackup, SR_MODES, update, type Backup, type SrMode } from '../lib/storage';
@@ -33,6 +34,13 @@ const LIMITS: [number, string][] = [
   [30, '30 phút'],
   [0, 'Không giới hạn'],
 ];
+
+/** "Put it on the home screen": the app opens like any other, full screen and offline. */
+function installLine(): HTMLElement | null {
+  if (isInstalled()) return null;
+  if (canInstall()) return h('li', {}, '📲 Đưa Bix ra màn hình chính để mở nhanh, học được cả khi mất mạng: ', h('button', { class: 'p-btn p-btn-sm', 'data-wl': 'install', onclick: () => void promptInstall() }, 'Cài đặt'));
+  return h('li', { 'data-wl': 'install-how' }, isIOS ? '📲 Đưa Bix ra màn hình chính: trong Safari, bấm nút Chia sẻ (ô vuông có mũi tên lên) → “Thêm vào MH chính”.' : '📲 Đưa Bix ra màn hình chính: trong Chrome, bấm ⋮ → “Thêm vào màn hình chính”.');
+}
 
 export function welcomeScreen(ctx: Ctx): HTMLElement {
   const bix = new Bix({ size: 'md', bubble: false }).setMood('hello');
@@ -144,6 +152,44 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
       location.replace('/'); // start again with the restored children
     });
     input.click();
+  };
+
+  // A teacher's link on a new device: one card (consent, age, daily time), then the lesson.
+  const teacherLink = () => {
+    const unit = pendingLinkUnit();
+    const ages = h(
+      'div',
+      { class: 'p-seg wl-ages' },
+      AGES.map((a) =>
+        h('button', { class: 'p-seg-btn', 'data-age': String(a), onclick: (e: Event) => ((age = a), ages.classList.remove('shake'), ages.querySelectorAll('.p-seg-btn').forEach((b) => b.classList.toggle('is-on', b === e.currentTarget))) }, a === 10 ? '10+' : String(a)),
+      ),
+    );
+    let pick = 15;
+    const seg = h('div', { class: 'p-seg' });
+    const render = () => seg.replaceChildren(...LIMITS.map(([m, label]) => h('button', { class: `p-seg-btn ${m === pick ? 'is-on' : ''}`, 'data-limit': String(m), onclick: () => ((pick = m), render()) }, label)));
+    render();
+    const go = () => {
+      sfx.tap();
+      if (!consent.checked) return askConsent();
+      if (age === null && !linkChoosesLevel()) return void (ages.classList.remove('shake'), void ages.offsetWidth, ages.classList.add('shake'));
+      if (age !== null && !linkChoosesLevel()) setLevel(levelForAge(age));
+      update((s) => (s.settings.dailyLimitMin = pick));
+      finish();
+    };
+    dots.hidden = true;
+    body.replaceChildren(
+      h(
+        'div',
+        { class: 'wl-card pop', 'data-step': 'link' },
+        h('h1', { class: 'wl-title' }, 'Chào bố mẹ! 👋'),
+        h('p', { class: 'wl-lead' }, unit ? `Đây là bài tiếng Anh ${unit.icon} “${unit.titleVi}” cho bé, khoảng 5–8 phút.` : 'Đây là app Bix English: bé nghe và nói tiếng Anh qua trò chơi ngắn.'),
+        h('div', { class: 'wl-field' }, h('span', {}, 'Bé mấy tuổi?'), ages),
+        h('div', { class: 'wl-field' }, h('span', {}, 'Mỗi ngày học tối đa'), seg),
+        h('p', { class: 'p-muted' }, 'Không quảng cáo, không cần tài khoản; tiến độ của bé chỉ lưu trên máy này. ', h('button', { class: 'wl-link', 'data-legal': 'privacy', onclick: () => ctx.go('legal', { doc: 'privacy', from: 'welcome' }) }, 'Chính sách quyền riêng tư')),
+        consentRow,
+        h('div', { class: 'wl-nav' }, h('button', { class: 'p-btn p-btn-main wl-next', 'data-wl': 'link-go', onclick: go }, '▶ Cho bé học')),
+      ),
+    );
   };
 
   // 2. Name and age → level
@@ -322,6 +368,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
           h('li', {}, '🌟 Nút “Today” trên màn chính dẫn bé đi qua bài của ngày hôm nay.'),
           h('li', {}, '🔒 Khu bố mẹ: nút “Bố mẹ” ở góc trên. Có một phép tính nhỏ để bé không tự vào.'),
           h('li', {}, '👨‍👩‍👧 Nhiều con dùng chung máy? Thêm hồ sơ cho từng bé trong khu bố mẹ.'),
+          installLine(),
         ),
         h('div', { class: 'wl-nav' }, h('button', { class: 'p-btn p-btn-main wl-next', 'data-wl': 'go', onclick: () => (sfx.tap(), finish()) }, '▶ Vào app')),
       ),
@@ -329,6 +376,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
   };
 
   steps.push(hello, child, time, check, done);
-  hello();
+  if (hasPendingLink()) teacherLink();
+  else hello();
   return el;
 }

@@ -1,0 +1,33 @@
+{
+  "topic": "school",
+  "words": [
+    {
+      "id": "crayon",
+      "text": "crayon",
+      "vi": "bút sáp màu",
+      "image": {
+        "emoji": "🖍️"
+      },
+      "sentence": "This is a crayon. I can draw!",
+      "accept": [
+        "crayons",
+        "crown",
+        "cran"
+      ]
+    },
+    {
+      "id": "scissors",
+      "text": "scissors",
+      "vi": "cái kéo",
+      "image": {
+        "emoji": "✂️"
+      },
+      "sentence": "These are my scissors. Snip, snip!",
+      "accept": [
+        "scissor",
+        "sisters",
+        "caesars"
+      ]
+    }
+  ]
+}

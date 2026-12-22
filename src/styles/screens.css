@@ -89,7 +89,6 @@
   position: absolute;
   top: -6%; right: 4%;
   font-size: clamp(30px, 6vmin, 56px);
-  animation: pulse 1.8s ease-in-out infinite;
 }
 .island-name {
   margin-top: 4px;
@@ -135,4 +134,5 @@
 /* the dashed path ends at the last island (no empty sky to scroll into) */
 .map-many .map-path { left: 0; right: auto; width: calc(var(--n, 10) * (var(--isl) + 3vmin) + 4vmin); }
 .island-review .island-name { background: var(--sun); }
-.island-review .island-icon { animation: pulse 1.4s ease-in-out infinite; }
+/* one thing calls the child at a time: the green Today button first, then the next island */
+.home.is-today .island.is-next .island-name { animation: none; }

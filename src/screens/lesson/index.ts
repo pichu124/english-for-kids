@@ -5,12 +5,13 @@ import { limitReached } from '../../lib/usage';
 import { currentLevel } from '../../lib/level';
 import { buildPrep, buildReview, PREP_ID, recordReview, REVIEW_ID } from '../../lib/review';
 import { markKnown, noteSlip } from '../../lib/progress';
-import { wordKey } from '../../lib/storage';
+import { today, update, wordKey } from '../../lib/storage';
 import { runReviewReward } from './reward';
 import type { Ctx } from '../../router';
 import { homeButton } from '../widgets';
 import { runListen } from './listen';
 import { runPlay } from './play';
+import { runRecall } from './recall';
 import { runDoIt } from './doit';
 import { runChant } from './chant';
 import { readRounds, runRead } from './read';
@@ -36,8 +37,8 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
   // Starters units come in two parts: 1 = Listen & Say, 2 = Read & Write.
   const part: 1 | 2 = !review && ctx.params.part === '2' && hasPart2(topic) ? 2 : 1;
   const steps = review ? topic.steps : partSteps(topic, part);
-  const STEP_ICON: Record<StepType, string> = { listen: '👂', say: '🎤', 'tap-picture': '🎯', 'do-it': '🤸', chant: '🥁', read: '📖', spell: '🔤', sentence: '✍️', write: '⌨️', text: '📃', gap: '🧩', define: '📝' };
-  const STEP_UNITS: Record<StepType, number> = { listen: topic.words.length, say: topic.words.length, 'tap-picture': topic.playRounds ?? level.playRounds, 'do-it': topic.actions.length, chant: (topic.chant?.lines.length ?? 0) * 2, read: readRounds(topic.words), spell: spellWords(topic.words).length, sentence: sentenceCount(topic.words), write: writeWords(topic.words).length, text: topic.text?.questions.length ?? 0, gap: topic.gaps?.length ? Math.min(3, topic.gaps.length) : gapCount(topic.words), define: defineWords(topic.words).length };
+  const STEP_ICON: Record<StepType, string> = { listen: '👂', say: '🎤', 'tap-picture': '🎯', 'do-it': '🤸', chant: '🥁', read: '📖', spell: '🔤', sentence: '✍️', write: '⌨️', text: '📃', gap: '🧩', define: '📝', recall: '🗣️' };
+  const STEP_UNITS: Record<StepType, number> = { listen: topic.words.length, say: topic.words.length, 'tap-picture': topic.playRounds ?? level.playRounds, 'do-it': topic.actions.length, chant: (topic.chant?.lines.length ?? 0) * 2, read: readRounds(topic.words), spell: spellWords(topic.words).length, sentence: sentenceCount(topic.words), write: writeWords(topic.words).length, text: topic.text?.questions.length ?? 0, gap: topic.gaps?.length ? Math.min(3, topic.gaps.length) : gapCount(topic.words), define: defineWords(topic.words).length, recall: topic.recall?.length ?? 0 };
   const total = steps.reduce((n, s) => n + STEP_UNITS[s], 0);
   let done = 0;
   const fill = h('div', { class: 'progress-fill' });
@@ -74,6 +75,7 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
       if (review) recordReview(key, firstTry);
       else if (firstTry) markKnown(topic.id, w.id);
     },
+    onAlone: (w) => update((s) => ((s.words[review?.keys.get(w.id) ?? wordKey(topic.id, w.id)] ??= { said: false, tries: 0 }).alone = today())),
     tick() {
       done = Math.min(total, done + 1);
       fill.style.width = `${(done / total) * 100}%`;
@@ -84,9 +86,10 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
   (async () => {
     try {
       await ui.pause(300);
-      const RUN: Record<StepType, (u: typeof ui) => Promise<void>> = { listen: runListen, say: runSpeak, 'tap-picture': runPlay, 'do-it': runDoIt, chant: runChant, read: runRead, spell: runSpell, sentence: runSentence, write: runWrite, text: runText, gap: runGap, define: runDefine };
+      const RUN: Record<StepType, (u: typeof ui) => Promise<void>> = { listen: runListen, say: runSpeak, 'tap-picture': runPlay, 'do-it': runDoIt, chant: runChant, read: runRead, spell: runSpell, sentence: runSentence, write: runWrite, text: runText, gap: runGap, define: runDefine, recall: runRecall };
       for (const [i, step] of steps.entries()) {
         ui.setStep(i);
+        if (i) stage.replaceChildren(); // the last card of the step before must not look tappable
         await RUN[step](ui);
       }
       ui.setStep(steps.length);

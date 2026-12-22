@@ -41,6 +41,7 @@
 .p-range { width: 200px; max-width: 50vw; }
 .p-saved { color: var(--good-dark); font-weight: 700; }
 .p-btn { font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; padding: 0 16px; border-radius: 12px; border: 2px solid #c9d1e3; background: #fff; color: var(--ink); cursor: pointer; }
+a.p-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 .p-btn:active { background: #e9eefc; }
 .p-btn[disabled] { opacity: .5; }
 .p-btn-main { background: var(--primary); border-color: var(--primary-dark); color: #fff; }

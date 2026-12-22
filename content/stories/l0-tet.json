@@ -1,0 +1,41 @@
+{
+  "id": "story-l0-tet",
+  "unit": "l0-tet",
+  "title": "Happy New Year, Bix!",
+  "icon": "🧧",
+  "pages": [
+    {
+      "text": "Happy New Year, Bix!",
+      "scene": "🎉",
+      "bix": true
+    },
+    {
+      "text": "Look! A pink flower.",
+      "scene": "🌸"
+    },
+    {
+      "text": "Yum, yum! Sweets.",
+      "scene": "🍬"
+    },
+    {
+      "text": "Hello, Grandma! A big hug.",
+      "scene": "👵",
+      "bix": true
+    },
+    {
+      "text": "Wow! Lucky money. Thank you, Grandma!",
+      "scene": "🧧🎉",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What is pink?",
+      "answer": "flower"
+    },
+    {
+      "ask": "What does Grandma give Bix?",
+      "answer": "lucky-money"
+    }
+  ]
+}

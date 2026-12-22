@@ -1,0 +1,41 @@
+{
+  "id": "story-l1-fruit",
+  "unit": "l1-fruit",
+  "title": "The Big Watermelon",
+  "icon": "🍉",
+  "pages": [
+    {
+      "text": "Bix goes to the market with Mum.",
+      "scene": "🛒👩",
+      "bix": true
+    },
+    {
+      "text": "Mum buys apples and bananas.",
+      "scene": "🍎🍌"
+    },
+    {
+      "text": "Bix wants the big, big watermelon!",
+      "scene": "🍉",
+      "bix": true
+    },
+    {
+      "text": "Oh no! It is too big. Roll, roll, roll!",
+      "scene": "🍉💨"
+    },
+    {
+      "text": "Mum helps. Now it is yum, yum, yum!",
+      "scene": "🍉😋",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What is big and rolls?",
+      "answer": "watermelon"
+    },
+    {
+      "ask": "What does Mum buy? They are yellow!",
+      "answer": "banana"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import { say } from '../lib/tts';
 import type { Ctx } from '../router';
 import { homeButton } from './widgets';
 import { currentLevel } from '../lib/level';
+import { suggestedTopic } from '../lib/today';
 
 export const COLS = 12;
 export const ROWS = 7;
@@ -23,8 +24,14 @@ type Drag = {
   moved: boolean;
   source: HTMLElement;
 };
+/** A finger down on a tray block: not yet a drag (it may be a sideways swipe of the tray, or a tap). */
+type Press = { type: string; pointerId: number; x: number; y: number; source: HTMLElement };
 
-/** "My World": a simple sandbox where earned blocks are dragged onto a grid. */
+/**
+ * "My World": a simple sandbox. The child drags an earned block onto the grid, or taps the block
+ * and then a square. The tray is one row that slides sideways, with only the blocks the child owns
+ * (newest first) and the next one to earn — so the building ground keeps the screen.
+ */
 export function worldScreen(ctx: Ctx): HTMLElement {
   const defs = blockDefs();
   const defOf = (type: string) => defs.find((d) => d.type === type) ?? { type, name: type, style: 'plain' as const, color: '#9aa3b5' };
@@ -73,19 +80,24 @@ export function worldScreen(ctx: Ctx): HTMLElement {
   }
 
   function renderTray() {
-    const inv = getState().blocks.inventory;
-    const lvl = currentLevel().id;
+    const { blocks, topics } = getState();
+    const inv = blocks.inventory;
+    const last = (type: string) => topics[type]?.lastDone ?? '';
+    const owned = defs.filter((d) => (inv[d.type] ?? 0) > 0).sort((a, b) => Number(b.type === fresh) - Number(a.type === fresh) || last(b.type).localeCompare(last(a.type)));
+    // the next block to earn: the picture of its lesson shows how
+    const nextUnit = suggestedTopic(currentLevel().id);
+    const next = nextUnit && !topics[nextUnit.id]?.completed ? defs.filter((d) => d.type === nextUnit.id && !inv[d.type]) : [];
+    if (picked && !(inv[picked] ?? 0)) picked = null;
     tray.replaceChildren(
-      // blocks the child owns, plus the ones that can be earned at this level
-      ...defs.filter((d) => (inv[d.type] ?? 0) > 0 || d.level === lvl).map((d) => {
+      ...[...owned, ...next].map((d) => {
         const n = inv[d.type] ?? 0;
         const item = h(
           'button',
-          { class: `tray-item ${n ? '' : 'is-empty'} ${d.type === fresh && n ? 'is-fresh' : ''}`, 'aria-label': `${d.name}: ${n}` },
+          { class: `tray-item ${n ? '' : 'is-empty'} ${d.type === fresh && n ? 'is-fresh' : ''} ${d.type === picked ? 'is-picked' : ''}`, 'data-type': d.type, 'aria-label': `${d.name}: ${n}` },
           blockEl(d.type),
-          h('span', { class: 'tray-count' }, String(n)),
+          h('span', { class: 'tray-count' }, n ? String(n) : (topicById(d.type)?.icon ?? '?')),
         );
-        if (n) item.addEventListener('pointerdown', (e) => startDrag(e, d.type, item));
+        if (n) item.addEventListener('pointerdown', (e) => press(e, d.type, item));
         else
           item.addEventListener('click', () => {
             const t = topicById(d.type);
@@ -99,6 +111,63 @@ export function worldScreen(ctx: Ctx): HTMLElement {
 
   // ----- drag & drop -----
   let drag: Drag | null = null;
+  let picked: string | null = null; // the block chosen by a tap, waiting for a square
+
+  /** Finger down in the tray: up or down = lift the block; sideways = the browser slides the row; no move = pick. */
+  function press(e: PointerEvent, type: string, source: HTMLElement) {
+    if (drag || e.button) return;
+    const p: Press = { type, pointerId: e.pointerId, x: e.clientX, y: e.clientY, source };
+    const mouse = e.pointerType === 'mouse';
+    const move = (ev: PointerEvent) => {
+      if (ev.pointerId !== p.pointerId) return;
+      const dx = Math.abs(ev.clientX - p.x);
+      const dy = Math.abs(ev.clientY - p.y);
+      if (mouse ? Math.hypot(dx, dy) > 6 : dy > 8 && dy > dx) {
+        off();
+        startDrag(ev, type, source);
+      }
+    };
+    const up = (ev: PointerEvent) => {
+      if (ev.pointerId !== p.pointerId) return;
+      off();
+      if (Math.hypot(ev.clientX - p.x, ev.clientY - p.y) > 12) return;
+      picked = picked === type ? null : type;
+      sfx.tap();
+      renderTray();
+      grid.classList.toggle('is-waiting', !!picked);
+    };
+    const off = () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', off);
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', off); // the row is sliding
+    ctx.onCleanup(off);
+  }
+
+  /** Put a block from the tray on a square. */
+  function place(type: string, c: { x: number; y: number }) {
+    update((s) => {
+      if ((s.blocks.inventory[type] ?? 0) <= 0) return;
+      s.blocks.inventory[type]--;
+      s.blocks.placed.push({ id: Math.random().toString(36).slice(2, 9), type, x: c.x, y: c.y });
+    });
+    sfx.place();
+    const count = getState().blocks.placed.length;
+    if (count === 1 || count % 5 === 0) void bix.talk(count === 1 ? 'Wow! Keep building!' : 'So cool!', 'happy');
+  }
+  // tap a block, then tap a square
+  grid.addEventListener('click', (e) => {
+    if (!picked || (e.target as HTMLElement).closest('.world-block')) return;
+    const c = cellAt(e.clientX, e.clientY);
+    if (!c || occupied(c.x, c.y)) return;
+    place(picked, c);
+    renderGrid();
+    renderTray();
+    grid.classList.toggle('is-waiting', !!picked);
+  });
 
   function cellAt(clientX: number, clientY: number): { x: number; y: number } | null {
     const r = grid.getBoundingClientRect();
@@ -189,14 +258,7 @@ export function worldScreen(ctx: Ctx): HTMLElement {
         sfx.soft();
       }
     } else if (c && !occupied(c.x, c.y)) {
-      update((s) => {
-        if ((s.blocks.inventory[d.type] ?? 0) <= 0) return;
-        s.blocks.inventory[d.type]--;
-        s.blocks.placed.push({ id: Math.random().toString(36).slice(2, 9), type: d.type, x: c.x, y: c.y });
-      });
-      sfx.place();
-      const count = getState().blocks.placed.length;
-      if (count === 1 || count % 5 === 0) void bix.talk(count === 1 ? 'Wow! Keep building!' : 'So cool!', 'happy');
+      place(d.type, c);
     }
     renderGrid();
     renderTray();

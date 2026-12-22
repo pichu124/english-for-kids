@@ -14,13 +14,15 @@ import './styles/phone.css';
 import './styles/printables.css';
 import './styles/duo.css';
 import './styles/games3.css';
+import './styles/moves.css';
 
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';
-import { profiles, requestPersistence, today } from './lib/storage';
+import { profiles, requestPersistence } from './lib/storage';
 import { loadVoice, prefetchVoice } from './lib/voice';
 import { startUsageClock } from './lib/usage';
-import { say } from './lib/tts';
+import { sinceTouch, startWakeLock } from './lib/wake';
+import { todayRunning } from './lib/today';
 import { currentScreen, go, mount, onNavigate, register } from './router';
 import { circleScreen } from './screens/circle';
 import { placementScreen } from './screens/placement';
@@ -47,6 +49,8 @@ import { phonicsScreen } from './screens/phonics';
 import { talkScreen } from './screens/talk';
 import { worksheetScreen } from './screens/worksheet';
 import { welcomeScreen } from './screens/welcome';
+import { inAppScreen } from './screens/inapp';
+import { inAppBrowser } from './lib/env';
 import { legalFromLink, legalScreen } from './screens/legal';
 import { setOutfitSource } from './art/bix';
 import { getState } from './lib/storage';
@@ -72,6 +76,7 @@ register('phonics', phonicsScreen);
 register('talk', talkScreen);
 register('worksheet', worksheetScreen);
 register('welcome', welcomeScreen);
+register('inapp', inAppScreen);
 register('legal', legalScreen);
 register('circle', circleScreen);
 register('placement', placementScreen);
@@ -86,7 +91,6 @@ requestPersistence();
 initPWA();
 // free play: stopped as soon as today's time is up; activities (a lesson, a story…) finish first
 const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'stories', 'abc'];
-let warned = '';
 startUsageClock(
   () => {
     const s = currentScreen();
@@ -94,14 +98,13 @@ startUsageClock(
   },
   (left) => {
     const s = currentScreen() ?? '';
-    if (left <= 0 && FREE_PLAY.includes(s)) return go('rest');
-    // once a day, two minutes before the end, on a calm screen (never over a question)
-    if (left <= 120 && left > 0 && warned !== today() && FREE_PLAY.includes(s)) {
-      warned = today();
-      void say('Two more minutes! Then Bix needs a rest.');
-    }
+    // never in the middle of today's path (the last game of Today still earns its star), and not while
+    // the child is busy with a block or a card: up to a minute more
+    if (left <= 0 && FREE_PLAY.includes(s) && !todayRunning() && (left <= -60 || sinceTouch() > 4000)) return go('rest');
   },
 );
+// the screen stays on while Bix teaches
+startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 'today', 'test'].includes(currentScreen() ?? ''));
 // Soft background music (only if a parent turned it on) on the calm screens — never while
 // Bix teaches, reads a story or listens to the microphone.
 const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'certificate'];
@@ -115,7 +118,7 @@ document.addEventListener('visibilitychange', () => setBackground(!document.hidd
   let hiddenAt = 0;
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) hiddenAt = Date.now();
-    else if (hiddenAt && Date.now() - hiddenAt > 10 * 60_000 && profiles().length > 1 && !['start', 'parent', 'report', 'worksheet', 'legal', 'welcome', 'placement'].includes(currentScreen() ?? '')) go('start');
+    else if (hiddenAt && Date.now() - hiddenAt > 10 * 60_000 && profiles().length > 1 && !['start', 'parent', 'report', 'worksheet', 'legal', 'welcome', 'inapp', 'placement'].includes(currentScreen() ?? '')) go('start');
   });
 }
 // Phones held upright: kid screens ask to turn the phone (they are made for landscape);
@@ -130,9 +133,10 @@ document.addEventListener('visibilitychange', () => setBackground(!document.hidd
       h('p', { class: 'rotate-vi', lang: 'vi' }, 'Xoay ngang điện thoại để bé học nhé'),
     ),
   );
-  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'legal'));
+  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'inapp' || name === 'legal'));
 }
 // a link to the privacy policy or terms (app store listing) opens that page first
 const legal = legalFromLink();
 if (legal) go('legal', { doc: legal });
-else go('start');
+// opened inside Zalo or Messenger (how most links arrive): no microphone there, so offer Chrome first
+else go(inAppBrowser ? 'inapp' : 'start');

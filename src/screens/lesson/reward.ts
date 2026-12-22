@@ -7,7 +7,6 @@ import { lessonsDone } from '../../lib/progress';
 import { ITEMS } from '../../art/outfit';
 import { confetti } from '../widgets';
 import { fixEmoji } from '../../lib/emoji';
-import { tipCard } from '../tip';
 import { completeTodayStep, todayRunning } from '../../lib/today';
 import { todayNextButton } from '../today';
 import type { LessonUI } from './shared';
@@ -48,9 +47,8 @@ export async function runReward(ui: LessonUI, part: 1 | 2 = 1): Promise<void> {
   await ui.talk(part === 2 ? 'You can read and write it! Here is a block for you!' : 'You did it! Here is a block for you!', 'happy', part === 2 ? '📖✏️ You did it!' : 'You did it!');
   actions.hidden = false;
   actions.classList.add('pop');
-  const tip = tipCard(t);
-  if (tip) ui.stage.querySelector('.reward')?.appendChild(tip);
-  if (clothes) await ui.talk('And new clothes for me!', 'happy');
+  // the buttons work while Bix is still talking
+  if (clothes) void ui.talk('And new clothes for me!', 'happy').catch(() => undefined);
 
   if (next) {
     // the Next button navigates by itself; the clothes button still works
@@ -75,12 +73,14 @@ export async function runReviewReward(ui: LessonUI): Promise<void> {
   const star = h('div', { class: 'review-star pop', 'aria-hidden': 'true' }, '🌟');
   const home = h('button', { class: 'btn btn-good', 'aria-label': 'Home' }, h('span', { class: 'icon-home', style: 'width:36px' }), 'Home');
   const next = todayRunning() ? todayNextButton(ui.ctx) : null;
+  const tapped = next ? null : ui.tap(home);
+  tapped?.catch(() => undefined);
   ui.stage.replaceChildren(h('div', { class: 'reward' }, star, h('div', { class: 'reward-name' }, 'Great remembering!'), h('div', { class: 'reward-actions' }, next ?? home)));
   sfx.reward();
   confetti(document.body, 30);
   await ui.talk('Great remembering! You are a star!', 'happy', 'You are a star!');
   if (next) return;
-  await ui.tap(home);
+  await tapped;
   sfx.tap();
   ui.ctx.go('home');
 }

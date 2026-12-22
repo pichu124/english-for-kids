@@ -5,6 +5,8 @@ import { say, stopSpeaking } from '../lib/tts';
 import type { Ctx } from '../router';
 
 export type MicResult = { result: 'ok' | 'tried' | 'parent' | 'skip'; heard: string[] };
+/** Did the child really say something (the machine heard words, or a parent confirmed)? Praise only then. */
+export const spoke = (r: MicResult): boolean => r.result === 'ok' || r.result === 'parent' || r.heard.length > 0;
 /** A speaking turn: a promise that settles once, plus ways to end or pause it from outside. */
 export type MicTurn = Promise<MicResult> & {
   /** The child moved on (tapped an answer, turned the page): end the turn quietly. */
@@ -21,9 +23,11 @@ export type MicTurn = Promise<MicResult> & {
  * - nothing heard twice → 'tried' ("Good try! Let's go on.");
  * - no speech service (unsupported, blocked, offline): a parent can judge with two buttons →
  *   'parent' / 'skip', and the child has a big ▶ to go on alone → 'tried'.
+ * - the child does nothing for ten seconds: the mic glows again and the ▶ appears (never a dead end).
  * Nothing is recorded or stored: only the recognizer's text reaches `check`.
  */
-export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; check: (alts: string[]) => boolean; tries?: number; timeoutMs?: number; onHeard?: (alts: string[]) => void; /** said when the turn opens, e.g. "Your turn! Tap and read." (the mic glows until tapped) */ prompt?: string }): MicTurn {
+const IDLE_MS = 10000;
+export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; check: (alts: string[]) => boolean; tries?: number; timeoutMs?: number; onHeard?: (alts: string[]) => void; /** said when the turn opens, e.g. "Your turn! Tap and read." (the mic glows until tapped) */ prompt?: string; /** the child does nothing for ten seconds: Bix asks once more */ again?: () => void }): MicTurn {
   const tries = opts.tries ?? 2;
   let finished = false;
   let listening = false;
@@ -47,6 +51,7 @@ export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; che
   const done = (r: MicResult['result']) => {
     if (finished) return;
     finished = true;
+    clearTimeout(idle);
     stopListening();
     box.remove();
     resolveTurn({ result: r, heard: lastHeard });
@@ -65,6 +70,17 @@ export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; che
     next.hidden = false;
     next.classList.add('is-hint');
   };
+  const showNext = () => {
+    next.hidden = false;
+    next.classList.add('pop');
+  };
+  // a child who does not touch the microphone (shy, or does not know what to do)
+  const idle = setTimeout(() => {
+    if (finished || listening || !ctx.alive()) return;
+    mic.classList.add('is-hint');
+    showNext();
+    opts.again?.();
+  }, IDLE_MS);
   const wiggle = () => {
     mic.classList.remove('shake');
     void mic.offsetWidth;
@@ -125,6 +141,7 @@ export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; che
         await say('Good try! Let’s go on.');
         return done('tried');
       }
+      showNext();
       void say("I can't hear you. Try again!");
       return;
     }

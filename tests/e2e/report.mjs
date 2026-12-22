@@ -19,7 +19,8 @@ await page.goto(`${base}/?unit=animals`);
 await page.locator('.btn-play').click({ force: true });
 let missed = null;
 for (let i = 0; i < 1200 && !(await page.locator('.reward-actions:not([hidden])').count()); i++) {
-  if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+  if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
   else if (await page.locator('.btn-next:not([hidden])').count()) await page.locator('.btn-next:not([hidden])').click({ force: true });
   else if (await page.locator('.btn-mic.is-ready').count()) await page.locator('.btn-mic.is-ready').click({ force: true });
   else if (await page.locator('.play').count()) {
@@ -31,6 +32,7 @@ for (let i = 0; i < 1200 && !(await page.locator('.reward-actions:not([hidden])'
     if (right >= 0) {
       if (!missed) {
         const wrong = labels.findIndex((l, k) => k !== right && l);
+        await page.waitForTimeout(1000); // a tap before the word is heard does not count
         await cards.nth(wrong).click({ force: true, timeout: 500 }).catch(() => {});
         missed = labels[right];
         await page.waitForTimeout(400);

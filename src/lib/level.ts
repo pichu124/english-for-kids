@@ -24,8 +24,13 @@ let pendingLevel: string | null = null;
 /** ?level=… chooses the level on purpose; ?unit=… only opens one lesson. */
 let levelChosen = false;
 
+/** The address as it was opened (a teacher's link), for "open it in Chrome". */
+let opened = '';
+export const openedAddress = () => opened || location.origin + '/';
+
 export function readDeepLink(): void {
   try {
+    opened = location.origin + location.pathname + location.search;
     const q = new URLSearchParams(location.search);
     const unit = q.get('unit');
     const level = q.get('level');
@@ -43,8 +48,11 @@ export function readDeepLink(): void {
   }
 }
 
-/** A link opened a unit or a level (a teacher's link): skip the parents' welcome. */
+/** A link opened a unit or a level (a teacher's link): the welcome is one short card. */
 export const hasPendingLink = (): boolean => !!(pendingUnit || pendingLevel);
+export const pendingLinkUnit = () => (pendingUnit ? topicById(pendingUnit) : undefined);
+/** ?level=…: the teacher chose the level, whatever the child's age. */
+export const linkChoosesLevel = () => levelChosen;
 
 /**
  * The level a link asked for, applied when a child taps Play — on several-children

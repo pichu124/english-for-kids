@@ -1,4 +1,4 @@
-import { levelsWithContent, topicsOfLevel } from '../content';
+import { levelsWithContent, topics, topicsOfLevel } from '../content';
 import { h } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { isLearned, levelDone, levelProgress, stickerCount, unitBadge } from '../lib/progress';
@@ -16,7 +16,9 @@ export function bookScreen(ctx: Ctx): HTMLElement {
   const s = getState();
   const { got, total } = stickerCount(level.id);
 
-  const pages = topicsOfLevel(level.id).map((t) =>
+  // a seasonal page (Tết) stays in the album once learned
+  const seasonal = topics.filter((t) => t.season);
+  const pages = [...seasonal.filter((t) => t.words.some((w) => s.words[wordKey(t.id, w.id)])), ...topicsOfLevel(level.id)].map((t) =>
     h(
       'section',
       { class: 'book-page', 'data-unit': t.id },

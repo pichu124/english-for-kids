@@ -1,0 +1,41 @@
+{
+  "id": "story-l1-tet",
+  "unit": "l1-tet",
+  "title": "Tet at Grandma's House",
+  "icon": "🏮",
+  "pages": [
+    {
+      "text": "It is Tet! Bix goes to Grandma's house.",
+      "scene": "🏡🌸",
+      "bix": true
+    },
+    {
+      "text": "Grandma has a red lantern by the door.",
+      "scene": "🏮🚪"
+    },
+    {
+      "text": "Everyone eats rice cakes and sweets.",
+      "scene": "😋🍬"
+    },
+    {
+      "text": "Happy New Year, Grandma! Here is lucky money for Bix.",
+      "scene": "👵🧧",
+      "bix": true
+    },
+    {
+      "text": "Boom! Pop! Bix sees fireworks in the sky.",
+      "scene": "🎆🎇",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What is red, by the door?",
+      "answer": "lantern"
+    },
+    {
+      "ask": "What does Bix see in the sky?",
+      "answer": "fireworks"
+    }
+  ]
+}

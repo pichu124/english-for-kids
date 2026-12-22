@@ -1,6 +1,6 @@
 /** What the child has learned, for the Word Book and other rewards. */
-import { topics, topicsOfLevel, type Topic, type Word } from '../content';
-import { getState, today, update, wordKey, type WordStatus } from './storage';
+import { topics, topicsOfLevel, type LevelId, type Topic, type Word } from '../content';
+import { dayLog, getState, today, update, wordKey, type DayLog, type WordStatus } from './storage';
 
 export function markKnown(topicId: string, wordId: string): void {
   update((s) => {
@@ -53,10 +53,18 @@ export function lessonsDone(): number {
   return Object.values(getState().topics).reduce((n, t) => n + (t.completed ?? 0) + (t.readDone ?? 0), 0);
 }
 
-/** Distinct days with at least one finished lesson (the garden). */
+/**
+ * One meaning of "a day of learning" everywhere (garden, week view, report): the child finished
+ * something — a lesson, a review, a story, a set of sounds, a chat, a game.
+ */
+export const isLearningDay = (d?: DayLog) => !!d && (d.lessons ?? 0) + (d.acts ?? 0) + (d.sounds ?? 0) + (d.read ?? 0) + (d.talk ?? 0) + (d.duo ?? 0) + (d.letters ?? 0) > 0;
+/** A story, a game or another small activity was finished today. */
+export const countActivity = () => update(() => (dayLog().acts = (dayLog().acts ?? 0) + 1));
+
+/** Distinct days of learning (the garden grows one plant for each). */
 export function learningDays(): string[] {
   return Object.entries(getState().days)
-    .filter(([, d]) => (d.lessons ?? 0) > 0)
+    .filter(([, d]) => isLearningDay(d))
     .map(([day]) => day)
     .sort();
 }
@@ -104,7 +112,8 @@ export function levelProgress(level: string): { done: number; total: number } {
 }
 export const levelDone = (level: string) => {
   const p = levelProgress(level);
-  return p.total > 0 && p.done === p.total;
+  // a certificate once earned stays, also when new units are added to the level later
+  return p.total > 0 && (p.done === p.total || (getState().celebrated ?? []).includes(level as LevelId));
 };
 
 /** Day the last unit of a level was finished (the certificate date). */
@@ -118,7 +127,7 @@ export function levelDoneOn(level: string): string {
 export type WeekReport = {
   from: string;
   to: string;
-  days: { day: string; lessons: number; minutes: number }[];
+  days: { day: string; lessons: number; minutes: number; learned: boolean }[];
   learnedDays: number;
   minutes: number;
   lessons: number;
@@ -140,7 +149,7 @@ export function weekReport(): WeekReport {
   const now = new Date();
   const list = Array.from({ length: 7 }, (_, i) => isoDay(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6 + i)));
   const from = list[0];
-  const days = list.map((day) => ({ day, lessons: s.days[day]?.lessons ?? 0, minutes: Math.round((s.days[day]?.seconds ?? 0) / 60) }));
+  const days = list.map((day) => ({ day, lessons: s.days[day]?.lessons ?? 0, minutes: Math.round((s.days[day]?.seconds ?? 0) / 60), learned: isLearningDay(s.days[day]) }));
   const inWeek = (d?: string) => !!d && d >= from;
   const seen = new Set<string>();
   const newWords: WeekReport['newWords'] = [];
@@ -166,7 +175,7 @@ export function weekReport(): WeekReport {
     from,
     to: list[6],
     days,
-    learnedDays: days.filter((d) => d.lessons > 0).length,
+    learnedDays: days.filter((d) => d.learned).length,
     minutes: days.reduce((n, d) => n + d.minutes, 0),
     lessons: days.reduce((n, d) => n + d.lessons, 0),
     newWords,

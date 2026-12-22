@@ -182,6 +182,14 @@ Một nghiên cứu năm 2021 chấm điểm 100 app trẻ em được tải nhi
 - [x] Rà lại nội dung mới (12 truyện, 25 vè, 549 nghĩa tiếng Việt) và sửa; thêm 29 bài vè cho Starters, Movers, Flyers (tổng 61); 8 cuộc trò chuyện mới (tổng 19); kệ 📚 Little Books với 16 truyện phonics mới.
 - [ ] Nghe lại giọng mình (bé nói xong được nghe lại): cần thu âm tạm trong máy, phải sửa câu "App không ghi âm" — bố mẹ quyết định.
 
+### Đợt P (thêm hứng thú và nhớ lâu, 22/12/2026)
+- [x] Sửa chỗ hỏng: nút bị che trên điện thoại, nút phần thưởng không ăn khi Bix đang nói, trang mở trong Zalo, link cô giáo gửi.
+- [x] Nhớ lâu: lịch ôn kéo tới 60 ngày, ôn lại từ của bậc dưới, trò chơi cũng lấy từ đến hạn, truyện cũ quay lại sau vài ngày (đọc đủ 3 lần).
+- [x] Tự nói: 🎤 What's this? (nhìn hình, không nghe trước), nói cả câu trong Talk, 6 tranh và 12 câu hỏi luyện nói mới.
+- [x] Bix cử động theo câu lệnh; 🧑‍🏫 Tell Bix! (bé ra lệnh); nhiệm vụ nhỏ ngoài màn hình; Bix nhắc lại một lần khi bé ngồi yên 10 giây.
+- [x] Bài mới cho 3–5 tuổi: Tết, cơ thể, gia đình (bậc 0); Tết, lớp học, trái cây và rau (bậc 1), mỗi bài có truyện và bài vè.
+- Nguyên tắc: "Hôm nay" vẫn khoảng 10 phút, thêm việc này thì bớt việc khác. Không làm: chế độ TV, chụp ảnh, nghe lại giọng mình, mã QR trên thẻ.
+
 #### Trò chuyện bằng AI thật: bố mẹ quyết định
 Bản hiện tại chạy hoàn toàn trên máy, theo kịch bản. Muốn Bix trả lời tự do bằng AI thì phải chọn một trong ba cách:
 

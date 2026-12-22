@@ -1,3 +1,4 @@
+import { moveFor } from '../../art/moves';
 import { h } from '../../lib/dom';
 import { sfx } from '../../lib/sfx';
 import { confetti } from '../widgets';
@@ -18,6 +19,7 @@ export async function runDoIt(ui: LessonUI): Promise<void> {
     ui.stage.replaceChildren(h('div', { class: 'doit' }, card, h('div', { class: 'doit-side' }, did, again)));
 
     card.classList.add('is-moving');
+    ui.bix.act(moveFor(a.say)); // Bix does it too: that is what the words mean
     await ui.talk(a.say, 'hello');
     await ui.pause(300);
     await ui.talk(a.say, 'happy');
@@ -30,6 +32,7 @@ export async function runDoIt(ui: LessonUI): Promise<void> {
       await ui.talk(a.say, 'happy');
     }
     card.classList.remove('is-moving');
+    ui.bix.act(null);
     sfx.success();
     confetti(document.body, 12);
     await ui.talk(pick(PRAISE), 'happy');

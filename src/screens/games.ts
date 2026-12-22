@@ -3,7 +3,8 @@ import { describeKid, kidSVG, makeKids, PAINTS, type Kid } from '../art/kids';
 import { LEVELS, type Word } from '../content';
 import { fromHTML, h, reducedMotion, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
-import { practicePool } from '../lib/progress';
+import { countActivity, practicePool } from '../lib/progress';
+import { dueForGame, onePerWordAndPicture, recordGame } from '../lib/review';
 import { choicesFor } from '../lib/adapt';
 import { sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
@@ -17,6 +18,7 @@ import { duoScreen } from './duo';
 import { clockGame, pairsGame, tower, towerWords } from './games2';
 import { grammarGame, mathsGame, sortGame, sortPool } from './games3';
 import { songsScreen } from './songs';
+import { tellGame } from './tell';
 
 /**
  * Mini-games that replay words the child already learned:
@@ -45,6 +47,7 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
   if (game === 'grammar') return grammarGame(ctx);
   if (game === 'maths') return mathsGame(ctx);
   if (game === 'sort') return sortGame(ctx);
+  if (game === 'tell') return tellGame(ctx);
   if (game === 'songs') return songsScreen(ctx);
 
   const bix = new Bix({ size: 'md' }).setMood('hello');
@@ -64,6 +67,7 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
     card('maths', '🔢', 'Maths'),
     sortPool(LEVELS.findIndex((l) => l.id === lvl)).size >= 2 ? card('sort', '🧺', 'Sort it!') : null,
     ['L2', 'L3', 'L4'].includes(lvl) ? card('grammar', '🧩', 'Grammar') : null,
+    lvl !== 'L4' ? card('tell', '🤖', 'Tell Bix!') : null,
     card('songs', '🎵', 'Songs'),
   ];
   setTimeout(() => ctx.alive() && void bix.talk('Pick a game!', 'happy'), 300);
@@ -87,6 +91,7 @@ function shell(ctx: Ctx, cls: string, title: string, body: HTMLElement, bix: Bix
 
 function finish(ctx: Ctx, host: HTMLElement, bix: Bix, game: string): void {
   host.classList.add('is-finished');
+  countActivity();
   sfx.reward();
   confetti(document.body, 40);
   bix.setMood('happy');
@@ -173,7 +178,9 @@ function balloons(ctx: Ctx): HTMLElement {
 
   let order: Word[] = [];
   while (order.length < ROUNDS) order = order.concat(shuffle(pool));
-  order = order.slice(0, ROUNDS);
+  // words due for review first (they count as reviewed), in a random order with the others
+  const due = dueForGame(level.id, 3);
+  order = shuffle([...due, ...order.filter((w) => !due.some((d) => d.text === w.text))].slice(0, ROUNDS));
 
   const round = (r: number) => {
     if (!ctx.alive()) return;
@@ -187,6 +194,7 @@ function balloons(ctx: Ctx): HTMLElement {
     const others = shuffle(pool.filter((w) => w.text !== target.text)).slice(0, n - 1);
     const prompt = `Pop the ${target.text}!`;
     let done = false;
+    let missed = false;
     const items = shuffle([target, ...others]).map((w, i, all) => {
       const b = h(
         'button',
@@ -204,10 +212,12 @@ function balloons(ctx: Ctx): HTMLElement {
           b.classList.remove('shake');
           void b.offsetWidth;
           b.classList.add('shake');
+          missed = true;
           void say(`Try again! ${prompt}`);
           return;
         }
         done = true;
+        recordGame(level.id, target, !missed);
         sfx.pop();
         b.classList.add('is-popped');
         stars.children[r]?.classList.add('on');
@@ -236,7 +246,9 @@ function colour(ctx: Ctx): HTMLElement {
   const ABSTRACT = /^(months|seasons|time|time2|days|weather|weather2|weather3|feelings|feelings3|actions|adjectives|numbers|numbers2|positions|directions|where|routine|adverbs|compare|superlatives|past|past2|past3|was|ever|future|offers|move|hello|subjects)$/;
   const colourable = (w: Word) => !!w.image.emoji && !w.image.color && !names.includes(w.text.toLowerCase()) && !/\s/.test(w.text) && !ABSTRACT.test((w as Word & { topic?: string }).topic ?? '');
   const learned = practicePool(level.id, 10).filter(colourable);
-  const things = shuffle(learned.length >= 4 ? learned : practicePool(level.id, 60).filter(colourable)).slice(0, 4);
+  const due = dueForGame(level.id, 2, colourable);
+  const rest = shuffle(learned.length >= 4 ? learned : practicePool(level.id, 60).filter(colourable));
+  const things = shuffle(onePerWordAndPicture([...due, ...rest], (w) => w).slice(0, 4));
   const paints = shuffle(PAINTS).slice(0, things.length);
   const ROUNDS = things.length;
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('idle');
@@ -244,6 +256,7 @@ function colour(ctx: Ctx): HTMLElement {
   const again = h('button', { class: 'btn btn-round btn-sun btn-ear balloon-ear', 'aria-label': 'Listen again' }, h('span', { class: 'icon-speaker' }));
   let brush: (typeof PAINTS)[number] | null = null;
   let r = 0;
+  let missed = false; // the wrong thing was tapped in this round (a wrong crayon does not count)
   let busy = false;
 
   const prompt = () => `Colour the ${things[r].text} ${paints[r].name}!`;
@@ -276,6 +289,7 @@ function colour(ctx: Ctx): HTMLElement {
         return;
       }
       if (w !== things[r] || brush !== paints[r]) {
+        if (w !== things[r]) missed = true;
         sfx.soft();
         wiggle(t);
         void say(`Try again! ${prompt()}`);
@@ -283,6 +297,8 @@ function colour(ctx: Ctx): HTMLElement {
       }
       busy = true;
       sfx.pop();
+      recordGame(level.id, w, !missed);
+      missed = false;
       t.style.setProperty('--paint', brush.c);
       t.classList.add('is-painted');
       stars.children[r]?.classList.add('on');
@@ -383,7 +399,8 @@ function riddles(ctx: Ctx): HTMLElement {
   const level = currentLevel();
   const pool = riddlePool(level.id);
   const ROUNDS = Math.min(5, pool.length);
-  const order = shuffle(pool).slice(0, ROUNDS);
+  const due = dueForGame(level.id, 3, (w) => !!w.def);
+  const order = shuffle([...due, ...shuffle(pool).filter((w) => !due.some((d) => d.text === w.text))].slice(0, ROUNDS));
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('idle');
   const stars = h('div', { class: 'play-stars balloon-stars', 'aria-hidden': 'true' }, Array.from({ length: ROUNDS }, () => h('span', {}, '★')));
   const again = h('button', { class: 'btn btn-round btn-sun btn-ear balloon-ear', 'aria-label': 'Listen again' }, h('span', { class: 'icon-speaker' }));
@@ -404,6 +421,7 @@ function riddles(ctx: Ctx): HTMLElement {
     const target = order[r];
     const others = shuffle(pool.filter((w) => w.text !== target.text)).slice(0, 3);
     let done = false;
+    let missed = false;
     riddle.textContent = target.def!;
     riddle.dataset.answer = target.text;
     const items = shuffle([target, ...others]).map((w) => {
@@ -415,10 +433,12 @@ function riddles(ctx: Ctx): HTMLElement {
           b.classList.remove('shake');
           void b.offsetWidth;
           b.classList.add('shake');
+          missed = true;
           void say(`Try again! ${target.def}`);
           return;
         }
         done = true;
+        recordGame(level.id, target, !missed);
         sfx.pop();
         b.classList.add('is-right');
         stars.children[r]?.classList.add('on');

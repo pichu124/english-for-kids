@@ -31,13 +31,15 @@ export async function runPlay(ui: LessonUI): Promise<void> {
     ui.stage.replaceChildren(h('div', { class: 'play' }, h('div', { class: 'play-cards' }, cards), h('div', { class: 'play-side' }, again, stars)));
 
     const prompt = playPromptFor(ui.topic, target);
-    await ui.talk(prompt, 'idle');
+    // the cards work while Bix is still talking: a quick child is never ignored
+    const askedAt = Date.now();
+    void ui.talk(prompt, 'idle').catch(() => undefined); // leaving the lesson is handled by tapAny below
     let misses = 0;
     for (;;) {
       const tapped = await ui.tapAny<HTMLElement>([...cards, again]);
       if (tapped === again) {
         sfx.tap();
-        await ui.talk(prompt, 'idle');
+        void ui.talk(prompt, 'idle').catch(() => undefined);
         continue;
       }
       if (tapped.dataset.id === target.id) {
@@ -55,12 +57,14 @@ export async function runPlay(ui: LessonUI): Promise<void> {
       }
       // Not this one — gentle wobble, no "wrong".
       sfx.soft();
-      misses++;
+      const early = Date.now() - askedAt < 900; // tapped before hearing the word: does not count
       tapped.classList.remove('shake');
       void tapped.offsetWidth;
       tapped.classList.add('shake');
+      if (early) continue;
+      misses++;
       if (misses >= hintAfter()) cards.find((c) => c.dataset.id === target.id)?.classList.add('is-hint');
-      await ui.talk(`Try again! ${prompt}`, 'encourage', 'Try again!');
+      void ui.talk(`Try again! ${prompt}`, 'encourage', 'Try again!').catch(() => undefined);
     }
     ui.tick();
   }

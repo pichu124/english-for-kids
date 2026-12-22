@@ -4,6 +4,7 @@ import { h, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { musicMode, playTune, setBackground, type Player } from '../lib/music';
 import { sfx } from '../lib/sfx';
+import { countActivity } from '../lib/progress';
 import { getState, update } from '../lib/storage';
 import { say, stopSpeaking } from '../lib/tts';
 import { tuneFor } from '../lib/tunes';
@@ -125,6 +126,7 @@ function player(ctx: Ctx, t: Topic): HTMLElement {
     rows.forEach((r) => r.classList.remove('is-on'));
     bix.setMood('happy');
     sfx.success();
+    countActivity();
     update((s) => (s.gamesPlayed = { ...(s.gamesPlayed ?? {}), songs: (s.gamesPlayed?.songs ?? 0) + 1 }));
     await bix.talk('Lovely singing!', 'happy', '🎵 Lovely!');
     again.hidden = false;

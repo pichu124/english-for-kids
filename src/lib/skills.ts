@@ -15,6 +15,8 @@ export type Skill = {
   name: string;
   /** 0–1: how much of this level's work for the skill is done. */
   share: number;
+  /** The count behind the bar, in words: "12/40 từ" (a percentage reads like a mark). */
+  count: string;
   /** One or two short Vietnamese facts. */
   facts: string[];
   /** What to do next for this skill (Vietnamese, for the parent). */
@@ -30,6 +32,7 @@ export function skillSummary(level: Level): Skill[] {
   const ws = keys.map((k) => s.words[k]);
   const known = ws.filter((w) => w?.known).length;
   const said = ws.filter((w) => w?.said).length;
+  const alone = ws.filter((w) => w?.alone).length;
   const spelled = ws.filter((w) => w?.spelled).length;
   const total = keys.length;
   const tests = testResults(level.id);
@@ -56,12 +59,13 @@ export function skillSummary(level: Level): Skill[] {
   const writes = TEST_PARTS[level.id]?.includes('writing') ? 'writing' : 'spelling';
   const writeShare = level.reading?.length ? (pct(spelled, total) * 2 + pct(traced, 52)) / 3 : pct(traced, 52);
 
-  return [
+  const all: Skill[] = [
     {
       id: 'listen',
       icon: '👂',
       name: 'Nghe',
       share: pct(known, total),
+      count: `${known}/${total} từ`,
       facts: [
         `Chọn đúng hình ngay lần đầu: ${known}/${total} từ của bậc${score('listening')}`,
         ...(played('pairs') + played('clock') ? [`Trò nghe: Which one? ${played('pairs')} lượt, What time? ${played('clock')} lượt`] : []),
@@ -74,7 +78,8 @@ export function skillSummary(level: Level): Skill[] {
       icon: '🗣️',
       name: 'Nói',
       share: pct(said, total),
-      facts: [`Đã nói được: ${said}/${total} từ của bậc`, `Trò chuyện / luyện nói với Bix: ${sum('talk')} lần, tự đọc to: ${sum('read')} trang`],
+      count: `${said}/${total} từ`,
+      facts: [...(alone ? [`Tự nói khi nhìn hình, không cần nhắc: ${alone} từ`] : []), `Đã nói theo Bix: ${said}/${total} từ của bậc`, `Trò chuyện / luyện nói với Bix: ${sum('talk')} lần, tự đọc to: ${sum('read')} trang`],
       tip: 'Cho bé vào 💬 Talk, hoặc bấm 🎤 My turn trong truyện. Bố mẹ nói cùng bé thì bé mạnh dạn hơn.',
     },
     {
@@ -82,6 +87,7 @@ export function skillSummary(level: Level): Skill[] {
       icon: '📖',
       name: 'Đọc',
       share: readShare,
+      count: withReading.length ? `${readParts}/${withReading.length} bài` : `${phonicsDone}/${phonicsData.sets.length} nhóm âm`,
       facts: [
         withReading.length ? `Phần "Đọc & Viết" xong: ${readParts}/${withReading.length} bài${score('reading')}` : 'Bậc này chưa có phần đọc chữ: bé làm quen âm trước.',
         `Âm (phonics): ${phonicsDone}/${phonicsData.sets.length} nhóm · truyện đã đọc: ${stories}${books ? ` · sách nhỏ phonics: ${books}` : ''}`,
@@ -94,6 +100,7 @@ export function skillSummary(level: Level): Skill[] {
       icon: '✏️',
       name: 'Viết',
       share: writeShare,
+      count: level.reading?.length ? `${spelled}/${total} từ` : `${traced}/52 chữ cái`,
       facts: [
         level.reading?.length ? `Đánh vần / viết đúng: ${spelled}/${total} từ${score(writes)}` : 'Bậc này chưa viết từ: bé tập tô chữ trước.',
         `Tô chữ: ${traced}/52 chữ cái · phiếu đã in: ${sum('sheets')}${played('tower') ? ` · Bix's Tower: ${played('tower')} lượt` : ''}`,
@@ -101,6 +108,8 @@ export function skillSummary(level: Level): Skill[] {
       tip: "Cho bé tập tô ở ABC → ✏️ Write, chơi 🧱 Bix's Tower, và in một phiếu bài tập để viết bằng bút chì.",
     },
   ];
+  // little ones who do not read yet: listening and speaking are the whole work
+  return level.showText ? all : all.filter((x) => x.id === 'listen' || x.id === 'speak');
 }
 
 /** The skill to work on next: the one furthest behind (ties: speaking first, the app's focus). */

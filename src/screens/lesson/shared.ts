@@ -21,6 +21,8 @@ export type LessonUI = {
   setStep(i: number): void;
   /** Called after each tap-game round (review sessions update their schedule). */
   onPlayResult?: (w: Word, firstTry: boolean) => void;
+  /** The child named a word alone, without hearing it first (review). */
+  onAlone?: (w: Word) => void;
   tick(): void;
   /** Throw Aborted if the child left the lesson. */
   guard(): void;
@@ -33,14 +35,35 @@ export type LessonUI = {
   talk(text: string, after?: Parameters<Bix['talk']>[1], bubble?: string): Promise<void>;
 };
 
-export function makeUI(base: Omit<LessonUI, 'guard' | 'tap' | 'tapAny' | 'pause' | 'talk' | 'onPlayResult'> & Pick<Partial<LessonUI>, 'onPlayResult'>): LessonUI {
+const IDLE_HELP_MS = 10000;
+export function makeUI(base: Omit<LessonUI, 'guard' | 'tap' | 'tapAny' | 'pause' | 'talk' | 'onPlayResult' | 'onAlone'> & Pick<Partial<LessonUI>, 'onPlayResult' | 'onAlone'>): LessonUI {
   const pending = new Set<(e: Error) => void>();
+  // The child does nothing for ten seconds: Bix says the last line once more and the button glows.
+  // Once per wait, never while Bix is talking, and never pointing at an answer.
+  let last: [string, Parameters<Bix['talk']>[1], string | undefined] | null = null;
+  let waiting = 0;
+  const idleHelp = (els: HTMLElement[]) => {
+    const mine = ++waiting;
+    const fire = () => {
+      if (mine !== waiting || !base.ctx.alive() || document.hidden || !els[0]?.isConnected) return;
+      if (base.bix.el.classList.contains('is-talk')) return void (timer = setTimeout(fire, 4000));
+      if (last) void base.bix.talk(...last);
+      const main = els.find((e) => !e.hidden && !/word-card|btn-ear|tile/.test(e.className));
+      main?.classList.add('is-hint');
+    };
+    let timer = setTimeout(fire, IDLE_HELP_MS);
+    return () => {
+      clearTimeout(timer);
+      els.forEach((e) => /\bbtn\b/.test(e.className) && e.classList.remove('is-hint'));
+    };
+  };
   base.ctx.onCleanup(() => pending.forEach((rej) => rej(new Aborted())));
   const guard = () => {
     if (!base.ctx.alive()) throw new Aborted();
   };
   const tapAny = <T extends HTMLElement>(els: T[]) =>
     new Promise<T>((resolve, reject) => {
+      const stopHelp = idleHelp(els);
       const handlers = els.map((el) => {
         const fn = () => {
           cleanup();
@@ -50,6 +73,7 @@ export function makeUI(base: Omit<LessonUI, 'guard' | 'tap' | 'tapAny' | 'pause'
         return [el, fn] as const;
       });
       const cleanup = () => {
+        stopHelp();
         handlers.forEach(([el, fn]) => el.removeEventListener('click', fn));
         pending.delete(onAbort);
       };
@@ -70,6 +94,7 @@ export function makeUI(base: Omit<LessonUI, 'guard' | 'tap' | 'tapAny' | 'pause'
     },
     talk: async (text, after, bubble) => {
       guard();
+      last = [text, after, bubble];
       await base.bix.talk(text, after, bubble);
       guard();
     },

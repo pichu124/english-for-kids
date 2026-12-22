@@ -1,0 +1,43 @@
+{
+  "id": "story-l1-classroom",
+  "unit": "l1-classroom",
+  "title": "Bix's First Day",
+  "icon": "🎒",
+  "pages": [
+    {
+      "text": "It is the first day at school. Bix has a new bag.",
+      "scene": "🎒",
+      "bix": true
+    },
+    {
+      "text": "Hello! says the teacher. Come in, Bix!",
+      "scene": "👩‍🏫👋",
+      "bix": true
+    },
+    {
+      "text": "Bix sits on a small chair.",
+      "scene": "🪑",
+      "bix": true
+    },
+    {
+      "text": "Bix has a red crayon. Bix draws a big sun!",
+      "scene": "🖍️☀️",
+      "bix": true
+    },
+    {
+      "text": "Look, teacher! It is for you!",
+      "scene": "🖼️❤️",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What does Bix draw with?",
+      "answer": "crayon"
+    },
+    {
+      "ask": "Where does Bix sit?",
+      "answer": "chair"
+    }
+  ]
+}

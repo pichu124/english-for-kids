@@ -9,7 +9,8 @@ const step = (m) => console.log('✓', m);
 const fail = (m) => { throw new Error(m); };
 
 const browser = await chromium.launch();
-const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+const page = await context.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 await page.addInitScript(readFileSync(new URL('./fakes.js', import.meta.url), 'utf8'));
@@ -32,16 +33,15 @@ const home = async () => {
 
 // ---------- A2: Word Book ----------
 await home();
-await page.locator('.dock-btn[aria-label="My Words"]').click({ force: true });
-await page.waitForSelector('.book');
-if (await page.locator('.sticker.is-got').count()) fail('fresh child should have no stickers');
-step('Word Book opens from the home dock, all stickers locked at first');
+for (const d of ['My Words', 'My World', 'Bix', 'Garden']) if (await page.locator(`.dock-btn[aria-label="${d}"]`).count()) fail(`nothing inside yet: no ${d} door for a new child`);
+step('a new child sees no empty doors (My Words, My World, Bix, Garden come with the first lesson)');
 
 // Play the Animals unit: tap game picks right first time → stickers.
 await page.goto(`${base}/?unit=animals`);
 await page.locator('.btn-play').click({ force: true });
 for (let i = 0; i < 800 && !(await page.locator('.reward-actions:not([hidden])').count()); i++) {
-  if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+  if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
   else if (await page.locator('.btn-next:not([hidden])').count()) await page.locator('.btn-next:not([hidden])').click({ force: true });
   else if (await page.locator('.btn-mic.is-ready').count()) await page.locator('.btn-mic.is-ready').click({ force: true });
   else if (await page.locator('.play').count()) {
@@ -54,17 +54,13 @@ for (let i = 0; i < 800 && !(await page.locator('.reward-actions:not([hidden])')
   }
   await page.waitForTimeout(80);
 }
-await page.waitForSelector('.reward .tip-card');
-await page.locator('.reward .tip-head').click({ force: true });
-if (!(await page.locator('.reward .tip-body:not([hidden])').count())) fail('tip card should open');
-if (shots) await page.screenshot({ path: `${shots}/reward-tip.png` });
-step('reward screen shows a "Chơi cùng con" card for parents');
+await page.waitForSelector('.reward-actions .btn', { timeout: 20000 });
+if (await page.locator('.reward .tip-card').count()) fail('the reward screen is for the child only (the tip is at the end of Today)');
 let s = await state();
 const known = Object.entries(s.words).filter(([k, v]) => k.startsWith('animals/') && v.known).length;
 if (!known) fail('right-first-time picks should mark words known');
 await home();
-const badge = await page.locator('.dock-btn[aria-label="My Words"] .badge').textContent();
-if (!(Number(badge) >= known)) fail(`dock badge should count stickers, got ${badge}`);
+if (await page.locator('.dock-btn .badge').count()) fail('no numbers on the doors');
 await page.locator('.dock-btn[aria-label="My Words"]').click({ force: true });
 await page.waitForSelector('.sticker.is-got');
 const got = await page.locator('.sticker.is-got').count();
@@ -277,11 +273,12 @@ const playCards = async (unit) => {
   await page.goto(`${base}/?unit=${unit}`);
   await page.locator('.btn-play').click({ force: true });
   for (let i = 0; i < 400 && !(await page.locator('.play .word-card-play').count()); i++) {
-    if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+    if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
   else if (await page.locator('.btn-next:not([hidden])').count()) await page.locator('.btn-next:not([hidden])').click({ force: true });
     else if (await page.locator('.btn-mic.is-ready').count()) await page.locator('.btn-mic.is-ready').click({ force: true });
-    else if (await page.locator('.btn-did').count()) await page.locator('.btn-did').click({ force: true });
-    else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+    else if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
     await page.waitForTimeout(80);
   }
   return page.locator('.play .word-card-play').count();
@@ -305,22 +302,35 @@ await setState((st) => {
 });
 await page.evaluate(() => (window.__spoken.length = 0));
 await home();
-await page.waitForSelector('.chat-box', { timeout: 15000 });
-const spoken = await page.evaluate(() => window.__spoken.join(' | '));
-if (!spoken.includes('Welcome back! Last time we learned Animals!')) fail('greeting should recall the last unit: ' + spoken);
-if (!spoken.includes('Do you like dogs?')) fail('Bix should ask the Animals chat question');
-if (shots) await page.screenshot({ path: `${shots}/chat.png` });
-await page.locator('.chat-yes').click({ force: true });
-await page.waitForTimeout(300);
-if (!(await page.evaluate(() => window.__spoken.includes('Woof! Dogs are great!')))) fail('👍 should get the yes reply');
+await page.waitForFunction(() => window.__spoken.some((t) => t.includes('Last time we learned Animals!')), null, { timeout: 15000 });
+if (!(await page.evaluate(() => window.__spoken.some((t) => t.includes('Tap the green button!'))))) fail('until Today is done, Bix points at Today');
+// the question of the day is part of Hello! (every other day, in place of the weather)
+const oddDay = () => { const D = Date, off = new D().getDate() % 2 ? 0 : 86400000; class T extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + off); } static now() { return D.now() + off; } } window.Date = T; };
+const chatPage = await context.newPage();
+await chatPage.addInitScript(readFileSync(new URL('./fakes.js', import.meta.url), 'utf8'));
+await chatPage.addInitScript(oddDay);
+await chatPage.goto(base);
+await chatPage.locator('.btn-play').click({ force: true });
+await chatPage.waitForSelector('.home-today');
+await chatPage.locator('.home-today').click({ force: true });
+await chatPage.waitForTimeout(700);
+await chatPage.locator('.today-go').click({ force: true });
+for (let i = 0; i < 200 && !(await chatPage.locator('[data-part="chat"]').count()); i++) {
+  await chatPage.evaluate(() => { const spoken = (window.__spoken.at(-1) || '').toLowerCase(); const c = [...document.querySelectorAll('.cc-day, .cc-opt')]; (c.find((x) => spoken.includes((x.getAttribute('aria-label') || '-').toLowerCase())) ?? c[0])?.click(); });
+  await chatPage.waitForTimeout(120);
+}
+await chatPage.waitForSelector('[data-part="chat"][data-unit="animals"]', { timeout: 5000 });
+if (shots) await chatPage.screenshot({ path: `${shots}/chat.png` });
+await chatPage.locator('.chat-yes').click({ force: true });
+await chatPage.waitForFunction(() => window.__spoken.includes('Woof! Dogs are great!'), null, { timeout: 5000 });
+if (!(await chatPage.evaluate(() => window.__spoken.includes('Do you like dogs?')))) fail('Bix should ask the Animals chat question');
+await chatPage.close();
+await page.reload();
 s = await state();
 if (s.chatAnswers?.animals !== 'yes') fail('the answer should be remembered');
-await home();
-await page.waitForTimeout(2500);
-if (await page.locator('.chat-box').count()) fail('only one chat question a day');
 // All Little Bix islands done → a one-time celebration.
 await setState((st) => {
-  for (const id of ['l0-animals', 'l0-colors', 'l0-food', 'l0-toys', 'l0-weather', 'l0-transport']) st.topics[id] = { completed: 1, lastDone: '2026-01-02' };
+  for (const id of ['l0-animals', 'l0-colors', 'l0-food', 'l0-toys', 'l0-weather', 'l0-transport', 'l0-body', 'l0-family']) st.topics[id] = { completed: 1, lastDone: '2026-01-02' };
   st.settings.level = 'L0';
 });
 await page.evaluate(() => (window.__spoken.length = 0));
@@ -403,11 +413,11 @@ await page.locator('.who-btn[data-profile="p2"]').click({ force: true });
 await page.waitForSelector('.home');
 await page.waitForTimeout(800);
 if (!(await page.evaluate(() => window.__spoken.some((t) => t.startsWith('Hi, Mia!'))))) fail('Bix should greet Mia');
-if (await page.locator('.dock-btn[aria-label="My Words"] .badge').count()) fail('Mia has no stickers yet');
+if (await page.locator('.dock-btn[aria-label="My Words"]').count()) fail('Mia has no stickers yet: no My Words door');
 await page.goto(base);
 await page.locator('.who-btn[data-profile="p1"]').click({ force: true });
 await page.waitForSelector('.home');
-if (!(await page.locator('.dock-btn[aria-label="My Words"] .badge').count())) fail('first child keeps her stickers');
+if (!(await page.locator('.dock-btn[aria-label="My Words"]').count())) fail('first child keeps her stickers');
 step('profiles: add a child in the parent area, each taps their animal, progress kept apart');
 
 // Remove Mia → single child again, plain Play button.
@@ -431,10 +441,10 @@ const toChant = async (unit) => {
   await page.goto(`${base}/?unit=${unit}`);
   await page.locator('.btn-play').click({ force: true });
   for (let i = 0; i < 600 && !(await page.locator('.chant').count()); i++) {
-    if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
+    if (await page.locator('.btn-did:not([hidden])').count()) await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await page.locator('.btn-chant-done:not([hidden])').count()) await page.locator('.btn-chant-done').click({ force: true });
   else if (await page.locator('.btn-next:not([hidden])').count()) await page.locator('.btn-next:not([hidden])').click({ force: true });
     else if (await page.locator('.btn-mic.is-ready').count()) await page.locator('.btn-mic.is-ready').click({ force: true });
-    else if (await page.locator('.btn-did').count()) await page.locator('.btn-did').click({ force: true });
     else if (await page.locator('.play').count()) {
       const said = (await page.evaluate(() => window.__spoken.at(-1) || '')).toLowerCase();
       const cards = page.locator('.word-card-play:not(.is-faded):not(.is-right)');

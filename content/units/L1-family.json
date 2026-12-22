@@ -5,7 +5,7 @@
   "order": 2,
   "title": "My Family",
   "titleVi": "Gia đình bé",
-  "icon": "👨‍👩‍👧",
+  "icon": "👵",
   "color": "#9be06a",
   "intro": "Hello! This is my family!",
   "playPrompt": "Where's {word}?",

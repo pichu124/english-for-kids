@@ -56,6 +56,11 @@ main { height: 100%; }
 
 h1, h2, h3, p { margin: 0; }
 
+/* "hidden" really hides, whatever display a class sets (.btn is a flex box) */
+[hidden] { display: none !important; }
+/* …but the arrow of a listening card keeps its place, so the card does not jump when it appears */
+.listen .btn-next[hidden] { display: inline-flex !important; visibility: hidden; }
+
 /* ---------- buttons ---------- */
 .btn {
   font: inherit;

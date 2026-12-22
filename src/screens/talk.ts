@@ -6,11 +6,11 @@ import { fixEmoji } from '../lib/emoji';
 import { currentLevel } from '../lib/level';
 import { matchSpeech, normalize } from '../lib/match';
 import { sfx } from '../lib/sfx';
-import { dayLog, update } from '../lib/storage';
+import { dayLog, getState, update } from '../lib/storage';
 import { limitReached } from '../lib/usage';
 import type { Ctx } from '../router';
 import { pick, PRAISE } from './lesson/shared';
-import { micTurn } from './mic';
+import { micTurn, spoke } from './mic';
 import { confetti, homeButton } from './widgets';
 import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
@@ -24,8 +24,8 @@ import { sayNumber } from '../lib/numbers';
  *    and name them (Starters), find the differences and tell a picture story (Movers, Flyers),
  *    and personal questions. Answers are never marked; Bix models a good answer.
  */
-type Option = { say: string; emoji: string; words: string[]; reply: string };
-type Turn = { bix: string; type: 'any' | 'choice' | 'end'; reply?: string; options?: Option[]; fallback?: string };
+type Option = { say: string; emoji: string; words: string[]; reply: string; /** the answer as a whole sentence, which Bix gives back ("I like noodles!") */ full?: string };
+type Turn = { bix: string; type: 'any' | 'choice' | 'end'; reply?: string; options?: Option[]; fallback?: string; /** once per chat: the child says the whole sentence with Bix */ echo?: boolean };
 type Chat = { id: string; title: string; icon: string; level: string; turns: Turn[] };
 type Item = { word: string; emoji: string; x: number; y: number; size?: number; b?: string; a?: string; bSay?: string; /** with its article: "the sun", "a cat" */ say?: string };
 type Scene = { id: string; title: string; sky: string; ground: string; items: Item[]; point?: string[]; name?: string[] };
@@ -67,7 +67,7 @@ function menu(ctx: Ctx): HTMLElement {
 }
 
 /** Tap one of the picture answers, or say it: whichever comes first. */
-async function answer(ctx: Ctx, host: HTMLElement, opts: { expect: string; options?: Option[]; showText: boolean }): Promise<{ option?: Option; spoke: boolean }> {
+async function answer(ctx: Ctx, host: HTMLElement, opts: { expect: string; options?: Option[]; showText: boolean; again: () => void }): Promise<{ option?: Option; spoke: boolean }> {
   const chips = (opts.options ?? []).map((o) => h('button', { class: 'talk-chip pop', 'aria-label': o.say, 'data-option': o.say }, h('span', { class: 'talk-chip-emoji', 'aria-hidden': 'true' }, fixEmoji(o.emoji)), opts.showText ? h('span', { lang: 'en' }, o.say) : null));
   const row = h('div', { class: 'talk-chips' }, chips);
   const area = h('div', { class: 'talk-answer' }, chips.length ? row : null);
@@ -87,8 +87,9 @@ async function answer(ctx: Ctx, host: HTMLElement, opts: { expect: string; optio
     expect: opts.expect,
     check: (alts) => (opts.options?.length ? !!(matched = find(alts)) : said(alts)),
     tries: opts.options?.length ? 2 : 1,
+    again: opts.again,
   });
-  const byVoice = voice.then((r) => ({ option: matched, spoke: r.result === 'ok' || r.result === 'tried' }));
+  const byVoice = voice.then((r) => ({ option: matched, spoke: spoke(r) }));
   const res = await Promise.race([byTap, byVoice]);
   voice.cancel(); // a tap ends the listening turn too
   area.remove();
@@ -100,6 +101,7 @@ function chatScreen(ctx: Ctx, chat: Chat): HTMLElement {
   const bix = new Bix({ size: 'md' }).setMood('hello');
   const stage = h('section', { class: 'talk-stage' });
   const el = shell(ctx, chat.title, stage, bix);
+  let talked = 0; // turns the child really spoke
   const run = async () => {
     for (const turn of chat.turns) {
       if (!ctx.alive()) return;
@@ -109,14 +111,31 @@ function chatScreen(ctx: Ctx, chat: Chat): HTMLElement {
       if (!ctx.alive()) return;
       if (turn.type === 'end') break;
       const first = turn.options?.[0];
-      const r = await answer(ctx, stage, { expect: first ? first.words[0] : 'yes', options: turn.options, showText: level.showText && level.id !== 'L1' });
+      const r = await answer(ctx, stage, { expect: first ? first.words[0] : 'yes', options: turn.options, showText: level.showText && level.id !== 'L1', again: () => void bix.talk(turn.bix, 'listen') });
       if (!ctx.alive()) return;
       // no answer understood (misheard twice, or skipped): no praise for an answer Bix did not hear
-      const unheard = turn.type !== 'any' && !r.option;
-      const reply = turn.type === 'any' ? turn.reply! : (r.option?.reply ?? turn.fallback ?? "OK! Let's go on.");
+      if (r.spoke) talked++;
+      const unheard = turn.type === 'any' ? !r.spoke : !r.option;
+      const reply = turn.type === 'any' ? (r.spoke ? turn.reply! : "OK! Let's go on.") : (r.option?.reply ?? turn.fallback ?? "OK! Let's go on.");
       if (r.option) stage.replaceChildren(h('div', { class: 'talk-picked pop', 'aria-hidden': 'true' }, fixEmoji(r.option.emoji)));
       bix.setMood('happy');
       if (!unheard) sfx.success();
+      const full = r.option?.full;
+      if (full) {
+        // one word is a fine answer; Bix gives it back as a sentence, and once per chat they say it together
+        const line = h('p', { class: 'talk-line talk-full pop', lang: 'en' }, full);
+        stage.appendChild(line);
+        await bix.talk(turn.echo ? `Say it with me! ${full}` : full, 'happy', full);
+        if (!ctx.alive()) return;
+        if (turn.echo) {
+          const e = await micTurn(ctx, stage, { expect: full, check: said, tries: 1 });
+          if (!ctx.alive()) return;
+          if (spoke(e)) {
+            talked++;
+            sfx.success();
+          }
+        }
+      }
       await bix.talk(reply, 'happy');
       await wait(250);
     }
@@ -124,22 +143,24 @@ function chatScreen(ctx: Ctx, chat: Chat): HTMLElement {
     update((s) => {
       s.talk = { ...(s.talk ?? {}), [`chat-${chat.id}`]: (s.talk?.[`chat-${chat.id}`] ?? 0) + 1 };
       const d = dayLog();
-      d.talk = (d.talk ?? 0) + 1;
+      if (talked) d.talk = (d.talk ?? 0) + 1; // the parents' count: only when the child spoke
+      d.acts = (d.acts ?? 0) + 1;
     });
-    done(ctx, stage, bix);
+    done(ctx, stage, bix, talked > 0);
   };
   setTimeout(() => void run(), 300);
   return el;
 }
 
-function done(ctx: Ctx, stage: HTMLElement, bix: Bix): void {
+function done(ctx: Ctx, stage: HTMLElement, bix: Bix, talked: boolean): void {
   sfx.reward();
   confetti(document.body, 40);
   bix.setMood('happy');
   const again = h('button', { class: 'btn btn-sun', 'aria-label': 'Talk', onclick: () => (sfx.tap(), ctx.go('talk')) }, '💬 Talk');
   const home = h('button', { class: 'btn btn-good', 'aria-label': 'Home', onclick: () => (sfx.tap(), ctx.go('home')) }, h('span', { class: 'icon-home', style: 'width:36px' }), 'Home');
   stage.replaceChildren(h('div', { class: 'talk-done pop' }, h('div', { class: 'talk-done-star', 'aria-hidden': 'true' }, '⭐'), h('div', { class: 'reward-actions' }, todayRunning() ? todayNextButton(ctx) : [again, home])));
-  void bix.talk(`${pick(PRAISE)} You are a great talker!`, 'happy');
+  // "a great talker" only for a child who talked
+  void bix.talk(talked ? `${pick(PRAISE)} You are a great talker!` : "That was fun! Let's talk again soon!", 'happy');
 }
 
 /** A big picture made of positioned pictures (Cambridge "look at the picture"). */
@@ -158,6 +179,8 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
   const el = shell(ctx, 'Speaking', stage, bix);
   el.querySelector('.book-top')?.appendChild(steps);
   const parts: (() => Promise<void>)[] = [];
+  let talked = 0;
+  const heard = (r: Parameters<typeof spoke>[0]) => (spoke(r) ? (talked++, true) : false);
   const ok = () => ctx.alive();
   const wiggle = (e: HTMLElement) => {
     e.classList.remove('shake');
@@ -167,14 +190,16 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
   const tapOne = (els: HTMLElement[]) => new Promise<HTMLElement>((resolve) => els.forEach((e) => e.addEventListener('click', () => resolve(e), { once: true })));
 
   if (P.scenes) {
-    const sc = shuffle(P.scenes)[0];
+    const last = getState().lastScene;
+    const sc = shuffle(P.scenes.filter((x) => x.id !== last))[0] ?? P.scenes[0];
+    update((s) => (s.lastScene = sc.id));
     parts.push(async () => {
       const { el: pic, items } = scene(sc);
       // what to find stays on screen (and says it again when tapped), not only in Bix's bubble
       let q = '';
       const chip = h('button', { class: 'talk-find', 'aria-label': 'Listen again', hidden: true, onclick: () => (sfx.tap(), void bix.talk(q, 'idle')) });
       stage.replaceChildren(h('div', { class: 'talk-task talk-task-find', 'data-task': 'point' }, chip, pic));
-      await bix.talk(`Look at this picture. It's ${sc.title.replace(/^(In|At) the /, 'a ').toLowerCase()}.`, 'idle');
+      await bix.talk(`Look at this picture. It's ${sc.title.replace(/^(In|At|On) the /, 'a ').toLowerCase()}.`, 'idle');
       for (const word of sc.point ?? []) {
         if (!ok()) return;
         q = `Where is the ${word}? Point to the ${word}.`;
@@ -206,8 +231,9 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
         const it = items.find((x) => x.dataset.word === word)!;
         items.forEach((x) => x.classList.toggle('is-asked', x === it));
         await bix.talk("What's this?", 'idle', '❓');
-        const r = await micTurn(ctx, task, { expect: word, check: (alts) => matchSpeech(word, [], alts).ok });
+        const r = await micTurn(ctx, task, { expect: word, check: (alts) => matchSpeech(word, [], alts).ok, again: () => void bix.talk("What's this?", 'listen', '❓') });
         if (!ok()) return;
+        heard(r);
         it.classList.add('is-found');
         const said = sc.items.find((x) => x.word === word)?.say ?? `a ${word}`;
         await bix.talk(r.result === 'ok' ? `Yes! It's ${said}! ${pick(PRAISE)}` : `It's ${said}. ${word}!`, 'happy');
@@ -216,7 +242,9 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
     });
   }
   if (P.differences) {
-    const sc = shuffle(P.differences)[0];
+    const last = getState().lastScene;
+    const sc = shuffle(P.differences.filter((x) => x.id !== last))[0] ?? P.differences[0];
+    update((s) => (s.lastScene = sc.id));
     parts.push(async () => {
       const a = scene(sc, 'a');
       const b = scene(sc, 'b');
@@ -245,7 +273,7 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
       if (!ok()) return;
       await bix.talk('Now you tell me one difference!', 'idle', '🗣️');
       const r = await micTurn(ctx, task, { expect: diffs[0].bSay ?? 'different', check: said, tries: 1 });
-      if (ok()) await bix.talk(r.result === 'skip' ? 'Good! Let\'s go on.' : `${pick(PRAISE)} Good talking!`, 'happy');
+      if (ok()) await bix.talk(heard(r) ? `${pick(PRAISE)} Good talking!` : "OK! Let's go on.", 'happy');
     });
   }
   if (P.story) {
@@ -262,7 +290,7 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
         await bix.talk(i === 0 ? (levelId === 'L4' ? 'What happened in picture one?' : 'What happens in picture one?') : `And in picture ${['one', 'two', 'three', 'four', 'five'][i]}?`, 'idle', `🗣️ ${i + 1}`);
         const r = await micTurn(ctx, task, { expect: p.model, check: said, tries: 1 });
         if (!ok()) return;
-        await bix.talk(`${r.result === 'skip' ? '' : 'Good! '}${p.model}`, 'happy');
+        await bix.talk(`${heard(r) ? 'Good! ' : ''}${p.model}`, 'happy');
       }
       panels.forEach((x) => x.classList.remove('is-now'));
     });
@@ -275,9 +303,9 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
       if (!ok()) return;
       task.replaceChildren(h('p', { class: 'talk-line', lang: 'en' }, q));
       await bix.talk(q, 'idle', '🗣️');
-      await micTurn(ctx, task, { expect: 'yes', check: said, tries: 1 });
+      const r = await micTurn(ctx, task, { expect: 'yes', check: said, tries: 1, again: () => void bix.talk(q, 'listen', '🗣️') });
       if (!ok()) return;
-      await bix.talk(pick(levelId === 'L2' ? ['Thank you!', 'Great answer!', 'Very good!'] : ['Thank you!', 'Great answer!', 'Very good!', 'How interesting!']), 'happy');
+      await bix.talk(!heard(r) ? "OK! Let's go on." : pick(levelId === 'L2' ? ['Thank you!', 'Great answer!', 'Very good!'] : ['Thank you!', 'Great answer!', 'Very good!', 'How interesting!']), 'happy');
     }
   });
 
@@ -295,9 +323,10 @@ function practiceScreen(ctx: Ctx, levelId: string): HTMLElement {
     update((s) => {
       s.talk = { ...(s.talk ?? {}), [`practice-${levelId}`]: (s.talk?.[`practice-${levelId}`] ?? 0) + 1 };
       const d = dayLog();
-      d.talk = (d.talk ?? 0) + 1;
+      if (talked) d.talk = (d.talk ?? 0) + 1;
+      d.acts = (d.acts ?? 0) + 1;
     });
-    done(ctx, stage, bix);
+    done(ctx, stage, bix, talked > 0);
   };
   setTimeout(() => void run(), 300);
   return el;

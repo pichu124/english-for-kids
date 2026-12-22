@@ -83,6 +83,7 @@
 .circle { display: flex; flex-direction: column; height: 100%; }
 .cc-body { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 4vmin; padding: 0 3vmin 3vmin; }
 .cc-bix { flex: none; }
+.cc-bix .bix-bubble { bottom: 100%; top: auto; left: 20%; }
 .cc-stage { flex: 1; min-width: 0; display: flex; justify-content: center; }
 .cc-round { display: flex; justify-content: center; margin-top: 16vmin; }
 .cc-week { display: grid; grid-template-columns: repeat(7, auto); gap: 1.6vmin; }
@@ -92,6 +93,7 @@
 .cc-day.is-right, .cc-opt.is-right { background: #b9fbc0; box-shadow: 0 0 0 6px #2a9d4a; animation: none; }
 @keyframes cc-glow { 50% { box-shadow: 0 0 0 7px #ffd166, 0 5px 0 rgba(29, 36, 64, .2); transform: scale(1.06); } }
 .cc-opts { display: grid; grid-template-columns: repeat(4, auto); gap: 3vmin; }
+.cc-opts.cc-thumbs { grid-template-columns: repeat(2, auto); }
 .cc-opt { font: inherit; width: clamp(112px, 22vmin, 200px); aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: #fff; border: 4px solid var(--ink); border-radius: 26px; box-shadow: 0 6px 0 rgba(29, 36, 64, .2); cursor: pointer; }
 .cc-emoji { font-size: clamp(54px, 12vmin, 110px); line-height: 1; }
 .cc-label { font-size: clamp(18px, 3.4vmin, 30px); font-weight: 800; color: var(--ink); }

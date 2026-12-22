@@ -1,6 +1,6 @@
 import { Bix } from '../art/bix';
 import { islandSVG } from '../art/cube';
-import { hasPart2, topicsOfLevel, type Topic } from '../content';
+import { hasPart2, unitsToShow, type Topic } from '../content';
 import { currentLevel } from '../lib/level';
 import { buildPrep, buildReview, PREP_ID, REVIEW_ID } from '../lib/review';
 import { fromHTML, h } from '../lib/dom';
@@ -10,7 +10,7 @@ import { stopTodayRun, suggestedTopic, todayFinished } from '../lib/today';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
 import type { Ctx, ScreenName } from '../router';
-import { learningDays, lessonsDone, stickerCount } from '../lib/progress';
+import { learningDays, lessonsDone } from '../lib/progress';
 import { gardenHasNew } from './garden';
 import { storyOpen } from './stories';
 import { storiesOfLevel } from '../content';
@@ -18,7 +18,7 @@ import { unlockedItems } from '../art/outfit';
 import { confetti, parentButton, whoButton } from './widgets';
 import { hasTest, TEST_NAME } from '../lib/mocktest';
 import { fixEmoji } from '../lib/emoji';
-import { answerChat, chatToday, greeting, levelToCelebrate, markCelebrated } from '../lib/memory';
+import { greeting, levelToCelebrate, markCelebrated } from '../lib/memory';
 
 let greetedThisSession = false;
 
@@ -29,7 +29,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   }
   const s = getState();
   const level = currentLevel();
-  const topics = topicsOfLevel(level.id);
+  const topics = unitsToShow(level.id);
   const name = s.childName.trim();
   const bix = new Bix({ size: 'md' }).setMood('hello');
   const hi = name ? `Hi, ${name}!` : 'Hi there!';
@@ -44,6 +44,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       'button',
       {
         class: `island ${done ? 'is-done' : ''} ${t === next ? 'is-next' : ''}`,
+        'data-unit': t.id,
         style: `--i:${i}`,
         'aria-label': t.title,
         onclick: () => {
@@ -109,7 +110,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   }
 
   const totalBlocks = s.blocks.totalEarned;
-  const dockBtn = (icon: string, label: string, go: ScreenName, badge?: number | string, isNew = false) =>
+  const dockBtn = (icon: string, label: string, go: ScreenName, isNew = false) =>
     h(
       'button',
       {
@@ -122,22 +123,22 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       },
       h('span', { class: 'dock-icon', 'aria-hidden': 'true' }, icon),
       h('span', {}, label),
-      badge ? h('span', { class: 'badge' }, String(badge)) : null,
     );
-  const stickers = stickerCount(level.id).got;
   const newStories = storiesOfLevel(level.id).filter((st) => storyOpen(st) && !getState().storiesRead?.[st.id]).length;
-  const newClothes = unlockedItems(lessonsDone()).length - (getState().outfitSeen ?? 0);
+  const clothes = unlockedItems(lessonsDone()).length;
+  const newClothes = clothes - (getState().outfitSeen ?? 0);
+  // a door opens when there is something in the room: the first day shows few buttons
   const dock = h(
     'nav',
     { class: 'home-dock', 'aria-label': 'Menu' },
-    dockBtn(fixEmoji('🧱'), 'My World', 'world', totalBlocks || undefined),
-    dockBtn('📖', 'My Words', 'book', stickers || undefined),
-    dockBtn('👕', 'Bix', 'wardrobe', newClothes ? 'NEW' : undefined, newClothes > 0),
+    totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
+    Object.keys(s.words).length ? dockBtn('📖', 'My Words', 'book') : null,
+    clothes ? dockBtn('👕', 'Bix', 'wardrobe', newClothes > 0) : null,
     level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,
-    dockBtn('📚', 'Stories', 'stories', newStories || undefined, newStories > 0),
+    dockBtn('📚', 'Stories', 'stories', newStories > 0),
     dockBtn('🎮', 'Games', 'games'),
     level.id !== 'L0' ? dockBtn('💬', 'Talk', 'talk') : null,
-    dockBtn('🌻', 'Garden', 'garden', learningDays().length || undefined, gardenHasNew()),
+    learningDays().length ? dockBtn('🌻', 'Garden', 'garden', gardenHasNew()) : null,
   );
 
   const plan = getState().today?.day === today() ? getState().today : undefined;
@@ -152,15 +153,15 @@ export function homeScreen(ctx: Ctx): HTMLElement {
 
   const el = h(
     'main',
-    { class: 'home' },
+    { class: `home ${todayDone ? '' : 'is-today'}` },
     todayBtn,
     h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), dock, whoButton(ctx), parentButton(ctx)),
     h('section', { class: `map map-n${Math.min(topics.length, 6)} ${islands.length >= 8 ? 'map-many' : ''}`, 'aria-label': 'Topics', style: `--n:${islands.length}` }, h('div', { class: 'map-path', 'aria-hidden': 'true' }), islands),
     h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name),
   );
 
-  // words due for review: show that island first; otherwise the next unit
-  requestAnimationFrame(() => (el.querySelector('.island-review') ?? el.querySelector('.island.is-next'))?.scrollIntoView({ inline: 'center', block: 'nearest' }));
+  // the map opens on the child's next island (review comes by itself in Today)
+  requestAnimationFrame(() => (el.querySelector('.island.is-next') ?? el.querySelector('.island-review'))?.scrollIntoView({ inline: 'center', block: 'nearest' }));
   setTimeout(async () => {
     if (!ctx.alive()) return;
     if (levelToCelebrate(level)) {
@@ -177,9 +178,8 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     }
     const first = !greetedThisSession;
     greetedThisSession = true;
-    await bix.talk(first ? greeting(hi) : `${hi} Pick an island!`, 'idle', hi);
-    const chat = first ? chatToday() : null;
-    if (chat?.chat && ctx.alive()) askChat(chat);
+    // Today is the way in: Bix says so until it is done; after that the map is free play
+    await bix.talk(`${first ? greeting(hi) : hi} ${todayDone ? 'Pick an island!' : 'Tap the green button!'}`, 'idle', hi);
   }, 350);
 
   /** A unit whose first part is done: Listen & Say again, or Read & Write. */
@@ -205,24 +205,6 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     );
     el.appendChild(box);
     void bix.talk(readDone ? 'Listen and say, or read and write?' : "Now let's read and write!", 'happy', readDone ? 'Which one?' : 'Read & Write! 📖');
-  }
-
-  /** Bix asks a yes/no question about something the child learned; big 👍 / 👎 answers. */
-  function askChat(t: Topic) {
-    const c = t.chat!;
-    const reply = (answer: 'yes' | 'no' | null) => {
-      box.remove();
-      answerChat(t, answer);
-      if (!answer) return;
-      sfx.pop();
-      void bix.talk(answer === 'yes' ? c.yes : c.no, answer === 'yes' ? 'happy' : 'idle');
-    };
-    const yes = h('button', { class: 'chat-btn chat-yes', 'aria-label': 'Yes', onclick: () => reply('yes') }, '👍');
-    const no = h('button', { class: 'chat-btn chat-no', 'aria-label': 'No', onclick: () => reply('no') }, '👎');
-    const box = h('div', { class: 'chat-box pop' }, yes, no);
-    ctx.onCleanup(() => box.isConnected && answerChat(t, null));
-    el.querySelector('.home-top')?.appendChild(box);
-    void bix.talk(c.ask, 'listen');
   }
 
   return el;

@@ -34,7 +34,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Ride your bike!",
+      "emoji": "🚲"
+    },
+    {
+      "say": "Fly like a plane!",
+      "emoji": "✈️"
+    },
+    {
+      "say": "Row the boat!",
+      "emoji": "🚣"
+    }
   ],
   "chant": {
     "title": "Transport Chant",

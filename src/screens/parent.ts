@@ -1,6 +1,6 @@
 /** Parent area (Vietnamese). Gated behind a multiplication question. */
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
-import { levelDone, levelProgress, unitBadge, weekReport } from '../lib/progress';
+import { isLearningDay, levelDone, levelProgress, unitBadge, weekReport } from '../lib/progress';
 import { currentLevel, setLevel } from '../lib/level';
 import { levelForAge } from './welcome';
 import phonicsData from '../../content/phonics.json';
@@ -107,7 +107,7 @@ const JUMP: [string, string, string?][] = [
   ['p-test', 'Thi thử', '🎓 Thi thử'],
   ['p-voice', 'Giọng đọc & micro', '🔊 Giọng & micro'],
   ['p-limit', 'Giới hạn thời gian mỗi ngày', '🕐 Giờ học'],
-  ['p-words', 'Từ bé đã nói được', '🗣️ Từ đã nói'],
+  ['p-words', 'Từ bé đã nói theo Bix', '🗣️ Từ đã nói'],
 ];
 function panel(ctx: Ctx, rerender: () => void): HTMLElement {
   const s = getState();
@@ -144,7 +144,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     card('Nhạc', musicField()),
     card('Giới hạn thời gian mỗi ngày', limitField()),
     card('Nhật ký 14 ngày', logTable(), h('p', { class: 'p-muted' }, `Độ khó trò chọn hình: ${ADJUST_LABEL[String(adjustment()) as '0']}. App tự điều chỉnh theo khoảng 12 lượt gần nhất.`)),
-    card('Từ bé đã nói được', h('details', { class: 'p-details' }, h('summary', {}, 'Xem danh sách từng bài (từ, nghĩa, máy nghe được gì)'), wordsList())),
+    card('Từ bé đã nói theo Bix', h('details', { class: 'p-details' }, h('summary', {}, 'Xem danh sách từng bài (từ, nghĩa, máy nghe được gì)'), wordsList())),
     card('Kiểm tra hình', emojiField()),
     card('Cài ứng dụng & hướng dẫn', installHelp()),
     card('Quyền riêng tư', privacy()),
@@ -246,7 +246,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const unitSel = h('select', { class: 'p-input p-ws-unit', 'aria-label': 'Bài' }) as HTMLSelectElement;
     const fill = () => {
       const pick = defaultUnit(lvSel.value)?.id;
-      unitSel.replaceChildren(...topicsOfLevel(lvSel.value).map((t) => h('option', { value: t.id, selected: t.id === pick }, `${t.icon} ${t.title} · ${t.titleVi}`)));
+      unitSel.replaceChildren(...topics.filter((t) => t.level === lvSel.value).map((t) => h('option', { value: t.id, selected: t.id === pick }, `${t.icon} ${t.title} · ${t.titleVi}`)));
     };
     lvSel.addEventListener('change', fill);
     fill();
@@ -395,24 +395,20 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
 
   function summaryCard() {
     const days = lastDays(7).map((d) => s.days[d]);
-    const active = days.filter((d) => d && d.auto + d.parent + d.miss + d.noVoice > 0).length;
-    const all = Object.values(s.days).reduce(
-      (acc, d) => ({ auto: acc.auto + d.auto, parent: acc.parent + d.parent, miss: acc.miss + d.miss, noVoice: acc.noVoice + d.noVoice }),
-      { auto: 0, parent: 0, miss: 0, noVoice: 0 },
-    );
-    const attempts = all.auto + all.parent + all.miss + all.noVoice;
-    const pct = attempts ? Math.round((all.auto / attempts) * 100) : null;
+    const active = days.filter((d) => isLearningDay(d)).length;
     // words of the level the child is on (the same count as the four-skills card)
     const lvWords = topicsOfLevel(currentLevel().id).flatMap((t) => t.words.map((w) => wordKey(t.id, w.id)));
     const said = lvWords.filter((k) => s.words[k]?.said).length;
     const totalWords = lvWords.length;
+    // picked right first time at least a week after the lesson (review box 4 and up), any level
+    const kept = Object.values(s.review).filter((r) => r.box >= 4).length;
     const stat = (big: string, label: string) => h('div', { class: 'p-stat' }, h('b', {}, big), h('span', {}, label));
     return h(
       'section',
       { class: 'p-card p-summary' },
-      stat(`${active}/7`, 'ngày có nói tiếng Anh (7 ngày qua)'),
-      stat(pct === null ? '—' : `${pct}%`, 'lượt nói máy tự nhận đúng'),
-      stat(`${said}/${totalWords}`, 'từ của bậc này bé đã nói được'),
+      stat(`${active}/7`, 'ngày có học (7 ngày qua)'),
+      stat(`${said}`, `từ bé đã nói theo Bix (bậc này có ${totalWords} từ)`),
+      stat(`${kept}`, 'từ bé còn nhớ sau một tuần'),
       stat(`${minutesToday()} phút`, 'đã học hôm nay'),
     );
   }
@@ -474,7 +470,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     return h(
       'div',
       { class: 'p-week' },
-      h('div', { class: 'p-week-days', 'aria-label': 'Các ngày trong tuần' }, r.days.map((d) => h('span', { class: d.lessons ? 'is-on' : '' }, WD[new Date(d.day + 'T12:00:00').getDay()]))),
+      h('div', { class: 'p-week-days', 'aria-label': 'Các ngày trong tuần' }, r.days.map((d) => h('span', { class: d.learned ? 'is-on' : '' }, WD[new Date(d.day + 'T12:00:00').getDay()]))),
       h('p', {}, `${r.learnedDays}/7 ngày có học · ${r.minutes} phút · ${r.lessons} lượt học xong · ${r.newWords.length} từ mới`),
       r.practise.length ? h('p', { class: 'p-muted' }, `Từ nên chơi lại: ${r.practise.slice(0, 5).map((x) => (x.word.vi ? `${x.word.text} (${x.word.vi})` : x.word.text)).join(', ')}`) : null,
       h('div', { class: 'p-row' }, h('button', { class: 'p-btn', 'data-report': 'open', onclick: () => ctx.go('report') }, '📄 Xem báo cáo tuần (in được)')),
@@ -710,7 +706,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h(
           'p',
           { class: 'p-muted' },
-          `Hôm nay bé đã học ${minutesToday()} phút` + (cur ? ` / ${cur + bonus} phút cho phép.` : '.') + ' Chỉ tính thời gian ở màn học và Thế giới của bé. Khi hết giờ, bé học nốt bài đang dở rồi Bix sẽ đi ngủ.',
+          `Hôm nay bé đã học ${minutesToday()} phút` + (cur ? ` / ${cur + bonus} phút cho phép.` : '.') + ' Tính mọi màn của bé (bài học, truyện, trò chơi, Thế giới của bé…). Khi hết giờ, bé học nốt phần đang dở rồi Bix chào và đi ngủ.',
         ),
         ...(cur
           ? [
@@ -1099,9 +1095,19 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       dl,
       diag,
       envInfo,
+      micCount(),
       h('div', { class: 'p-row' }, micBtn, micOut),
       h('div', { class: 'p-row' }, advBtn, advOut),
     );
+  }
+
+  /** How often the machine understood the child this week: a fact about the machine, not a mark. */
+  function micCount() {
+    const week = lastDays(7).map((d) => s.days[d]).filter(Boolean);
+    const sum = (f: (d: DayLog) => number) => week.reduce((n, d) => n + f(d), 0);
+    const tries = sum((d) => d.auto + d.parent + d.miss + d.noVoice);
+    if (!tries) return null;
+    return h('p', { class: 'p-muted p-mic-count' }, `7 ngày qua: bé nói ${tries} lượt, máy tự nghe ra ${sum((d) => d.auto)} lượt. Máy hay nghe sót giọng trẻ nhỏ; đây không phải điểm của bé.`);
   }
 
   function installHelp() {

@@ -1,4 +1,5 @@
 import { Bix } from '../art/bix';
+import type { Move } from '../art/moves';
 import { LEVELS } from '../content';
 import { h, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
@@ -10,11 +11,14 @@ import { once } from './games2';
 import { todayNextButton } from './today';
 import { homeButton } from './widgets';
 import { limitReached } from '../lib/usage';
+import { answerChat, chatToday } from '../lib/memory';
 
 /**
  * Hello! (the first step of Today, about 30 seconds): like the morning circle at school.
  * What day is it today? (from 4–5 years; Movers on find it without help) → What's the weather
  * like? → How are you? Bix answers each with the whole sentence to say ("It's sunny!").
+ * On days with a question left to ask ("Do you like pigs?", about something the child learned), it
+ * takes the place of the weather, so Hello! stays short.
  * The weather and the feeling are kept for the parents' weekly report.
  */
 export const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -108,6 +112,22 @@ export function circleScreen(ctx: Ctx): HTMLElement {
     await bix.talk(reply, 'happy');
   };
 
+  /** Bix's yes/no question of the day, about a unit the child has done: two big thumbs. */
+  const chat = chatToday();
+  const chatPart = async (t: NonNullable<typeof chat>) => {
+    const c = t.chat!;
+    const opts = [card('yes', '👍', 'Yes'), card('no', '👎', 'No')];
+    opts[0].classList.add('chat-yes');
+    opts[1].classList.add('chat-no');
+    const [q, ear] = ask(c.ask, c.ask);
+    stage.replaceChildren(h('div', { class: 'cc-round', 'data-part': 'chat', 'data-unit': t.id }, q, h('div', { class: 'cc-opts cc-thumbs' }, opts), ear));
+    void bix.talk(c.ask, 'listen', `${t.icon} ?`);
+    const a = (await choose(opts)).dataset.id as 'yes' | 'no';
+    if (!ctx.alive()) return;
+    answerChat(t, a);
+    await bix.talk(a === 'yes' ? c.yes : c.no, a === 'yes' ? 'happy' : 'idle');
+  };
+
   const feelPart = async () => {
     const opts = FEELINGS.map(([id, e]) => card(id, e, id));
     const [q, ear] = ask('How are you today?', `How are you today${name ? `, ${name}` : ''}?`);
@@ -118,11 +138,17 @@ export function circleScreen(ctx: Ctx): HTMLElement {
     const [id, , reply] = FEELINGS.find((f) => f[0] === t.dataset.id)!;
     said.feel = id;
     update(() => (dayLog().circle = { ...dayLog().circle, feel: id }));
+    // Bix shows the feeling on the face, then helps: a hug, a stretch, a big breath
+    const FACE: Record<string, Move> = { happy: 'happy', tired: 'sleep', sad: 'sad', angry: 'angry' };
+    const HELP: Record<string, Move> = { happy: 'dance', tired: 'stretch', sad: 'hug', angry: 'stretch' };
+    bix.act(FACE[id]);
     await bix.talk(`I'm ${id}. Say it with me: I'm ${id}!`, id === 'happy' ? 'happy' : 'encourage', `I'm ${id}.`);
     if (!ctx.alive()) return;
     await wait(900);
     if (!ctx.alive()) return;
+    bix.act(HELP[id]);
     await bix.talk(reply, 'happy');
+    bix.act(null);
   };
 
   setTimeout(async () => {
@@ -130,7 +156,8 @@ export function circleScreen(ctx: Ctx): HTMLElement {
     await bix.talk(`${hello}${name ? `, ${name}` : ''}!`, 'hello', `${hello}! 👋`);
     if (!ctx.alive()) return;
     if (lv >= 1) await dayPart();
-    if (ctx.alive()) await weatherPart();
+    // the question and the weather take turns (every other day), so Hello! stays under a minute
+    if (ctx.alive()) await (chat && now.getDate() % 2 ? chatPart(chat) : weatherPart());
     if (ctx.alive()) await feelPart();
     if (!ctx.alive()) return;
     sfx.reward();

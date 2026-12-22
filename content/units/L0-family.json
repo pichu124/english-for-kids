@@ -1,0 +1,95 @@
+{
+  "id": "l0-family",
+  "level": "L0",
+  "topic": "family",
+  "order": 8,
+  "title": "Mum, Dad and Me",
+  "titleVi": "Gia đình của bé",
+  "icon": "👶",
+  "color": "#a6dd5c",
+  "intro": "Hello! Let's say hello to Mum!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Home block",
+    "style": "brick",
+    "color": "#ffb4a2"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Family",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "mum",
+      "sentence": "Hello, Mum!",
+      "play": "Where's Mum?"
+    },
+    {
+      "id": "dad",
+      "sentence": "Hello, Dad!",
+      "play": "Where's Dad?"
+    },
+    {
+      "id": "baby",
+      "sentence": "Shh! A baby!"
+    },
+    {
+      "id": "grandma",
+      "sentence": "Hug, hug! Hello, Grandma!",
+      "play": "Where's Grandma?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Wave to Mum. Hello, Mum!",
+      "emoji": "👋"
+    },
+    {
+      "say": "Give a big hug!",
+      "emoji": "🤗"
+    },
+    {
+      "say": "Shh! The baby is sleeping!",
+      "emoji": "🤫"
+    }
+  ],
+  "chant": {
+    "title": "Hello, Family",
+    "lines": [
+      {
+        "text": "Hello, Mum! Wave, wave, wave!",
+        "emoji": "👋"
+      },
+      {
+        "text": "Hello, Dad! Jump, jump, jump!",
+        "emoji": "👨"
+      },
+      {
+        "text": "Hello, Grandma! Hug, hug, hug!",
+        "emoji": "👵"
+      },
+      {
+        "text": "Hello, baby! Shh, shh, shh!",
+        "emoji": "👶"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Mở ảnh gia đình trên điện thoại, chỉ từng người và hỏi con.",
+    "say": "Is it Mum?"
+  },
+  "chat": {
+    "ask": "Do you love your mum?",
+    "yes": "Aww! Big hug for Mum!",
+    "no": "Okay! A big hug for you!"
+  }
+}

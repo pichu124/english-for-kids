@@ -47,7 +47,7 @@ export function reportScreen(ctx: Ctx): HTMLElement {
       { class: 'rp-days' },
       r.days.map((d) => {
         const wd = WD[new Date(d.day + 'T12:00:00').getDay()];
-        return h('div', { class: `rp-day ${d.lessons ? 'is-on' : ''}` }, h('span', {}, wd), h('b', {}, d.lessons ? '🌱' : '·'), h('small', {}, d.minutes ? `${d.minutes}′` : ''));
+        return h('div', { class: `rp-day ${d.learned ? 'is-on' : ''}` }, h('span', {}, wd), h('b', {}, d.learned ? '🌱' : '·'), h('small', {}, d.minutes ? `${d.minutes}′` : ''));
       }),
     ),
     h('section', { class: 'rp-skills' }, h('h2', {}, '📊 4 kỹ năng'), skillsCard(currentLevel(), true)),

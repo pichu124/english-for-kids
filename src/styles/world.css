@@ -40,21 +40,25 @@
 .world-ghost { position: fixed; left: 0; top: 0; z-index: 100; pointer-events: none; filter: drop-shadow(0 10px 6px rgba(0, 0, 0, .3)); }
 
 .world-tray {
-  display: flex; gap: 2.5vmin; justify-content: center; flex-wrap: wrap;
-  padding: 1.5vmin 2vmin 2vmin;
+  /* one row that slides sideways: the building ground keeps the screen */
+  display: flex; gap: 2.5vmin; justify-content: safe center; flex-wrap: nowrap;
+  overflow-x: auto; overflow-y: hidden; touch-action: pan-x; scrollbar-width: thin;
+  padding: 2vmin 3vmin 2.6vmin;
   background: rgba(255, 255, 255, .55);
   border-top: 3px solid rgba(29, 36, 64, .2);
 }
 .tray-item {
-  position: relative;
+  position: relative; flex: 0 0 auto;
   width: clamp(64px, 11vmin, 96px); height: clamp(64px, 11vmin, 96px);
   padding: 0; border: 0; background: none;
-  touch-action: none;
+  touch-action: pan-x; /* a swipe slides the row; up = lift the block (src/screens/world.ts) */
   cursor: grab;
 }
 .tray-item.is-empty svg { filter: grayscale(1); opacity: .35; }
 .tray-item.is-fresh { animation: pulse 1s ease-in-out infinite; }
 .tray-item.is-lifted { transform: scale(.9); }
+.tray-item.is-picked { outline: 6px solid var(--sun); outline-offset: 3px; border-radius: 10px; }
+.world-grid.is-waiting { box-shadow: 0 0 0 6px var(--sun); cursor: pointer; }
 .tray-count {
   position: absolute; right: -8px; bottom: -8px;
   min-width: 34px; height: 34px;

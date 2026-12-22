@@ -84,6 +84,11 @@ export async function playLesson(topicIndex, voice = 'match', parentHelps = true
     if (rounds > 12) throw new Error('play step stuck');
   }
   step(`play (${rounds} taps)`);
+  // units with commands: Bix does each one, the child taps ✓
+  for (let i = 0; i < 200 && !(await page.locator('.chant, .reward').count()); i++) {
+    await page.locator('.btn-did:not([hidden])').click({ force: true, timeout: 300 }).catch(() => {});
+    await page.waitForTimeout(80);
+  }
   // a lesson with a chant: Bix chants twice, then ✓
   await page.waitForSelector('.chant, .reward-actions:not([hidden])');
   if (await page.locator('.chant').count()) {

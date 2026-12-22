@@ -31,7 +31,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Play the piano!",
+      "emoji": "🎹"
+    },
+    {
+      "say": "Dance like a doll!",
+      "emoji": "🪆"
+    },
+    {
+      "say": "Stamp like a monster!",
+      "emoji": "👾"
+    }
   ],
   "chant": {
     "title": "Strum and Smile",

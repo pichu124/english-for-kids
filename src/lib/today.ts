@@ -5,7 +5,7 @@
  */
 import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
-import { hasPart2, LEVELS, levelById, storiesOfLevel, topicsOfLevel, type Topic } from '../content';
+import { hasPart2, LEVELS, levelById, seasonalUnits, storiesOfLevel, topicsOfLevel, type Topic } from '../content';
 import { currentLevel } from './level';
 import { buildReview } from './review';
 import { getState, today, update } from './storage';
@@ -17,6 +17,9 @@ export type TodayPlan = { day: string; steps: TodayStep[]; finished?: boolean };
 export function suggestedTopic(levelId: string): Topic | undefined {
   const s = getState();
   const list = topicsOfLevel(levelId);
+  // Tết is here: its unit comes first, once
+  const now = seasonalUnits(levelId).find((t) => !s.topics[t.id]?.completed);
+  if (now) return now;
   return list.find((t) => !s.topics[t.id]?.completed) ?? [...list].sort((a, b) => (s.topics[a.id]?.completed ?? 0) - (s.topics[b.id]?.completed ?? 0))[0];
 }
 
@@ -46,21 +49,24 @@ export function todayPlan(): TodayPlan {
 /**
  * A speaking/reading moment for the day: the next phonics set for young readers (until all
  * sets are done), otherwise a chat with Bix not yet done, or the level's speaking practice.
- * Returns 'phonics:p2', 'chat:food' or 'practice'; nothing for pre-readers (level 0).
+ * Returns 'phonics:p2', 'chat:food', 'tell' or 'practice'; nothing for pre-readers (level 0).
  */
 export function speakingStep(levelId: string): string | undefined {
   const level = levelById(levelId);
   if (!level || levelId === 'L0') return undefined;
   const s = getState();
   const idx = LEVELS.findIndex((l) => l.id === levelId);
+  // Sunday: "Tell Bix!" — the child gives the commands and Bix does them
+  if (new Date().getDay() === 0 && levelId !== 'L4') return 'tell';
   if (levelId === 'L1' || levelId === 'L2') {
     const next = phonics.sets.find((st) => !s.phonics?.[st.id]);
     if (next) return `phonics:${next.id}`;
   }
   const chats = talk.chats.filter((c) => LEVELS.findIndex((l) => l.id === c.level) <= idx);
   const practice = levelId in talk.practice;
-  // alternate by day between a chat and the speaking test practice (when the level has one)
-  if (practice && (Number(today().slice(-2)) % 2 === 0 || !chats.length)) return 'practice';
+  // the speaking test practice twice a week (Tuesday, Friday), a chat on the other days
+  const wd = new Date().getDay();
+  if (practice && (wd === 2 || wd === 5 || !chats.length)) return 'practice';
   const fresh = chats.find((c) => !s.talk?.[`chat-${c.id}`]);
   const pick = fresh ?? chats[Number(today().slice(-2)) % Math.max(1, chats.length)];
   return pick ? `chat:${pick.id}` : practice ? 'practice' : undefined;
@@ -69,6 +75,16 @@ export function speakingStep(levelId: string): string | undefined {
 export const currentStep = (p: TodayPlan) => p.steps.findIndex((x) => !x.done);
 export const todayFinished = () => getState().today?.day === today() && !!getState().today?.finished;
 
+/** A story read once or twice, last time 2 days ago or more: the most recent one first (still in mind). */
+export function storyToReread(): string | undefined {
+  const s = getState();
+  const last = (id: string) => String(s.storyLast?.[id] ?? '2000-01-01'); // read before the app kept the day
+  const ago = (d: string) => Math.round((Date.parse(today()) - Date.parse(d)) / 86400000);
+  return storiesOfLevel(currentLevel().id)
+    .filter((st) => (s.storiesRead?.[st.id] ?? 0) > 0 && (s.storiesRead?.[st.id] ?? 0) < 3 && ago(last(st.id)) >= 2)
+    .sort((a, b) => last(b.id).localeCompare(last(a.id)))[0]?.id;
+}
+
 /** A story the child can read now and has not read yet (the lesson's own story first), else a game. */
 export function resolveFun(p: TodayPlan): string {
   const s = getState();
@@ -76,8 +92,13 @@ export function resolveFun(p: TodayPlan): string {
   const open = storiesOfLevel(currentLevel().id).filter((st) => (s.topics[st.unit]?.completed ?? 0) > 0 && !s.storiesRead?.[st.id]);
   const story = open.find((st) => st.unit === lesson) ?? open[0];
   if (story) return `story:${story.id}`;
+  // no new story: a story from some days ago comes back (heard → followed → read by the child),
+  // twice at most, taking turns with a game
+  const back = s.lastFree === 'story' ? undefined : storyToReread();
+  if (back) return `story:${back}`;
   const lv = currentLevel().id;
   const games = ['game:memory', 'game:balloons', 'game:colour'];
+  if (lv === 'L0') games.push('game:tell');
   if (lv !== 'L0') games.push('game:pairs'); // words that sound alike (ship / sheep)
   if (!['L0', 'L1'].includes(lv)) games.push('game:who', 'game:clock');
   // the spelling game only once the child has done some Read & Write (not on day 1)
@@ -100,7 +121,10 @@ export function completeTodayStep(): void {
   running = null;
   if (i === null) return;
   update((s) => {
-    if (s.today?.day === today() && s.today.steps[i]) s.today.steps[i].done = true;
+    if (s.today?.day !== today() || !s.today.steps[i]) return;
+    const st = s.today.steps[i];
+    st.done = true;
+    if (st.kind === 'fun' && st.id) s.lastFree = st.id.startsWith('story:') ? 'story' : 'game';
   });
 }
 

@@ -5,9 +5,10 @@
  */
 import { fromHTML, h } from '../lib/dom';
 import { say } from '../lib/tts';
+import type { Move } from './moves';
 import { itemById, type Outfit } from './outfit';
 
-export type Mood = 'idle' | 'hello' | 'talk' | 'happy' | 'encourage' | 'listen' | 'sleep';
+export type Mood = 'idle' | 'hello' | 'talk' | 'happy' | 'encourage' | 'listen' | 'sleep' | 'sad';
 
 const HEAD = '#2ec4b6';
 const HEAD_TOP = '#7fe3d9';
@@ -51,8 +52,8 @@ const SVG = `
   <ellipse class="bix-shadow" cx="100" cy="278" rx="62" ry="9" fill="#000" opacity=".15"/>
   <g class="bix-all">
     <g class="bix-legs">
-      ${box(66, 230, 24, 38, 8, LEG, '#5a68b0', '#2b3566')}
-      ${box(102, 230, 24, 38, 8, LEG, '#5a68b0', '#2b3566')}
+      ${box(66, 230, 24, 38, 8, LEG, '#5a68b0', '#2b3566', 'class="bix-leg bix-leg-l"')}
+      ${box(102, 230, 24, 38, 8, LEG, '#5a68b0', '#2b3566', 'class="bix-leg bix-leg-r"')}
     </g>
     <g class="bix-body">
       <g class="bix-body-box">${box(54, 160, 84, 72, 12, BODY, BODY_TOP, BODY_SIDE)}</g>
@@ -94,6 +95,10 @@ const SVG = `
         <g class="mouth mouth-smile"><path d="M80 124 h8 v6 h16 v-6 h8 v8 h-4 v6 h-24 v-6 h-4z" fill="${INK}"/></g>
         <g class="mouth mouth-talk"><rect x="82" y="122" width="28" height="20" rx="3" fill="${INK}"/><rect x="88" y="134" width="16" height="6" fill="#ff6b81"/></g>
         <g class="mouth mouth-big"><path d="M74 120 h44 v8 h-4 v8 h-6 v4 h-24 v-4 h-6 v-8 h-4z" fill="${INK}"/><rect x="86" y="132" width="20" height="7" fill="#ff6b81"/></g>
+        <g class="mouth mouth-sad"><path d="M80 142 v-8 h6 v-6 h20 v6 h6 v8 h-8 v-6 h-16 v6 z" fill="${INK}"/></g>
+        <g class="brows brows-sad" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="square"><path d="M54 74 l26 -10"/><path d="M138 74 l-26 -10"/></g>
+        <g class="brows brows-angry" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="square"><path d="M54 66 l28 12"/><path d="M138 66 l-28 12"/></g>
+        <rect class="tear" x="66" y="114" width="9" height="13" rx="4" fill="#4cc9f0" stroke="${INK}" stroke-width="2"/>
         <g class="mouth mouth-o"><rect x="88" y="122" width="16" height="16" rx="3" fill="${INK}"/></g>
       </g>
       <g class="bix-wear-hat"></g>
@@ -123,6 +128,7 @@ export class Bix {
   readonly el: HTMLElement;
   private bubble: HTMLElement;
   private mood: Mood = 'idle';
+  private turn = 0;
 
   constructor(opts: { size?: 'sm' | 'md' | 'lg'; bubble?: boolean } = {}) {
     this.bubble = h('div', { class: 'bix-bubble', 'aria-live': 'polite' });
@@ -151,6 +157,13 @@ export class Bix {
     return this;
   }
 
+  /** Really do it: clap, jump, touch the nose… until `null` (or another move). Works while Bix talks. */
+  act(move: Move | null): this {
+    if (move) this.el.dataset.move = move;
+    else delete this.el.dataset.move;
+    return this;
+  }
+
   show(text: string): void {
     this.bubble.textContent = text;
     this.bubble.classList.toggle('is-shown', !!text);
@@ -158,10 +171,12 @@ export class Bix {
 
   /** Say a line out loud with the talking mouth, then settle into `after`. */
   async talk(text: string, after: Mood = 'idle', bubbleText: string = text): Promise<void> {
+    const turn = ++this.turn;
     this.show(bubbleText);
     this.setMood('talk');
     await say(text);
-    this.setMood(after);
+    // a newer line has begun meanwhile: its mouth keeps moving
+    if (turn === this.turn) this.setMood(after);
   }
 
   async talkLines(lines: string[], after: Mood = 'idle'): Promise<void> {

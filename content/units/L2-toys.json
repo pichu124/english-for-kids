@@ -31,7 +31,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Kick the ball!",
+      "emoji": "⚽"
+    },
+    {
+      "say": "Hug your teddy!",
+      "emoji": "🧸"
+    },
+    {
+      "say": "Drive the car!",
+      "emoji": "🚗"
+    }
   ],
   "chant": {
     "title": "Toy Song",

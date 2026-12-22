@@ -45,14 +45,17 @@ step('old phone (simulated): 5 missing emoji reported in the parent area');
 await page.goto(base);
 await page.locator('.btn-play').click({ force: true });
 await page.waitForSelector('.home');
-if (!(await page.locator('.dock-btn[aria-label="My World"] .dock-icon').textContent()).includes('🏠')) fail('dock: 🧱 → 🏠');
 await page.evaluate(() => {
   const s = JSON.parse(localStorage.getItem('efk.v1') || 'null') ?? { childName: '', settings: { dailyLimitMin: 0, rate: 0.8 }, topics: {}, words: {}, blocks: { inventory: {}, placed: [], totalEarned: 0 }, days: {}, bonus: {}, review: {} };
+  s.blocks.totalEarned ||= 1; // a first block opens the My World door
+  s.blocks.inventory['l2-toys'] ||= 1;
   for (const k of ['l2-toys/teddy', 'l2-toys/kite', 'l2-school/teacher', 'l2-animals2/hippo']) s.words[k] = { said: true, tries: 1 };
   localStorage.setItem('efk.v1', JSON.stringify(s));
 });
 await page.goto(base);
 await page.locator('.btn-play').click({ force: true });
+await page.waitForSelector('.home');
+if (!(await page.locator('.dock-btn[aria-label="My World"] .dock-icon').textContent()).includes('🏠')) fail('dock: 🧱 → 🏠');
 await page.locator('.dock-btn[aria-label="My Words"]').click({ force: true });
 await page.waitForSelector('.book');
 const sticker = (unit, word) => page.locator(`.book-page[data-unit="${unit}"] .sticker[aria-label="${word}"]`);

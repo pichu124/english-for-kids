@@ -16,13 +16,13 @@ export function skillsCard(level: Level, compact = false): HTMLElement {
         h(
           'div',
           { class: `sk-item ${sk === next ? 'is-next' : ''}`, 'data-skill': sk.id },
-          h('div', { class: 'sk-head' }, h('span', { class: 'sk-icon', 'aria-hidden': 'true' }, sk.icon), h('b', {}, sk.name), h('span', { class: 'sk-pct' }, `${Math.round(sk.share * 100)}%`)),
+          h('div', { class: 'sk-head' }, h('span', { class: 'sk-icon', 'aria-hidden': 'true' }, sk.icon), h('b', {}, sk.name), h('span', { class: 'sk-pct' }, sk.count)),
           h('div', { class: 'sk-bar', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': String(Math.round(sk.share * 100)), 'aria-label': sk.name }, h('span', { style: `width:${Math.round(sk.share * 100)}%` })),
           compact ? null : sk.facts.map((f) => h('p', { class: 'sk-fact' }, f)),
         ),
       ),
     ),
     h('p', { class: 'sk-tip' }, `👉 Nên tập thêm: ${next.icon} ${next.name}. ${next.tip}`),
-    compact ? null : h('p', { class: 'p-muted' }, `Tính trên các bài của ${level.nameVi}. Phần trăm là phần việc của bậc này bé đã làm được, không phải điểm thi.`),
+    compact ? null : h('p', { class: 'p-muted' }, `Tính trên các bài của ${level.nameVi}. Thanh màu là phần việc của bậc này bé đã làm, không phải điểm.`),
   );
 }

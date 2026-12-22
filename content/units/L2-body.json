@@ -34,7 +34,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Wave your hands!",
+      "emoji": "👋"
+    },
+    {
+      "say": "Touch your hair!",
+      "emoji": "💇"
+    },
+    {
+      "say": "Stamp your feet!",
+      "emoji": "🦶"
+    }
   ],
   "chant": {
     "title": "Move Your Body",

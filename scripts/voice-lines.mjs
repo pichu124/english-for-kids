@@ -24,7 +24,7 @@ const fileFor = (t) => {
 
 // English text in the content: these keys hold what Bix says or reads
 // (bix: talk.json chat turns; model, questions: speaking practice. "{word}" templates are made by the code.)
-const KEYS = new Set(['text', 'sentence', 'intro', 'playPrompt', 'ask', 'yes', 'no', 'a', 'bSay', 'reply', 'fallback', 'say', 'q', 'question', 'def', 'word', 'title', 'chant', 'line', 'lines', 'bix', 'model', 'questions']);
+const KEYS = new Set(['text', 'sentence', 'intro', 'playPrompt', 'ask', 'yes', 'no', 'a', 'bSay', 'reply', 'full', 'fallback', 'say', 'q', 'question', 'def', 'word', 'title', 'chant', 'line', 'lines', 'bix', 'model', 'questions']);
 const english = (s) => /[a-z]/i.test(s) && !VIETNAMESE.test(s) && !s.includes('{') && !/\p{Extended_Pictographic}/u.test(s) && s.length < 200;
 const found = new Set();
 const walk = (v, key) => {

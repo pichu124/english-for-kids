@@ -32,11 +32,17 @@ async function drag(from, to) {
   await page.mouse.up();
   await page.waitForTimeout(60);
 }
+const TYPES = ['colors', 'animals', 'food', 'family', 'hello'];
 const trayCenter = async (i) => {
-  const b = await page.locator('.tray-item').nth(i).boundingBox();
+  const item = page.locator(`.tray-item[data-type="${TYPES[i]}"]`);
+  const b = (await item.count()) ? await item.boundingBox() : null;
+  if (!b) return [5, 790]; // not in the tray
   return [b.x + b.width / 2, b.y + b.height / 2];
 };
-// tray order follows topics: colors, animals, food, family, hello
+// the tray shows the blocks the child has, and the next one to earn, in one row; the squares stay big
+if (cell < 64) throw new Error(`squares should be 64 px or more on a tablet, got ${cell}`);
+const items = await page.locator('.tray-item').count();
+if (items > 5) throw new Error(`only owned blocks + the next one, got ${items}`);
 const plan = [
   [1, 0, 6], [1, 1, 6], [1, 2, 6], [1, 3, 6], [1, 4, 6], [1, 5, 6], // grass floor
   [3, 1, 5], [3, 4, 5], [3, 1, 4], [3, 4, 4], [3, 2, 3], [3, 3, 3],   // brick walls
@@ -52,6 +58,17 @@ await drag(await trayCenter(2), center(0, 6));
 placed = await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1')).blocks.placed.length);
 if (placed !== 16) throw new Error('food has 0 blocks, should not place');
 console.log('✓ empty tray item cannot be placed');
+
+// tap a block, then tap a square: same as dragging
+if (await page.locator('.tray-item[data-type="colors"]:not(.is-empty)').count()) throw new Error('all colour blocks are used: gone from the tray');
+const [tx, ty] = await trayCenter(1).then((c) => (c[1] > 700 ? c : [640, 760]));
+await drag(center(2, 2), [tx, ty]); // back to the tray
+await page.locator('.tray-item[data-type="hello"]').click();
+if (!(await page.locator('.tray-item.is-picked[data-type="hello"]').count())) throw new Error('a tapped block is chosen');
+await page.mouse.click(...center(2, 2));
+const tapped = await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1')).blocks.placed.find((p) => p.x === 2 && p.y === 2)?.type);
+if (tapped !== 'hello') throw new Error('tap a block, tap a square: placed there');
+console.log('✓ tap a block, then a square');
 
 // move a block
 await drag(center(2, 2), center(8, 6));

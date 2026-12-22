@@ -84,14 +84,14 @@ const TOPIC_ANIM: Record<string, Anim> = {
   hobbies: 'bounce', animals3: 'wiggle', travel: 'drive', directions: 'pulse', superlatives: 'bounce', adverbs: 'pulse', past2: 'bounce', clothes3: 'sway', fun: 'spin', kitchen: 'pulse',
   body2: 'pulse', house: 'pulse', routine: 'bounce', water: 'sway', past3: 'bounce',
   family2: 'wave', town2: 'pulse', offers: 'bounce', numbers3: 'pulse', where2: 'bounce', move: 'bounce',
-  seasons: 'sway', subjects: 'wiggle', space: 'fly', jobs3: 'bounce', places3: 'pulse', sports3: 'sway', transport3: 'drive', world2: 'pulse', ever: 'bounce',
+  tet: 'shine', seasons: 'sway', subjects: 'wiggle', space: 'fly', jobs3: 'bounce', places3: 'pulse', sports3: 'sway', transport3: 'drive', world2: 'pulse', ever: 'bounce',
   months: 'pulse', materials: 'shine', holiday: 'bounce', instruments: 'wiggle', city: 'pulse', weather2: 'sway', time2: 'pulse', shopping: 'bounce',
   was: 'pulse', weather3: 'sway', sports4: 'bounce', country: 'sway', future: 'fly', feelings3: 'pulse', workers: 'bounce', tales: 'wave', wild: 'wave', doctor: 'pulse',
 };
 /** The animation to play for a word. */
 export const animFor = (w: Word & { topic?: string }): Anim => w.anim ?? TOPIC_ANIM[(w as { topic?: string }).topic ?? ''] ?? 'bounce';
 
-export type StepType = 'listen' | 'say' | 'tap-picture' | 'do-it' | 'chant' | 'read' | 'spell' | 'sentence' | 'write' | 'text' | 'gap' | 'define';
+export type StepType = 'listen' | 'say' | 'tap-picture' | 'do-it' | 'chant' | 'read' | 'spell' | 'sentence' | 'write' | 'text' | 'gap' | 'define' | /** review only (not for unit files) */ 'recall';
 export const STEP_TYPES: StepType[] = ['listen', 'say', 'tap-picture', 'do-it', 'chant', 'read', 'spell', 'sentence', 'write', 'text', 'gap', 'define'];
 /** Part 2 of a unit ("Read & Write"); everything else is part 1 ("Listen & Say"). */
 export const READING_STEPS: StepType[] = ['read', 'spell', 'sentence', 'write', 'text', 'gap', 'define'];
@@ -154,6 +154,8 @@ export type Topic = {
   icon: string;
   /** Grass color of the unit's island on the home map. */
   color: string;
+  /** A unit for one time of the year (Tết): on the map only then, never needed for the certificate. */
+  season?: Season;
   intro: string;
   /** Prompt for the tap game, with {word} as placeholder. */
   playPrompt: string;
@@ -173,7 +175,20 @@ export type Topic = {
   /** A yes/no question Bix asks the child about the topic, with its two replies. */
   chat?: { ask: string; yes: string; no: string };
   words: Word[];
+  /** Review sessions: ids of the words the child names alone ("What's this?"). */
+  recall?: string[];
 };
+
+export type Season = 'tet';
+/** First day of Tết (Vietnamese calendar), by year. */
+const TET: Record<number, [number, number]> = { 2027: [2, 6], 2028: [1, 26], 2029: [2, 13], 2030: [2, 2], 2031: [1, 23], 2032: [2, 11] };
+/** Is it the season of a unit? Tết: from four weeks before to two weeks after the first day. */
+export function inSeason(season: Season, now = new Date()): boolean {
+  const day = TET[now.getFullYear()];
+  if (season !== 'tet' || !day) return false;
+  const days = (now.getTime() - new Date(now.getFullYear(), day[0] - 1, day[1]).getTime()) / 86400000;
+  return days >= -28 && days < 15;
+}
 
 type BankFile = { topic?: string; words: Word[] };
 type UnitWordRef = string | ({ id: string } & Partial<Pick<Word, 'sentence' | 'ask' | 'play' | 'accept' | 'image' | 'def'>>);
@@ -285,6 +300,7 @@ function buildUnit(file: string, u: UnitFile): Topic | null {
     problem(where, `casa.luaTuoi "${u.casa.luaTuoi}" không khớp bậc ${level.id} ("${level.casaLuaTuoi}")`);
   }
 
+  if (u.season && u.season !== 'tet') problem(where, 'season chỉ có "tet"');
   if (u.parentTip && (typeof u.parentTip.vi !== 'string' || !u.parentTip.vi || typeof u.parentTip.say !== 'string' || !u.parentTip.say)) {
     problem(where, '"parentTip" cần "vi" và "say"');
   }
@@ -345,6 +361,7 @@ function buildUnit(file: string, u: UnitFile): Topic | null {
     titleVi: u.titleVi ?? u.title,
     icon: fixEmoji(u.icon),
     color: u.color,
+    season: u.season,
     intro: u.intro ?? `Let's learn ${u.title}!`,
     playPrompt: u.playPrompt,
     block: u.block,
@@ -409,8 +426,16 @@ export const stories: Story[] = Object.entries(storyFiles)
   .filter((s): s is Story => !!s)
   .sort((a, b) => topics.findIndex((t) => t.id === a.unit) - topics.findIndex((t) => t.id === b.unit));
 export const storyById = (id: string) => stories.find((s) => s.id === id);
-export const storiesOfLevel = (level: string) => stories.filter((s) => s.level === level);
-export const topicsOfLevel = (level: string) => topics.filter((t) => t.level === level);
+/** The units of a level's course (badges, certificate, progress). Seasonal units are extra. */
+export const topicsOfLevel = (level: string) => topics.filter((t) => t.level === level && !t.season);
+/** Seasonal units to show now. Starters children get the Explorer one (they have none of their own). */
+export const seasonalUnits = (level: string, now = new Date()) => topics.filter((t) => t.season && t.level === (level === 'L2' ? 'L1' : level) && inSeason(t.season, now));
+/** What the child sees on the map: this season's unit first, then the course. */
+export const unitsToShow = (level: string, now = new Date()) => [...seasonalUnits(level, now), ...topicsOfLevel(level)];
+export const storiesOfLevel = (level: string, now = new Date()) => {
+  const extra = new Set(seasonalUnits(level, now).map((t) => t.id));
+  return stories.filter((s) => (s.level === level ? !topicById(s.unit)?.season || extra.has(s.unit) : extra.has(s.unit)));
+};
 /** Levels that have at least one unit. */
 export const levelsWithContent = () => LEVELS.filter((l) => topics.some((t) => t.level === l.id));
 

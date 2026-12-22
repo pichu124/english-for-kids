@@ -34,7 +34,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Jump like a fish!",
+      "emoji": "🐟"
+    },
+    {
+      "say": "Fly like a bird!",
+      "emoji": "🐦"
+    },
+    {
+      "say": "Run like a dog!",
+      "emoji": "🐶"
+    }
   ],
   "chant": {
     "title": "Pet Chant",

@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-body",
+  "unit": "l0-body",
+  "title": "Bath Time, Bix!",
+  "icon": "🛁",
+  "pages": [
+    {
+      "text": "Splash! Bix is in the bath.",
+      "scene": "🛁",
+      "bix": true
+    },
+    {
+      "text": "Wash your hands. Rub, rub!",
+      "scene": "👐"
+    },
+    {
+      "text": "Wash your nose. Beep, beep!",
+      "scene": "👃"
+    },
+    {
+      "text": "Wash your feet. Hee hee!",
+      "scene": "🦶"
+    },
+    {
+      "text": "All clean! Good job, Bix!",
+      "scene": "✨",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What do we clap?",
+      "answer": "hands"
+    },
+    {
+      "ask": "Beep, beep! What is it?",
+      "answer": "nose"
+    }
+  ]
+}

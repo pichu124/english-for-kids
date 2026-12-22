@@ -58,7 +58,7 @@ for (const [vp, prefix] of [[{ width: 1280, height: 800 }, 'talk'], [{ width: 64
     if (await page.locator('.talk-chip[data-option="blue"]').count()) {
       if (shots) await page.screenshot({ path: `${shots}/${prefix}-chat-chips.png` });
       await page.locator('.talk-chip[data-option="blue"]').click({ force: true });
-      await page.waitForFunction(() => window.__spoken.some((t) => /Blue! I like blue too!/.test(t)), null, { timeout: 5000 });
+      await page.waitForFunction(() => window.__spoken.some((t) => /My favourite colour is blue!/.test(t)), null, { timeout: 5000 });
       tapped = true;
     } else if (await page.locator('.mic-btn').count()) {
       await page.locator('.mic-btn').click({ force: true, timeout: 800 }).catch(() => {});
@@ -66,8 +66,9 @@ for (const [vp, prefix] of [[{ width: 1280, height: 800 }, 'talk'], [{ width: 64
     }
     await page.waitForTimeout(80);
   }
+  if (!(await page.evaluate(() => window.__spoken.some((t) => /I like blue too!/.test(t))))) fail('then Bix answers: I like blue too!');
   if (!tapped || !(await page.locator('.talk-done').count())) fail('the Hello chat runs to the end, a tapped answer gets its own reply');
-  step(`${vp.width}x${vp.height}: chat "Hello!" — spoken answers and a tapped picture answer ("Blue! I like blue too!")`);
+  step(`${vp.width}x${vp.height}: chat "Hello!" — spoken answers and a tapped picture answer ("My favourite colour is blue!" said together, "I like blue too!")`);
 
   // Starters speaking practice: point, name, personal questions
   await page.locator('.talk-done button[aria-label="Talk"]').click({ force: true });

@@ -1,0 +1,99 @@
+{
+  "id": "l1-tet",
+  "level": "L1",
+  "topic": "tet",
+  "order": 50,
+  "title": "Tet Is Here",
+  "titleVi": "Tết đến rồi",
+  "icon": "🏮",
+  "color": "#ff8fa3",
+  "season": "tet",
+  "intro": "Happy New Year! Tet is here!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Lantern block",
+    "style": "window",
+    "color": "#e63946"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Celebrations",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "lucky-money",
+      "sentence": "Lucky money for you! Happy New Year!"
+    },
+    {
+      "id": "rice-cake",
+      "sentence": "Let's eat a rice cake! It is green!"
+    },
+    {
+      "id": "flower",
+      "sentence": "Look at the pretty flower!"
+    },
+    "lantern",
+    {
+      "id": "fireworks",
+      "play": "Where are the fireworks?"
+    },
+    {
+      "id": "sweets",
+      "sentence": "Do you want some sweets?",
+      "play": "Where are the sweets?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Give lucky money with two hands!",
+      "emoji": "🧧"
+    },
+    {
+      "say": "Jump up high like fireworks! Boom!",
+      "emoji": "🎆"
+    },
+    {
+      "say": "Hold up your lantern!",
+      "emoji": "🏮"
+    }
+  ],
+  "chant": {
+    "title": "Tet Chant",
+    "lines": [
+      {
+        "text": "Red lantern, red lantern, up so high!",
+        "emoji": "🏮"
+      },
+      {
+        "text": "Fireworks, fireworks in the sky!",
+        "emoji": "🎆"
+      },
+      {
+        "text": "Rice cakes, sweets and flowers too!",
+        "emoji": "🌸"
+      },
+      {
+        "text": "Happy New Year to me and you!",
+        "emoji": "🧧"
+      }
+    ],
+    "tune": "twinkle"
+  },
+  "parentTip": {
+    "vi": "Lúc bày mâm quả hoặc gói bánh, chỉ vào từng thứ và hỏi con. Đi chúc Tết, cùng con nói 'Happy New Year!'.",
+    "say": "Is this a rice cake?"
+  },
+  "chat": {
+    "ask": "Do you like fireworks?",
+    "yes": "Me too! Boom! Pop! So pretty!",
+    "no": "Okay! They are very loud!"
+  }
+}

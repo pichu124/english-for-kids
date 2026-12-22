@@ -22,7 +22,8 @@
                 "three",
                 "3"
               ],
-              "reply": "Three! Wow!"
+              "reply": "Wow!",
+              "full": "I'm three!"
             },
             {
               "say": "four",
@@ -32,7 +33,8 @@
                 "4",
                 "for"
               ],
-              "reply": "Four! Wow!"
+              "reply": "Wow!",
+              "full": "I'm four!"
             },
             {
               "say": "five",
@@ -41,7 +43,8 @@
                 "five",
                 "5"
               ],
-              "reply": "Five! Wow!"
+              "reply": "Wow!",
+              "full": "I'm five!"
             },
             {
               "say": "six",
@@ -50,7 +53,8 @@
                 "six",
                 "6"
               ],
-              "reply": "Six! Wow!"
+              "reply": "Wow!",
+              "full": "I'm six!"
             },
             {
               "say": "seven",
@@ -59,7 +63,8 @@
                 "seven",
                 "7"
               ],
-              "reply": "Seven! Wow!"
+              "reply": "Wow!",
+              "full": "I'm seven!"
             },
             {
               "say": "eight",
@@ -68,7 +73,8 @@
                 "eight",
                 "8"
               ],
-              "reply": "Eight! Wow!"
+              "reply": "Wow!",
+              "full": "I'm eight!"
             }
           ],
           "fallback": "That's great! Let's talk some more!"
@@ -83,7 +89,8 @@
               "words": [
                 "red"
               ],
-              "reply": "Red! I like red too!"
+              "reply": "I like red too!",
+              "full": "My favourite colour is red!"
             },
             {
               "say": "blue",
@@ -91,7 +98,8 @@
               "words": [
                 "blue"
               ],
-              "reply": "Blue! I like blue too!"
+              "reply": "I like blue too!",
+              "full": "My favourite colour is blue!"
             },
             {
               "say": "green",
@@ -99,7 +107,8 @@
               "words": [
                 "green"
               ],
-              "reply": "Green! I like green too!"
+              "reply": "I like green too!",
+              "full": "My favourite colour is green!"
             },
             {
               "say": "yellow",
@@ -107,7 +116,8 @@
               "words": [
                 "yellow"
               ],
-              "reply": "Yellow! I like yellow too!"
+              "reply": "I like yellow too!",
+              "full": "My favourite colour is yellow!"
             },
             {
               "say": "pink",
@@ -115,7 +125,8 @@
               "words": [
                 "pink"
               ],
-              "reply": "Pink! I like pink too!"
+              "reply": "I like pink too!",
+              "full": "My favourite colour is pink!"
             },
             {
               "say": "purple",
@@ -123,10 +134,12 @@
               "words": [
                 "purple"
               ],
-              "reply": "Purple! I like purple too!"
+              "reply": "I like purple too!",
+              "full": "My favourite colour is purple!"
             }
           ],
-          "fallback": "What a lovely colour!"
+          "fallback": "What a lovely colour!",
+          "echo": true
         },
         {
           "bix": "Do you like ice cream?",
@@ -145,7 +158,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Me too! Yummy!"
+              "reply": "Me too! Yummy!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -158,7 +172,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! Cake is yummy too!"
+              "reply": "That's okay! Cake is yummy too!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "Ice cream is cold and sweet!"
@@ -172,7 +187,7 @@
     {
       "id": "family",
       "title": "My Family",
-      "icon": "👪",
+      "icon": "👵",
       "level": "L1",
       "turns": [
         {
@@ -192,7 +207,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "How nice! You can play together!"
+              "reply": "How nice! You can play together!",
+              "full": "Yes, I have."
             },
             {
               "say": "No.",
@@ -205,7 +221,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! You've got me!"
+              "reply": "That's okay! You've got me!",
+              "full": "No, I haven't."
             }
           ],
           "fallback": "Families are great!"
@@ -221,7 +238,8 @@
                 "mum",
                 "mummy"
               ],
-              "reply": "Your mum! How lovely!"
+              "reply": "Your mum! How lovely!",
+              "full": "My mum is in my family!"
             },
             {
               "say": "dad",
@@ -230,7 +248,8 @@
                 "dad",
                 "daddy"
               ],
-              "reply": "Your dad! How lovely!"
+              "reply": "Your dad! How lovely!",
+              "full": "My dad is in my family!"
             },
             {
               "say": "grandma",
@@ -239,7 +258,8 @@
                 "grandma",
                 "granny"
               ],
-              "reply": "Your grandma! How lovely!"
+              "reply": "Your grandma! How lovely!",
+              "full": "My grandma is in my family!"
             },
             {
               "say": "grandpa",
@@ -248,10 +268,12 @@
                 "grandpa",
                 "grandad"
               ],
-              "reply": "Your grandpa! How lovely!"
+              "reply": "Your grandpa! How lovely!",
+              "full": "My grandpa is in my family!"
             }
           ],
-          "fallback": "Families are lovely!"
+          "fallback": "Families are lovely!",
+          "echo": true
         },
         {
           "bix": "Who cooks dinner in your house?",
@@ -264,7 +286,8 @@
                 "mum",
                 "mummy"
               ],
-              "reply": "Your mum is a great cook!"
+              "reply": "Your mum is a great cook!",
+              "full": "My mum cooks dinner!"
             },
             {
               "say": "dad",
@@ -273,7 +296,8 @@
                 "dad",
                 "daddy"
               ],
-              "reply": "Your dad is a great cook!"
+              "reply": "Your dad is a great cook!",
+              "full": "My dad cooks dinner!"
             },
             {
               "say": "grandma",
@@ -282,7 +306,8 @@
                 "grandma",
                 "granny"
               ],
-              "reply": "Your grandma is a great cook!"
+              "reply": "Your grandma is a great cook!",
+              "full": "My grandma cooks dinner!"
             },
             {
               "say": "grandpa",
@@ -291,7 +316,8 @@
                 "grandpa",
                 "grandad"
               ],
-              "reply": "Your grandpa is a great cook!"
+              "reply": "Your grandpa is a great cook!",
+              "full": "My grandpa cooks dinner!"
             },
             {
               "say": "Me!",
@@ -301,7 +327,8 @@
                 "i do",
                 "i cook"
               ],
-              "reply": "You! Wow, you are a great cook!"
+              "reply": "You! Wow, you are a great cook!",
+              "full": "I cook dinner!"
             }
           ],
           "fallback": "Yummy dinner!"
@@ -335,7 +362,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Let's find something to eat!"
+              "reply": "Let's find something to eat!",
+              "full": "Yes, I am."
             },
             {
               "say": "No.",
@@ -348,7 +376,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "Okay! Maybe later."
+              "reply": "Okay! Maybe later.",
+              "full": "No, I'm not."
             }
           ],
           "fallback": "Okay! Let's talk about food!"
@@ -361,10 +390,10 @@
               "say": "rice",
               "emoji": "🍚",
               "words": [
-                "rice",
                 "rice"
               ],
-              "reply": "Rice! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like rice!"
             },
             {
               "say": "noodles",
@@ -373,25 +402,26 @@
                 "noodles",
                 "noodle"
               ],
-              "reply": "Noodles! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like noodles!"
             },
             {
               "say": "chicken",
               "emoji": "🍗",
               "words": [
-                "chicken",
                 "chicken"
               ],
-              "reply": "Chicken! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like chicken!"
             },
             {
               "say": "fish",
               "emoji": "🐟",
               "words": [
-                "fish",
                 "fish"
               ],
-              "reply": "Fish! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like fish!"
             },
             {
               "say": "apples",
@@ -400,7 +430,8 @@
                 "apples",
                 "apple"
               ],
-              "reply": "Apples! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like apples!"
             },
             {
               "say": "cake",
@@ -409,10 +440,12 @@
                 "cake",
                 "cakes"
               ],
-              "reply": "Cake! Mmm, delicious!"
+              "reply": "Mmm, delicious!",
+              "full": "I like cake!"
             }
           ],
-          "fallback": "That sounds good!"
+          "fallback": "That sounds good!",
+          "echo": true
         },
         {
           "bix": "Do you like vegetables?",
@@ -431,7 +464,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Great! Vegetables make you strong!"
+              "reply": "Great! Vegetables make you strong!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -444,7 +478,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "Try carrots! They're crunchy!"
+              "reply": "Try carrots! They're crunchy!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "Vegetables are good for you!"
@@ -459,7 +494,8 @@
               "words": [
                 "milk"
               ],
-              "reply": "Milk! Good choice!"
+              "reply": "Good choice!",
+              "full": "I like milk!"
             },
             {
               "say": "water",
@@ -467,7 +503,8 @@
               "words": [
                 "water"
               ],
-              "reply": "Water! Good choice!"
+              "reply": "Good choice!",
+              "full": "I like water!"
             },
             {
               "say": "juice",
@@ -475,7 +512,8 @@
               "words": [
                 "juice"
               ],
-              "reply": "Juice! Good choice!"
+              "reply": "Good choice!",
+              "full": "I like juice!"
             }
           ],
           "fallback": "Drink lots of water!"
@@ -503,7 +541,8 @@
                 "dog",
                 "dogs"
               ],
-              "reply": "Dogs are amazing!"
+              "reply": "Dogs are amazing!",
+              "full": "My favourite animal is a dog!"
             },
             {
               "say": "cat",
@@ -512,7 +551,8 @@
                 "cat",
                 "cats"
               ],
-              "reply": "Cats are amazing!"
+              "reply": "Cats are amazing!",
+              "full": "My favourite animal is a cat!"
             },
             {
               "say": "elephant",
@@ -521,7 +561,8 @@
                 "elephant",
                 "elephants"
               ],
-              "reply": "Elephants are amazing!"
+              "reply": "Elephants are amazing!",
+              "full": "My favourite animal is an elephant!"
             },
             {
               "say": "monkey",
@@ -530,7 +571,8 @@
                 "monkey",
                 "monkeys"
               ],
-              "reply": "Monkeys are amazing!"
+              "reply": "Monkeys are amazing!",
+              "full": "My favourite animal is a monkey!"
             },
             {
               "say": "lion",
@@ -539,7 +581,8 @@
                 "lion",
                 "lions"
               ],
-              "reply": "Lions are amazing!"
+              "reply": "Lions are amazing!",
+              "full": "My favourite animal is a lion!"
             },
             {
               "say": "fish",
@@ -548,10 +591,12 @@
                 "fish",
                 "fishes"
               ],
-              "reply": "Fish are amazing!"
+              "reply": "Fish are amazing!",
+              "full": "My favourite animal is a fish!"
             }
           ],
-          "fallback": "I love animals too!"
+          "fallback": "I love animals too!",
+          "echo": true
         },
         {
           "bix": "Can a fish fly?",
@@ -583,7 +628,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's right! Fish can't fly. They can swim!"
+              "reply": "That's right! Fish can't fly. They can swim!",
+              "full": "No, it can't."
             }
           ],
           "fallback": "Fish can swim!"
@@ -598,7 +644,8 @@
               "words": [
                 "moo"
               ],
-              "reply": "Yes! Moo! Moo!"
+              "reply": "Yes! Moo! Moo!",
+              "full": "A cow says moo!"
             },
             {
               "say": "Woof!",
@@ -628,7 +675,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Lucky you! Pets are great friends!"
+              "reply": "Lucky you! Pets are great friends!",
+              "full": "Yes, I have."
             },
             {
               "say": "No.",
@@ -641,7 +689,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! You can visit animals at the zoo!"
+              "reply": "That's okay! You can visit animals at the zoo!",
+              "full": "No, I haven't."
             }
           ],
           "fallback": "Pets are fun!"
@@ -675,7 +724,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Great! School is fun!"
+              "reply": "Great! School is fun!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -688,7 +738,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! Playtime is fun!"
+              "reply": "That's okay! Playtime is fun!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "School is fun!"
@@ -704,7 +755,8 @@
                 "book",
                 "books"
               ],
-              "reply": "A book! I like reading!"
+              "reply": "I like reading!",
+              "full": "There's a book in my bag!"
             },
             {
               "say": "a pencil",
@@ -713,7 +765,8 @@
                 "pencil",
                 "pencils"
               ],
-              "reply": "A pencil! Let's draw!"
+              "reply": "Let's draw!",
+              "full": "There's a pencil in my bag!"
             },
             {
               "say": "a pen",
@@ -722,7 +775,8 @@
                 "pen",
                 "pens"
               ],
-              "reply": "A pen! Let's write!"
+              "reply": "Let's write!",
+              "full": "There's a pen in my bag!"
             },
             {
               "say": "a ruler",
@@ -732,7 +786,8 @@
                 "rulers",
                 "ruller"
               ],
-              "reply": "A ruler! Long and straight!"
+              "reply": "Long and straight!",
+              "full": "There's a ruler in my bag!"
             }
           ],
           "fallback": "Your bag is a busy bag!"
@@ -747,7 +802,8 @@
               "words": [
                 "red"
               ],
-              "reply": "Red! What a nice bag!"
+              "reply": "What a nice bag!",
+              "full": "My bag is red!"
             },
             {
               "say": "blue",
@@ -755,7 +811,8 @@
               "words": [
                 "blue"
               ],
-              "reply": "Blue! What a nice bag!"
+              "reply": "What a nice bag!",
+              "full": "My bag is blue!"
             },
             {
               "say": "pink",
@@ -763,7 +820,8 @@
               "words": [
                 "pink"
               ],
-              "reply": "Pink! What a nice bag!"
+              "reply": "What a nice bag!",
+              "full": "My bag is pink!"
             },
             {
               "say": "green",
@@ -771,7 +829,8 @@
               "words": [
                 "green"
               ],
-              "reply": "Green! What a nice bag!"
+              "reply": "What a nice bag!",
+              "full": "My bag is green!"
             }
           ],
           "fallback": "What a nice bag!"
@@ -788,7 +847,8 @@
                 "read",
                 "reed"
               ],
-              "reply": "Reading! Books are great!"
+              "reply": "Books are great!",
+              "full": "I like reading!"
             },
             {
               "say": "drawing",
@@ -799,7 +859,8 @@
                 "pictures",
                 "picture"
               ],
-              "reply": "Drawing! You can draw a picture for me!"
+              "reply": "You can draw a picture for me!",
+              "full": "I like drawing!"
             },
             {
               "say": "singing",
@@ -811,7 +872,8 @@
                 "song",
                 "music"
               ],
-              "reply": "Singing! La la la! I like singing too!"
+              "reply": "La la la! I like singing too!",
+              "full": "I like singing!"
             },
             {
               "say": "playing",
@@ -822,10 +884,12 @@
                 "playground",
                 "games"
               ],
-              "reply": "Playing! Playtime is the best!"
+              "reply": "Playtime is the best!",
+              "full": "I like playing!"
             }
           ],
-          "fallback": "School is fun!"
+          "fallback": "School is fun!",
+          "echo": true
         },
         {
           "bix": "Have a happy day at school! Bye!",
@@ -856,7 +920,8 @@
                 "cakes",
                 "birthday cake"
               ],
-              "reply": "Cake! Here you are! Yummy!"
+              "reply": "Here you are! Yummy!",
+              "full": "I want cake, please!"
             },
             {
               "say": "ice cream",
@@ -868,7 +933,8 @@
                 "ice",
                 "cream"
               ],
-              "reply": "Ice cream! Here you are! Yummy!"
+              "reply": "Here you are! Yummy!",
+              "full": "I want ice cream, please!"
             }
           ],
           "fallback": "Party food is yummy!"
@@ -883,7 +949,8 @@
               "words": [
                 "red"
               ],
-              "reply": "A red balloon for you!"
+              "reply": "A red balloon for you!",
+              "full": "I want a red balloon!"
             },
             {
               "say": "blue",
@@ -891,7 +958,8 @@
               "words": [
                 "blue"
               ],
-              "reply": "A blue balloon for you!"
+              "reply": "A blue balloon for you!",
+              "full": "I want a blue balloon!"
             },
             {
               "say": "yellow",
@@ -899,7 +967,8 @@
               "words": [
                 "yellow"
               ],
-              "reply": "A yellow balloon for you!"
+              "reply": "A yellow balloon for you!",
+              "full": "I want a yellow balloon!"
             },
             {
               "say": "purple",
@@ -907,7 +976,8 @@
               "words": [
                 "purple"
               ],
-              "reply": "A purple balloon for you!"
+              "reply": "A purple balloon for you!",
+              "full": "I want a purple balloon!"
             }
           ],
           "fallback": "A balloon for you!"
@@ -925,7 +995,8 @@
                 "song",
                 "songs"
               ],
-              "reply": "Happy birthday to me! La la la! Thank you!"
+              "reply": "Happy birthday to me! La la la! Thank you!",
+              "full": "I want to sing a song!"
             },
             {
               "say": "play a game",
@@ -936,10 +1007,12 @@
                 "play",
                 "playing"
               ],
-              "reply": "Hooray! Games are fun!"
+              "reply": "Hooray! Games are fun!",
+              "full": "I want to play a game!"
             }
           ],
-          "fallback": "Parties are fun!"
+          "fallback": "Parties are fun!",
+          "echo": true
         },
         {
           "bix": "I love my birthday! Do you like parties?",
@@ -958,7 +1031,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Me too! Parties are great!"
+              "reply": "Me too! Parties are great!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -971,7 +1045,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! Cake is still yummy!"
+              "reply": "That's okay! Cake is still yummy!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "Parties are fun!"
@@ -1002,7 +1077,8 @@
                 "bear",
                 "ted"
               ],
-              "reply": "A teddy! Teddies are soft and nice!"
+              "reply": "Teddies are soft and nice!",
+              "full": "My favourite toy is a teddy!"
             },
             {
               "say": "a ball",
@@ -1012,7 +1088,8 @@
                 "balls",
                 "football"
               ],
-              "reply": "A ball! Let's play ball!"
+              "reply": "Let's play ball!",
+              "full": "My favourite toy is a ball!"
             },
             {
               "say": "a robot",
@@ -1021,7 +1098,8 @@
                 "robot",
                 "robots"
               ],
-              "reply": "A robot! Like me! Beep beep!"
+              "reply": "Like me! Beep beep!",
+              "full": "My favourite toy is a robot!"
             },
             {
               "say": "a car",
@@ -1031,7 +1109,8 @@
                 "cars",
                 "toy car"
               ],
-              "reply": "A car! Vroom, vroom!"
+              "reply": "Vroom, vroom!",
+              "full": "My favourite toy is a car!"
             },
             {
               "say": "a kite",
@@ -1040,10 +1119,12 @@
                 "kite",
                 "kites"
               ],
-              "reply": "A kite! Up in the sky!"
+              "reply": "Up in the sky!",
+              "full": "My favourite toy is a kite!"
             }
           ],
-          "fallback": "Toys are fun!"
+          "fallback": "Toys are fun!",
+          "echo": true
         },
         {
           "bix": "Is it big or small?",
@@ -1058,7 +1139,8 @@
                 "huge",
                 "large"
               ],
-              "reply": "Big! Wow!"
+              "reply": "Wow!",
+              "full": "It's big!"
             },
             {
               "say": "small",
@@ -1069,7 +1151,8 @@
                 "tiny",
                 "very small"
               ],
-              "reply": "Small! So cute!"
+              "reply": "So cute!",
+              "full": "It's small!"
             }
           ],
           "fallback": "I like it!"
@@ -1091,7 +1174,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Me too! Playing is fun!"
+              "reply": "Me too! Playing is fun!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -1104,7 +1188,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! Books are fun too!"
+              "reply": "That's okay! Books are fun too!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "Toys are fun!"
@@ -1138,7 +1223,8 @@
                 "giraffes",
                 "jiraf"
               ],
-              "reply": "A giraffe! It's very tall!"
+              "reply": "It's very tall!",
+              "full": "I can see a giraffe!"
             },
             {
               "say": "a crocodile",
@@ -1148,7 +1234,8 @@
                 "crocodiles",
                 "croc"
               ],
-              "reply": "A crocodile! It's long and green!"
+              "reply": "It's long and green!",
+              "full": "I can see a crocodile!"
             },
             {
               "say": "a hippo",
@@ -1158,7 +1245,8 @@
                 "hippos",
                 "hippopotamus"
               ],
-              "reply": "A hippo! It likes the water!"
+              "reply": "It likes the water!",
+              "full": "I can see a hippo!"
             },
             {
               "say": "a tiger",
@@ -1167,10 +1255,12 @@
                 "tiger",
                 "tigers"
               ],
-              "reply": "A tiger! It's orange and black!"
+              "reply": "It's orange and black!",
+              "full": "I can see a tiger!"
             }
           ],
-          "fallback": "The zoo is fun!"
+          "fallback": "The zoo is fun!",
+          "echo": true
         },
         {
           "bix": "Look at the monkey! What does it like to eat?",
@@ -1183,7 +1273,8 @@
                 "bananas",
                 "banana"
               ],
-              "reply": "Yes! Monkeys love bananas!"
+              "reply": "Yes! Monkeys love bananas!",
+              "full": "It likes bananas!"
             },
             {
               "say": "apples",
@@ -1192,7 +1283,8 @@
                 "apples",
                 "apple"
               ],
-              "reply": "Yes! Monkeys like apples too!"
+              "reply": "Yes! Monkeys like apples too!",
+              "full": "It likes apples!"
             }
           ],
           "fallback": "Monkeys like fruit!"
@@ -1227,7 +1319,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's right! Elephants can't fly. They can walk!"
+              "reply": "That's right! Elephants can't fly. They can walk!",
+              "full": "No, it can't."
             }
           ],
           "fallback": "Elephants can walk!"
@@ -1269,7 +1362,8 @@
                 "shirt",
                 "shirts"
               ],
-              "reply": "A T-shirt! Cool!"
+              "reply": "Cool!",
+              "full": "I want to wear a T-shirt!"
             },
             {
               "say": "a dress",
@@ -1278,7 +1372,8 @@
                 "dress",
                 "dresses"
               ],
-              "reply": "A dress! Lovely!"
+              "reply": "Lovely!",
+              "full": "I want to wear a dress!"
             },
             {
               "say": "jeans",
@@ -1288,7 +1383,8 @@
                 "jean",
                 "trousers"
               ],
-              "reply": "Jeans! Cool!"
+              "reply": "Cool!",
+              "full": "I want to wear jeans!"
             },
             {
               "say": "shoes",
@@ -1298,10 +1394,12 @@
                 "shoe",
                 "trainers"
               ],
-              "reply": "Shoes! Cool!"
+              "reply": "Cool!",
+              "full": "I want to wear shoes!"
             }
           ],
-          "fallback": "You look great!"
+          "fallback": "You look great!",
+          "echo": true
         },
         {
           "bix": "It's sunny and hot! Do you want a hat?",
@@ -1320,7 +1418,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Good idea! Here's your hat!"
+              "reply": "Good idea! Here's your hat!",
+              "full": "Yes, please!"
             },
             {
               "say": "No.",
@@ -1333,7 +1432,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "Okay! Let's drink lots of water then!"
+              "reply": "Okay! Let's drink lots of water then!",
+              "full": "No, thank you!"
             }
           ],
           "fallback": "Hats are good in the sun!"
@@ -1350,7 +1450,8 @@
                 "under",
                 "under the bed"
               ],
-              "reply": "Under the bed! Yes, here it is! Thank you!"
+              "reply": "Yes, here it is! Thank you!",
+              "full": "It's under the bed!"
             },
             {
               "say": "in the box",
@@ -1360,7 +1461,8 @@
                 "boxes",
                 "in the box"
               ],
-              "reply": "In the box! Yes, here it is! Thank you!"
+              "reply": "Yes, here it is! Thank you!",
+              "full": "It's in the box!"
             }
           ],
           "fallback": "Here it is! Thank you!"
@@ -1392,7 +1494,8 @@
               "words": [
                 "bus"
               ],
-              "reply": "The bus is fun!"
+              "reply": "The bus is fun!",
+              "full": "I go to school by bus!"
             },
             {
               "say": "By car",
@@ -1400,7 +1503,8 @@
               "words": [
                 "car"
               ],
-              "reply": "Vroom, vroom!"
+              "reply": "Vroom, vroom!",
+              "full": "I go to school by car!"
             },
             {
               "say": "By bike",
@@ -1409,7 +1513,8 @@
                 "bike",
                 "bicycle"
               ],
-              "reply": "Cycling is great exercise!"
+              "reply": "Cycling is great exercise!",
+              "full": "I go to school by bike!"
             },
             {
               "say": "I walk",
@@ -1418,10 +1523,12 @@
                 "walk",
                 "foot"
               ],
-              "reply": "Walking is good for you!"
+              "reply": "Walking is good for you!",
+              "full": "I walk to school!"
             }
           ],
-          "fallback": "That's a great way to go to school!"
+          "fallback": "That's a great way to go to school!",
+          "echo": true
         },
         {
           "bix": "What did you do yesterday?",
@@ -1457,7 +1564,8 @@
                 "sun",
                 "hot"
               ],
-              "reply": "Sunny! Let's play outside!"
+              "reply": "Let's play outside!",
+              "full": "It's sunny today!"
             },
             {
               "say": "Rainy",
@@ -1467,7 +1575,8 @@
                 "rain",
                 "raining"
               ],
-              "reply": "Rainy! Take your umbrella!"
+              "reply": "Take your umbrella!",
+              "full": "It's rainy today!"
             },
             {
               "say": "Cloudy",
@@ -1477,7 +1586,8 @@
                 "cloud",
                 "clouds"
               ],
-              "reply": "Cloudy! I can't see the sun!"
+              "reply": "I can't see the sun!",
+              "full": "It's cloudy today!"
             },
             {
               "say": "Windy",
@@ -1486,7 +1596,8 @@
                 "windy",
                 "wind"
               ],
-              "reply": "Windy! Let's fly a kite!"
+              "reply": "Let's fly a kite!",
+              "full": "It's windy today!"
             }
           ],
           "fallback": "Thank you!"
@@ -1513,7 +1624,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "Me too! I love swimming in the sea!"
+              "reply": "Me too! I love swimming in the sea!",
+              "full": "Yes, I do."
             },
             {
               "say": "No.",
@@ -1526,7 +1638,8 @@
                 "haven't",
                 "can't"
               ],
-              "reply": "That's okay! The park is fun too!"
+              "reply": "That's okay! The park is fun too!",
+              "full": "No, I don't."
             }
           ],
           "fallback": "The beach is fun!"
@@ -1541,7 +1654,8 @@
               "words": [
                 "zoo"
               ],
-              "reply": "The zoo! Let's see the lions!"
+              "reply": "Let's see the lions!",
+              "full": "I'd like to go to the zoo!"
             },
             {
               "say": "The park",
@@ -1549,10 +1663,12 @@
               "words": [
                 "park"
               ],
-              "reply": "The park! Let's play football!"
+              "reply": "Let's play football!",
+              "full": "I'd like to go to the park!"
             }
           ],
-          "fallback": "Both are fun!"
+          "fallback": "Both are fun!",
+          "echo": true
         },
         {
           "bix": "Bye! Have a lovely weekend!",
@@ -1578,7 +1694,8 @@
                 "foot ball",
                 "soccer"
               ],
-              "reply": "Football! Kick the ball!"
+              "reply": "Kick the ball!",
+              "full": "I like football!"
             },
             {
               "say": "basketball",
@@ -1588,7 +1705,8 @@
                 "basket ball",
                 "basket"
               ],
-              "reply": "Basketball! Bounce, bounce!"
+              "reply": "Bounce, bounce!",
+              "full": "I like basketball!"
             },
             {
               "say": "swimming",
@@ -1598,7 +1716,8 @@
                 "swim",
                 "swimming pool"
               ],
-              "reply": "Swimming! Splash, splash!"
+              "reply": "Splash, splash!",
+              "full": "I like swimming!"
             },
             {
               "say": "tennis",
@@ -1607,10 +1726,12 @@
                 "tennis",
                 "tenis"
               ],
-              "reply": "Tennis! Hit the ball!"
+              "reply": "Hit the ball!",
+              "full": "I like tennis!"
             }
           ],
-          "fallback": "Sport is great!"
+          "fallback": "Sport is great!",
+          "echo": true
         },
         {
           "bix": "Can you run faster than a dog?",
@@ -1665,7 +1786,8 @@
                 "sure",
                 "i did"
               ],
-              "reply": "Great! Playing outside is fun!"
+              "reply": "Great! Playing outside is fun!",
+              "full": "Yes, I did."
             },
             {
               "say": "No.",
@@ -1679,7 +1801,8 @@
                 "can't",
                 "didn't"
               ],
-              "reply": "That's okay! Maybe you can play today!"
+              "reply": "That's okay! Maybe you can play today!",
+              "full": "No, I didn't."
             }
           ],
           "fallback": "Playing outside is fun!"
@@ -1696,7 +1819,8 @@
                 "foot ball",
                 "soccer"
               ],
-              "reply": "Yes! A football is bigger!"
+              "reply": "Yes! A football is bigger!",
+              "full": "A football is bigger!"
             },
             {
               "say": "a tennis ball",
@@ -1740,7 +1864,8 @@
                 "colds",
                 "a cold"
               ],
-              "reply": "A cold! Atishoo! Oh dear!"
+              "reply": "Atishoo! Oh dear!",
+              "full": "You've got a cold!"
             },
             {
               "say": "a headache",
@@ -1750,7 +1875,8 @@
                 "head ache",
                 "head"
               ],
-              "reply": "A headache! Oh dear!"
+              "reply": "Oh dear!",
+              "full": "You've got a headache!"
             },
             {
               "say": "a temperature",
@@ -1761,7 +1887,8 @@
                 "fever",
                 "hot"
               ],
-              "reply": "A temperature! I am very hot! Oh dear!"
+              "reply": "I am very hot! Oh dear!",
+              "full": "You've got a temperature!"
             },
             {
               "say": "toothache",
@@ -1772,7 +1899,8 @@
                 "tooth",
                 "teeth"
               ],
-              "reply": "Toothache! Oh dear!"
+              "reply": "Oh dear!",
+              "full": "You've got toothache!"
             }
           ],
           "fallback": "Oh dear!"
@@ -1789,7 +1917,8 @@
                 "sleep",
                 "rest"
               ],
-              "reply": "Good idea! I can sleep in my bed."
+              "reply": "Good idea! I can sleep in my bed.",
+              "full": "You can go to bed!"
             },
             {
               "say": "drink water",
@@ -1798,7 +1927,8 @@
                 "water",
                 "drink"
               ],
-              "reply": "Good idea! Water is good for me."
+              "reply": "Good idea! Water is good for me.",
+              "full": "You can drink water!"
             },
             {
               "say": "eat soup",
@@ -1807,10 +1937,12 @@
                 "soup",
                 "eat"
               ],
-              "reply": "Good idea! Hot soup is yummy!"
+              "reply": "Good idea! Hot soup is yummy!",
+              "full": "You can eat soup!"
             }
           ],
-          "fallback": "Good idea! Thank you, doctor!"
+          "fallback": "Good idea! Thank you, doctor!",
+          "echo": true
         },
         {
           "bix": "Now I feel better! Can you say \"Get well soon\"?",
@@ -1835,7 +1967,8 @@
                 "sure",
                 "i did"
               ],
-              "reply": "You are a great doctor!"
+              "reply": "You are a great doctor!",
+              "full": "Yes, I did."
             },
             {
               "say": "No.",
@@ -1849,7 +1982,8 @@
                 "can't",
                 "didn't"
               ],
-              "reply": "That's okay! You helped me a lot!"
+              "reply": "That's okay! You helped me a lot!",
+              "full": "No, I didn't."
             }
           ],
           "fallback": "You are a great doctor!"
@@ -1879,7 +2013,8 @@
                 "sea",
                 "seaside"
               ],
-              "reply": "The beach! Sand and sea! Lovely!"
+              "reply": "Sand and sea! Lovely!",
+              "full": "I like going to the beach!"
             },
             {
               "say": "the mountains",
@@ -1888,7 +2023,8 @@
                 "mountain",
                 "mountains"
               ],
-              "reply": "The mountains! Big and high! Lovely!"
+              "reply": "Big and high! Lovely!",
+              "full": "I like going to the mountains!"
             },
             {
               "say": "the city",
@@ -1898,7 +2034,8 @@
                 "cities",
                 "town"
               ],
-              "reply": "The city! Lots of shops! Lovely!"
+              "reply": "Lots of shops! Lovely!",
+              "full": "I like going to the city!"
             }
           ],
           "fallback": "Holidays are lovely!"
@@ -1917,7 +2054,8 @@
                 "airplane",
                 "fly"
               ],
-              "reply": "By plane! Up in the sky!"
+              "reply": "Up in the sky!",
+              "full": "I like travelling by plane!"
             },
             {
               "say": "by train",
@@ -1926,7 +2064,8 @@
                 "train",
                 "trains"
               ],
-              "reply": "By train! Choo choo!"
+              "reply": "Choo choo!",
+              "full": "I like travelling by train!"
             },
             {
               "say": "by boat",
@@ -1936,7 +2075,8 @@
                 "boats",
                 "ship"
               ],
-              "reply": "By boat! Splash!"
+              "reply": "Splash!",
+              "full": "I like travelling by boat!"
             },
             {
               "say": "by car",
@@ -1945,10 +2085,12 @@
                 "car",
                 "cars"
               ],
-              "reply": "By car! Vroom, vroom!"
+              "reply": "Vroom, vroom!",
+              "full": "I like travelling by car!"
             }
           ],
-          "fallback": "Travelling is fun!"
+          "fallback": "Travelling is fun!",
+          "echo": true
         },
         {
           "bix": "Is a plane faster than a car?",
@@ -1967,7 +2109,8 @@
                 "i can",
                 "sure"
               ],
-              "reply": "That's right! Planes are very, very fast!"
+              "reply": "That's right! Planes are very, very fast!",
+              "full": "Yes, it is."
             },
             {
               "say": "No.",
@@ -1997,7 +2140,8 @@
                 "swim",
                 "swimming"
               ],
-              "reply": "You swam! Splash! Great!"
+              "reply": "You swam! Splash! Great!",
+              "full": "I swam in the sea!"
             },
             {
               "say": "I ate ice cream",
@@ -2009,7 +2153,8 @@
                 "ice",
                 "cream"
               ],
-              "reply": "Ice cream! Yummy! Great!"
+              "reply": "Ice cream! Yummy! Great!",
+              "full": "I ate ice cream!"
             },
             {
               "say": "I saw animals",
@@ -2020,7 +2165,8 @@
                 "saw",
                 "zoo"
               ],
-              "reply": "Animals! How exciting! Great!"
+              "reply": "Animals! How exciting! Great!",
+              "full": "I saw animals!"
             },
             {
               "say": "I played",
@@ -2030,7 +2176,8 @@
                 "play",
                 "playing"
               ],
-              "reply": "You played! What fun! Great!"
+              "reply": "You played! What fun! Great!",
+              "full": "I played!"
             }
           ],
           "fallback": "That sounds fun!"
@@ -2201,13 +2348,454 @@
             "banana",
             "clock"
           ]
+        },
+        {
+          "id": "bedroom",
+          "title": "In the Bedroom",
+          "sky": "#e2eafc",
+          "ground": "#d8c3a5",
+          "items": [
+            {
+              "word": "window",
+              "emoji": "🪟",
+              "x": 14,
+              "y": 18,
+              "size": 1.1,
+              "say": "a window"
+            },
+            {
+              "word": "lamp",
+              "emoji": "💡",
+              "x": 78,
+              "y": 18,
+              "size": 1,
+              "say": "a lamp"
+            },
+            {
+              "word": "bed",
+              "emoji": "🛏️",
+              "x": 26,
+              "y": 62,
+              "size": 1.6,
+              "say": "a bed"
+            },
+            {
+              "word": "teddy",
+              "emoji": "🧸",
+              "x": 52,
+              "y": 56,
+              "size": 1,
+              "say": "a teddy"
+            },
+            {
+              "word": "book",
+              "emoji": "📕",
+              "x": 68,
+              "y": 82,
+              "size": 1,
+              "say": "a book"
+            },
+            {
+              "word": "shoes",
+              "emoji": "👟",
+              "x": 42,
+              "y": 88,
+              "size": 1,
+              "say": "shoes"
+            },
+            {
+              "word": "robot",
+              "emoji": "🤖",
+              "x": 86,
+              "y": 62,
+              "size": 1.1,
+              "say": "a robot"
+            }
+          ],
+          "point": [
+            "bed",
+            "book",
+            "lamp",
+            "window"
+          ],
+          "name": [
+            "teddy",
+            "robot"
+          ]
+        },
+        {
+          "id": "beach",
+          "title": "At the Beach",
+          "sky": "#a2d2ff",
+          "ground": "#ffe8a3",
+          "items": [
+            {
+              "word": "sun",
+              "emoji": "☀️",
+              "x": 12,
+              "y": 14,
+              "size": 1.1,
+              "say": "the sun"
+            },
+            {
+              "word": "boat",
+              "emoji": "⛵",
+              "x": 42,
+              "y": 30,
+              "size": 1.2,
+              "say": "a boat"
+            },
+            {
+              "word": "fish",
+              "emoji": "🐠",
+              "x": 74,
+              "y": 38,
+              "size": 1,
+              "say": "a fish"
+            },
+            {
+              "word": "crab",
+              "emoji": "🦀",
+              "x": 22,
+              "y": 76,
+              "size": 1,
+              "say": "a crab"
+            },
+            {
+              "word": "shell",
+              "emoji": "🐚",
+              "x": 46,
+              "y": 86,
+              "size": 1,
+              "say": "a shell"
+            },
+            {
+              "word": "ball",
+              "emoji": "🏐",
+              "x": 64,
+              "y": 72,
+              "size": 1,
+              "say": "a ball"
+            },
+            {
+              "word": "ice cream",
+              "emoji": "🍦",
+              "x": 86,
+              "y": 78,
+              "size": 1,
+              "say": "an ice cream"
+            }
+          ],
+          "point": [
+            "boat",
+            "ball",
+            "shell",
+            "sun"
+          ],
+          "name": [
+            "fish",
+            "ice cream"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "On the Farm",
+          "sky": "#cdeaf7",
+          "ground": "#b7d97b",
+          "items": [
+            {
+              "word": "house",
+              "emoji": "🏠",
+              "x": 16,
+              "y": 34,
+              "size": 1.6,
+              "say": "a house"
+            },
+            {
+              "word": "tree",
+              "emoji": "🌳",
+              "x": 84,
+              "y": 36,
+              "size": 1.6,
+              "say": "a tree"
+            },
+            {
+              "word": "cow",
+              "emoji": "🐄",
+              "x": 30,
+              "y": 72,
+              "size": 1.3,
+              "say": "a cow"
+            },
+            {
+              "word": "duck",
+              "emoji": "🦆",
+              "x": 50,
+              "y": 86,
+              "size": 0.9,
+              "say": "a duck"
+            },
+            {
+              "word": "horse",
+              "emoji": "🐎",
+              "x": 56,
+              "y": 56,
+              "size": 1.3,
+              "say": "a horse"
+            },
+            {
+              "word": "sheep",
+              "emoji": "🐑",
+              "x": 72,
+              "y": 82,
+              "size": 1,
+              "say": "a sheep"
+            },
+            {
+              "word": "chicken",
+              "emoji": "🐔",
+              "x": 12,
+              "y": 86,
+              "size": 0.9,
+              "say": "a chicken"
+            }
+          ],
+          "point": [
+            "house",
+            "duck",
+            "horse",
+            "sheep"
+          ],
+          "name": [
+            "cow",
+            "tree",
+            "chicken"
+          ]
+        },
+        {
+          "id": "classroom",
+          "title": "In the Classroom",
+          "sky": "#fef3c7",
+          "ground": "#e0c9a6",
+          "items": [
+            {
+              "word": "clock",
+              "emoji": "🕘",
+              "x": 14,
+              "y": 16,
+              "size": 1,
+              "say": "a clock"
+            },
+            {
+              "word": "window",
+              "emoji": "🪟",
+              "x": 80,
+              "y": 20,
+              "size": 1.2,
+              "say": "a window"
+            },
+            {
+              "word": "teacher",
+              "emoji": "🧑‍🏫",
+              "x": 44,
+              "y": 34,
+              "size": 1.6,
+              "say": "a teacher"
+            },
+            {
+              "word": "book",
+              "emoji": "📗",
+              "x": 18,
+              "y": 70,
+              "size": 1,
+              "say": "a book"
+            },
+            {
+              "word": "pencil",
+              "emoji": "✏️",
+              "x": 40,
+              "y": 78,
+              "size": 1,
+              "say": "a pencil"
+            },
+            {
+              "word": "bag",
+              "emoji": "🎒",
+              "x": 64,
+              "y": 74,
+              "size": 1.2,
+              "say": "a bag"
+            },
+            {
+              "word": "chair",
+              "emoji": "🪑",
+              "x": 86,
+              "y": 74,
+              "size": 1.2,
+              "say": "a chair"
+            }
+          ],
+          "point": [
+            "teacher",
+            "window",
+            "pencil",
+            "chair"
+          ],
+          "name": [
+            "bag",
+            "book"
+          ]
+        },
+        {
+          "id": "street",
+          "title": "In the Street",
+          "sky": "#cddafd",
+          "ground": "#cfd4da",
+          "items": [
+            {
+              "word": "house",
+              "emoji": "🏠",
+              "x": 14,
+              "y": 38,
+              "size": 1.6,
+              "say": "a house"
+            },
+            {
+              "word": "shop",
+              "emoji": "🏪",
+              "x": 46,
+              "y": 34,
+              "size": 1.6,
+              "say": "a shop"
+            },
+            {
+              "word": "tree",
+              "emoji": "🌳",
+              "x": 82,
+              "y": 34,
+              "size": 1.5,
+              "say": "a tree"
+            },
+            {
+              "word": "car",
+              "emoji": "🚗",
+              "x": 22,
+              "y": 80,
+              "size": 1.2,
+              "say": "a car"
+            },
+            {
+              "word": "bus",
+              "emoji": "🚌",
+              "x": 52,
+              "y": 76,
+              "size": 1.5,
+              "say": "a bus"
+            },
+            {
+              "word": "motorbike",
+              "emoji": "🏍️",
+              "x": 82,
+              "y": 80,
+              "size": 1.2,
+              "say": "a motorbike"
+            }
+          ],
+          "point": [
+            "shop",
+            "bus",
+            "tree",
+            "motorbike"
+          ],
+          "name": [
+            "car",
+            "house"
+          ]
+        },
+        {
+          "id": "zoo",
+          "title": "At the Zoo",
+          "sky": "#c7f0e3",
+          "ground": "#d3e7a1",
+          "items": [
+            {
+              "word": "bird",
+              "emoji": "🦜",
+              "x": 12,
+              "y": 18,
+              "size": 1,
+              "say": "a bird"
+            },
+            {
+              "word": "monkey",
+              "emoji": "🐒",
+              "x": 80,
+              "y": 24,
+              "size": 1.2,
+              "say": "a monkey"
+            },
+            {
+              "word": "elephant",
+              "emoji": "🐘",
+              "x": 24,
+              "y": 58,
+              "size": 1.7,
+              "say": "an elephant"
+            },
+            {
+              "word": "giraffe",
+              "emoji": "🦒",
+              "x": 54,
+              "y": 48,
+              "size": 1.7,
+              "say": "a giraffe"
+            },
+            {
+              "word": "lion",
+              "emoji": "🦁",
+              "x": 82,
+              "y": 66,
+              "size": 1.2,
+              "say": "a lion"
+            },
+            {
+              "word": "snake",
+              "emoji": "🐍",
+              "x": 46,
+              "y": 88,
+              "size": 1,
+              "say": "a snake"
+            },
+            {
+              "word": "flower",
+              "emoji": "🌻",
+              "x": 12,
+              "y": 86,
+              "size": 0.9,
+              "say": "a flower"
+            }
+          ],
+          "point": [
+            "elephant",
+            "snake",
+            "bird",
+            "lion"
+          ],
+          "name": [
+            "giraffe",
+            "monkey"
+          ]
         }
       ],
       "questions": [
         "How old are you?",
         "What's your favourite colour?",
         "Have you got a pet?",
-        "What's your favourite food?"
+        "What's your favourite food?",
+        "What's your name?",
+        "Can you swim?",
+        "What's your favourite toy?",
+        "Who do you play with?"
       ]
     },
     "L3": {
@@ -2354,7 +2942,11 @@
         "What do you do after school?",
         "What's your favourite sport?",
         "What's your favourite animal? Why?",
-        "What did you do last weekend?"
+        "What did you do last weekend?",
+        "What do you like doing at the weekend?",
+        "What time do you go to bed?",
+        "Tell me about your bedroom.",
+        "What did you eat yesterday?"
       ]
     },
     "L4": {
@@ -2422,7 +3014,7 @@
         "title": "The Picnic",
         "panels": [
           {
-            "emoji": "👨‍👩‍👧☀️",
+            "emoji": "👩👧☀️",
             "model": "One sunny morning, the family went for a picnic."
           },
           {
@@ -2434,7 +3026,7 @@
             "model": "Suddenly, it started to rain."
           },
           {
-            "emoji": "🚗👨‍👩‍👧",
+            "emoji": "🚗👩👧",
             "model": "They ran back to the car and waited."
           },
           {
@@ -2447,7 +3039,11 @@
         "What did you do last weekend?",
         "What are you going to do in the summer holidays?",
         "What would you like to be when you grow up?",
-        "What's your favourite subject at school?"
+        "What's your favourite subject at school?",
+        "Have you ever been on a plane?",
+        "Tell me about your best friend.",
+        "Which is better, summer or winter? Why?",
+        "What will you do tomorrow?"
       ]
     }
   }

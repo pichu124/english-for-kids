@@ -1,0 +1,95 @@
+{
+  "id": "l0-body",
+  "level": "L0",
+  "topic": "body",
+  "order": 7,
+  "title": "Head to Feet",
+  "titleVi": "Cơ thể bé",
+  "icon": "👃",
+  "color": "#8fd46b",
+  "intro": "Hello! Let's find your nose!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Bubble block",
+    "style": "window",
+    "color": "#9bf6ff"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Body",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "eyes",
+      "sentence": "Blink, blink! Two eyes!",
+      "play": "Where are the eyes?"
+    },
+    {
+      "id": "nose",
+      "sentence": "Beep, beep! A nose!"
+    },
+    {
+      "id": "hands",
+      "sentence": "Clap, clap! Two hands!",
+      "play": "Where are the hands?"
+    },
+    {
+      "id": "feet",
+      "sentence": "Stamp, stamp! Two feet!",
+      "play": "Where are the feet?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Touch your nose!",
+      "emoji": "👃"
+    },
+    {
+      "say": "Clap your hands!",
+      "emoji": "👏"
+    },
+    {
+      "say": "Stamp your feet!",
+      "emoji": "🦶"
+    }
+  ],
+  "chant": {
+    "title": "Clap and Stamp",
+    "lines": [
+      {
+        "text": "Clap your hands, clap, clap, clap!",
+        "emoji": "👏"
+      },
+      {
+        "text": "Stamp your feet, stamp, stamp, stamp!",
+        "emoji": "🦶"
+      },
+      {
+        "text": "Touch your nose, beep, beep, beep!",
+        "emoji": "👃"
+      },
+      {
+        "text": "Close your eyes, sleep, sleep, sleep!",
+        "emoji": "😴"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Lúc tắm hoặc rửa tay, chạm vào mũi, tay, chân của con và hỏi. Con chỉ vào đúng là giỏi rồi.",
+    "say": "Where is your nose?"
+  },
+  "chat": {
+    "ask": "Can you clap your hands?",
+    "yes": "Clap, clap! Great clapping!",
+    "no": "That's okay! I can clap for you!"
+  }
+}

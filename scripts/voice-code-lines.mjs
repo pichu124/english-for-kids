@@ -195,7 +195,6 @@ export function sourceStrings(file, pattern) {
 /** Runs inside the page: every line the generators can make. `src` = strings read from the source in Node. */
 async function generate(src) {
   const C = await import('/src/content.ts');
-  const { placementWords } = await import('/src/screens/placement.ts');
   const { DAYS, WEATHER, FEELINGS } = await import('/src/screens/circle.ts');
   const { timeWords, SOUND_PAIRS } = await import('/src/screens/games2.ts');
   const G3 = await import('/src/screens/games3.ts');
@@ -213,7 +212,7 @@ async function generate(src) {
 
   // lessons, review, mock tests, Play Together: the unit's question and "Say:" with every word
   for (const lv of C.LEVELS) {
-    for (const t of C.topicsOfLevel(lv.id)) {
+    for (const t of C.topics.filter((x) => x.level === lv.id)) { // seasonal units too
       for (const w of t.words) {
         add(C.playPromptFor(t, w));
         add(C.askFor(w, lv.id));
@@ -223,7 +222,6 @@ async function generate(src) {
         add(`What's the word? ${w.text}! Find the letters!`);
       }
     }
-    for (const w of placementWords(lv.id)) add(`Where is the ${w.text}?`);
   }
 
   // gap sentences (lesson/gap.ts): "The cat is blank the box." when 🔊 is tapped, then the whole sentence
@@ -290,7 +288,7 @@ async function generate(src) {
     if (Array.isArray(v)) return v.forEach(walk);
     if (!v || typeof v !== 'object') return;
     if (Array.isArray(v.point)) {
-      if (v.title) add(`Look at this picture. It's ${v.title.replace(/^(In|At) the /, 'a ').toLowerCase()}.`);
+      if (v.title) add(`Look at this picture. It's ${v.title.replace(/^(In|At|On) the /, 'a ').toLowerCase()}.`);
       for (const word of v.point) add(`Where is the ${word}? Point to the ${word}. Yes! That's the ${word}.`);
     }
     if (Array.isArray(v.name) && Array.isArray(v.items))
@@ -301,6 +299,10 @@ async function generate(src) {
     Object.values(v).forEach(walk);
   };
   walk(talk);
+  // Tell Bix! (what Bix says while doing it) and the little missions of the finished day
+  for (const c of (await import('/src/screens/tell.ts')).COMMANDS) add(`${c.say} ${c.does}`);
+  const { missionLine } = await import('/src/screens/tonight.ts');
+  for (const m of Object.values((await import('/content/missions.json')).default)) add(missionLine(m));
   for (const P of Object.values(talk.practice)) {
     for (const sc of P.differences ?? []) add(`Find ${sc.items.filter((it) => it.b).length} differences in picture two!`);
     if (P.story) {

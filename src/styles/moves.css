@@ -1,0 +1,150 @@
+/* Bix's movements: .bix[data-move="…"]. Each has a still pose too (reduced motion shows the pose).
+   Arms hang down from the shoulder: rotating the right one clockwise brings the hand to the middle. */
+.bix[data-move] .bix-arm-l, .bix[data-move] .bix-arm-r { animation: none; transform: none; }
+.bix[data-move] .bix-all { animation: none; }
+.bix .mouth-sad, .bix .brows, .bix .tear { display: none; }
+.bix-leg { transform-box: fill-box; transform-origin: 50% 0; }
+
+.bix[data-move="clap"] .bix-arm-l { transform: rotate(-62deg); animation: mv-clap-l .42s ease-in-out infinite alternate; }
+.bix[data-move="clap"] .bix-arm-r { transform: rotate(62deg); animation: mv-clap-r .42s ease-in-out infinite alternate; }
+@keyframes mv-clap-l { from { transform: rotate(-18deg); } to { transform: rotate(-62deg); } }
+@keyframes mv-clap-r { from { transform: rotate(18deg); } to { transform: rotate(62deg); } }
+
+.bix[data-move="jump"] .bix-all { animation: mv-jump .8s cubic-bezier(.3, .6, .5, 1) infinite; }
+.bix[data-move="jump"] .bix-arm-l { transform: rotate(150deg); }
+.bix[data-move="jump"] .bix-arm-r { transform: rotate(-150deg); }
+.bix[data-move="jump"] .bix-shadow { transform-box: fill-box; transform-origin: center; animation: mv-shadow .8s ease-in-out infinite; }
+.bix-all { transform-box: view-box; transform-origin: 100px 270px; }
+@keyframes mv-jump { 0%, 100% { transform: scale(1.05, .93); } 20% { transform: none; } 50% { transform: translateY(-46px); } 80% { transform: none; } }
+@keyframes mv-shadow { 50% { transform: scale(.6); } }
+
+.bix[data-move="nose"] .bix-arm-r { transform: rotate(131deg); animation: mv-nose .9s ease-in-out infinite alternate; }
+@keyframes mv-nose { from { transform: rotate(118deg); } to { transform: rotate(134deg); } }
+
+.bix[data-move="ears"] .bix-arm-l { transform: rotate(168deg) translateY(-6px); }
+.bix[data-move="ears"] .bix-arm-r { transform: rotate(-168deg) translateY(-6px); }
+.bix[data-move="ears"] .bix-head { animation: mv-nod 1s ease-in-out infinite alternate; }
+@keyframes mv-nod { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+
+.bix[data-move="eyes"] .bix-arm-l { transform: rotate(-160deg); }
+.bix[data-move="eyes"] .bix-arm-r { transform: rotate(156deg); }
+
+.bix[data-move="mouth"] .mouth { display: none; }
+.bix[data-move="mouth"] .mouth-o { display: inline; transform-box: fill-box; transform-origin: center; transform: scale(1.5); animation: mv-aah 1s ease-in-out infinite alternate; }
+@keyframes mv-aah { from { transform: scale(1); } to { transform: scale(1.7); } }
+
+.bix[data-move="eat"] .bix-arm-r { transform: rotate(122deg); animation: mv-eat .7s ease-in-out infinite alternate; }
+@keyframes mv-eat { from { transform: rotate(92deg); } to { transform: rotate(124deg); } }
+
+.bix[data-move="shh"] .bix-arm-r { transform: rotate(122deg); }
+.bix[data-move="shh"] .bix-head { transform: rotate(-4deg); }
+
+.bix[data-move="stamp"] .bix-leg-l, .bix[data-move="run"] .bix-leg-l { animation: mv-leg .5s ease-in-out infinite alternate; }
+.bix[data-move="stamp"] .bix-leg-r, .bix[data-move="run"] .bix-leg-r { animation: mv-leg .5s ease-in-out infinite alternate-reverse; }
+.bix[data-move="stamp"] .bix-leg-l { transform: translateY(-16px); }
+@keyframes mv-leg { from { transform: translateY(-20px); } 60%, to { transform: none; } }
+
+.bix[data-move="wave"] .bix-arm-r { transform: rotate(-140deg); animation: wave .5s ease-in-out infinite alternate; }
+
+.bix[data-move="hug"] .bix-arm-l { transform: rotate(-78deg); animation: mv-hug-l 1.1s ease-in-out infinite alternate; }
+.bix[data-move="hug"] .bix-arm-r { transform: rotate(78deg); animation: mv-hug-r 1.1s ease-in-out infinite alternate; }
+.bix[data-move="hug"] .bix-all { animation: mv-sway 1.1s ease-in-out infinite alternate; }
+@keyframes mv-hug-l { from { transform: rotate(-20deg); } to { transform: rotate(-82deg); } }
+@keyframes mv-hug-r { from { transform: rotate(20deg); } to { transform: rotate(82deg); } }
+@keyframes mv-sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+
+.bix[data-move="stretch"] .bix-arm-l { transform: rotate(155deg); animation: mv-up-l 1.6s ease-in-out infinite alternate; }
+.bix[data-move="stretch"] .bix-arm-r { transform: rotate(-155deg); animation: mv-up-r 1.6s ease-in-out infinite alternate; }
+.bix[data-move="stretch"] .bix-all { animation: mv-long 1.6s ease-in-out infinite alternate; }
+@keyframes mv-up-l { from { transform: rotate(60deg); } to { transform: rotate(168deg); } }
+@keyframes mv-up-r { from { transform: rotate(-60deg); } to { transform: rotate(-168deg); } }
+@keyframes mv-long { from { transform: none; } to { transform: scaleY(1.06); } }
+
+.bix[data-move="sleep"] .eyes, .bix[data-move="eyes"] .eyes { display: none; }
+.bix[data-move="sleep"] .eyes-closed, .bix[data-move="eyes"] .eyes-closed, .bix[data-move="sleep"] .bix-zzz { display: inline; }
+.bix[data-move="sleep"] .bix-head { transform: rotate(9deg); }
+.bix[data-move="sleep"] .bix-all { animation: breathe 3.5s ease-in-out infinite; }
+.bix[data-move="sleep"] .bix-zzz { animation: float 2.5s ease-in-out infinite; }
+
+.bix[data-move="dance"] .bix-all { animation: mv-dance .9s ease-in-out infinite alternate; }
+.bix[data-move="dance"] .bix-arm-l { transform: rotate(120deg); animation: mv-dance-l .9s ease-in-out infinite alternate; }
+.bix[data-move="dance"] .bix-arm-r { transform: rotate(-30deg); animation: mv-dance-r .9s ease-in-out infinite alternate; }
+@keyframes mv-dance { from { transform: translateX(-12px) rotate(-6deg); } to { transform: translateX(12px) rotate(6deg); } }
+@keyframes mv-dance-l { from { transform: rotate(150deg); } to { transform: rotate(20deg); } }
+@keyframes mv-dance-r { from { transform: rotate(-20deg); } to { transform: rotate(-150deg); } }
+
+.bix[data-move="run"] .bix-all { animation: mv-run .5s ease-in-out infinite alternate; }
+.bix[data-move="run"] .bix-arm-l { transform: rotate(35deg); animation: mv-swing .5s ease-in-out infinite alternate; }
+.bix[data-move="run"] .bix-arm-r { transform: rotate(-35deg); animation: mv-swing .5s ease-in-out infinite alternate-reverse; }
+@keyframes mv-run { from { transform: rotate(5deg) translate(-5px, 0); } to { transform: rotate(5deg) translate(5px, -8px); } }
+@keyframes mv-swing { from { transform: rotate(-42deg); } to { transform: rotate(42deg); } }
+
+.bix[data-move="swim"] .bix-arm-l { transform: rotate(130deg); animation: mv-crawl 1.2s linear infinite; }
+.bix[data-move="swim"] .bix-arm-r { transform: rotate(-70deg); animation: mv-crawl 1.2s linear -.6s infinite; }
+.bix[data-move="swim"] .bix-all { animation: mv-sway .6s ease-in-out infinite alternate; }
+@keyframes mv-crawl { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+.bix[data-move="fly"] .bix-arm-l { transform: rotate(90deg); animation: mv-wing-l .7s ease-in-out infinite alternate; }
+.bix[data-move="fly"] .bix-arm-r { transform: rotate(-90deg); animation: mv-wing-r .7s ease-in-out infinite alternate; }
+.bix[data-move="fly"] .bix-all { animation: mv-fly 1.4s ease-in-out infinite alternate; }
+@keyframes mv-wing-l { from { transform: rotate(75deg); } to { transform: rotate(110deg); } }
+@keyframes mv-wing-r { from { transform: rotate(-75deg); } to { transform: rotate(-110deg); } }
+@keyframes mv-fly { from { transform: translateY(-10px) rotate(-5deg); } to { transform: translateY(-38px) rotate(5deg); } }
+
+.bix[data-move="kick"] .bix-leg-r { transform: rotate(-38deg); animation: mv-kick .8s ease-in-out infinite; }
+@keyframes mv-kick { 0%, 100% { transform: rotate(8deg); } 50% { transform: rotate(-48deg); } }
+
+.bix[data-move="hold"] .bix-arm-l { transform: rotate(-100deg); animation: mv-hold-l .8s ease-in-out infinite alternate; }
+.bix[data-move="hold"] .bix-arm-r { transform: rotate(100deg); animation: mv-hold-r .8s ease-in-out infinite alternate; }
+@keyframes mv-hold-l { from { transform: rotate(-40deg); } to { transform: rotate(-70deg); } }
+@keyframes mv-hold-r { from { transform: rotate(70deg); } to { transform: rotate(40deg); } }
+
+.bix[data-move="spin"] .bix-all { animation: mv-spin 1.2s ease-in-out infinite; }
+@keyframes mv-spin { 50% { transform: scaleX(-1); } }
+
+.bix[data-move="shiver"] .bix-all { animation: mv-shiver .16s linear infinite alternate; }
+.bix[data-move="shiver"] .bix-arm-l { transform: rotate(-70deg); }
+.bix[data-move="shiver"] .bix-arm-r { transform: rotate(70deg); }
+@keyframes mv-shiver { from { transform: translateX(-3px); } to { transform: translateX(3px); } }
+
+.bix[data-move="happy"] .bix-all { animation: jump .55s ease-in-out infinite; }
+.bix[data-move="happy"] .bix-arm-l { transform: rotate(150deg); }
+.bix[data-move="happy"] .bix-arm-r { transform: rotate(-150deg); }
+
+/* a real sad face (feelings), and a cross one (never at the child: only when the child names it) */
+.bix.is-sad .mouth, .bix[data-move="sad"] .mouth, .bix[data-move="angry"] .mouth { display: none; }
+.bix.is-sad .eyes-happy, .bix[data-move="sad"] .eyes-happy, .bix[data-move="angry"] .eyes-happy { display: none; }
+.bix.is-sad .eyes-open, .bix[data-move="sad"] .eyes-open, .bix[data-move="angry"] .eyes-open,
+.bix.is-sad .mouth-sad, .bix[data-move="sad"] .mouth-sad, .bix[data-move="angry"] .mouth-sad { display: inline; }
+.bix.is-sad .brows-sad, .bix[data-move="sad"] .brows-sad, .bix[data-move="angry"] .brows-angry { display: inline; }
+.bix.is-sad .tear, .bix[data-move="sad"] .tear { display: inline; animation: mv-tear 1.8s ease-in infinite; }
+.bix.is-sad .bix-head, .bix[data-move="sad"] .bix-head { transform: rotate(-5deg) translateY(4px); }
+@keyframes mv-tear { from { transform: translateY(-4px); opacity: 1; } to { transform: translateY(26px); opacity: 0; } }
+
+/* "Tell Bix!": Bix is big in the middle, the commands around the microphone */
+.tell-body { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 4vmin; padding: 1vmin 3vmin; }
+.tell-stage { flex: 0 0 40%; display: flex; justify-content: center; align-items: flex-end; padding-top: 8vmin; }
+.tell-stage .bix-svg { height: clamp(150px, 50vmin, 420px); }
+.tell-side { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2vmin; }
+.tell-q { margin: 0; font-size: clamp(22px, 4.4vmin, 40px); font-weight: 800; text-align: center; }
+.tell-chips { display: grid; grid-template-columns: repeat(2, minmax(96px, 180px)); gap: 2vmin; }
+.tell-chips .talk-chip.is-now { background: #d8f5c8; }
+@media (max-height: 480px) {
+  .tell-stage { padding-top: 0; }
+  .tell-stage .bix-svg { height: min(56vh, 220px); }
+  .tell-chips { grid-template-columns: repeat(4, minmax(72px, 110px)); gap: 8px; }
+}
+@media (orientation: portrait) { .tell-body { flex-direction: column; } .tell-stage { flex: none; } }
+
+/* the finished day on a phone: small ✓ cards, so the mission and the parents' question fit under them */
+@media (max-height: 480px) {
+  .today.is-over .today-body { align-items: flex-start; overflow-y: auto; }
+  .today.is-over .today-main { gap: 8px; padding-top: 12px; padding-bottom: 8px; }
+  .today.is-over .today-card { width: 60px; height: 52px; min-height: 0; padding: 4px; border-radius: 14px; }
+  .today.is-over .today-icon { font-size: 28px; }
+  .today.is-over .today-label { display: none; }
+  .today.is-over .today-check { width: 24px; height: 24px; top: -10px; right: -8px; font-size: 13px; border-width: 2px; }
+  .today.is-over .today-go { min-height: 56px; font-size: 20px; padding: 0 24px; }
+  .today.is-over .today-bix { padding-bottom: 8px; }
+  .tell-stage .bix-bubble { display: none; }
+}

@@ -1,21 +1,18 @@
 import { Bix } from '../art/bix';
 import { h } from '../lib/dom';
 import { sfx } from '../lib/sfx';
-import { applyPendingLevel, hasPendingLink, takePendingPart, takePendingUnit } from '../lib/level';
+import { applyPendingLevel, takePendingPart, takePendingUnit } from '../lib/level';
 import { limitReached, setCounting } from '../lib/usage';
 import type { Ctx } from '../router';
 import { primeSpeech } from '../lib/tts';
-import { getState, markWelcomed, needsWelcome, profileAnimal, profiles, switchProfile } from '../lib/storage';
+import { getState, needsWelcome, profileAnimal, profiles, switchProfile } from '../lib/storage';
 
 /** First screen: one big Play button. The tap also unlocks audio + speech on Android. */
 export function startScreen(ctx: Ctx): HTMLElement {
-  // first time on this device: the parents' set-up (a teacher's link goes straight to the lesson)
+  // first time on this device: the parents' set-up (one short card for a teacher's link)
   if (needsWelcome()) {
-    if (!hasPendingLink()) {
-      queueMicrotask(() => ctx.go('welcome'));
-      return h('main');
-    }
-    markWelcomed();
+    queueMicrotask(() => ctx.go('welcome'));
+    return h('main');
   }
   const bix = new Bix({ size: 'lg', bubble: false }).setMood('hello');
   const start = () => {

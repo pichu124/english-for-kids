@@ -1,6 +1,6 @@
 import { Bix } from '../art/bix';
 import { h } from '../lib/dom';
-import { learningDays } from '../lib/progress';
+import { isLearningDay, learningDays } from '../lib/progress';
 import { sfx } from '../lib/sfx';
 import { getState, today, update } from '../lib/storage';
 import { say } from '../lib/tts';
@@ -9,7 +9,7 @@ import { homeButton } from './widgets';
 import { sayNumber } from '../lib/numbers';
 
 /**
- * "My Garden": one plant for every day the child finished a lesson.
+ * "My Garden": one plant for every day of learning (a lesson, a story, sounds, a chat, a game).
  * A gentle habit loop — days off cost nothing, nothing ever wilts.
  */
 export const PLANTS = [
@@ -30,7 +30,7 @@ export const plantFor = (n: number) => PLANTS[n % PLANTS.length];
 
 export function gardenHasNew(): boolean {
   const s = getState();
-  return (s.days[today()]?.lessons ?? 0) > 0 && s.gardenSeen !== today();
+  return isLearningDay(s.days[today()]) && s.gardenSeen !== today();
 }
 
 export function gardenScreen(ctx: Ctx): HTMLElement {

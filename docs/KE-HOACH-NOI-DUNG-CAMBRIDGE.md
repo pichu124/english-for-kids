@@ -296,7 +296,7 @@ Tổng: **79 Unit**, **369 từ** trong ngân hàng từ. 🥁 là bài có vè.
 - `listen`, `say`, `tap-picture`; `read`, `spell` (Starters, tự thêm);
 - `do-it` (làm theo lệnh, không cần micro);
 - `chant` (vè theo nhịp trống, vòng 2 bé đọc theo);
-- **ôn bài cách quãng**: học xong một bài thì các từ vào hộp 1, hẹn ôn sau 1, 2, 4, 7, 14 ngày. Trả lời đúng ngay lần đầu thì lên hộp, sai thì về hộp 1. Khi có từ 3 từ đến hạn, màn hình chính hiện đảo **Review**.
+- **ôn bài cách quãng**: học xong một bài thì các từ vào hộp 1, hẹn ôn sau 1, 2, 4, 7, 14, 30, 60 ngày. Trả lời đúng ngay lần đầu thì lên hộp, sai thì về hộp 1. Khi có từ 3 từ đến hạn, màn hình chính hiện đảo **Review**.
 
 **Lịch sử các đợt:**
 - **Đợt 1:** hoạt động `do-it`, thêm 6 Unit, bản đồ vuốt ngang.

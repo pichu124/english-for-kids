@@ -31,7 +31,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Stamp like an elephant!",
+      "emoji": "🐘"
+    },
+    {
+      "say": "Stretch up tall like a giraffe!",
+      "emoji": "🦒"
+    },
+    {
+      "say": "Run like a zebra!",
+      "emoji": "🦓"
+    }
   ],
   "chant": {
     "title": "Zoo Chant",

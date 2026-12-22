@@ -39,6 +39,17 @@ const STATE = { childName: 'Shin', settings: { dailyLimitMin: 0, rate: .8 }, top
           if (rc.right > lim.right + 2 || rc.left < lim.left - 2 || rc.bottom > Math.max(lim.bottom, H) + 2 || rc.top < -2)
             bad.push(`${el.tagName.toLowerCase()}.${(el.className || '').toString().split(' ')[0]} "${(el.getAttribute('aria-label') || el.textContent || '').trim().slice(0, 24)}" [${Math.round(rc.left)},${Math.round(rc.top)} ${Math.round(rc.width)}x${Math.round(rc.height)}]`);
         }
+        // what the child must tap or read is not under something else (a bubble, the top bar)
+        for (const el of document.querySelectorAll('#app button, #app .story-ask, #app .cc-q, #app .talk-line, #app .tell-q')) {
+          const rc = el.getBoundingClientRect();
+          if (!rc.width || !el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }) || el.disabled) continue;
+          const x = rc.left + rc.width / 2, y = rc.top + rc.height / 2;
+          if (x < 0 || y < 0 || x > W || y > H) continue;
+          const box = clipped(el)?.getBoundingClientRect();
+          if (box && (x < box.left || x > box.right || y < box.top || y > box.bottom)) continue; // scrolled away
+          const top = document.elementFromPoint(x, y);
+          if (top && !el.contains(top) && !top.contains(el) && !top.closest('.confetti, .slow-turtle')) bad.push(`COVERED ${(el.className || '').toString().split(' ')[0]} "${(el.getAttribute('aria-label') || el.textContent || '').trim().slice(0, 24)}" by .${(top.className?.baseVal ?? top.className ?? '').toString().split(' ')[0] || top.tagName}`);
+        }
         const de = document.scrollingElement;
         return { hScroll: de.scrollWidth > W + 1 ? de.scrollWidth : 0, vScroll: de.scrollHeight > H + 1 ? de.scrollHeight : 0, bad: bad.slice(0, 12) };
       });
@@ -77,18 +88,30 @@ const STATE = { childName: 'Shin', settings: { dailyLimitMin: 0, rate: .8 }, top
     await p.locator('.btn-home').first().click({ force: true }); await p.locator('.dock-btn[aria-label="Games"]').click({ force: true }); await p.locator('[data-game=colour]').click({ force: true }); await check('colour');
     await p.locator('.btn-home').first().click({ force: true }); await p.locator('.dock-btn[aria-label="Games"]').click({ force: true }); await p.locator('[data-game=who]').click({ force: true }); await check('who');
     await p.locator('.btn-home').first().click({ force: true }); await p.locator('.dock-btn[aria-label="Stories"]').click({ force: true }); await p.locator('.story-book[data-story="story-animals"]').click({ force: true }); await check('story');
+    for (let i = 0; i < 60 && !(await p.locator('.story-quiz').count()); i++) { await p.locator('.story-next').click({ force: true, timeout: 400 }).catch(() => {}); await p.waitForTimeout(80); }
+    await check('story-quiz');
+    await p.locator('.btn-home').first().click({ force: true }); await p.locator('.dock-btn[aria-label="Games"]').click({ force: true }); await p.locator('[data-game=tell]').click({ force: true }); await p.waitForSelector('.tell-chips .talk-chip'); await check('tell');
+    // the finished day: small ✓ cards, the mission and the parents' question
+    await p.evaluate(() => { const st = JSON.parse(localStorage.getItem('efk.v1')); st.today = { day: new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10), finished: true, steps: [{ kind: 'hello', done: true }, { kind: 'review', done: true }, { kind: 'lesson', id: 'colors', done: true }, { kind: 'talk', id: 'chat:food', done: true }, { kind: 'fun', id: 'game:memory', done: true }] }; localStorage.setItem('efk.v1', JSON.stringify(st)); });
+    await p.goto(base); await p.locator('.btn-play').click({ force: true }); await p.waitForSelector('.home'); await p.locator('.home-today').click({ force: true }); await p.waitForSelector('.today.is-over .tonight'); await check('today-over');
     await p.goto(base + '/?unit=l2-zoo'); await p.locator('.btn-play').click({ force: true }); await p.waitForSelector('.listen'); await check('lesson-listen');
     for (let i = 0; i < 300 && !(await p.locator('.speak').count()); i++) { if (await p.locator('.btn-next:not([hidden])').count()) await p.locator('.btn-next:not([hidden])').click({ force: true }); await p.waitForTimeout(80); }
     await check('lesson-speak');
     for (let i = 0; i < 400 && !(await p.locator('.play .word-card-play').count()); i++) { if (await p.locator('.btn-next:not([hidden])').count()) await p.locator('.btn-next:not([hidden])').click({ force: true }); else if (await p.locator('.btn-mic.is-ready').count()) await p.locator('.btn-mic.is-ready').click({ force: true }); await p.waitForTimeout(80); }
     await check('lesson-play');
-    for (let i = 0; i < 400 && !(await p.locator('.chant').count()); i++) {
+    let didSeen = false;
+    for (let i = 0; i < 600 && !(await p.locator('.chant').count()); i++) {
+      if (await p.locator('.btn-did:not([hidden])').count()) {
+        if (!didSeen) { didSeen = true; await check('lesson-doit'); }
+        await p.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+      }
       if (await p.locator('.play').count()) { const said = (await p.evaluate(() => window.__spoken.at(-1) || '')).toLowerCase(); const cards = p.locator('.word-card-play:not(.is-faded):not(.is-right)'); for (let k = 0; k < await cards.count(); k++) { const l = (await cards.nth(k).getAttribute('aria-label')).toLowerCase(); if (said.includes(l)) { await cards.nth(k).click({ force: true }); break; } } }
       await p.waitForTimeout(80);
     }
     await check('lesson-chant');
     for (let i = 0; i < 600 && !(await p.locator('.reward-actions:not([hidden])').count()); i++) {
-      if (await p.locator('.btn-chant-done:not([hidden])').count()) await p.locator('.btn-chant-done').click({ force: true });
+      if (await p.locator('.btn-did:not([hidden])').count()) await p.locator('.btn-did:not([hidden])').click({ force: true, timeout: 500 }).catch(() => {});
+  else if (await p.locator('.btn-chant-done:not([hidden])').count()) await p.locator('.btn-chant-done').click({ force: true });
       await p.waitForTimeout(100);
     }
     await check('reward');

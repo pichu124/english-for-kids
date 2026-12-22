@@ -1,0 +1,103 @@
+{
+  "id": "l1-classroom",
+  "level": "L1",
+  "topic": "school",
+  "order": 9,
+  "title": "My Classroom",
+  "titleVi": "Lớp học của bé",
+  "icon": "🎒",
+  "color": "#8fd46b",
+  "intro": "Let's go to school!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Pencil block",
+    "style": "plain",
+    "color": "#ffca3a"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "My School",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bag",
+      "sentence": "This is my bag. I put my book in it!"
+    },
+    {
+      "id": "book",
+      "sentence": "Open your book! I like this book."
+    },
+    {
+      "id": "crayon"
+    },
+    {
+      "id": "scissors",
+      "play": "Where are the scissors?"
+    },
+    {
+      "id": "chair",
+      "sentence": "Sit on your chair!"
+    },
+    {
+      "id": "teacher",
+      "sentence": "This is my teacher. Hello, teacher!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Open your book!",
+      "emoji": "📖"
+    },
+    {
+      "say": "Draw a big circle in the air!",
+      "emoji": "🖍️"
+    },
+    {
+      "say": "Snip, snip with your fingers!",
+      "emoji": "✂️"
+    },
+    {
+      "say": "Put on your school bag!",
+      "emoji": "🎒"
+    }
+  ],
+  "chant": {
+    "title": "School Chant",
+    "lines": [
+      {
+        "text": "Put on your bag, let's go, go, go!",
+        "emoji": "🎒"
+      },
+      {
+        "text": "Open your book, nice and slow!",
+        "emoji": "📖"
+      },
+      {
+        "text": "Crayons, crayons, red and blue!",
+        "emoji": "🖍️"
+      },
+      {
+        "text": "Hello, teacher! How are you?",
+        "emoji": "👋"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Lúc soạn cặp cho con, cầm từng món lên và hỏi. Con tự bỏ món đó vào cặp.",
+    "say": "Is this your bag?"
+  },
+  "chat": {
+    "ask": "Do you like drawing?",
+    "yes": "Me too! Let's draw a rainbow!",
+    "no": "Okay! Books are fun too!"
+  }
+}

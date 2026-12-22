@@ -1,5 +1,5 @@
 import { Bix } from '../art/bix';
-import { LEVELS, topicsOfLevel, type Word } from '../content';
+import { LEVELS, playPromptFor, topicsOfLevel, type Word } from '../content';
 import { h, shuffle, wait } from '../lib/dom';
 import { testResults, passed, hasTest } from '../lib/mocktest';
 import { levelDone } from '../lib/progress';
@@ -37,6 +37,12 @@ export function placementWords(levelId: string): Word[] {
     }
   }
   return out;
+}
+
+/** The unit's own question ("Where are the shoes?", "Which picture shows \"happy\"?"), never "Where is the shoes?". */
+function questionFor(levelId: string, word: Word): string {
+  const t = topicsOfLevel(levelId).find((x) => x.words.includes(word));
+  return t ? playPromptFor(t, word) : `Where is the ${word.text}?`;
 }
 
 /** The level to learn: the first one not yet easy (3 of 4); 4–5 years with 0–1 right → 3–4 years. */
@@ -84,7 +90,7 @@ export function placementScreen(ctx: Ctx): HTMLElement {
     } else {
       opts = shuffle([target, ...others]).map((w) => h('button', { class: 'pl-card pop', 'data-word': w.text, 'aria-label': 'picture' }, wordPicture(w)));
       stage.replaceChildren(h('div', { class: 'pl-round', 'data-level': level, 'data-kind': 'listen', 'data-answer': target.text }, h('div', { class: 'pl-cards' }, opts), hear));
-      void bix.talk(`Where is the ${target.text}?`, 'idle', 'Listen 👂');
+      void bix.talk(questionFor(level, target), 'idle', 'Listen 👂');
     }
     for (;;) {
       const t = await once(reading ? opts : [...opts, hear]);

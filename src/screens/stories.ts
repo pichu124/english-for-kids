@@ -2,10 +2,10 @@ import { Bix } from '../art/bix';
 import { levelById, storiesOfLevel, storyById, topicById, type Story, type Word } from '../content';
 import { h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
-import { markKnown } from '../lib/progress';
+import { countActivity, markKnown } from '../lib/progress';
 import { choicesFor, hintAfter, recordTap } from '../lib/adapt';
 import { sfx } from '../lib/sfx';
-import { dayLog, getState, update } from '../lib/storage';
+import { dayLog, getState, today, update } from '../lib/storage';
 import { say, stopSpeaking } from '../lib/tts';
 import { readScore, tokenHits, wordHits } from '../lib/readcheck';
 import type { MicTurn } from './mic';
@@ -70,6 +70,8 @@ export function storyScreen(ctx: Ctx): HTMLElement {
   const unit = topicById(story.unit)!;
   const level = levelById(unit.level)!;
   let page = 0;
+  /** Third time with this book: the child reads each page, Bix only helps (🔊). */
+  const mineFirst = (getState().storiesRead?.[story.id] ?? 0) >= 2;
 
   const stage = h('section', { class: 'story-stage' });
   const dots = h('div', { class: 'story-dots', 'aria-hidden': 'true' }, story.pages.map(() => h('span')));
@@ -165,11 +167,12 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     );
     turn?.cancel(); // a page turn ends any reading turn on the previous page
     turn = null;
-    void readPage(words, p.text);
+    if (mineFirst && mine) mine.click();
+    else void readPage(words, p.text);
   };
 
   const quiz = async () => {
-    const bix = new Bix({ size: 'sm' }).setMood('happy');
+    const bix = new Bix({ size: 'sm', bubble: false }).setMood('happy');
     for (const [qi, q] of story.questions.entries()) {
       if (!ctx.alive()) return;
       const others = shuffle(unit.words.filter((w) => w.id !== q.answer.id)).slice(0, choicesFor(level, unit.words.length) - 1);
@@ -179,7 +182,9 @@ export function storyScreen(ctx: Ctx): HTMLElement {
         return c;
       });
       const again = h('button', { class: 'btn btn-round btn-sun btn-ear', 'aria-label': 'Listen again' }, h('span', { class: 'icon-speaker' }));
-      stage.replaceChildren(h('div', { class: 'story-quiz' }, h('div', { class: 'story-quiz-bix' }, bix.el), h('div', { class: 'play-cards' }, cards), again));
+      // the question has its own line above the cards (Bix's bubble used to cover two of them)
+      const ask = h('p', { class: 'story-ask', lang: 'en' }, level.showText ? q.ask : '👂');
+      stage.replaceChildren(h('div', { class: 'story-quiz' }, h('div', { class: 'story-quiz-bix' }, bix.el), h('div', { class: 'story-quiz-main' }, ask, h('div', { class: 'play-cards' }, cards)), again));
       again.onclick = () => (sfx.tap(), void bix.talk(q.ask, 'idle'));
       await bix.talk(qi === 0 ? `Let's see! ${q.ask}` : q.ask, 'idle', q.ask);
       let misses = 0;
@@ -213,9 +218,11 @@ export function storyScreen(ctx: Ctx): HTMLElement {
 
   const end = () => {
     if (!ctx.alive()) return;
+    countActivity();
     update((s) => {
       s.storiesRead ??= {};
       s.storiesRead[story.id] = (s.storiesRead[story.id] ?? 0) + 1;
+      s.storyLast = { ...(s.storyLast ?? {}), [story.id]: today() };
     });
     sfx.reward();
     confetti(document.body, 40);

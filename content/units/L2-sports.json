@@ -31,7 +31,22 @@
     "listen",
     "say",
     "tap-picture",
+    "do-it",
     "chant"
+  ],
+  "actions": [
+    {
+      "say": "Kick the football!",
+      "emoji": "⚽"
+    },
+    {
+      "say": "Throw the basketball!",
+      "emoji": "🏀"
+    },
+    {
+      "say": "Hit the tennis ball!",
+      "emoji": "🎾"
+    }
   ],
   "chant": {
     "title": "Sports Chant",

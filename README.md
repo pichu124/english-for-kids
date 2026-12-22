@@ -48,7 +48,7 @@ src/
     progress.ts     sticker, số bài đã học, ngày học, từ cho trò chơi
     adapt.ts        độ khó tự điều chỉnh của trò chọn hình
     memory.ts       Bix nhớ bài trước, câu hỏi trò chuyện mỗi ngày
-    review.ts       ôn tập ngắt quãng (Leitner)
+    review.ts       ôn tập ngắt quãng (Leitner: 1, 2, 4, 7, 14, 30, 60 ngày; ôn cả từ của bậc dưới)
     usage.ts        đếm phút học, giới hạn mỗi ngày
     sfx.ts          hiệu ứng âm thanh tổng hợp (không cần file)
     pwa.ts          đăng ký service worker, nút cài app
@@ -166,9 +166,16 @@ Câu ngắn, thì hiện tại, gọi nhân vật là "Bix" (không dùng he/she
   - **🧩 Grammar** (từ Starters): một câu có chỗ trống, chọn 2–3 từ nhỏ. Starters: a/an, cat/cats, is/are, he/she, can/can't, in/on/under; Movers thêm was/were, quá khứ, so sánh -er; Flyers thêm will, have … ever. Bix đọc câu, chọn xong thì đọc lại cả câu.
   - **🔢 Maths**: đếm (3–4 tuổi đến 5, 4–5 tuổi đến 10), cộng, bớt ("Bix eats two!"), nhóm nào nhiều hơn, nghe số (Starters 11–20, Movers phân biệt 13/30).
   - **🧺 Sort it!**: xếp 6 hình vào 2 giỏ (Animals hay Food?), rồi 3 lượt tìm hình khác loại (từ 4–5 tuổi). Chỉ dùng từ của bậc đang học và các bậc trước; bỏ những từ thuộc hai nhóm (chicken, orange…).
-  - **🎵 Songs**: mọi bài vè của các bài bé đã học (61 bài vè ở cả 5 bậc, có giai điệu khi bật nhạc); bài chưa học hiện ổ khoá, học xong thì mở.
+  - **🎵 Songs**: mọi bài vè của các bài bé đã học (67 bài vè ở cả 5 bậc, có giai điệu khi bật nhạc); bài chưa học hiện ổ khoá, học xong thì mở.
 - **📚 Little Books** (ABC → 🔊 Sounds → 📚): kệ sách gồm truyện nhỏ của mọi nhóm âm bé đã học xong (mỗi nhóm 1 truyện trong bài + 2 truyện thêm, tất cả chỉ dùng âm đã dạy và từ khó). Bé đọc lại hoặc tự đọc to (🎤); đọc xong có ⭐ trên bìa.
-- **Talk with Bix** có 19 cuộc trò chuyện (thêm trường học, sinh nhật, đồ chơi, sở thú, quần áo cho Starters; thể thao, chơi làm bác sĩ, kỳ nghỉ cho Movers).
+- **Talk with Bix** có 14 cuộc trò chuyện (có trường học, sinh nhật, đồ chơi, sở thú, quần áo cho Starters; thể thao, chơi làm bác sĩ, kỳ nghỉ cho Movers).
+- **🎤 What's this?** (bước 8–10 giây trong bài học, từ 4–5 tuổi, `src/screens/lesson/recall.ts`): chỉ có hình, bé tự nói từ cũ mà không nghe Bix nói trước. Khu bố mẹ đếm số từ bé tự nói được.
+- **Nói cả câu**: trong Talk, bé chọn "Blue" thì Bix nói "My favourite colour is blue!"; mỗi cuộc có một lần bé nói theo cả câu (trường `full` và `echo` trong `content/talk.json`).
+- **🧑‍🏫 Tell Bix!** (Games, `src/screens/tell.ts`): bé làm cô giáo, ra lệnh "Jump!", "Go to sleep!" thì Bix làm theo.
+- **Bix cử động** (`src/art/moves.ts`, `src/styles/moves.css`): Bix tự làm động tác của câu lệnh (vỗ tay, chạm mũi, ngủ…), đoán từ chữ trong câu.
+- **🔎 Nhiệm vụ nhỏ** (`content/missions.json`): học xong Hôm nay, Bix giao một việc ngoài màn hình ("Find something red! Show Mum or Dad!"), kèm dòng tiếng Việt.
+- **🏮 Bài theo mùa**: thêm `"season": "tet"` vào bài. Bài Tết (bậc 0 và 1) chỉ hiện quanh Tết Âm lịch; từ đã học vẫn được ôn quanh năm.
+- **Mở trong Zalo/Messenger** (`src/screens/inapp.ts`): app nhắc mở bằng Chrome, vì trình duyệt trong Zalo không có micro và dễ mất tiến độ.
 - **👋 Hello!** (bước đầu tiên của **Hôm nay**, khoảng 30 giây, `src/screens/circle.ts`): như giờ chào buổi sáng ở lớp: hôm nay thứ mấy (từ 4–5 tuổi; tới Starters ô hôm nay sáng lên), thời tiết, con thấy thế nào. Bix nói mẫu cả câu ("It's sunny!", "I'm tired.") để bé nói theo. Báo cáo tuần có mục **💛 Bé chào Bix mỗi ngày** (cảm xúc bé chọn từng ngày).
 - **🧭 Xếp bậc và lên bậc** (Khu bố mẹ → Bậc học, `src/screens/placement.ts`): bài xếp bậc khoảng 3 phút do bé làm (mỗi bậc 4 câu nghe chọn hình, từ Starters có 2 câu đọc chữ; đúng 3/4 thì sang bậc sau). Bé không bị báo đúng/sai; kết quả và nút chọn bậc hiện cho bố mẹ. Khi bé đạt bài thi thử hoặc học xong mọi bài của bậc, khu bố mẹ gợi ý **⬆️ Lên bậc tiếp theo** (bấm "Để sau" để ẩn).
 - **Nghĩa tiếng Việt cho bố mẹ**: mỗi từ trong ngân hàng có trường `vi` (ví dụ `"vi": "con voi"`). Chỉ hiện ở khu bố mẹ, báo cáo tuần, trang đáp án phiếu in và danh sách đọc Bingo; màn hình của bé vẫn hoàn toàn tiếng Anh.
@@ -184,7 +191,7 @@ Máy chưa có tiến độ nào thì app mở **màn chào cho bố mẹ** (`sr
 
 ## Hình emoji giống nhau trên mọi máy
 
-App kèm sẵn tệp `public/fonts/bix-emoji.woff2` (440 KB, chỉ các emoji app dùng, lấy từ **Noto Color Emoji** của Google, giấy phép SIL OFL 1.1 cho phép dùng thương mại, bản giấy phép kèm ở `public/fonts/LICENSE-bix-emoji.txt`), nên Samsung, Xiaomi hay máy Android cũ đều hiện cùng một hình, kể cả khi offline. Chrome 108+ và Firefox dùng tệp này; Safari (iPad/iPhone) vẫn dùng emoji của Apple. Thêm emoji mới vào nội dung thì tạo lại tệp: xem đầu `scripts/emoji-font.py` (bộ test `tests/emoji-font.test.ts` báo nếu quên).
+App kèm sẵn tệp `public/fonts/bix-emoji.woff2` (460 KB, chỉ các emoji app dùng, lấy từ **Noto Color Emoji** của Google, giấy phép SIL OFL 1.1 cho phép dùng thương mại, bản giấy phép kèm ở `public/fonts/LICENSE-bix-emoji.txt`), nên Samsung, Xiaomi hay máy Android cũ đều hiện cùng một hình, kể cả khi offline. Chrome 108+ và Firefox dùng tệp này; Safari (iPad/iPhone) vẫn dùng emoji của Apple. Thêm emoji mới vào nội dung thì tạo lại tệp: xem đầu `scripts/emoji-font.py` (bộ test `tests/emoji-font.test.ts` báo nếu quên).
 
 ## Giọng đọc của Bix (Emma, tạo sẵn)
 

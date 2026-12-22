@@ -1,0 +1,95 @@
+{
+  "id": "l0-tet",
+  "level": "L0",
+  "topic": "tet",
+  "order": 50,
+  "title": "Happy New Year",
+  "titleVi": "Tết của bé",
+  "icon": "🧧",
+  "color": "#ff8fa3",
+  "season": "tet",
+  "intro": "Happy New Year! Let's have fun!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Lucky block",
+    "style": "plain",
+    "color": "#e63946"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Celebrations",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "lucky-money",
+      "sentence": "Wow! Lucky money!",
+      "play": "Where's the lucky money?"
+    },
+    {
+      "id": "flower",
+      "sentence": "Sniff, sniff! A flower!"
+    },
+    {
+      "id": "rice-cake",
+      "sentence": "Yum, yum! A rice cake!"
+    },
+    {
+      "id": "sweets",
+      "sentence": "Yum! Sweets!",
+      "play": "Where are the sweets?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Smell the flower. Sniff, sniff!",
+      "emoji": "🌸"
+    },
+    {
+      "say": "Eat a rice cake. Yum, yum!",
+      "emoji": "😋"
+    },
+    {
+      "say": "Wave and say: Happy New Year!",
+      "emoji": "👋"
+    }
+  ],
+  "chant": {
+    "title": "New Year Chant",
+    "lines": [
+      {
+        "text": "Flower, flower, sniff, sniff, sniff!",
+        "emoji": "🌸"
+      },
+      {
+        "text": "Rice cake, rice cake, yum, yum, yum!",
+        "emoji": "😋"
+      },
+      {
+        "text": "Sweets, sweets, munch, munch, munch!",
+        "emoji": "🍬"
+      },
+      {
+        "text": "Happy New Year, clap, clap, clap!",
+        "emoji": "👏"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Khi con nhận lì xì, cùng con vẫy tay và nói câu này với ông bà. Con chỉ cần nói 'New Year' là giỏi rồi.",
+    "say": "Happy New Year!"
+  },
+  "chat": {
+    "ask": "Do you like sweets?",
+    "yes": "Yum! Sweets are so sweet!",
+    "no": "Okay! Rice cakes are yummy too!"
+  }
+}

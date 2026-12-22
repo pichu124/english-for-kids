@@ -12,6 +12,8 @@ export type WordStatus = {
   /** How the last success was judged. */
   by?: 'auto' | 'parent';
   tries: number;
+  /** Last day the child said it alone, from the picture only ("What's this?"). */
+  alone?: string;
   /** Picked the right picture first time in a tap game. */
   known?: boolean;
   /** Spelled it with letter tiles without a slip. */
@@ -58,6 +60,8 @@ export type DayLog = {
   letters?: number;
   /** Units whose worksheet was printed that day (a reprint is the same sheet). */
   sheetUnits?: string[];
+  /** Other activities finished (stories, games, chats, Tell Bix!…): they make a day of learning too. */
+  acts?: number;
   /** Hello! (first step of Today): the weather and the feeling the child picked. */
   circle?: { weather?: string; feel?: string };
 };
@@ -91,7 +95,7 @@ export type State = {
   days: Record<string, DayLog>;
   /** Extra minutes a parent granted today, keyed by date. */
   bonus: Record<string, number>;
-  /** Spaced review: per word key, its box (1–5) and next due date. */
+  /** Spaced review: per word key, its box (1–7) and next due date. */
   review: Record<string, { box: number; due: string }>;
   /** Bix's clothes: item id per slot (hat, neck, hand, color). */
   outfit?: Record<string, string>;
@@ -111,6 +115,11 @@ export type State = {
   /** Letters found right first time in the letter game (⭐ on the ABC board). */
   letters?: Record<string, boolean>;
   /** Stories read to the end, by story id. */
+/** Day each story was last read to the end; what the free slot of Today was last time without a new story. */
+  storyLast?: Record<string, string>;
+  lastFree?: 'story' | 'game';
+  /** The picture of the last speaking practice (never the same one twice in a row). */
+  lastScene?: string;
   storiesRead?: Record<string, number>;
   /** Last day the child looked at the garden (for the "new flower" glow). */
   gardenSeen?: string;
@@ -334,6 +343,9 @@ export function sanitizeState(raw: unknown): State {
   keep('tests', (x) => Array.isArray(x) && x.every((t: unknown) => isObj(t) && typeof t.day === 'string' && /^\d{4}-\d\d-\d\d$/.test(t.day) && isObj(t.score) && Object.values(t.score).every((v) => Array.isArray(v) && v.length === 2 && v.every((n) => typeof n === 'number' && n >= 0))));
   keep('letters', isObj);
   keep('storiesRead', isObj);
+  keep('storyLast', isObj);
+  keep('lastFree', (x) => x === 'story' || x === 'game');
+  keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');
   keep('levelHintHidden', (x) => typeof x === 'string');
   keep('placement', (x) => isObj(x) && typeof x.day === 'string' && typeof x.level === 'string' && isObj(x.score));
