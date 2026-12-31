@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "好，我吃一个苹果。",
-   "py": "hǎo wǒ chī yí gè píng guǒ",
+   "py": "hǎo wǒ chī yí ge píng guǒ",
    "vi": "Được, tôi ăn một quả táo."
   },
   {
@@ -140,7 +140,7 @@
    "vi": "táo",
    "ex": {
     "zh": "三个苹果",
-    "py": "sān gè píng guǒ",
+    "py": "sān ge píng guǒ",
     "vi": "ba quả táo"
    }
   },
@@ -163,7 +163,7 @@
    "vi": "cơm trắng",
    "ex": {
     "zh": "我要一个米饭。",
-    "py": "wǒ yào yí gè mǐ fàn",
+    "py": "wǒ yào yí ge mǐ fàn",
     "vi": "Cho tôi một bát cơm."
    }
   },
@@ -185,7 +185,7 @@
    "vi": "trứng gà",
    "ex": {
     "zh": "两个鸡蛋",
-    "py": "liǎng gè jī dàn",
+    "py": "liǎng ge jī dàn",
     "vi": "hai quả trứng"
    }
   },
@@ -207,7 +207,7 @@
    "vi": "cái cốc",
    "ex": {
     "zh": "这个杯子多少钱？",
-    "py": "zhè gè bēi zi duō shao qián",
+    "py": "zhè ge bēi zi duō shao qián",
     "vi": "Cái cốc này bao nhiêu tiền?"
    }
   },
@@ -238,7 +238,7 @@
    },
    {
     "zh": "我要两个面包。",
-    "py": "wǒ yào liǎng gè miàn bāo",
+    "py": "wǒ yào liǎng ge miàn bāo",
     "vi": "Cho tôi hai cái bánh mì."
    },
    {

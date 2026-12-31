@@ -1,7 +1,7 @@
 /** Small building blocks shared by the screens. */
-import { h, fromHTML, shuffle } from '../../src/lib/dom';
+import { h, fromHTML, shuffle, wait } from '../../src/lib/dom';
 import { isHan, toneOf } from './content';
-import { say } from './audio';
+import { hush, say } from './audio';
 import { face, groundOf, picture } from './art';
 
 const ICONS = {
@@ -99,14 +99,46 @@ export type Question = {
   answer: string;
   why?: () => Node | string;
   cols?: 1 | 2;
+  /** The options have an order of their own (the four tones). */
+  fixed?: boolean;
 };
 export type QuizResult = { right: number; total: number; byKey: Record<string, boolean> };
 
-/** One question at a time (`test`: no second try). A missed question comes back at the end; only the first try counts for the result. */
-export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) => void, progress?: (part: number) => void, test = false): void {
+/** Plays lines one after another; the same button stops it, and so does a tap inside `root`. */
+export function playAll(label: string, lines: { zh: string; v?: 'm' | 'f' }[], gap: number, root: HTMLElement, rows: HTMLElement[] = []): HTMLButtonElement {
+  let run = 0, on = false;
+  const light = (i: number) => rows.forEach((r, j) => r.classList.toggle('on', i === j));
+  const stop = () => { run++; on = false; b.textContent = label; light(-1); };
+  const b = btn(label, async () => {
+    if (on) { stop(); return hush(); }
+    const me = ++run;
+    on = true;
+    b.textContent = 'Dừng';
+    for (const [i, x] of lines.entries()) {
+      light(i);
+      rows[i]?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      await say(x.zh, { v: x.v });
+      if (me === run) await wait(gap);
+      if (me !== run || !root.isConnected) return;
+    }
+    stop();
+  }, 'ghost');
+  root.addEventListener('click', () => { if (on) stop(); });
+  return b;
+}
+
+/** A button that appears under the finger ignores the second half of a double tap. */
+const arm = (b: HTMLElement) => { b.style.pointerEvents = 'none'; setTimeout(() => { b.style.pointerEvents = ''; }, 350); return b; };
+
+const mark = (el: HTMLElement, n: 'check' | 'close', t: string) => el.append(h('span', { class: 'mark' }, icon(n), h('span', { class: 'sr' }, t)));
+/** Moves a screen reader to what is new, without moving the page. */
+export const tell = (el: HTMLElement | null) => { if (el) { el.tabIndex = -1; el.focus({ preventScroll: true }); } };
+
+/** One question at a time (`test`: no second try). A missed question comes back at the end; only the first try counts for the result, and `first` hears of it at once, so that leaving early loses nothing. */
+export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) => void, progress?: (part: number) => void, test = false, first?: (key: string, ok: boolean) => void): void {
   const queue = list.map((q) => ({ q, again: false }));
   const res: QuizResult = { right: 0, total: list.length, byKey: {} };
-  let n = 0;
+  let n = 0, moved = false;
   const show = () => {
     const cur = queue.shift();
     if (!cur) return done(res);
@@ -115,7 +147,8 @@ export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) 
     if (!again) n++;
     const foot = h('div', { class: 'foot', 'aria-live': 'polite' });
     let answered = false;
-    const opts = q.options.map((o) => {
+    const options = again && !q.fixed ? shuffle(q.options) : q.options;
+    const opts = options.map((o) => {
       const b = h('button', { class: 'opt', type: 'button', 'data-ok': o.value === q.answer ? '1' : null, onclick: () => pick(b, o.value) }, o.label());
       return b;
     });
@@ -123,17 +156,20 @@ export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) 
       if (answered) return;
       answered = true;
       const ok = v === q.answer;
-      if (!again) { if (ok) res.right++; if (q.key) res.byKey[q.key] = ok; }
+      if (!again) { if (ok) res.right++; if (q.key) { res.byKey[q.key] = ok; first?.(q.key, ok); } }
       if (!ok && !test) queue.push({ q, again: true });
-      for (const [i, el] of opts.entries()) { el.disabled = true; if (q.options[i].value === q.answer) el.classList.add('good'); }
-      if (!ok) b.classList.add('miss');
-      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, icon(ok ? 'check' : 'again'), ok ? 'Đúng rồi.' : test ? 'Chưa đúng.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
+      for (const [i, el] of opts.entries()) { el.disabled = true; if (options[i].value === q.answer) { el.classList.add('good'); mark(el, 'check', 'Đáp án đúng'); } }
+      if (!ok) { b.classList.add('miss'); mark(b, 'close', 'Bạn đã chọn'); }
+      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, icon(ok ? 'check' : 'again'), ok ? 'Đúng rồi.' : test ? 'Chưa đúng.' : 'Chưa đúng, câu này sẽ quay lại.'), !ok && !test && !q.why ? h('div', {}, 'Đáp án: ', options.find((o) => o.value === q.answer)!.label()) : null, q.why ? h('div', {}, q.why()) : null), arm(btn('Tiếp', show, 'main')));
       foot.querySelector('button')?.focus({ preventScroll: true });
       foot.scrollIntoView({ block: 'nearest' });
       if (q.audio && !ok) void say(q.audio);
     };
     host.replaceChildren(h('div', { class: 'quiz' }, again ? h('p', { class: 'hintline' }, 'Làm lại câu lúc nãy') : null, h('div', { class: 'prompt' }, q.prompt(), q.audio ? listenBtns(q.audio) : null), h('div', { class: `opts c${q.cols ?? 1}` }, opts), foot));
-    if (q.audio) void say(q.audio);
+    if (moved) tell(host.querySelector<HTMLElement>('.prompt'));
+    moved = true;
+    // without any voice the word is shown instead, so that nobody is marked down for silence
+    if (q.audio) void say(q.audio, { miss: () => { if (!answered && foot.isConnected && !host.querySelector('.unheard')) host.querySelector('.prompt')?.append(h('p', { class: 'unheard' }, han(q.audio!, 'mid'), h('small', {}, 'Chưa tải được giọng đọc, bạn đọc chữ thay nhé.'))); } });
   };
   show();
 }

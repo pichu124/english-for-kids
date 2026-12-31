@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "哪个是老师的电脑？",
-   "py": "nǎ gè shì lǎo shī de diàn nǎo",
+   "py": "nǎ ge shì lǎo shī de diàn nǎo",
    "vi": "Cái nào là máy tính của thầy ạ?"
   }
  ],
@@ -108,7 +108,7 @@
    "vi": "điện thoại di động",
    "ex": {
     "zh": "我有两个手机。",
-    "py": "wǒ yǒu liǎng gè shǒu jī",
+    "py": "wǒ yǒu liǎng ge shǒu jī",
     "vi": "Tôi có hai cái điện thoại."
    }
   },
@@ -131,7 +131,7 @@
    "vi": "cái bàn",
    "ex": {
     "zh": "这个桌子很大。",
-    "py": "zhè gè zhuō zi hěn dà",
+    "py": "zhè ge zhuō zi hěn dà",
     "vi": "Cái bàn này rất to."
    }
   },
@@ -142,7 +142,7 @@
    "vi": "cái ghế",
    "ex": {
     "zh": "那个椅子很好。",
-    "py": "nà gè yǐ zi hěn hǎo",
+    "py": "nà ge yǐ zi hěn hǎo",
     "vi": "Cái ghế kia rất tốt."
    }
   },
@@ -240,7 +240,7 @@
  "grammar": {
   "title": "这, 那, 哪 đi với lượng từ",
   "body": [
-   "Đứng một mình: 这是…, 那是…. Đứng trước danh từ thì cần **lượng từ**: 这**本**书, 那**个**桌子.",
+   "Đứng một mình: 这是…, 那是…. Đứng trước danh từ thì cần **lượng từ**: 这**本**书, 那**个**人.",
    "Khi đã rõ đang nói về đồ vật nào, bỏ luôn danh từ sau 的: 是我的 = của tôi."
   ],
   "examples": [
@@ -251,12 +251,12 @@
    },
    {
     "zh": "这个手机太贵了！",
-    "py": "zhè gè shǒu jī tài guì le",
+    "py": "zhè ge shǒu jī tài guì le",
     "vi": "Cái điện thoại này đắt quá!"
    },
    {
     "zh": "哪个是你的？",
-    "py": "nǎ gè shì nǐ de",
+    "py": "nǎ ge shì nǐ de",
     "vi": "Cái nào là của bạn?"
    }
   ],
@@ -321,7 +321,7 @@
   },
   {
    "zh": "哪个是老师的电脑？",
-   "py": "nǎ gè shì lǎo shī de diàn nǎo",
+   "py": "nǎ ge shì lǎo shī de diàn nǎo",
    "vi": "Cái nào là máy tính của thầy ạ?"
   }
  ],

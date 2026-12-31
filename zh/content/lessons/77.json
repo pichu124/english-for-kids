@@ -123,7 +123,7 @@
    "vi": "trả lời",
    "ex": {
     "zh": "这个题我不会答。",
-    "py": "zhè gè tí wǒ bú huì dá",
+    "py": "zhè ge tí wǒ bú huì dá",
     "vi": "Câu này tôi không biết trả lời."
    }
   },
@@ -145,7 +145,7 @@
    "vi": "lỗi sai, sai",
    "ex": {
     "zh": "这是一个很小的错误。",
-    "py": "zhè shì yí gè hěn xiǎo de cuò wù",
+    "py": "zhè shì yí ge hěn xiǎo de cuò wù",
     "vi": "Đây là một lỗi rất nhỏ."
    }
   },
@@ -157,7 +157,7 @@
    "ex": {
     "zh": "时间记得很准确。",
     "py": "shí jiān jì de hěn zhǔn què",
-    "vi": "Giờ giấc nhớ rất chính xác."
+    "vi": "Nhớ giờ rất chính xác."
    }
   },
   {
@@ -244,7 +244,7 @@
    "vi": "chỗ ngồi",
    "ex": {
     "zh": "这个座位有人吗？",
-    "py": "zhè gè zuò wèi yǒu rén ma",
+    "py": "zhè ge zuò wèi yǒu rén ma",
     "vi": "Chỗ này có ai ngồi không?"
    }
   },

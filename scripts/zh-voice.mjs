@@ -39,6 +39,7 @@ export function wanted() {
     if (b.type === 'pairs') b.pairs.flat().forEach((x) => add(x.zh, 'f', split(x.py)));
   }
   for (const l of all('lessons')) {
+    add(l.title);
     l.words.forEach((w) => { add(w.zh, 'f', split(w.py)); if (w.ex) add(w.ex.zh); });
     [...l.grammar.examples, ...l.speak].forEach((x) => add(x.zh));
     l.order.forEach((o) => add(o.parts.join('') + o.end));

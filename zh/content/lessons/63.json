@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "我尝尝……味道有点儿酸，但是真好喝！",
-   "py": "wǒ cháng cháng wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
+   "py": "wǒ cháng chang wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
    "vi": "Để tôi nếm… Vị hơi chua nhưng ngon thật!"
   },
   {
@@ -68,7 +68,7 @@
    "vi": "mùi vị",
    "ex": {
     "zh": "这个菜的味道怎么样？",
-    "py": "zhè gè cài de wèi dao zěn me yàng",
+    "py": "zhè ge cài de wèi dao zěn me yàng",
     "vi": "Món này mùi vị thế nào?"
    }
   },
@@ -101,7 +101,7 @@
    "vi": "cay",
    "ex": {
     "zh": "这个菜太辣了！",
-    "py": "zhè gè cài tài là le",
+    "py": "zhè ge cài tài là le",
     "vi": "Món này cay quá!"
    }
   },
@@ -179,7 +179,7 @@
    "vi": "dầu ăn, mỡ, xăng",
    "ex": {
     "zh": "这个菜油太多了。",
-    "py": "zhè gè cài yóu tài duō le",
+    "py": "zhè ge cài yóu tài duō le",
     "vi": "Món này nhiều dầu quá."
    }
   },
@@ -375,7 +375,7 @@
      "太"
     ],
     "answer": "稍微",
-    "vi": "Cái thùng này hơi nặng hơn một chút."
+    "vi": "Cái thùng này nặng hơn một chút."
    },
    {
     "q": "Câu nào đúng?",
@@ -436,7 +436,7 @@
   },
   {
    "zh": "我尝尝……味道有点儿酸，但是真好喝！",
-   "py": "wǒ cháng cháng wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
+   "py": "wǒ cháng chang wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
    "vi": "Để tôi nếm… Vị hơi chua nhưng ngon thật!"
   }
  ],

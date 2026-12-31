@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "没有，我有一个弟弟和一个妹妹。",
-   "py": "méi yǒu wǒ yǒu yí gè dì di hé yí gè mèi mei",
+   "py": "méi yǒu wǒ yǒu yí ge dì di hé yí ge mèi mei",
    "vi": "Không, tôi có một em trai và một em gái."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "em gái",
    "ex": {
     "zh": "我有两个妹妹。",
-    "py": "wǒ yǒu liǎng gè mèi mei",
+    "py": "wǒ yǒu liǎng ge mèi mei",
     "vi": "Tôi có hai em gái."
    }
   },
@@ -142,7 +142,7 @@
    "vi": "con, đứa trẻ",
    "ex": {
     "zh": "你有几个孩子？",
-    "py": "nǐ yǒu jǐ gè hái zi",
+    "py": "nǐ yǒu jǐ ge hái zi",
     "vi": "Bạn có mấy con?"
    }
   },
@@ -213,7 +213,7 @@
   "examples": [
    {
     "zh": "我有一个姐姐。",
-    "py": "wǒ yǒu yí gè jiě jie",
+    "py": "wǒ yǒu yí ge jiě jie",
     "vi": "Tôi có một chị gái."
    },
    {
@@ -223,7 +223,7 @@
    },
    {
     "zh": "你有几个朋友？",
-    "py": "nǐ yǒu jǐ gè péng you",
+    "py": "nǐ yǒu jǐ ge péng you",
     "vi": "Bạn có mấy người bạn?"
    }
   ],

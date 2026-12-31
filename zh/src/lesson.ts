@@ -1,12 +1,12 @@
 /** One lesson: review → dialogue → words → grammar → practice → speaking → writing → summary. */
 import HanziWriter from 'hanzi-writer';
-import { h, shuffle, wait } from '../../src/lib/dom';
+import { h, shuffle } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/shared/listen-core';
 import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, talks, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { due, finish, get, grade, learn, note, save } from './store';
 import { face, groundOf } from './art';
-import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, poster, quiz, type Question } from './ui';
+import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, playAll, poster, quiz, type Question } from './ui';
 
 type Step = { name: string; run: (host: HTMLElement, next: () => void, part: (p: number) => void) => void };
 const head = (title: string, sub?: string) => h('header', { class: 'steph' }, h('h1', {}, title), sub ? h('p', {}, sub) : null);
@@ -14,18 +14,23 @@ const head = (title: string, sub?: string) => h('header', { class: 'steph' }, h(
 const explain = (w: Word) => h('span', {}, hanzi(w.zh, w.py), ' ', w.vi);
 /** Word questions, used in lessons and reviews. Distractors come from words already met. */
 export function wordQuestion(w: Word, kind: 'nghe' | 'chu' | 'nghia' | 'thanh', pool: Word[]): Question {
+  // a word with neutral tones only has no tone to ask for
+  if (kind === 'thanh' && !w.py.split(' ').some((s) => toneOf(s) < 5)) kind = 'nghia';
   const base = { key: w.zh, answer: w.zh, why: () => explain(w) };
   if (kind === 'nghe') return { ...base, audio: w.zh, prompt: () => h('p', { class: 'ask' }, 'Bạn nghe thấy từ nào?'), options: shuffle([w, ...pick(w, pool)]).map((x) => ({ value: x.zh, label: () => x.vi })) };
   if (kind === 'nghia') return { ...base, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Từ này nghĩa là gì?'), han(w.zh, 'huge')), options: shuffle([w, ...pick(w, pool)]).map((x) => ({ value: x.zh, label: () => x.vi })) };
   if (kind === 'chu') return { ...base, cols: 2, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Chọn chữ đúng'), h('p', { class: 'mean' }, w.vi)), options: shuffle([w, ...pick(w, pool)]).map((x) => ({ value: x.zh, label: () => han(x.zh, 'mid') })) };
-  const syl = w.py.split(' '), i = syl.findIndex((s) => toneOf(s) < 5), t = toneOf(syl[i]);
+  const syl = w.py.split(' '), // of two third tones the first is said as a second: ask for the other one
+    i = syl.findIndex((s, k) => toneOf(s) < 5 && !(toneOf(s) === 3 && toneOf(syl[k + 1] ?? '') === 3)), t = toneOf(syl[i]);
   const alt = [1, 2, 3, 4].map((k) => syl.map((s, j) => (j === i ? withTone(plainPy(s), k) : s)).join(' '));
-  return { ...base, answer: alt[t - 1], cols: 2, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Từ này đọc thế nào?'), han(w.zh, 'huge'), h('p', { class: 'mean' }, w.vi)), options: alt.map((p) => ({ value: p, label: () => pinyin(p) })) };
+  return { ...base, answer: alt[t - 1], cols: 2, fixed: true, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Từ này đọc thế nào?'), han(w.zh, 'huge'), h('p', { class: 'mean' }, w.vi)), options: alt.map((p) => ({ value: p, label: () => pinyin(p) })) };
 }
 /** Three wrong answers, of the same length where possible. None can be mistaken for the right one, nor for each other. */
 export function pick(w: Word, pool: Word[]): Word[] {
-  const len = hanOf(w.zh).length, all = shuffle(pool.filter((x) => !!x.group === !!w.group)), out: Word[] = [];
-  for (const x of [...all.filter((x) => hanOf(x.zh).length === len), ...all.filter((x) => hanOf(x.zh).length !== len)]) {
+  const len = hanOf(w.zh).length, out: Word[] = [];
+  const near = (list: Word[]) => { const all = shuffle(list.filter((x) => !!x.group === !!w.group)); return [...all.filter((x) => hanOf(x.zh).length === len), ...all.filter((x) => hanOf(x.zh).length !== len)]; };
+  // the whole course steps in only when the pool runs dry
+  for (const x of [...near(pool), ...near(words)]) {
     if (out.length === 3) break;
     if (![w, ...out].some((y) => confusable(x, y))) out.push(x);
   }
@@ -33,21 +38,25 @@ export function pick(w: Word, pool: Word[]): Word[] {
 }
 /** Every recording a lesson needs. */
 export const linesOf = (l: Lesson): string[] => [
+  l.title,
   ...l.dialogue.flatMap((d) => (l.cast[d.who].v === 'm' ? [`${d.zh}|m`, d.zh] : [d.zh])),
   ...l.words.flatMap((w) => [w.zh, ...(w.ex ? [w.ex.zh] : [])]), ...l.grammar.examples.map((x) => x.zh), ...l.speak.map((x) => x.zh), ...l.order.map((o) => o.parts.join('') + o.end),
 ];
 /** Words met up to this lesson. */
 const met = (l: Lesson) => words.filter((w) => Number(w.lesson) <= Number(l.id));
 
+/** Words the learner has seen: wrong answers nobody has met give the right one away. */
+export const seen = (): Word[] => { const s = get(); return words.filter((w) => s.cards[w.zh] || s.done[`bai-${w.lesson}`]); };
 export function reviewQuestions(list: string[]): Question[] {
+  const pool = seen();
   const kinds = ['nghia', 'nghe', 'chu', 'thanh'] as const;
-  return list.flatMap((zh) => { const w = wordOf(zh); if (!w) return []; const k = kinds[((get().cards[zh]?.box ?? 1) - 1) % 4]; return [wordQuestion(w, k, words)]; });
+  return list.flatMap((zh) => { const w = wordOf(zh); if (!w) return []; const k = kinds[((get().cards[zh]?.box ?? 1) - 1) % 4]; return [wordQuestion(w, k, pool)]; });
 }
 
-const reviewStep = (list: string[]): Step => ({
-  name: 'Ôn',
-  run: (host, next, part) => quiz(host, reviewQuestions(list), (r) => { for (const [k, ok] of Object.entries(r.byKey)) grade(k, ok); next(); }, part),
-});
+const reviewStep = (list: string[]): Step => {
+  const graded = new Set<string>(); // coming back to this step must not count twice
+  return { name: 'Ôn', run: (host, next, part) => quiz(host, reviewQuestions(list), next, part, false, (k, ok) => { if (!graded.has(k)) { graded.add(k); grade(k, ok); } }) };
+};
 
 /** One turn of a conversation: the face of the speaker and what they say, A on the left, B on the right. */
 export const bubble = (side: 'A' | 'B', who: { name: string; v: 'm' | 'f' }, x: { zh: string; py: string; vi: string }, listen: Node = listenBtns(x.zh, who.v)) =>
@@ -56,24 +65,12 @@ export const bubble = (side: 'A' | 'B', who: { name: string; v: 'm' | 'f' }, x: 
 const dialogueStep = (l: Lesson): Step => ({
   name: 'Hội thoại',
   run: (host, next) => {
-    let run = 0;
     const rows = l.dialogue.map((d) => bubble(d.who as 'A' | 'B', l.cast[d.who], d));
     const box = h('ol', { class: 'dialogue' }, rows);
     const apply = () => { box.classList.toggle('nopy', !get().settings.pinyin); box.classList.toggle('novi', !get().settings.vi); };
     const toggle = (k: 'pinyin' | 'vi', label: string) => { const b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(get().settings[k]), onclick: () => { save((s) => { s.settings[k] = !s.settings[k]; }); b.setAttribute('aria-pressed', String(get().settings[k])); apply(); } }, label); return b; };
     apply();
-    const all = btn('Nghe cả đoạn', async () => {
-      const me = ++run;
-      for (const [i, d] of l.dialogue.entries()) {
-        if (me !== run || !box.isConnected) return;
-        rows.forEach((r, j) => r.classList.toggle('on', i === j));
-        rows[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-        await say(d.zh, { v: l.cast[d.who].v });
-        await wait(350);
-      }
-      rows.forEach((r) => r.classList.remove('on'));
-    }, 'ghost');
-    box.addEventListener('click', () => { run++; rows.forEach((r) => r.classList.remove('on')); });
+    const all = playAll('Nghe cả đoạn', l.dialogue.map((d) => ({ zh: d.zh, v: l.cast[d.who].v })), 350, box, rows);
     host.replaceChildren(poster(l.id, Object.values(l.cast).map((c) => [c.name, c.v])), head(l.titleVi, l.scene), h('div', { class: 'row' }, all, toggle('pinyin', 'Pinyin'), toggle('vi', 'Nghĩa')), box, l.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, l.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '', h('div', { class: 'foot' }, btn('Học từ mới', next, 'main')));
   },
 });
@@ -113,10 +110,11 @@ const grammarStep = (l: Lesson): Step => ({
     const g = l.grammar;
     const blank = (q: string) => q.split(/(___|[\u4e00-\u9fff，。？！]+)/).map((p) => (p === '___' ? h('span', { class: 'blank' }) : isHan(p[0] ?? '') ? han(p) : p));
     host.replaceChildren(head(g.title), h('div', { class: 'prose' }, g.body.map(para)), h('ul', { class: 'examples' }, g.examples.map(example)),
-      h('div', { class: 'foot' }, btn('Thử 2 câu', () => quiz(host, g.quiz.map((q) => ({
+      h('div', { class: 'foot' }, btn(`Thử ${g.quiz.length} câu`, () => quiz(host, g.quiz.map((q) => ({
         answer: q.answer, cols: 1 as const,
         prompt: () => h('div', {}, h('p', { class: q.plain ? 'ask' : 'fill' }, blank(q.q)), q.vi ? h('p', { class: 'mean' }, q.vi) : null),
         options: shuffle(q.options).map((o) => ({ value: o, label: () => han(o, 'mid') })),
+        why: q.q.includes('___') ? () => h('span', {}, blank(q.q.replace('___', q.answer))) : undefined,
       })), next, part), 'main')));
   },
 });
@@ -135,7 +133,8 @@ export function orderTask(host: HTMLElement, o: Lesson['order'][number], next: (
     foot.replaceChildren();
     if (placed.length < o.parts.length) return;
     const got = placed.map((x) => x.dataset.p).join('');
-    if (got === want || o.alt?.includes(got)) {
+    const flat = (s: string) => hanOf(s).join('');
+    if (flat(got) === flat(want) || o.alt?.some((x) => flat(x) === flat(got))) {
       over = true;
       line.classList.add('good');
       void say(want + o.end);
@@ -160,11 +159,10 @@ const practiceStep = (l: Lesson): Step => ({
     const line = shuffle(l.dialogue.filter((d) => hanOf(d.zh).length > 3))[0];
     qs.push({ audio: line.zh, answer: line.vi, prompt: () => h('p', { class: 'ask' }, 'Câu này nói gì?'), options: shuffle([line.vi, ...others(line.vi, l.dialogue.map((d) => d.vi), 2)]).map((v) => ({ value: v, label: () => v })), why: () => hanzi(line.zh, line.py) });
     const total = qs.length + l.order.length;
-    quiz(host, qs, (r) => {
-      for (const [k, ok] of Object.entries(r.byKey)) note(k, ok);
+    quiz(host, qs, () => {
       const go = (i: number) => { part((qs.length + i) / total); if (i < l.order.length) orderTask(host, l.order[i], () => go(i + 1)); else next(); };
       go(0);
-    }, (p) => part((p * qs.length) / total));
+    }, (p) => part((p * qs.length) / total), false, note);
   },
 });
 
@@ -213,7 +211,7 @@ const speakStep = (l: Lesson): Step => ({
       const foot = h('div', { class: 'foot two' }, btn(last ? 'Xong phần nói' : 'Câu tiếp', go, 'ghost'));
       const { mic, msg } = speaker(s, text, () => { foot.firstElementChild!.className = 'btn main'; });
       host.replaceChildren(head('Nói theo', `Câu ${i + 1}/${l.speak.length}`), h('div', { class: 'speak' }, text, h('p', { class: 'vi' }, s.vi), listenBtns(s.zh), recognitionSupported() ? mic : null, msg),
-        h('p', { class: 'small' }, 'Phần này chỉ kiểm tra âm, không chấm thanh điệu. Muốn soi thanh điệu, vào mục Phát âm.'), foot);
+        h('p', { class: 'small' }, 'Phần này chỉ kiểm tra âm, không chấm thanh điệu. Muốn soi thanh điệu, vào mục Soi giọng ở trang đầu.'), foot);
       void say(s.zh);
     };
     show(0);
@@ -261,36 +259,47 @@ function pyOf(c: string): string {
   return '';
 }
 
-const summaryStep = (l: Lesson): Step => ({
-  name: 'Tổng kết',
-  run: (host) => {
-    learn(l.words.map((w) => w.zh));
-    finish(`bai-${l.id}`);
+const summaryStep = (l: Lesson): Step => {
+  let counted = false;
+  return { name: 'Tổng kết', run: (host) => {
+    if (!counted) {
+      counted = true;
+      learn(l.words.map((w) => w.zh));
+      finish(`bai-${l.id}`);
+      save((s) => { if (s.at?.lesson === l.id) delete s.at; });
+      void navigator.storage?.persist?.().catch(() => undefined);
+    }
     const nx = lessons[lessons.indexOf(l) + 1];
     const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ id: r.id, href: `#/doc/${r.id}`, t: r.titleVi, k: 'Đọc truyện' })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ id: s.id, href: `#/noi/${s.id}`, t: s.titleVi, k: 'Tình huống' })), ...talks.filter((s) => String(s.after) === l.id).map((s) => ({ id: s.id, href: `#/nghe/${s.id}`, t: s.titleVi, k: 'Nghe tốc độ thật' }))];
     host.replaceChildren(poster(l.id, Object.values(l.cast).map((c) => [c.name, c.v]), 'done'), head(`Xong bài ${l.id}`, l.goal), h('p', {}, `${l.words.length} từ của bài này đã vào sổ. Ngày mai quay lại ôn vài phút là nhớ lâu.`),
       more.length ? h('div', { class: 'also' }, h('p', {}, 'Bạn vừa đủ từ cho:'), h('ul', { class: 'covers slim' }, more.map((m) => cover(m.href, m.id, m.t, m.k)))) : '',
       h('ul', { class: 'wordlist' }, l.words.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi), iconBtn('play', `Nghe ${w.zh}`, () => void say(w.zh))))),
       h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), nx ? h('a', { class: 'btn main', href: `#/bai/${nx.id}` }, `Bài ${nx.id}: ${nx.titleVi}`) : null));
-  },
-});
+  } };
+};
 
 export function lessonScreen(l: Lesson, app: HTMLElement): void {
   void fetchLines(linesOf(l));
   const old = due().filter((zh) => !l.words.some((w) => w.zh === zh)).slice(0, 8);
   const steps = [...(old.length ? [reviewStep(old)] : []), dialogueStep(l), wordsStep(l), grammarStep(l), practiceStep(l), speakStep(l), ...(get().settings.write ? [writeStep(l)] : []), summaryStep(l)];
+  const at = get().at, left = at?.lesson === l.id ? steps.findIndex((s) => s.name === at.step) : -1, from = left >= 0 ? left : old.length ? 1 : 0;
   const host = h('main', { class: 'step', style: `--g:${groundOf(l.id)}` });
   const bars = steps.map((s, i) => h('button', { class: 'seg', type: 'button', title: s.name, 'aria-label': `Bước ${i + 1}: ${s.name}`, onclick: () => open(i) }, h('i', {})));
   const name = h('span', { class: 'stepname' });
+  // the summary marks the lesson as learnt, so a stray tap on the bar must not open it
+  const end = bars[steps.length - 1];
+  end.disabled = !get().done[`bai-${l.id}`];
   const open = (i: number) => {
+    if (i === steps.length - 1) end.disabled = false;
+    else if (steps[i].name !== 'Ôn') save((s) => { s.at = { lesson: l.id, step: steps[i].name }; });
     hush();
     cancelListening();
     name.textContent = steps[i].name;
     const set = (p: number) => (bars[i].firstElementChild as HTMLElement).style.setProperty('--p', String(p));
     bars.forEach((b, j) => { b.classList.toggle('past', j < i); b.classList.toggle('now', j === i); (b.firstElementChild as HTMLElement).style.setProperty('--p', '0'); if (j === i) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
     scrollTo(0, 0);
-    steps[i].run(host, () => open(i + 1), (p) => set(p));
+    steps[i].run(host, () => open(steps[i].name === 'Ôn' ? from : i + 1), (p) => set(p));
   };
   app.replaceChildren(h('div', { class: 'top' }, h('a', { class: 'ibtn', href: '#/', 'aria-label': 'Thoát bài học' }, icon('close')), h('div', { class: 'segs' }, bars), name), host);
-  open(0);
+  open(old.length ? 0 : from);
 }

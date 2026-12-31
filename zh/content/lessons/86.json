@@ -68,7 +68,7 @@
    "vi": "khảo sát, điều tra",
    "ex": {
     "zh": "我们做了一个调查。",
-    "py": "wǒ men zuò le yí gè diào chá",
+    "py": "wǒ men zuò le yí ge diào chá",
     "vi": "Chúng tôi làm một cuộc khảo sát."
    },
    "note": "Ở từ này 调 đọc diào."
@@ -235,7 +235,7 @@
    "vi": "trong đó",
    "ex": {
     "zh": "班里有二十个人，其中五个是男生。",
-    "py": "bān lǐ yǒu èr shí gè rén qí zhōng wǔ gè shì nán shēng",
+    "py": "bān lǐ yǒu èr shí ge rén qí zhōng wǔ ge shì nán shēng",
     "vi": "Lớp có hai mươi người, trong đó năm bạn nam."
    }
   },
@@ -246,7 +246,7 @@
    "vi": "chia thành",
    "ex": {
     "zh": "考试分为三个部分。",
-    "py": "kǎo shì fēn wéi sān gè bù fen",
+    "py": "kǎo shì fēn wéi sān ge bù fen",
     "vi": "Bài thi chia thành ba phần."
    }
   },
@@ -325,7 +325,7 @@
    "vi": "trung niên",
    "ex": {
     "zh": "他是一个中年人。",
-    "py": "tā shì yí gè zhōng nián rén",
+    "py": "tā shì yí ge zhōng nián rén",
     "vi": "Ông ấy là người trung niên."
    }
   },
@@ -336,7 +336,7 @@
    "vi": "thiếu niên",
    "ex": {
     "zh": "那个少年很勇敢。",
-    "py": "nà gè shào nián hěn yǒng gǎn",
+    "py": "nà ge shào nián hěn yǒng gǎn",
     "vi": "Cậu thiếu niên đó rất dũng cảm."
    }
   },
@@ -397,7 +397,7 @@
    },
    {
     "zh": "这个箱子是那个的三倍大。",
-    "py": "zhè gè xiāng zi shì nà gè de sān bèi dà",
+    "py": "zhè ge xiāng zi shì nà ge de sān bèi dà",
     "vi": "Cái thùng này to gấp ba cái kia."
    },
    {

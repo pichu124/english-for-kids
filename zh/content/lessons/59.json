@@ -2,7 +2,7 @@
  "id": "59",
  "level": 3,
  "title": "用这个方法很简单",
- "titlePy": "yòng zhè gè fāng fǎ hěn jiǎn dān",
+ "titlePy": "yòng zhè ge fāng fǎ hěn jiǎn dān",
  "titleVi": "Cách làm và ý kiến",
  "goal": "Chỉ cách làm, nói dễ khó, cần hay không.",
  "scene": "Tiểu Mỹ hỏi Lan bí quyết nhớ chữ Hán.",
@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "其实很容易，我用一个简单的方法。",
-   "py": "qí shí hěn róng yì wǒ yòng yí gè jiǎn dān de fāng fǎ",
+   "py": "qí shí hěn róng yì wǒ yòng yí ge jiǎn dān de fāng fǎ",
    "vi": "Thật ra dễ mà, tớ dùng một cách đơn giản."
   },
   {
@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "先懂得每个部分的意思，再写三遍，当然还要常复习。",
-   "py": "xiān dǒng de měi gè bù fen de yì si zài xiě sān biàn dāng rán hái yào cháng fù xí",
+   "py": "xiān dǒng de měi ge bù fen de yì si zài xiě sān biàn dāng rán hái yào cháng fù xí",
    "vi": "Hiểu nghĩa từng phần trước, rồi viết ba lượt, đương nhiên còn phải ôn thường xuyên."
   },
   {
@@ -62,7 +62,7 @@
    "vi": "phương pháp, cách",
    "ex": {
     "zh": "这个方法很好。",
-    "py": "zhè gè fāng fǎ hěn hǎo",
+    "py": "zhè ge fāng fǎ hěn hǎo",
     "vi": "Phương pháp này rất hay."
    }
   },
@@ -73,7 +73,7 @@
    "vi": "đơn giản",
    "ex": {
     "zh": "这个问题很简单。",
-    "py": "zhè gè wèn tí hěn jiǎn dān",
+    "py": "zhè ge wèn tí hěn jiǎn dān",
     "vi": "Câu hỏi này rất đơn giản."
    }
   },
@@ -151,7 +151,7 @@
    "vi": "thế nào, cách nào",
    "ex": {
     "zh": "这个字怎样写？",
-    "py": "zhè gè zì zěn yàng xiě",
+    "py": "zhè ge zì zěn yàng xiě",
     "vi": "Chữ này viết thế nào?"
    }
   },
@@ -263,7 +263,7 @@
    },
    {
     "zh": "对孩子来说，这个太贵了。",
-    "py": "duì hái zi lái shuō zhè gè tài guì le",
+    "py": "duì hái zi lái shuō zhè ge tài guì le",
     "vi": "Với trẻ con, cái này đắt quá."
    },
    {
@@ -326,7 +326,7 @@
   },
   {
    "zh": "其实很容易，我用一个简单的方法。",
-   "py": "qí shí hěn róng yì wǒ yòng yí gè jiǎn dān de fāng fǎ",
+   "py": "qí shí hěn róng yì wǒ yòng yí ge jiǎn dān de fāng fǎ",
    "vi": "Thật ra dễ mà, tớ dùng một cách đơn giản."
   },
   {

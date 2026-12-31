@@ -12,7 +12,7 @@ export function toneQuestions(tones: number[], n: number): Question[] {
   return shuffle(Array.from({ length: n }, (_, i) => tones[i % tones.length])).map((t, i) => {
     const base = bases[i % bases.length], zh = toneSets[base][t - 1];
     return {
-      audio: zh, answer: String(t), cols: 2 as const,
+      audio: zh, answer: String(t), cols: 2 as const, fixed: true,
       prompt: () => h('p', { class: 'ask' }, 'Bạn nghe thanh nào?'),
       options: tones.map((k) => ({ value: String(k), label: () => h('span', { class: 'toneopt' }, contour([k]), pinyin(withTone(base, k))) })),
       why: () => h('span', {}, hanzi(zh, withTone(base, t)), ` thanh ${t}`),
@@ -33,7 +33,9 @@ export function pairQuestions(pairs: [Syl, Syl][], n: number): Question[] {
 
 function quizBlock(make: () => Question[], label: string): HTMLElement {
   const host = h('section', { class: 'quizbox' });
-  const start = () => quiz(host, make(), (r) => host.replaceChildren(h('p', { class: 'ask' }, `Đúng ngay lần đầu ${r.right}/${r.total} câu.`), h('p', {}, r.right >= r.total * 0.8 ? 'Tai bạn bắt được rồi.' : 'Nghe thêm một lượt nữa, tai sẽ quen dần.'), btn('Luyện lượt nữa', start)));
+  // the bar at the bottom of the page steps aside: it would cover the answers
+  const busy = (on: boolean) => { host.closest('.step')?.classList.toggle('busy', on); host.scrollIntoView({ block: 'start' }); };
+  const start = () => { quiz(host, make(), (r) => { host.replaceChildren(h('p', { class: 'ask' }, `Đúng ngay lần đầu ${r.right}/${r.total} câu.`), h('p', {}, r.right >= r.total * 0.8 ? 'Tai bạn bắt được rồi.' : 'Nghe thêm một lượt nữa, tai sẽ quen dần.'), btn('Luyện lượt nữa', start)); busy(false); }); busy(true); };
   host.append(h('p', { class: 'ask' }, label), btn('Bắt đầu', start, 'main'));
   return host;
 }

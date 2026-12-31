@@ -2,7 +2,7 @@
  "id": "53",
  "level": 3,
  "title": "咱们一块儿过新年",
- "titlePy": "zán men yí kuài r guo xīn nián",
+ "titlePy": "zán men yí kuài r guò xīn nián",
  "titleVi": "Lễ tết và ngày nghỉ",
  "goal": "Nói ngày lễ, hẹn đi chơi, nói hôm kia, ngày kia.",
  "scene": "Lan mời Tiểu Mỹ ăn Tết.",
@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "这个假期我不想出门，休假就是要休息。",
-   "py": "zhè gè jià qī wǒ bù xiǎng chū mén xiū jià jiù shì yào xiū xi",
+   "py": "zhè ge jià qī wǒ bù xiǎng chū mén xiū jià jiù shì yào xiū xi",
    "vi": "Kỳ nghỉ này tôi không muốn ra ngoài, nghỉ phép là để nghỉ."
   },
   {
@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "真有意思！每个国家的节日都不一样。",
-   "py": "zhēn yǒu yì si měi gè guó jiā de jié rì dōu bù yí yàng",
+   "py": "zhēn yǒu yì si měi ge guó jiā de jié rì dōu bù yí yàng",
    "vi": "Thú vị thật! Ngày lễ mỗi nước mỗi khác."
   }
  ],
@@ -194,7 +194,7 @@
    "vi": "đất nước",
    "ex": {
     "zh": "你去过几个国家？",
-    "py": "nǐ qù guo jǐ gè guó jiā",
+    "py": "nǐ qù guo jǐ ge guó jiā",
     "vi": "Bạn đi mấy nước rồi?"
    }
   },
@@ -324,6 +324,9 @@
     "新年",
     "吧"
    ],
+   "alt": [
+    "新年咱们一块儿过吧"
+   ],
    "end": "。",
    "vi": "Mình cùng đón năm mới đi."
   },
@@ -355,7 +358,7 @@
   },
   {
    "zh": "真有意思！每个国家的节日都不一样。",
-   "py": "zhēn yǒu yì si měi gè guó jiā de jié rì dōu bù yí yàng",
+   "py": "zhēn yǒu yì si měi ge guó jiā de jié rì dōu bù yí yàng",
    "vi": "Thú vị thật! Ngày lễ mỗi nước mỗi khác."
   }
  ],

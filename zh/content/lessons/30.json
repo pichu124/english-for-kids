@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "有的题我不懂，写错了三个词。",
-   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān gè cí",
+   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān ge cí",
    "vi": "Có câu tôi không hiểu, viết sai ba từ."
   },
   {
@@ -62,7 +62,7 @@
    "vi": "phòng học",
    "ex": {
     "zh": "教室里有三十个学生。",
-    "py": "jiào shì lǐ yǒu sān shí gè xué sheng",
+    "py": "jiào shì lǐ yǒu sān shí ge xué sheng",
     "vi": "Trong phòng học có ba mươi học sinh."
    }
   },
@@ -85,7 +85,7 @@
    "vi": "lớp",
    "ex": {
     "zh": "你在哪个班？",
-    "py": "nǐ zài nǎ gè bān",
+    "py": "nǐ zài nǎ ge bān",
     "vi": "Bạn học lớp nào?"
    }
   },
@@ -151,7 +151,7 @@
    "vi": "từ",
    "ex": {
     "zh": "这个词是什么意思？",
-    "py": "zhè gè cí shì shén me yì si",
+    "py": "zhè ge cí shì shén me yì si",
     "vi": "Từ này nghĩa là gì?"
    },
    "note": "字 là một chữ, 词 là một từ, thường gồm hai chữ."
@@ -185,7 +185,7 @@
    "vi": "quyển vở",
    "ex": {
     "zh": "我买了一个新本子。",
-    "py": "wǒ mǎi le yí gè xīn běn zi",
+    "py": "wǒ mǎi le yí ge xīn běn zi",
     "vi": "Tôi mua một quyển vở mới."
    }
   },
@@ -208,7 +208,7 @@
    "vi": "sai",
    "ex": {
     "zh": "这个字写错了。",
-    "py": "zhè gè zì xiě cuò le",
+    "py": "zhè ge zì xiě cuò le",
     "vi": "Chữ này viết sai rồi."
    }
   },
@@ -343,7 +343,7 @@
   },
   {
    "zh": "有的题我不懂，写错了三个词。",
-   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān gè cí",
+   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān ge cí",
    "vi": "Có câu tôi không hiểu, viết sai ba từ."
   },
   {

@@ -325,7 +325,7 @@
    },
    {
     "zh": "这个问题怎么解决？",
-    "py": "zhè gè wèn tí zěn me jiě jué",
+    "py": "zhè ge wèn tí zěn me jiě jué",
     "vi": "Vấn đề này giải quyết thế nào?"
    }
   ],
@@ -374,6 +374,9 @@
     "你",
     "的",
     "邮件"
+   ],
+   "alt": [
+    "你的邮件我没收到"
    ],
    "end": "。",
    "vi": "Tôi không nhận được email của bạn."

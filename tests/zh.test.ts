@@ -6,11 +6,11 @@ import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpok
 import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
 import { isRight, marks, paper } from '../zh/src/exam';
 import { candidates, codeOf } from '../zh/src/typing';
-import { pick } from '../zh/src/lesson';
+import { pick, reviewQuestions, wordQuestion } from '../zh/src/lesson';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
 import { drawn, motifs } from '../zh/src/art';
 import { tracks } from '../zh/src/free';
-import { addDays, backup, finish, get, grade, hard, known, note, reset, restore, sanitize } from '../zh/src/store';
+import { addDays, backup, due, finish, get, grade, hard, known, note, reset, restore, sanitize } from '../zh/src/store';
 // @ts-expect-error a plain script without types
 import { address, fileFor, wanted } from '../scripts/zh-voice.mjs';
 
@@ -196,7 +196,45 @@ describe('forgotten words', () => {
   });
 });
 
+describe('reviews', () => {
+  it('has a question of every kind for every word, with the answer among the options', () => {
+    for (const w of words) for (const k of ['nghia', 'nghe', 'chu', 'thanh'] as const) {
+      const q = wordQuestion(w, k, words), v = q.options.map((o) => o.value);
+      expect(v.filter((x) => x === q.answer).length, `${w.zh} ${k}`).toBe(1);
+      expect(new Set(v).size, `${w.zh} ${k}`).toBe(4);
+    }
+  });
+  it('offers only words already met as wrong answers', () => {
+    reset();
+    finish('bai-1'); finish('bai-2');
+    const met = new Set(words.filter((w) => +w.lesson <= 2).map((w) => w.zh));
+    for (const zh of ['你', '我', '是']) grade(zh, true);
+    const out = reviewQuestions(['你', '我', '是']).filter((q) => q.answer in get().cards).flatMap((q) => q.options.filter((o) => !met.has(o.value)));
+    expect(out).toEqual([]);
+    reset();
+  });
+  it('puts missed words before a long queue', () => {
+    reset();
+    known([], ['一', '二', '三']);
+    grade('你', false);
+    for (const c of Object.values(get().cards)) c.due = addDays(-9);
+    get().cards['你'].due = addDays(0);
+    expect(due()[0]).toBe('你');
+    reset();
+  });
+});
+
 describe('moving to another device', () => {
+  it('lets the later answer win, so an old file never brings back a forgotten word as known', () => {
+    reset();
+    grade('你', true); grade('你', true);
+    const old = JSON.parse(backup());
+    old.state.cards['你'] = { box: 6, due: addDays(50), at: addDays(-20) };
+    grade('你', false);
+    restore(JSON.stringify(old));
+    expect(get().cards['你'].box).toBe(1);
+    reset();
+  });
   it('joins the progress of two devices and loses nothing', () => {
     reset();
     finish('bai-1'); finish('bai-2'); grade('你', true); grade('你', true); grade('是', true);

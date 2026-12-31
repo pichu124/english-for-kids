@@ -68,7 +68,7 @@
    "vi": "du lịch, chuyến đi",
    "ex": {
     "zh": "我喜欢一个人旅行。",
-    "py": "wǒ xǐ huan yí gè rén lǚ xíng",
+    "py": "wǒ xǐ huan yí ge rén lǚ xíng",
     "vi": "Tôi thích đi du lịch một mình."
    }
   },
@@ -134,7 +134,7 @@
    "vi": "tham quan",
    "ex": {
     "zh": "我们参观了一个学校。",
-    "py": "wǒ men cān guān le yí gè xué xiào",
+    "py": "wǒ men cān guān le yí ge xué xiào",
     "vi": "Chúng tôi tham quan một trường học."
    }
   },
@@ -145,7 +145,7 @@
    "vi": "thị thực, visa",
    "ex": {
     "zh": "办签证要一个星期。",
-    "py": "bàn qiān zhèng yào yí gè xīng qī",
+    "py": "bàn qiān zhèng yào yí ge xīng qī",
     "vi": "Làm visa mất một tuần."
    }
   },
@@ -211,7 +211,7 @@
    "vi": "nhà nghỉ, khách sạn nhỏ",
    "ex": {
     "zh": "这个旅馆很便宜。",
-    "py": "zhè gè lǚ guǎn hěn pián yi",
+    "py": "zhè ge lǚ guǎn hěn pián yi",
     "vi": "Nhà nghỉ này rất rẻ."
    }
   },
@@ -245,7 +245,7 @@
    "ex": {
     "zh": "请写上您的国籍。",
     "py": "qǐng xiě shàng nín de guó jí",
-    "vi": "Xin ghi quốc tịch của ông bà."
+    "vi": "Xin ghi quốc tịch của quý khách."
    }
   },
   {
@@ -295,7 +295,7 @@
    "vi": "nghỉ hè",
    "ex": {
     "zh": "暑假有两个月。",
-    "py": "shǔ jià yǒu liǎng gè yuè",
+    "py": "shǔ jià yǒu liǎng ge yuè",
     "vi": "Nghỉ hè có hai tháng."
    }
   },
@@ -328,7 +328,7 @@
    "vi": "lối ra; xuất khẩu",
    "ex": {
     "zh": "地铁站有四个出口。",
-    "py": "dì tiě zhàn yǒu sì gè chū kǒu",
+    "py": "dì tiě zhàn yǒu sì ge chū kǒu",
     "vi": "Ga tàu điện có bốn lối ra."
    }
   },
@@ -426,7 +426,7 @@
    },
    {
     "zh": "我连一个字也没写。",
-    "py": "wǒ lián yí gè zì yě méi xiě",
+    "py": "wǒ lián yí ge zì yě méi xiě",
     "vi": "Đến một chữ tôi cũng chưa viết."
    }
   ],
@@ -487,6 +487,9 @@
     "航班",
     "取消",
     "了"
+   ],
+   "alt": [
+    "航班因为下大雨，取消了"
    ],
    "end": "。",
    "vi": "Vì mưa to, chuyến bay bị huỷ."

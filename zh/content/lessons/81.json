@@ -1,8 +1,8 @@
 {
  "id": "81",
  "level": 4,
- "title": "他邀请我去约会",
- "titlePy": "tā yāo qǐng wǒ qù yuē huì",
+ "title": "有人邀请她去约会",
+ "titlePy": "yǒu rén yāo qǐng tā qù yuē huì",
  "titleVi": "Tình yêu",
  "goal": "Kể về một cuộc hẹn, nói lời từ chối hay nhận lời.",
  "scene": "Lan kể với Vương Minh chuyện có người mời Tiểu Mỹ đi hẹn hò.",
@@ -38,13 +38,13 @@
   {
    "who": "B",
    "zh": "那个人怎么样？",
-   "py": "nà gè rén zěn me yàng",
+   "py": "nà ge rén zěn me yàng",
    "vi": "Người đó thế nào?"
   },
   {
    "who": "A",
    "zh": "他很浪漫，每个星期都送鲜花，还写信，小美很感动。",
-   "py": "tā hěn làng màn měi gè xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
+   "py": "tā hěn làng màn měi ge xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
    "vi": "Lãng mạn lắm, tuần nào cũng tặng hoa tươi, còn viết thư, Tiểu Mỹ rất cảm động."
   },
   {
@@ -56,7 +56,7 @@
   {
    "who": "A",
    "zh": "对，两个人要多商量，才能永远幸福。",
-   "py": "duì liǎng gè rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
+   "py": "duì liǎng ge rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
    "vi": "Đúng, hai người phải bàn bạc nhiều thì mới hạnh phúc mãi được."
   }
  ],
@@ -68,7 +68,7 @@
    "vi": "tình yêu",
    "ex": {
     "zh": "这是一个爱情故事。",
-    "py": "zhè shì yí gè ài qíng gù shi",
+    "py": "zhè shì yí ge ài qíng gù shi",
     "vi": "Đây là một câu chuyện tình yêu."
    }
   },
@@ -101,7 +101,7 @@
    "vi": "cảm nhận",
    "ex": {
     "zh": "说说你的感受。",
-    "py": "shuō shuō nǐ de gǎn shòu",
+    "py": "shuō shuo nǐ de gǎn shòu",
     "vi": "Nói thử cảm nhận của bạn đi."
    }
   },
@@ -112,7 +112,7 @@
    "vi": "cảm động",
    "ex": {
     "zh": "这个电影让我很感动。",
-    "py": "zhè gè diàn yǐng ràng wǒ hěn gǎn dòng",
+    "py": "zhè ge diàn yǐng ràng wǒ hěn gǎn dòng",
     "vi": "Phim này làm tôi rất cảm động."
    }
   },
@@ -290,7 +290,7 @@
    "vi": "thu hút",
    "ex": {
     "zh": "这个广告很吸引人。",
-    "py": "zhè gè guǎng gào hěn xī yǐn rén",
+    "py": "zhè ge guǎng gào hěn xī yǐn rén",
     "vi": "Quảng cáo này rất thu hút."
    }
   },
@@ -459,12 +459,12 @@
   },
   {
    "zh": "他很浪漫，每个星期都送鲜花，还写信，小美很感动。",
-   "py": "tā hěn làng màn měi gè xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
+   "py": "tā hěn làng màn měi ge xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
    "vi": "Lãng mạn lắm, tuần nào cũng tặng hoa tươi, còn viết thư, Tiểu Mỹ rất cảm động."
   },
   {
    "zh": "对，两个人要多商量，才能永远幸福。",
-   "py": "duì liǎng gè rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
+   "py": "duì liǎng ge rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
    "vi": "Đúng, hai người phải bàn bạc nhiều thì mới hạnh phúc mãi được."
   }
  ],

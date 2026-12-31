@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "先排队拿号码，再按顺序出发，五个人一组。",
-   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ gè rén yì zǔ",
+   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ ge rén yì zǔ",
    "vi": "Xếp hàng lấy số trước, rồi xuất phát theo thứ tự, năm người một nhóm."
   },
   {
@@ -139,7 +139,7 @@
    "vi": "nhóm",
    "ex": {
     "zh": "老师把我们分成三个小组。",
-    "py": "lǎo shī bǎ wǒ men fēn chéng sān gè xiǎo zǔ",
+    "py": "lǎo shī bǎ wǒ men fēn chéng sān ge xiǎo zǔ",
     "vi": "Thầy chia chúng tôi thành ba nhóm."
    }
   },
@@ -306,6 +306,9 @@
     "上",
     "车"
    ],
+   "alt": [
+    "大家请按顺序上车"
+   ],
    "end": "。",
    "vi": "Mời mọi người lên xe theo thứ tự."
   }
@@ -323,7 +326,7 @@
   },
   {
    "zh": "先排队拿号码，再按顺序出发，五个人一组。",
-   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ gè rén yì zǔ",
+   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ ge rén yì zǔ",
    "vi": "Xếp hàng lấy số trước, rồi xuất phát theo thứ tự, năm người một nhóm."
   }
  ],

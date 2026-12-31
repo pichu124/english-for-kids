@@ -1,8 +1,8 @@
 {
  "id": "22",
  "level": 2,
- "title": "请问，地铁站在哪儿？",
- "titlePy": "qǐng wèn dì tiě zhàn zài nǎ r",
+ "title": "请问，去医院怎么走？",
+ "titlePy": "qǐng wèn qù yī yuàn zěn me zǒu",
  "titleVi": "Hỏi đường",
  "goal": "Hỏi đường và hiểu người ta chỉ trái, phải, trước, sau.",
  "scene": "Lan hỏi đường một người đi bộ.",
@@ -151,7 +151,7 @@
    "vi": "phía trước",
    "ex": {
     "zh": "前面有一个超市。",
-    "py": "qián miàn yǒu yí gè chāo shì",
+    "py": "qián miàn yǒu yí ge chāo shì",
     "vi": "Phía trước có một siêu thị."
    }
   },
@@ -297,6 +297,9 @@
     "这儿",
     "远",
     "吗"
+   ],
+   "alt": [
+    "这儿离你家远吗"
    ],
    "end": "？",
    "vi": "Nhà bạn có xa đây không?"

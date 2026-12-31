@@ -73,7 +73,7 @@
    "vi": "phòng gym",
    "ex": {
     "zh": "我家附近有一个健身房。",
-    "py": "wǒ jiā fù jìn yǒu yí gè jiàn shēn fáng",
+    "py": "wǒ jiā fù jìn yǒu yí ge jiàn shēn fáng",
     "vi": "Gần nhà tôi có một phòng gym."
    }
   },
@@ -150,7 +150,7 @@
    "vi": "đội bóng",
    "ex": {
     "zh": "你喜欢哪个球队？",
-    "py": "nǐ xǐ huan nǎ gè qiú duì",
+    "py": "nǐ xǐ huan nǎ ge qiú duì",
     "vi": "Bạn thích đội bóng nào?"
    }
   },
@@ -172,7 +172,7 @@
    "vi": "đội; hàng",
    "ex": {
     "zh": "我们队有十一个人。",
-    "py": "wǒ men duì yǒu shí yī gè rén",
+    "py": "wǒ men duì yǒu shí yī ge rén",
     "vi": "Đội chúng tôi có mười một người."
    }
   },
@@ -249,7 +249,7 @@
    "vi": "đối phương, bên kia",
    "ex": {
     "zh": "你要听听对方的意见。",
-    "py": "nǐ yào tīng tīng duì fāng de yì jiàn",
+    "py": "nǐ yào tīng ting duì fāng de yì jiàn",
     "vi": "Bạn nên nghe ý kiến bên kia."
    }
   },
@@ -349,7 +349,7 @@
    "vi": "tham gia thi đấu",
    "ex": {
     "zh": "有二十个球队参赛。",
-    "py": "yǒu èr shí gè qiú duì cān sài",
+    "py": "yǒu èr shí ge qiú duì cān sài",
     "vi": "Có hai mươi đội bóng tham gia."
    }
   },

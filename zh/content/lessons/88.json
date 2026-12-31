@@ -183,7 +183,7 @@
    "vi": "không thể, không có cách nào",
    "ex": {
     "zh": "我无法回答这个问题。",
-    "py": "wǒ wú fǎ huí dá zhè gè wèn tí",
+    "py": "wǒ wú fǎ huí dá zhè ge wèn tí",
     "vi": "Tôi không thể trả lời câu này."
    }
   },
@@ -271,7 +271,7 @@
    "vi": "xuất hiện",
    "ex": {
     "zh": "出现了一个新问题。",
-    "py": "chū xiàn le yí gè xīn wèn tí",
+    "py": "chū xiàn le yí ge xīn wèn tí",
     "vi": "Xuất hiện một vấn đề mới."
    }
   },
@@ -315,7 +315,7 @@
    "vi": "đúng là, quả thật",
    "ex": {
     "zh": "这个菜确实好吃。",
-    "py": "zhè gè cài què shí hǎo chī",
+    "py": "zhè ge cài què shí hǎo chī",
     "vi": "Món này quả thật ngon."
    }
   }
@@ -454,6 +454,9 @@
     "没",
     "时间",
     "吃饭"
+   ],
+   "alt": [
+    "他甚至忙得没时间吃饭"
    ],
    "end": "。",
    "vi": "Anh ấy bận đến mức không có cả thời gian ăn."

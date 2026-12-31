@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "不了，我开车来的，给我倒杯果汁吧。",
-   "py": "bù liǎo wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
+   "py": "bù le wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
    "vi": "Thôi ạ, em lái xe đến, rót cho em cốc nước ép."
   },
   {
@@ -268,7 +268,7 @@
    "vi": "còn thừa",
    "ex": {
     "zh": "还剩三个包子。",
-    "py": "hái shèng sān gè bāo zi",
+    "py": "hái shèng sān ge bāo zi",
     "vi": "Còn thừa ba cái bánh bao."
    }
   },
@@ -323,7 +323,7 @@
    "vi": "buổi gặp mặt, tụ tập",
    "ex": {
     "zh": "明天有一个同学聚会。",
-    "py": "míng tiān yǒu yí gè tóng xué jù huì",
+    "py": "míng tiān yǒu yí ge tóng xué jù huì",
     "vi": "Mai có buổi họp lớp."
    }
   },
@@ -369,7 +369,7 @@
    },
    {
     "zh": "不了，我还要开车。",
-    "py": "bù liǎo wǒ hái yào kāi chē",
+    "py": "bù le wǒ hái yào kāi chē",
     "vi": "Thôi, tôi còn phải lái xe."
    }
   ],
@@ -417,6 +417,9 @@
     "杯",
     "果汁"
    ],
+   "alt": [
+    "请倒一杯果汁给我"
+   ],
    "end": "。",
    "vi": "Rót cho tôi một cốc nước ép."
   },
@@ -443,7 +446,7 @@
   },
   {
    "zh": "不了，我开车来的，给我倒杯果汁吧。",
-   "py": "bù liǎo wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
+   "py": "bù le wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
    "vi": "Thôi ạ, em lái xe đến, rót cho em cốc nước ép."
   },
   {

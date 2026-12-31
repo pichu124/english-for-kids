@@ -20,7 +20,7 @@
     "want": "Gọi hai mươi cái sủi cảo",
     "say": {
      "zh": "我要二十个饺子。",
-     "py": "wǒ yào èr shí gè jiǎo zi",
+     "py": "wǒ yào èr shí ge jiǎo zi",
      "vi": "Tôi lấy hai mươi cái sủi cảo."
     },
     "no": [
@@ -339,7 +339,7 @@
   "title": "坐出租车",
   "titlePy": "zuò chū zū chē",
   "after": 23,
-  "scene": "Bạn vừa ra khỏi ga và gọi một chiếc taxi.",
+  "scene": "Bạn vừa ra khỏi khách sạn và gọi một chiếc taxi.",
   "who": "Tài xế",
   "v": "m",
   "turns": [
@@ -392,7 +392,7 @@
      },
      {
       "zh": "三个小时。",
-      "py": "sān gè xiǎo shí",
+      "py": "sān ge xiǎo shí",
       "why": "Câu này là ba tiếng, không phải ba giờ."
      }
     ]
@@ -533,13 +533,13 @@
     "want": "Nói đã đặt một phòng",
     "say": {
      "zh": "我预订了一个房间。",
-     "py": "wǒ yù dìng le yí gè fáng jiān",
+     "py": "wǒ yù dìng le yí ge fáng jiān",
      "vi": "Tôi đã đặt một phòng."
     },
     "no": [
      {
       "zh": "我想买一个房间。",
-      "py": "wǒ xiǎng mǎi yí gè fáng jiān",
+      "py": "wǒ xiǎng mǎi yí ge fáng jiān",
       "why": "买 là mua đứt cả căn phòng đấy."
      },
      {
@@ -579,7 +579,7 @@
    {
     "they": {
      "zh": "您住两个晚上，对吗？",
-     "py": "nín zhù liǎng gè wǎn shang duì ma",
+     "py": "nín zhù liǎng ge wǎn shang duì ma",
      "vi": "Anh chị ở hai đêm đúng không?"
     }
    },
@@ -620,7 +620,7 @@
     "no": [
      {
       "zh": "房间里有几个人？",
-      "py": "fáng jiān lǐ yǒu jǐ gè rén",
+      "py": "fáng jiān lǐ yǒu jǐ ge rén",
       "why": "Câu này hỏi trong phòng có mấy người."
      },
      {
@@ -797,7 +797,7 @@
    {
     "they": {
      "zh": "这个药一天吃三次，饭后吃。",
-     "py": "zhè gè yào yì tiān chī sān cì fàn hòu chī",
+     "py": "zhè ge yào yì tiān chī sān cì fàn hòu chī",
      "vi": "Thuốc này một ngày uống ba lần, uống sau ăn."
     }
    },
@@ -936,7 +936,7 @@
      },
      {
       "zh": "七个电影院。",
-      "py": "qī gè diàn yǐng yuàn",
+      "py": "qī ge diàn yǐng yuàn",
       "why": "Câu này là bảy cái rạp phim."
      }
     ]
@@ -1218,7 +1218,7 @@
    {
     "they": {
      "zh": "好的。这个颜色没有大的了，黑色的行吗？",
-     "py": "hǎo de zhè gè yán sè méi yǒu dà de le hēi sè de xíng ma",
+     "py": "hǎo de zhè ge yán sè méi yǒu dà de le hēi sè de xíng ma",
      "vi": "Vâng. Màu này hết cỡ to, màu đen được không ạ?"
     }
    },
@@ -1389,7 +1389,7 @@
      },
      {
       "zh": "我发现了一个孩子。",
-      "py": "wǒ fā xiàn le yí gè hái zi",
+      "py": "wǒ fā xiàn le yí ge hái zi",
       "why": "Câu này là tôi phát hiện một đứa bé."
      }
     ]

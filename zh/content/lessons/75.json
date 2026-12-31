@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "祝贺你！是哪个学院的？",
-   "py": "zhù hè nǐ shì nǎ gè xué yuàn de",
+   "py": "zhù hè nǐ shì nǎ ge xué yuàn de",
    "vi": "Chúc mừng em! Của học viện nào thế?"
   },
   {
@@ -68,7 +68,7 @@
    "vi": "xin, nộp đơn",
    "ex": {
     "zh": "我想申请这个学校。",
-    "py": "wǒ xiǎng shēn qǐng zhè gè xué xiào",
+    "py": "wǒ xiǎng shēn qǐng zhè ge xué xiào",
     "vi": "Tôi muốn nộp đơn vào trường này."
    }
   },
@@ -190,7 +190,7 @@
    "vi": "học phí",
    "ex": {
     "zh": "这个大学的学费不高。",
-    "py": "zhè gè dà xué de xué fèi bù gāo",
+    "py": "zhè ge dà xué de xué fèi bù gāo",
     "vi": "Học phí trường này không cao."
    }
   },
@@ -242,7 +242,7 @@
    "ex": {
     "zh": "请拿出您的证件。",
     "py": "qǐng ná chū nín de zhèng jiàn",
-    "vi": "Xin đưa giấy tờ của ông bà ra."
+    "vi": "Xin đưa giấy tờ của quý khách ra."
    }
   },
   {
@@ -331,7 +331,7 @@
    "ex": {
     "zh": "孩子六岁入学。",
     "py": "hái zi liù suì rù xué",
-    "vi": "Trẻ sáu tuổi vào lớp."
+    "vi": "Trẻ sáu tuổi bắt đầu đi học."
    }
   },
   {
@@ -374,7 +374,7 @@
    "vi": "thiếu",
    "ex": {
     "zh": "我们缺一个人。",
-    "py": "wǒ men quē yí gè rén",
+    "py": "wǒ men quē yí ge rén",
     "vi": "Chúng tôi thiếu một người."
    }
   }

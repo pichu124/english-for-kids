@@ -95,7 +95,7 @@
    "vi": "chữ Hán",
    "ex": {
     "zh": "这个汉字怎么读？",
-    "py": "zhè gè hàn zì zěn me dú",
+    "py": "zhè ge hàn zì zěn me dú",
     "vi": "Chữ Hán này đọc thế nào?"
    }
   },
@@ -301,6 +301,9 @@
     "说",
     "汉语",
     "吗"
+   ],
+   "alt": [
+    "汉语你会说吗"
    ],
    "end": "？",
    "vi": "Bạn biết nói tiếng Trung không?"

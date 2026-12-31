@@ -1,8 +1,8 @@
 {
  "id": "44",
  "level": 3,
- "title": "那个高个子的男生是谁？",
- "titlePy": "nà gè gāo gè zi de nán shēng shì shéi",
+ "title": "那个头发短短的男生是谁？",
+ "titlePy": "nà ge tóu fa duǎn duǎn de nán shēng shì shéi",
  "titleVi": "Tả ngoại hình",
  "goal": "Tả mặt mũi, dáng người, tuổi tác.",
  "scene": "Hai bạn xem ảnh tốt nghiệp của lớp.",
@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "那个头发短短的男生是谁？",
-   "py": "nà gè tóu fa duǎn duǎn de nán shēng shì shéi",
+   "py": "nà ge tóu fa duǎn duǎn de nán shēng shì shéi",
    "vi": "Bạn nam tóc ngắn ngắn kia là ai?"
   },
   {
@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "这个胖胖的叔叔呢？",
-   "py": "zhè gè pàng pàng de shū shu ne",
+   "py": "zhè ge pàng pàng de shū shu ne",
    "vi": "Còn chú mũm mĩm này?"
   },
   {
@@ -62,7 +62,7 @@
    "vi": "bạn nam, con trai",
    "ex": {
     "zh": "我们班有十个男生。",
-    "py": "wǒ men bān yǒu shí gè nán shēng",
+    "py": "wǒ men bān yǒu shí ge nán shēng",
     "vi": "Lớp tôi có mười bạn nam."
    }
   },
@@ -73,7 +73,7 @@
    "vi": "bạn nữ, con gái",
    "ex": {
     "zh": "那个女生会跳舞。",
-    "py": "nà gè nǚ shēng huì tiào wǔ",
+    "py": "nà ge nǚ shēng huì tiào wǔ",
     "vi": "Bạn nữ kia biết nhảy."
    }
   },
@@ -84,7 +84,7 @@
    "vi": "đàn ông",
    "ex": {
     "zh": "门外有一个男人。",
-    "py": "mén wài yǒu yí gè nán rén",
+    "py": "mén wài yǒu yí ge nán rén",
     "vi": "Ngoài cửa có một người đàn ông."
    }
   },
@@ -95,7 +95,7 @@
    "vi": "phụ nữ",
    "ex": {
     "zh": "那个女人很漂亮。",
-    "py": "nà gè nǚ rén hěn piào liang",
+    "py": "nà ge nǚ rén hěn piào liang",
     "vi": "Người phụ nữ kia rất đẹp."
    }
   },
@@ -294,7 +294,7 @@
    "vi": "thông minh",
    "ex": {
     "zh": "这个孩子真聪明。",
-    "py": "zhè gè hái zi zhēn cōng ming",
+    "py": "zhè ge hái zi zhēn cōng ming",
     "vi": "Đứa bé này thông minh thật."
    }
   }
@@ -394,6 +394,9 @@
     "是",
     "谁"
    ],
+   "alt": [
+    "谁是穿红衣服的女生"
+   ],
    "end": "？",
    "vi": "Bạn nữ mặc áo đỏ là ai?"
   },
@@ -412,7 +415,7 @@
  "speak": [
   {
    "zh": "那个头发短短的男生是谁？",
-   "py": "nà gè tóu fa duǎn duǎn de nán shēng shì shéi",
+   "py": "nà ge tóu fa duǎn duǎn de nán shēng shì shéi",
    "vi": "Bạn nam tóc ngắn ngắn kia là ai?"
   },
   {
@@ -422,7 +425,7 @@
   },
   {
    "zh": "这个胖胖的叔叔呢？",
-   "py": "zhè gè pàng pàng de shū shu ne",
+   "py": "zhè ge pàng pàng de shū shu ne",
    "vi": "Còn chú mũm mĩm này?"
   }
  ],

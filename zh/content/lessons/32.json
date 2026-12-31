@@ -241,7 +241,7 @@
    },
    {
     "zh": "你听听这个歌。",
-    "py": "nǐ tīng ting zhè gè gē",
+    "py": "nǐ tīng ting zhè ge gē",
     "vi": "Bạn nghe thử bài này đi."
    },
    {
@@ -293,6 +293,9 @@
     "在",
     "三",
     "楼"
+   ],
+   "alt": [
+    "我在三楼住"
    ],
    "end": "。",
    "vi": "Tôi ở tầng ba."

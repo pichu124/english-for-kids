@@ -1,8 +1,8 @@
 {
  "id": "90",
  "level": 4,
- "title": "洗衣机又不响了",
- "titlePy": "xǐ yī jī yòu bù xiǎng le",
+ "title": "洗衣机又不转了",
+ "titlePy": "xǐ yī jī yòu bú zhuàn le",
  "titleVi": "Sửa đồ trong nhà",
  "goal": "Tả đồ hỏng, nhờ thợ và cảm ơn.",
  "scene": "Lan gọi thợ đến sửa máy giặt.",
@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "师傅，您总算来了！这台洗衣机出问题了，麻烦您看看。",
-   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kàn",
+   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kan",
    "vi": "Bác thợ, cuối cùng bác cũng đến! Cái máy giặt này có vấn đề, phiền bác xem giúp."
   },
   {
@@ -334,7 +334,7 @@
    "vi": "nặng",
    "ex": {
     "zh": "这个箱子太重了。",
-    "py": "zhè gè xiāng zi tài zhòng le",
+    "py": "zhè ge xiāng zi tài zhòng le",
     "vi": "Cái thùng này nặng quá."
    }
   },
@@ -345,7 +345,7 @@
    "vi": "cả, tròn; chỉnh",
    "ex": {
     "zh": "我等了整整一个小时。",
-    "py": "wǒ děng le zhěng zhěng yí gè xiǎo shí",
+    "py": "wǒ děng le zhěng zhěng yí ge xiǎo shí",
     "vi": "Tôi đợi tròn một tiếng."
    }
   }
@@ -467,7 +467,7 @@
  "speak": [
   {
    "zh": "师傅，您总算来了！这台洗衣机出问题了，麻烦您看看。",
-   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kàn",
+   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kan",
    "vi": "Bác thợ, cuối cùng bác cũng đến! Cái máy giặt này có vấn đề, phiền bác xem giúp."
   },
   {

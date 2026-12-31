@@ -90,7 +90,7 @@
    "vi": "từ mới",
    "ex": {
     "zh": "这一课有二十个生词。",
-    "py": "zhè yí kè yǒu èr shí gè shēng cí",
+    "py": "zhè yí kè yǒu èr shí ge shēng cí",
     "vi": "Bài này có hai mươi từ mới."
    }
   },
@@ -101,7 +101,7 @@
    "vi": "video",
    "ex": {
     "zh": "我给你发了一个视频。",
-    "py": "wǒ gěi nǐ fā le yí gè shì pín",
+    "py": "wǒ gěi nǐ fā le yí ge shì pín",
     "vi": "Tôi gửi cho bạn một video."
    }
   },
@@ -239,6 +239,9 @@
     "还",
     "做",
     "什么"
+   ],
+   "alt": [
+    "你除了学习以外，还做什么"
    ],
    "end": "？",
    "vi": "Ngoài học ra bạn còn làm gì?"

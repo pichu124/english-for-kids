@@ -20,13 +20,13 @@
   {
    "who": "A",
    "zh": "您好，请问这个房子的房租是多少？",
-   "py": "nín hǎo qǐng wèn zhè gè fáng zi de fáng zū shì duō shao",
+   "py": "nín hǎo qǐng wèn zhè ge fáng zi de fáng zū shì duō shao",
    "vi": "Chào anh, cho hỏi nhà này giá thuê bao nhiêu?"
   },
   {
    "who": "B",
    "zh": "一个月三千块左右，价格不高。",
-   "py": "yí gè yuè sān qiān kuài zuǒ yòu jià gé bù gāo",
+   "py": "yí ge yuè sān qiān kuài zuǒ yòu jià gé bù gāo",
    "vi": "Khoảng ba nghìn tệ một tháng, giá không cao."
   },
   {
@@ -56,7 +56,7 @@
   {
    "who": "A",
    "zh": "好，这个房子值得租！什么时候能拿钥匙？",
-   "py": "hǎo zhè gè fáng zi zhí de zū shén me shí hou néng ná yào shi",
+   "py": "hǎo zhè ge fáng zi zhí de zū shén me shí hou néng ná yào shi",
    "vi": "Được, nhà này đáng thuê! Khi nào tôi lấy được chìa khoá?"
   }
  ],
@@ -68,7 +68,7 @@
    "vi": "thuê, cho thuê",
    "ex": {
     "zh": "我想租一个小房子。",
-    "py": "wǒ xiǎng zū yí gè xiǎo fáng zi",
+    "py": "wǒ xiǎng zū yí ge xiǎo fáng zi",
     "vi": "Tôi muốn thuê một căn nhà nhỏ."
    },
    "note": "租 dùng cho cả người thuê lẫn người cho thuê."
@@ -91,7 +91,7 @@
    "vi": "tiền thuê nhà",
    "ex": {
     "zh": "这个月的房租我付了。",
-    "py": "zhè gè yuè de fáng zū wǒ fù le",
+    "py": "zhè ge yuè de fáng zū wǒ fù le",
     "vi": "Tiền nhà tháng này tôi trả rồi."
    }
   },
@@ -102,7 +102,7 @@
    "vi": "phòng khách",
    "ex": {
     "zh": "客厅里有一个大沙发。",
-    "py": "kè tīng lǐ yǒu yí gè dà shā fā",
+    "py": "kè tīng lǐ yǒu yí ge dà shā fā",
     "vi": "Phòng khách có một ghế sô pha to."
    }
   },
@@ -191,7 +191,7 @@
    "vi": "nội thành",
    "ex": {
     "zh": "从这儿到市区要一个小时。",
-    "py": "cóng zhè r dào shì qū yào yí gè xiǎo shí",
+    "py": "cóng zhè r dào shì qū yào yí ge xiǎo shí",
     "vi": "Từ đây vào nội thành mất một tiếng."
    }
   },
@@ -202,7 +202,7 @@
    "vi": "khu, quận",
    "ex": {
     "zh": "你住在哪个区？",
-    "py": "nǐ zhù zài nǎ gè qū",
+    "py": "nǐ zhù zài nǎ ge qū",
     "vi": "Bạn ở quận nào?"
    }
   },
@@ -303,7 +303,7 @@
    "vi": "đáng giá",
    "ex": {
     "zh": "这个手机不值三千块。",
-    "py": "zhè gè shǒu jī bù zhí sān qiān kuài",
+    "py": "zhè ge shǒu jī bù zhí sān qiān kuài",
     "vi": "Cái điện thoại này không đáng ba nghìn tệ."
    }
   },
@@ -352,7 +352,7 @@
    },
    {
     "zh": "这个地方值得去。",
-    "py": "zhè gè dì fang zhí de qù",
+    "py": "zhè ge dì fang zhí de qù",
     "vi": "Nơi này đáng đi."
    }
   ],
@@ -361,8 +361,8 @@
     "q": "我六点___到家。",
     "options": [
      "左右",
-     "大概",
-     "也许"
+     "以上",
+     "以内"
     ],
     "answer": "左右",
     "vi": "Khoảng sáu giờ tôi về đến nhà."
@@ -416,7 +416,7 @@
  "speak": [
   {
    "zh": "您好，请问这个房子的房租是多少？",
-   "py": "nín hǎo qǐng wèn zhè gè fáng zi de fáng zū shì duō shao",
+   "py": "nín hǎo qǐng wèn zhè ge fáng zi de fáng zū shì duō shao",
    "vi": "Chào anh, cho hỏi nhà này giá thuê bao nhiêu?"
   },
   {
@@ -426,7 +426,7 @@
   },
   {
    "zh": "好，这个房子值得租！什么时候能拿钥匙？",
-   "py": "hǎo zhè gè fáng zi zhí de zū shén me shí hou néng ná yào shi",
+   "py": "hǎo zhè ge fáng zi zhí de zū shén me shí hou néng ná yào shi",
    "vi": "Được, nhà này đáng thuê! Khi nào tôi lấy được chìa khoá?"
   }
  ],

@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "今天商场打折，咱们去逛逛吧！",
-   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guàng ba",
+   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guang ba",
    "vi": "Hôm nay trung tâm thương mại giảm giá, mình đi dạo đi!"
   },
   {
@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "你看这个牌子，既便宜，质量又好。",
-   "py": "nǐ kàn zhè gè pái zi jì pián yi zhì liàng yòu hǎo",
+   "py": "nǐ kàn zhè ge pái zi jì pián yi zhì liàng yòu hǎo",
    "vi": "Cậu xem hiệu này, vừa rẻ, chất lượng lại vừa tốt."
   },
   {
@@ -202,7 +202,7 @@
    "vi": "nhãn hiệu; biển",
    "ex": {
     "zh": "这个牌子很有名。",
-    "py": "zhè gè pái zi hěn yǒu míng",
+    "py": "zhè ge pái zi hěn yǒu míng",
     "vi": "Nhãn hiệu này rất nổi tiếng."
    }
   },
@@ -302,7 +302,7 @@
    "vi": "kiếm (tiền), lãi",
    "ex": {
     "zh": "他一个月赚一万块。",
-    "py": "tā yí gè yuè zhuàn yí wàn kuài",
+    "py": "tā yí ge yuè zhuàn yí wàn kuài",
     "vi": "Một tháng anh ấy kiếm mười nghìn tệ."
    }
   },
@@ -495,12 +495,12 @@
  "speak": [
   {
    "zh": "今天商场打折，咱们去逛逛吧！",
-   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guàng ba",
+   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guang ba",
    "vi": "Hôm nay trung tâm thương mại giảm giá, mình đi dạo đi!"
   },
   {
    "zh": "你看这个牌子，既便宜，质量又好。",
-   "py": "nǐ kàn zhè gè pái zi jì pián yi zhì liàng yòu hǎo",
+   "py": "nǐ kàn zhè ge pái zi jì pián yi zhì liàng yòu hǎo",
    "vi": "Cậu xem hiệu này, vừa rẻ, chất lượng lại vừa tốt."
   },
   {

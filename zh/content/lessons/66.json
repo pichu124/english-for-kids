@@ -2,7 +2,7 @@
  "id": "66",
  "level": 4,
  "title": "每个人都有优点和缺点",
- "titlePy": "měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+ "titlePy": "měi ge rén dōu yǒu yōu diǎn hé quē diǎn",
  "titleVi": "Tính cách",
  "goal": "Nói điểm mạnh, điểm yếu và động viên bạn.",
  "scene": "Tiểu Mỹ thiếu tự tin, Vương Minh động viên.",
@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "别这么说，每个人都有优点和缺点。",
-   "py": "bié zhè me shuō měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+   "py": "bié zhè me shuō měi ge rén dōu yǒu yōu diǎn hé quē diǎn",
    "vi": "Đừng nói thế, ai cũng có ưu điểm và khuyết điểm."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "thật thà",
    "ex": {
     "zh": "他是一个诚实的人。",
-    "py": "tā shì yí gè chéng shí de rén",
+    "py": "tā shì yí ge chéng shí de rén",
     "vi": "Anh ấy là người thật thà."
    }
   },
@@ -95,7 +95,7 @@
    "vi": "dũng cảm",
    "ex": {
     "zh": "这个孩子很勇敢。",
-    "py": "zhè gè hái zi hěn yǒng gǎn",
+    "py": "zhè ge hái zi hěn yǒng gǎn",
     "vi": "Đứa trẻ này rất dũng cảm."
    }
   },
@@ -106,7 +106,7 @@
    "vi": "dám",
    "ex": {
     "zh": "我不敢一个人去。",
-    "py": "wǒ bù gǎn yí gè rén qù",
+    "py": "wǒ bù gǎn yí ge rén qù",
     "vi": "Tôi không dám đi một mình."
    }
   },
@@ -305,7 +305,7 @@
    "vi": "đặc điểm",
    "ex": {
     "zh": "这个城市有什么特点？",
-    "py": "zhè gè chéng shì yǒu shén me tè diǎn",
+    "py": "zhè ge chéng shì yǒu shén me tè diǎn",
     "vi": "Thành phố này có đặc điểm gì?"
    }
   },
@@ -349,7 +349,7 @@
    "vi": "ý nghĩ",
    "ex": {
     "zh": "说说你的想法。",
-    "py": "shuō shuō nǐ de xiǎng fǎ",
+    "py": "shuō shuo nǐ de xiǎng fǎ",
     "vi": "Nói thử ý nghĩ của bạn xem."
    }
   }
@@ -383,7 +383,7 @@
   "examples": [
    {
     "zh": "这个题一点儿也不难。",
-    "py": "zhè gè tí yì diǎn r yě bù nán",
+    "py": "zhè ge tí yì diǎn r yě bù nán",
     "vi": "Câu này chẳng khó chút nào."
    },
    {
@@ -460,7 +460,7 @@
  "speak": [
   {
    "zh": "别这么说，每个人都有优点和缺点。",
-   "py": "bié zhè me shuō měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+   "py": "bié zhè me shuō měi ge rén dōu yǒu yōu diǎn hé quē diǎn",
    "vi": "Đừng nói thế, ai cũng có ưu điểm và khuyết điểm."
   },
   {

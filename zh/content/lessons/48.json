@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "第二十页，这个句子里的词我查了词典。",
-   "py": "dì èr shí yè zhè gè jù zi lǐ de cí wǒ chá le cí diǎn",
+   "py": "dì èr shí yè zhè ge jù zi lǐ de cí wǒ chá le cí diǎn",
    "vi": "Trang hai mươi, từ trong câu này tôi tra từ điển rồi."
   },
   {
@@ -128,7 +128,7 @@
    "vi": "câu",
    "ex": {
     "zh": "这个句子很长。",
-    "py": "zhè gè jù zi hěn cháng",
+    "py": "zhè ge jù zi hěn cháng",
     "vi": "Câu này rất dài."
    }
   },
@@ -171,8 +171,8 @@
    "hv": "bút ký",
    "vi": "ghi chép",
    "ex": {
-    "zh": "他上课写笔记。",
-    "py": "tā shàng kè xiě bǐ jì",
+    "zh": "他上课记笔记。",
+    "py": "tā shàng kè jì bǐ jì",
     "vi": "Trên lớp anh ấy ghi chép."
    }
   },
@@ -294,7 +294,7 @@
    "vi": "có ích",
    "ex": {
     "zh": "这个词很有用。",
-    "py": "zhè gè cí hěn yǒu yòng",
+    "py": "zhè ge cí hěn yǒu yòng",
     "vi": "Từ này rất có ích."
    }
   }

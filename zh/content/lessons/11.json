@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "这些五块一个，那些八块一个。",
-   "py": "zhè xiē wǔ kuài yí gè nà xiē bā kuài yí gè",
+   "py": "zhè xiē wǔ kuài yí ge nà xiē bā kuài yí ge",
    "vi": "Loại này năm tệ một quả, loại kia tám tệ một quả."
   },
   {
@@ -106,7 +106,7 @@
    "vi": "thế nào, bằng cách nào",
    "ex": {
     "zh": "这个字怎么写？",
-    "py": "zhè gè zì zěn me xiě",
+    "py": "zhè ge zì zěn me xiě",
     "vi": "Chữ này viết thế nào?"
    }
   },
@@ -139,7 +139,7 @@
    "vi": "đẹp, dễ nhìn",
    "ex": {
     "zh": "这个杯子很好看。",
-    "py": "zhè gè bēi zi hěn hǎo kàn",
+    "py": "zhè ge bēi zi hěn hǎo kàn",
     "vi": "Cái cốc này rất đẹp."
    }
   },
@@ -293,7 +293,7 @@
   "examples": [
    {
     "zh": "这个字怎么写？",
-    "py": "zhè gè zì zěn me xiě",
+    "py": "zhè ge zì zěn me xiě",
     "vi": "Chữ này viết thế nào?"
    },
    {

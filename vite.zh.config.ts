@@ -70,7 +70,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
   if (req.url.includes('.mp3')) return e.respondWith(audio(req));
-  const key = req.mode === 'navigate' ? new URL('./', self.location.href).href : req.url;
+  const home = new URL('./', self.location.href), at = new URL(req.url).pathname;
+  const key = req.mode === 'navigate' && (at === home.pathname || at === home.pathname + 'index.html') ? home.href : req.url;
   e.respondWith(caches.open(CACHE).then((c) => c.match(key, { ignoreVary: true })).then((hit) => (hit ? ranged(req, hit) : fetch(req))));
 });
 `;

@@ -73,7 +73,7 @@
    "vi": "dễ chịu, thoải mái",
    "ex": {
     "zh": "这个椅子很舒服。",
-    "py": "zhè gè yǐ zi hěn shū fu",
+    "py": "zhè ge yǐ zi hěn shū fu",
     "vi": "Cái ghế này rất thoải mái."
    }
   },
@@ -194,8 +194,8 @@
    "hv": "sàng",
    "vi": "cái giường",
    "ex": {
-    "zh": "这个床很舒服。",
-    "py": "zhè gè chuáng hěn shū fu",
+    "zh": "这张床很舒服。",
+    "py": "zhè zhāng chuáng hěn shū fu",
     "vi": "Cái giường này rất êm."
    }
   },

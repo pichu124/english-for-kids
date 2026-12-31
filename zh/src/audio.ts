@@ -8,11 +8,17 @@ export const keyOf = (zh: string, v: 'm' | 'f' = 'f', fast = false) => (fast ? `
 /** `fast` = recorded at the speed people really talk. */
 export const fileOf = (zh: string, v: 'm' | 'f' = 'f', fast = false) => { const f = files[keyOf(zh, v, fast)] ?? files[keyOf(zh, v)] ?? files[zh]; return f ? `./audio/${f}` : null; };
 
-const inApp = () => !!navigator.serviceWorker?.controller;
-/** Fetch recordings ahead, so they play at once and without a connection (the service worker keeps them). Returns how many failed. */
+/** True once the service worker is in charge; on the very first visit that takes a few seconds. */
+const inApp = async (): Promise<boolean> => {
+  const sw = navigator.serviceWorker;
+  if (!sw || !import.meta.env.PROD) return false;
+  if (!sw.controller) await new Promise<void>((ok) => { const t = setTimeout(ok, 20000); sw.addEventListener('controllerchange', () => { clearTimeout(t); ok(); }, { once: true }); });
+  return !!sw.controller;
+};
+/** Fetch recordings ahead, so they play at once and without a connection (the service worker keeps them). Returns how many failed, or -1 where nothing can be kept. */
 export async function fetchLines(keys: string[] | null, progress?: (part: number) => void): Promise<number> {
   await ready;
-  if (!inApp()) return 0;
+  if (!(await inApp())) return -1;
   const todo = [...new Set(keys ? keys.map((k) => files[k]).filter(Boolean) : Object.values(files))], total = todo.length;
   let bad = 0;
   const worker = async () => {
@@ -31,9 +37,12 @@ export async function saved(): Promise<[number, number]> {
   try { const have = new Set((await (await caches.open('tiengtrung-audio')).keys()).map((r) => r.url)); return [all.filter((f) => have.has(new URL(`./audio/${f}`, location.href).href)).length, all.length]; } catch { return [0, all.length]; }
 }
 
-let el: HTMLAudioElement | null = null;
-let stopNow: (() => void) | null = null;
+let el: HTMLAudioElement | null = null, cut: (() => void) | null = null;
+/** Called when something else stops the sound: a phone call, headphones pulled out. */
+export const onCut = (fn: (() => void) | null) => { cut = fn; };
+let stopNow: (() => void) | null = null, turn = 0;
 export function hush(): void {
+  turn++;
   const s = stopNow;
   stopNow = null;
   try { el?.pause(); } catch { /* ignore */ }
@@ -41,29 +50,36 @@ export function hush(): void {
   s?.();
 }
 /** Says a line; resolves when it ends (or is cut off by another line). Never rejects. */
-export async function say(zh: string, o: { v?: 'm' | 'f'; slow?: boolean; fast?: boolean } = {}): Promise<void> {
+export async function say(zh: string, o: { v?: 'm' | 'f'; slow?: boolean; fast?: boolean; /** No recording here and no Chinese voice on the device. */ miss?: () => void } = {}): Promise<void> {
   hush();
+  const me = turn;
   await ready;
+  if (me !== turn) return; // stopped while the list of recordings was loading
   const rate = get().settings.rate * (o.slow ? 0.65 : 1);
   const src = fileOf(zh, o.v, o.fast);
   return new Promise((resolve) => {
-    let over = false;
+    let over = false, tried = false;
     const done = () => { if (over) return; over = true; clearTimeout(cap); if (stopNow === done) stopNow = null; resolve(); };
     const cap = setTimeout(done, 3000 + (zh.length * 700) / rate);
     stopNow = done;
     const engine = () => {
       const synth = window.speechSynthesis;
-      if (over || !synth) return done();
+      if (tried) return;
+      tried = true;
+      if (over) return;
+      if (!synth) { o.miss?.(); return done(); }
       const u = new SpeechSynthesisUtterance(zh);
       u.lang = 'zh-CN';
       u.rate = 0.85 * rate;
       const voice = synth.getVoices().find((x) => /^zh[-_](CN|Hans)/i.test(x.lang));
       if (voice) u.voice = voice;
+      else o.miss?.();
       u.onend = u.onerror = done;
       synth.speak(u);
     };
     if (!src) return engine();
-    const a = (el ??= new Audio());
+    if (!el) { const x = (el = new Audio()); x.addEventListener('pause', () => { if (x.paused && !x.ended && stopNow) cut?.(); }); }
+    const a = el;
     a.onended = done;
     a.onerror = engine;
     a.src = src;

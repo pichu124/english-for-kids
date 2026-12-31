@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "借我看看！我想知道她的内心世界。",
-   "py": "jiè wǒ kàn kàn wǒ xiǎng zhī dào tā de nèi xīn shì jiè",
+   "py": "jiè wǒ kàn kan wǒ xiǎng zhī dào tā de nèi xīn shì jiè",
    "vi": "Cho tôi mượn xem! Tôi muốn biết thế giới nội tâm của cô ấy."
   }
  ],
@@ -205,7 +205,7 @@
    "vi": "ví dụ",
    "ex": {
     "zh": "老师给了我们一个例子。",
-    "py": "lǎo shī gěi le wǒ men yí gè lì zi",
+    "py": "lǎo shī gěi le wǒ men yí ge lì zi",
     "vi": "Thầy cho chúng tôi một ví dụ."
    }
   },
@@ -249,7 +249,7 @@
    "vi": "cách nói, ý kiến",
    "ex": {
     "zh": "我不同意这个说法。",
-    "py": "wǒ bù tóng yì zhè gè shuō fǎ",
+    "py": "wǒ bù tóng yì zhè ge shuō fǎ",
     "vi": "Tôi không đồng ý với ý kiến này."
    }
   },
@@ -337,7 +337,7 @@
    "vi": "tác dụng, vai trò",
    "ex": {
     "zh": "这个药没有作用。",
-    "py": "zhè gè yào méi yǒu zuò yòng",
+    "py": "zhè ge yào méi yǒu zuò yòng",
     "vi": "Thuốc này không có tác dụng."
    }
   },
@@ -409,7 +409,7 @@
    },
    {
     "zh": "请举一个例子。",
-    "py": "qǐng jǔ yí gè lì zi",
+    "py": "qǐng jǔ yí ge lì zi",
     "vi": "Xin nêu một ví dụ."
    }
   ],
@@ -455,6 +455,9 @@
     "由",
     "我",
     "负责"
+   ],
+   "alt": [
+    "由我负责这件事"
    ],
    "end": "。",
    "vi": "Việc này do tôi phụ trách."

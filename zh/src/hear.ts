@@ -10,14 +10,15 @@ import { frame, head, helpers } from './more';
 
 export const talkLines = (t: Talk) => t.lines.map((x) => keyOf(x.zh, t.cast[x.who].v, true));
 /** A big play button for the whole talk; pressing it again stops. `onplay` counts the plays. */
-export function talkPlayer(t: Talk, onplay?: () => boolean): HTMLElement {
-  let run = 0;
+export function talkPlayer(t: Talk, onplay?: () => boolean, onstop?: (ms: number) => void): HTMLElement {
+  let run = 0, since = 0;
   const faces = Object.values(t.cast).map((c) => face(c.name, c.v));
   const who = h('span', { class: 'who', 'aria-live': 'off' }, ' '), label = h('span', {}, 'Nghe cả đoạn');
   const b = h('button', { class: 'talk', type: 'button', onclick: async () => {
-    if (b.classList.contains('live')) { run++; hush(); stop(); return; }
+    if (b.classList.contains('live')) { run++; hush(); stop(); onstop?.(Date.now() - since); return; }
     if (onplay && !onplay()) return;
     const me = ++run;
+    since = Date.now();
     b.classList.add('live');
     label.textContent = 'Dừng';
     for (const x of t.lines) {

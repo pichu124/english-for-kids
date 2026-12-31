@@ -49,9 +49,9 @@
   },
   {
    "who": "B",
-   "zh": "没有电了！你看，冰箱和灯都不亮了。",
-   "py": "méi yǒu diàn le nǐ kàn bīng xiāng hé dēng dōu bú liàng le",
-   "vi": "Mất điện rồi! Em xem, tủ lạnh với đèn đều tắt hết."
+   "zh": "没有电了！你看，灯不亮，冰箱也不工作了。",
+   "py": "méi yǒu diàn le nǐ kàn dēng bú liàng bīng xiāng yě bù gōng zuò le",
+   "vi": "Mất điện rồi! Em xem, đèn không sáng, tủ lạnh cũng ngừng chạy."
   }
  ],
  "words": [

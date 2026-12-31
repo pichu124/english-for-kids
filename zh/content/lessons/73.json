@@ -91,7 +91,7 @@
    "vi": "ho",
    "ex": {
     "zh": "他咳嗽了一个星期。",
-    "py": "tā ké sou le yí gè xīng qī",
+    "py": "tā ké sou le yí ge xīng qī",
     "vi": "Anh ấy ho cả tuần."
    }
   },
@@ -212,7 +212,7 @@
    "vi": "lau, chùi",
    "ex": {
     "zh": "擦擦汗吧。",
-    "py": "cā cā hàn ba",
+    "py": "cā ca hàn ba",
     "vi": "Lau mồ hôi đi."
    }
   },
@@ -301,7 +301,7 @@
    "vi": "hiệu quả",
    "ex": {
     "zh": "这个药效果很好。",
-    "py": "zhè gè yào xiào guǒ hěn hǎo",
+    "py": "zhè ge yào xiào guǒ hěn hǎo",
     "vi": "Thuốc này hiệu quả tốt."
    }
   },
@@ -312,7 +312,7 @@
    "vi": "có hiệu quả; có hiệu lực",
    "ex": {
     "zh": "这个办法很有效。",
-    "py": "zhè gè bàn fǎ hěn yǒu xiào",
+    "py": "zhè ge bàn fǎ hěn yǒu xiào",
     "vi": "Cách này rất hiệu quả."
    }
   },

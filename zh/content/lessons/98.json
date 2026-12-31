@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "您好，我想订两个房间，周五入住。",
-   "py": "nín hǎo wǒ xiǎng dìng liǎng gè fáng jiān zhōu wǔ rù zhù",
+   "py": "nín hǎo wǒ xiǎng dìng liǎng ge fáng jiān zhōu wǔ rù zhù",
    "vi": "Xin chào, tôi muốn đặt hai phòng, thứ sáu nhận phòng."
   },
   {
@@ -38,13 +38,13 @@
   {
    "who": "B",
    "zh": "现在仅仅剩一个大间了，专门给家庭用的，能住四个人。",
-   "py": "xiàn zài jǐn jǐn shèng yí gè dà jiān le zhuān mén gěi jiā tíng yòng de néng zhù sì gè rén",
+   "py": "xiàn zài jǐn jǐn shèng yí ge dà jiān le zhuān mén gěi jiā tíng yòng de néng zhù sì ge rén",
    "vi": "Hiện chỉ còn một phòng lớn, dành riêng cho gia đình, ở được bốn người."
   },
   {
    "who": "A",
    "zh": "那好，就定这个吧。价格包括早餐吗？",
-   "py": "nà hǎo jiù dìng zhè gè ba jià gé bāo kuò zǎo cān ma",
+   "py": "nà hǎo jiù dìng zhè ge ba jià gé bāo kuò zǎo cān ma",
    "vi": "Vậy được, chốt phòng này. Giá có gồm bữa sáng không?"
   },
   {
@@ -185,7 +185,7 @@
    "vi": "cho thuê",
    "ex": {
     "zh": "这个房子出租吗？",
-    "py": "zhè gè fáng zi chū zū ma",
+    "py": "zhè ge fáng zi chū zū ma",
     "vi": "Nhà này có cho thuê không?"
    }
   },
@@ -196,7 +196,7 @@
    "vi": "ki-lô-gam",
    "ex": {
     "zh": "这个箱子二十千克。",
-    "py": "zhè gè xiāng zi èr shí qiān kè",
+    "py": "zhè ge xiāng zi èr shí qiān kè",
     "vi": "Va li này hai mươi ki-lô-gam."
    }
   },
@@ -229,7 +229,7 @@
    "vi": "dùng để",
    "ex": {
     "zh": "这个杯子是用来喝茶的。",
-    "py": "zhè gè bēi zi shì yòng lái hē chá de",
+    "py": "zhè ge bēi zi shì yòng lái hē chá de",
     "vi": "Cái cốc này dùng để uống trà."
    }
   },
@@ -263,7 +263,7 @@
    "ex": {
     "zh": "给您带来不便，非常抱歉。",
     "py": "gěi nín dài lái bú biàn fēi cháng bào qiàn",
-    "vi": "Gây bất tiện cho ông bà, vô cùng xin lỗi."
+    "vi": "Gây bất tiện cho quý khách, vô cùng xin lỗi."
    }
   }
  ],
@@ -294,7 +294,7 @@
    },
    {
     "zh": "这个房间是专门给客人用的。",
-    "py": "zhè gè fáng jiān shì zhuān mén gěi kè rén yòng de",
+    "py": "zhè ge fáng jiān shì zhuān mén gěi kè rén yòng de",
     "vi": "Phòng này dành riêng cho khách."
    }
   ],
@@ -362,7 +362,7 @@
  "speak": [
   {
    "zh": "您好，我想订两个房间，周五入住。",
-   "py": "nín hǎo wǒ xiǎng dìng liǎng gè fáng jiān zhōu wǔ rù zhù",
+   "py": "nín hǎo wǒ xiǎng dìng liǎng ge fáng jiān zhōu wǔ rù zhù",
    "vi": "Xin chào, tôi muốn đặt hai phòng, thứ sáu nhận phòng."
   },
   {
@@ -372,7 +372,7 @@
   },
   {
    "zh": "那好，就定这个吧。价格包括早餐吗？",
-   "py": "nà hǎo jiù dìng zhè gè ba jià gé bāo kuò zǎo cān ma",
+   "py": "nà hǎo jiù dìng zhè ge ba jià gé bāo kuò zǎo cān ma",
    "vi": "Vậy được, chốt phòng này. Giá có gồm bữa sáng không?"
   }
  ],

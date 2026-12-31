@@ -1,9 +1,9 @@
 /** Two ways to keep what was learnt: listening with the hands busy, and the words often forgotten. */
 import { h, shuffle, wait } from '../../src/lib/dom';
 import { lessons, readings, words, wordOf, type Word } from './content';
-import { fetchLines, hush, keyOf, say } from './audio';
+import { fetchLines, hush, keyOf, onCut, say } from './audio';
 import { dayKey, get, hard, note, save } from './store';
-import { wordQuestion } from './lesson';
+import { seen, wordQuestion } from './lesson';
 import { frame, head } from './more';
 import { btn, han, hanzi, icon, iconBtn, poster, quiz } from './ui';
 
@@ -43,7 +43,7 @@ export function freeScreen(app: HTMLElement): void {
   let mode: Mode = 'tu', list = tracks(mode), at = 0, run = 0, on = false, vi = false, heard = 0;
   const show = h('div', { class: 'playing', 'aria-live': 'off' });
   let lock: { release: () => Promise<void> } | null = null;
-  const awake = async () => { try { lock = await (navigator as unknown as { wakeLock?: { request: (t: string) => Promise<typeof lock> } }).wakeLock?.request('screen') ?? null; } catch { lock = null; } };
+  const awake = async () => { try { lock = await (navigator as unknown as { wakeLock?: { request: (t: string) => Promise<typeof lock> } }).wakeLock?.request('screen') ?? null; } catch { lock = null; } if (!on) { void lock?.release().catch(() => undefined); lock = null; } };
   const media = 'mediaSession' in navigator ? navigator.mediaSession : null;
   const paint = () => {
     const t = list[at];
@@ -55,14 +55,16 @@ export function freeScreen(app: HTMLElement): void {
     removeEventListener('hashchange', leave);
     document.removeEventListener('visibilitychange', back);
     stop();
+    onCut(null);
     if (media) { media.metadata = null; for (const a of ['play', 'pause', 'nexttrack', 'previoustrack'] as const) media.setActionHandler(a, null); }
   };
   const back = () => { if (on && document.visibilityState === 'visible') void awake(); };
   const play = async () => {
     const me = ++run, live = () => me === run && host.isConnected;
     hush();
-    if (!on) void awake();
+    const start = !on;
     on = true;
+    if (start) void awake();
     toggle.replaceChildren(icon('pause'));
     toggle.setAttribute('aria-label', 'Tạm dừng');
     if (media) media.playbackState = 'playing';
@@ -72,7 +74,7 @@ export function freeScreen(app: HTMLElement): void {
       if (media && 'MediaMetadata' in window) media.metadata = new MediaMetadata({ title: `${t.zh} ${t.py}`, artist: t.vi, album: 'Tiếng Trung mỗi ngày' });
       void fetchLines(list.slice(at, at + 6).flatMap((x) => x.says.map((y) => keyOf(y.zh, y.v))));
       for (const [i, x] of t.says.entries()) {
-        await say(x.zh, { v: x.v });
+        await say(x.zh, { v: x.v, miss: () => { stop(); hint.textContent = 'Chưa có giọng đọc của câu này trên máy. Nối mạng rồi bấm phát lại.'; } });
         if (!live()) return;
         if (vi && !i) { await sayVi(t.vi); if (!live()) return; }
         await wait(mode === 'tu' ? 900 : 700);
@@ -85,6 +87,7 @@ export function freeScreen(app: HTMLElement): void {
   };
   const move = (d: number) => { at = (at + d + list.length) % list.length; if (on) void play(); else { hush(); paint(); } };
   const toggle = iconBtn('play', 'Phát', () => { if (on) stop(); else void play(); }, 'round');
+  const hint = h('p', { class: 'small', 'aria-live': 'polite' }, 'Màn hình tự giữ sáng trong lúc phát. Nếu khoá máy, một số điện thoại sẽ ngừng đọc.');
   const modes: [Mode, string][] = [['tu', 'Từ và câu'], ['thoai', 'Hội thoại'], ['truyen', 'Truyện']];
   const voice = h('label', { class: 'set', hidden: true }, h('input', { type: 'checkbox', onchange: (e: Event) => { vi = (e.target as HTMLInputElement).checked; } }), 'Đọc cả nghĩa tiếng Việt');
   const look = () => { voice.hidden = !viVoice(); };
@@ -92,9 +95,10 @@ export function freeScreen(app: HTMLElement): void {
   try { speechSynthesis.addEventListener('voiceschanged', look, { once: true }); } catch { /* no device voices */ }
   host.replaceChildren(head('Nghe rảnh tay', 'Phát liên tục những gì bạn đã học, để nghe khi đi đường hay làm việc nhà.'),
     h('div', { class: 'seg3', role: 'radiogroup', 'aria-label': 'Nghe gì' }, modes.map(([m, t]) => h('label', {}, h('input', { type: 'radio', name: 'mode', checked: m === mode, onchange: () => { const was = on; stop(); mode = m; list = tracks(m); at = 0; paint(); if (was) void play(); } }), h('span', {}, t)))),
-    show, voice, h('p', { class: 'small' }, 'Màn hình tự giữ sáng trong lúc phát. Nếu khoá máy, một số điện thoại sẽ ngừng đọc.'),
+    show, voice, hint,
     h('div', { class: 'foot deck' }, iconBtn('back', 'Câu trước', () => move(-1)), toggle, iconBtn('next', 'Câu sau', () => move(1))));
   addEventListener('hashchange', leave);
+  onCut(() => { if (on) stop(); });
   document.addEventListener('visibilitychange', back);
   if (media) { media.setActionHandler('play', () => void play()); media.setActionHandler('pause', stop); media.setActionHandler('nexttrack', () => move(1)); media.setActionHandler('previoustrack', () => move(-1)); }
   paint();
@@ -111,15 +115,21 @@ export function hardScreen(app: HTMLElement): void {
   const go = () => {
     scrollTo(0, 0);
     // meaning, sound and characters for every word, the same word never twice in a row
-    const qs = (['nghia', 'nghe', 'chu'] as const).flatMap((k) => shuffle(list).map((w) => ({ ...wordQuestion(w, k, words), key: `${w.zh}|${k}` })));
+    const pool = seen(), seenOk = new Map<string, number>();
+    const qs = (['nghia', 'nghe', 'chu'] as const).flatMap((k) => shuffle(list).map((w) => ({ ...wordQuestion(w, k, pool), key: `${w.zh}|${k}` })));
     quiz(host, qs, (r) => {
-      for (const w of list) note(w.zh, ['nghia', 'nghe', 'chu'].every((k) => r.byKey[`${w.zh}|${k}`]));
       save((s) => { s.days[dayKey()] = (s.days[dayKey()] ?? 0) + 1; });
       const left = hard().length;
       host.replaceChildren(poster('medal', [], 'done'), head(`Đúng ngay ${r.right}/${r.total} câu`, left ? `Còn ${left} từ hay quên. Từ nào đúng cả ba kiểu câu vài lần sẽ tự ra khỏi đây.` : 'Không còn từ nào hay quên.'),
         h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), left ? btn('Luyện tiếp', () => hardScreen(app), 'main') : null));
       scrollTo(0, 0);
-    }, part);
+    }, part, false, (key, ok) => {
+      // a miss counts at once, a word known in all three questions at the third
+      const zh = key.split('|')[0], n = seenOk.get(zh) ?? 0;
+      if (n < 0) return;
+      seenOk.set(zh, ok ? n + 1 : -1);
+      if (!ok || n === 2) note(zh, ok);
+    });
   };
   host.replaceChildren(head('Từ hay quên', all.length > list.length ? `Có ${all.length} từ. Mỗi lần luyện ${list.length} từ khó nhất.` : 'Xem lại một lượt, rồi luyện mỗi từ ba kiểu câu.'),
     h('ul', { class: 'wordlist' }, list.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi, w.hv ? h('small', {}, `Hán Việt: ${w.hv}`) : null), iconBtn('play', `Nghe ${w.zh}`, () => void say(w.zh))))),

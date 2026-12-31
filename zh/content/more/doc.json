@@ -19,7 +19,7 @@
    },
    {
     "zh": "哥哥二十八岁，他有两个孩子。",
-    "py": "gē ge èr shí bā suì tā yǒu liǎng gè hái zi",
+    "py": "gē ge èr shí bā suì tā yǒu liǎng ge hái zi",
     "vi": "Anh trai hai mươi tám tuổi, anh có hai con."
    },
    {
@@ -85,7 +85,7 @@
    },
    {
     "zh": "我要了二十个饺子，还喝了一杯茶。",
-    "py": "wǒ yào le èr shí gè jiǎo zi hái hē le yì bēi chá",
+    "py": "wǒ yào le èr shí ge jiǎo zi hái hē le yì bēi chá",
     "vi": "Tôi gọi hai mươi cái sủi cảo, còn uống một cốc trà."
    },
    {
@@ -112,8 +112,8 @@
     "q": "Quán ăn thế nào?",
     "options": [
      "Nhỏ, ngon, không đắt",
-     "To và đắt",
-     "Nhỏ nhưng dở"
+     "To, đông khách và đắt",
+     "Nhỏ nhưng món ăn dở"
     ]
    },
    {
@@ -178,8 +178,8 @@
     "q": "Buổi tối hai người làm gì?",
     "options": [
      "Gọi điện nói tiếng Trung",
-     "Cùng đi xem phim",
-     "Lên lớp"
+     "Cùng nhau đi xem phim",
+     "Lên lớp học buổi tối"
     ]
    },
    {
@@ -482,7 +482,7 @@
    },
    {
     "zh": "我做了鱼和两个菜，弟弟洗了杯子。",
-    "py": "wǒ zuò le yú hé liǎng gè cài dì di xǐ le bēi zi",
+    "py": "wǒ zuò le yú hé liǎng ge cài dì di xǐ le bēi zi",
     "vi": "Tôi nấu cá và hai món nữa, em trai rửa cốc."
    },
    {
@@ -553,7 +553,7 @@
   "lines": [
    {
     "zh": "上个月我搬家了，新房子在一个安静的小区里。",
-    "py": "shàng gè yuè wǒ bān jiā le xīn fáng zi zài yí gè ān jìng de xiǎo qū lǐ",
+    "py": "shàng gè yuè wǒ bān jiā le xīn fáng zi zài yí ge ān jìng de xiǎo qū lǐ",
     "vi": "Tháng trước tôi chuyển nhà, nhà mới ở một khu yên tĩnh."
    },
    {
@@ -563,7 +563,7 @@
    },
    {
     "zh": "一个年轻人看见了，马上过来帮我把箱子搬上去。",
-    "py": "yí gè nián qīng rén kàn jiàn le mǎ shàng guò lái bāng wǒ bǎ xiāng zi bān shàng qù",
+    "py": "yí ge nián qīng rén kàn jiàn le mǎ shàng guò lái bāng wǒ bǎ xiāng zi bān shàng qù",
     "vi": "Một bạn trẻ thấy vậy liền đến giúp tôi khiêng thùng lên."
    },
    {
@@ -683,7 +683,7 @@
    },
    {
     "zh": "我很生气，跟邻居阿姨说：“那个人骗我！”",
-    "py": "wǒ hěn shēng qì gēn lín jū ā yí shuō nà gè rén piàn wǒ",
+    "py": "wǒ hěn shēng qì gēn lín jū ā yí shuō nà ge rén piàn wǒ",
     "vi": "Tôi rất giận, nói với cô hàng xóm: \"Người đó lừa cháu!\""
    },
    {
@@ -692,8 +692,8 @@
     "vi": "Cô cười: \"Một cân ở Trung Quốc là năm trăm gam, người ta không lừa cháu đâu.\""
    },
    {
-    "zh": "我的脸红了。从那天以后，我再也没忘记这件事。",
-    "py": "wǒ de liǎn hóng le cóng nà tiān yǐ hòu wǒ zài yě méi wàng jì zhè jiàn shì",
+    "zh": "我的脸红了。从那天以后，我一直没忘记这件事。",
+    "py": "wǒ de liǎn hóng le cóng nà tiān yǐ hòu wǒ yì zhí méi wàng jì zhè jiàn shì",
     "vi": "Tôi đỏ mặt. Từ hôm đó tôi không bao giờ quên chuyện này nữa."
    }
   ],
@@ -710,8 +710,8 @@
     "q": "Vì sao người kể giận?",
     "options": [
      "Tưởng bị cân thiếu",
-     "Chuối hỏng",
-     "Chuối đắt"
+     "Chuối mua về bị hỏng",
+     "Chuối bán quá đắt"
     ]
    },
    {
@@ -799,7 +799,7 @@
    },
    {
     "zh": "车站的人说：“别担心，司机刚把一个黑色的钱包送来。”",
-    "py": "chē zhàn de rén shuō bié dān xīn sī jī gāng bǎ yí gè hēi sè de qián bāo sòng lái",
+    "py": "chē zhàn de rén shuō bié dān xīn sī jī gāng bǎ yí ge hēi sè de qián bāo sòng lái",
     "vi": "Người ở bến nói: \"Đừng lo, tài xế vừa đem đến một chiếc ví đen.\""
    },
    {
@@ -887,12 +887,12 @@
   "lines": [
    {
     "zh": "我是一个急性子，做什么都想快。",
-    "py": "wǒ shì yí gè jí xìng zi zuò shén me dōu xiǎng kuài",
+    "py": "wǒ shì yí ge jí xìng zi zuò shén me dōu xiǎng kuài",
     "vi": "Tôi là người nóng vội, làm gì cũng muốn nhanh."
    },
    {
     "zh": "刚开始学汉语的时候，我每天背五十个生词，第二天就忘了一半。",
-    "py": "gāng kāi shǐ xué hàn yǔ de shí hou wǒ měi tiān bèi wǔ shí gè shēng cí dì èr tiān jiù wàng le yí bàn",
+    "py": "gāng kāi shǐ xué hàn yǔ de shí hou wǒ měi tiān bèi wǔ shí ge shēng cí dì èr tiān jiù wàng le yí bàn",
     "vi": "Hồi mới học tiếng Trung, mỗi ngày tôi học thuộc năm mươi từ, hôm sau đã quên một nửa."
    },
    {
@@ -902,12 +902,12 @@
    },
    {
     "zh": "老师没回答，只是给我讲了一个故事。",
-    "py": "lǎo shī méi huí dá zhǐ shì gěi wǒ jiǎng le yí gè gù shi",
+    "py": "lǎo shī méi huí dá zhǐ shì gěi wǒ jiǎng le yí ge gù shi",
     "vi": "Thầy không trả lời, chỉ kể cho tôi một câu chuyện."
    },
    {
     "zh": "有一个人觉得田里的小苗长得太慢，就把它们一棵一棵地拔高。",
-    "py": "yǒu yí gè rén jué de tián lǐ de xiǎo miáo zhǎng de tài màn jiù bǎ tā men yì kē yì kē de bá gāo",
+    "py": "yǒu yí ge rén jué de tián lǐ de xiǎo miáo zhǎng de tài màn jiù bǎ tā men yì kē yì kē de bá gāo",
     "vi": "Có một người thấy mạ ngoài ruộng lớn chậm quá, bèn nhổ từng cây cho cao lên."
    },
    {
@@ -917,7 +917,7 @@
    },
    {
     "zh": "我明白了老师的意思。现在我每天只学十个词，但是天天复习。",
-    "py": "wǒ míng bai le lǎo shī de yì si xiàn zài wǒ měi tiān zhǐ xué shí gè cí dàn shì tiān tiān fù xí",
+    "py": "wǒ míng bai le lǎo shī de yì si xiàn zài wǒ měi tiān zhǐ xué shí ge cí dàn shì tiān tiān fù xí",
     "vi": "Tôi hiểu ý thầy. Giờ mỗi ngày tôi chỉ học mười từ, nhưng ngày nào cũng ôn."
    },
    {
@@ -1133,12 +1133,12 @@
   "lines": [
    {
     "zh": "来北京工作以后，我想自己租一个房子。",
-    "py": "lái běi jīng gōng zuò yǐ hòu wǒ xiǎng zì jǐ zū yí gè fáng zi",
+    "py": "lái běi jīng gōng zuò yǐ hòu wǒ xiǎng zì jǐ zū yí ge fáng zi",
     "vi": "Sau khi đến Bắc Kinh làm việc, tôi muốn tự thuê một căn nhà."
    },
    {
     "zh": "我先看了市区的房子，离公司很近，可是房租太高了，一个月要五千块。",
-    "py": "wǒ xiān kàn le shì qū de fáng zi lí gōng sī hěn jìn kě shì fáng zū tài gāo le yí gè yuè yào wǔ qiān kuài",
+    "py": "wǒ xiān kàn le shì qū de fáng zi lí gōng sī hěn jìn kě shì fáng zū tài gāo le yí ge yuè yào wǔ qiān kuài",
     "vi": "Tôi xem nhà trong nội thành trước, rất gần công ty nhưng tiền thuê cao quá, một tháng năm nghìn tệ."
    },
    {
@@ -1148,7 +1148,7 @@
    },
    {
     "zh": "周末我去看了看。客厅不大，但是窗户外面有一个小院子，院子里还有一棵苹果树。",
-    "py": "zhōu mò wǒ qù kàn le kàn kè tīng bú dà dàn shì chuāng hu wài miàn yǒu yí gè xiǎo yuàn zi yuàn zi lǐ hái yǒu yì kē píng guǒ shù",
+    "py": "zhōu mò wǒ qù kàn le kàn kè tīng bú dà dàn shì chuāng hu wài miàn yǒu yí ge xiǎo yuàn zi yuàn zi lǐ hái yǒu yì kē píng guǒ shù",
     "vi": "Cuối tuần tôi đến xem. Phòng khách không rộng, nhưng ngoài cửa sổ có một cái sân nhỏ, trong sân còn có một cây táo."
    },
    {
@@ -1158,12 +1158,12 @@
    },
    {
     "zh": "我问房东：“一个月多少钱？”他说：“两千五左右。”",
-    "py": "wǒ wèn fáng dōng yí gè yuè duō shao qián tā shuō liǎng qiān wǔ zuǒ yòu",
+    "py": "wǒ wèn fáng dōng yí ge yuè duō shao qián tā shuō liǎng qiān wǔ zuǒ yòu",
     "vi": "Tôi hỏi chủ nhà: \"Một tháng bao nhiêu ạ?\" Bác nói: \"Khoảng hai nghìn rưỡi.\""
    },
    {
     "zh": "我说：“我刚工作，钱不多。如果我提前付三个月的房租，能不能便宜一点儿？”",
-    "py": "wǒ shuō wǒ gāng gōng zuò qián bù duō rú guǒ wǒ tí qián fù sān gè yuè de fáng zū néng bù néng pián yi yì diǎn r",
+    "py": "wǒ shuō wǒ gāng gōng zuò qián bù duō rú guǒ wǒ tí qián fù sān ge yuè de fáng zū néng bù néng pián yi yì diǎn r",
     "vi": "Tôi nói: \"Cháu mới đi làm, tiền không nhiều. Nếu cháu trả trước ba tháng thì bớt chút được không ạ?\""
    },
    {
@@ -1178,7 +1178,7 @@
    },
    {
     "zh": "现在我每天上班要坐一个小时地铁，有点儿远，但是我觉得值得。",
-    "py": "xiàn zài wǒ měi tiān shàng bān yào zuò yí gè xiǎo shí dì tiě yǒu diǎn r yuǎn dàn shì wǒ jué de zhí de",
+    "py": "xiàn zài wǒ měi tiān shàng bān yào zuò yí ge xiǎo shí dì tiě yǒu diǎn r yuǎn dàn shì wǒ jué de zhí de",
     "vi": "Giờ mỗi ngày tôi đi tàu điện ngầm một tiếng để đi làm, hơi xa, nhưng tôi thấy đáng."
    },
    {
@@ -1192,8 +1192,8 @@
     "q": "Vì sao người kể không thuê nhà trong nội thành?",
     "options": [
      "Tiền thuê quá cao",
-     "Xa công ty",
-     "Nhà quá cũ"
+     "Xa công ty và ồn ào",
+     "Nhà ở đó quá cũ"
     ]
    },
    {
@@ -1268,7 +1268,7 @@
    },
    {
     "zh": "面试那天，他提前半个小时到了公司。",
-    "py": "miàn shì nà tiān tā tí qián bàn gè xiǎo shí dào le gōng sī",
+    "py": "miàn shì nà tiān tā tí qián bàn ge xiǎo shí dào le gōng sī",
     "vi": "Hôm phỏng vấn, cậu đến công ty sớm nửa tiếng."
    },
    {
@@ -1328,8 +1328,8 @@
     "q": "Theo người phụ trách, người thế nào thì hiếm?",
     "options": [
      "Tỉ mỉ và có trách nhiệm",
-     "Có năng lực",
-     "Có kinh nghiệm"
+     "Có năng lực và nói giỏi",
+     "Có nhiều năm kinh nghiệm"
     ]
    },
    {
@@ -1411,7 +1411,7 @@
    },
    {
     "zh": "去年夏天，我看见一位老人每天早上在海边走来走去，手里拿着一个大袋子。",
-    "py": "qù nián xià tiān wǒ kàn jiàn yí wèi lǎo rén měi tiān zǎo shang zài hǎi biān zǒu lái zǒu qù shǒu lǐ ná zhe yí gè dà dài zi",
+    "py": "qù nián xià tiān wǒ kàn jiàn yí wèi lǎo rén měi tiān zǎo shang zài hǎi biān zǒu lái zǒu qù shǒu lǐ ná zhe yí ge dà dài zi",
     "vi": "Mùa hè năm ngoái, tôi thấy một cụ già sáng nào cũng đi đi lại lại bên bờ biển, tay cầm một cái túi to."
    },
    {
@@ -1421,17 +1421,17 @@
    },
    {
     "zh": "他说：“我在找瓶子。一天拿走一百个，一年就是三万多个。”",
-    "py": "tā shuō wǒ zài zhǎo píng zi yì tiān ná zǒu yì bǎi gè yì nián jiù shì sān wàn duō gè",
+    "py": "tā shuō wǒ zài zhǎo píng zi yì tiān ná zǒu yì bǎi ge yì nián jiù shì sān wàn duō ge",
     "vi": "Cụ nói: \"Ông đang tìm chai. Một ngày nhặt một trăm cái, một năm là hơn ba vạn cái.\""
    },
    {
     "zh": "我问他：“垃圾这么多，您一个人有用吗？”",
-    "py": "wǒ wèn tā lā jī zhè me duō nín yí gè rén yǒu yòng ma",
+    "py": "wǒ wèn tā lā jī zhè me duō nín yí ge rén yǒu yòng ma",
     "vi": "Tôi hỏi: \"Rác nhiều thế này, một mình ông thì có ích gì ạ?\""
    },
    {
     "zh": "他拿起一个瓶子，说：“对这条鱼来说，有用。”瓶子里真的有一条小鱼。",
-    "py": "tā ná qǐ yí gè píng zi shuō duì zhè tiáo yú lái shuō yǒu yòng píng zi lǐ zhēn de yǒu yì tiáo xiǎo yú",
+    "py": "tā ná qǐ yí ge píng zi shuō duì zhè tiáo yú lái shuō yǒu yòng píng zi lǐ zhēn de yǒu yì tiáo xiǎo yú",
     "vi": "Cụ cầm một cái chai lên, nói: \"Với con cá này thì có ích.\" Trong chai đúng là có một con cá nhỏ."
    },
    {
@@ -1441,7 +1441,7 @@
    },
    {
     "zh": "从那天起，我每个周末都去帮他，后来我的同学们也来了。",
-    "py": "cóng nà tiān qǐ wǒ měi gè zhōu mò dōu qù bāng tā hòu lái wǒ de tóng xué men yě lái le",
+    "py": "cóng nà tiān qǐ wǒ měi ge zhōu mò dōu qù bāng tā hòu lái wǒ de tóng xué men yě lái le",
     "vi": "Từ hôm đó, cuối tuần nào tôi cũng ra giúp cụ, sau này các bạn học của tôi cũng đến."
    },
    {
@@ -1451,7 +1451,7 @@
    },
    {
     "zh": "保护环境不是一件大事，它从一个瓶子开始。",
-    "py": "bǎo hù huán jìng bú shì yí jiàn dà shì tā cóng yí gè píng zi kāi shǐ",
+    "py": "bǎo hù huán jìng bú shì yí jiàn dà shì tā cóng yí ge píng zi kāi shǐ",
     "vi": "Bảo vệ môi trường không phải việc gì to tát, nó bắt đầu từ một cái chai."
    }
   ],
@@ -1460,8 +1460,8 @@
     "q": "Vì sao bờ biển nhiều rác?",
     "options": [
      "Khách đến chơi ngày càng đông",
-     "Có nhà máy gần đó",
-     "Mưa cuốn rác ra"
+     "Có một nhà máy ở ngay gần đó",
+     "Mưa lớn cuốn rác ra biển"
     ]
    },
    {
@@ -1484,8 +1484,8 @@
     "q": "Người viết muốn nói gì?",
     "options": [
      "Việc nhỏ của một người cũng có ích",
-     "Nên cấm khách ra biển",
-     "Chỉ người già mới làm được"
+     "Nên cấm khách du lịch ra bờ biển",
+     "Chỉ người già mới làm được việc này"
     ]
    }
   ],
@@ -1519,7 +1519,7 @@
    },
    {
     "zh": "有一年运动会，我们班缺一个人跑三千米，没有人愿意参加。",
-    "py": "yǒu yì nián yùn dòng huì wǒ men bān quē yí gè rén pǎo sān qiān mǐ méi yǒu rén yuàn yì cān jiā",
+    "py": "yǒu yì nián yùn dòng huì wǒ men bān quē yí ge rén pǎo sān qiān mǐ méi yǒu rén yuàn yì cān jiā",
     "vi": "Có năm hội thao, lớp tôi thiếu một người chạy ba nghìn mét, chẳng ai chịu tham gia."
    },
    {
@@ -1534,7 +1534,7 @@
    },
    {
     "zh": "比赛开始以后，大家跑得都很快，只有我一个人在后面。",
-    "py": "bǐ sài kāi shǐ yǐ hòu dà jiā pǎo de dōu hěn kuài zhǐ yǒu wǒ yí gè rén zài hòu miàn",
+    "py": "bǐ sài kāi shǐ yǐ hòu dà jiā pǎo de dōu hěn kuài zhǐ yǒu wǒ yí ge rén zài hòu miàn",
     "vi": "Cuộc thi bắt đầu, ai cũng chạy rất nhanh, chỉ có mình tôi ở phía sau."
    },
    {
@@ -1554,7 +1554,7 @@
    },
    {
     "zh": "原来是第一名的那个同学，他竟然回来陪我一起跑。",
-    "py": "yuán lái shì dì yī míng de nà gè tóng xué tā jìng rán huí lái péi wǒ yì qǐ pǎo",
+    "py": "yuán lái shì dì yī míng de nà ge tóng xué tā jìng rán huí lái péi wǒ yì qǐ pǎo",
     "vi": "Hoá ra là bạn về nhất, không ngờ cậu ấy quay lại chạy cùng tôi."
    },
    {
@@ -1569,7 +1569,7 @@
    },
    {
     "zh": "现在我每天跑五公里，那个同学是我最好的朋友。",
-    "py": "xiàn zài wǒ měi tiān pǎo wǔ gōng lǐ nà gè tóng xué shì wǒ zuì hǎo de péng you",
+    "py": "xiàn zài wǒ měi tiān pǎo wǔ gōng lǐ nà ge tóng xué shì wǒ zuì hǎo de péng you",
     "vi": "Bây giờ mỗi ngày tôi chạy năm cây số, còn người bạn ấy là bạn thân nhất của tôi."
    }
   ],
@@ -1578,8 +1578,8 @@
     "q": "Vì sao người kể phải chạy?",
     "options": [
      "Lớp thiếu người, không ai chịu thi",
-     "Cậu chạy giỏi nhất lớp",
-     "Cậu tự xin tham gia"
+     "Cậu là người chạy giỏi nhất lớp",
+     "Cậu tự xin thầy cho tham gia"
     ]
    },
    {
@@ -1649,14 +1649,14 @@
  {
   "id": "d17",
   "title": "两个朋友和一只熊",
-  "titlePy": "liǎng gè péng you hé yì zhī xióng",
+  "titlePy": "liǎng ge péng you hé yì zhī xióng",
   "titleVi": "Hai người bạn và con gấu",
   "after": 82,
   "v": "f",
   "lines": [
    {
     "zh": "从前有两个好朋友，一个很高，一个很胖。",
-    "py": "cóng qián yǒu liǎng gè hǎo péng you yí gè hěn gāo yí gè hěn pàng",
+    "py": "cóng qián yǒu liǎng ge hǎo péng you yí ge hěn gāo yí ge hěn pàng",
     "vi": "Ngày xưa có hai người bạn thân, một người rất cao, một người rất béo."
    },
    {
@@ -1715,8 +1715,8 @@
     "q": "Trước khi đi hai người hẹn gì?",
     "options": [
      "Gặp nguy hiểm thì giúp nhau",
-     "Cùng săn gấu",
-     "Ai về trước thì đợi"
+     "Cùng nhau đi săn gấu trong rừng",
+     "Ai về trước thì đứng đợi"
     ]
    },
    {
@@ -1731,16 +1731,16 @@
     "q": "Vì sao gấu bỏ đi?",
     "options": [
      "Tưởng anh béo đã chết",
-     "Sợ anh cao",
-     "Nghe tiếng động"
+     "Sợ anh cao ở trên cây",
+     "Nghe thấy tiếng động lạ"
     ]
    },
    {
     "q": "Vì sao anh cao đỏ mặt?",
     "options": [
      "Xấu hổ vì bỏ bạn",
-     "Trèo cây mệt",
-     "Giận anh béo"
+     "Mệt vì trèo cây",
+     "Giận anh béo nói dối"
     ]
    }
   ],
@@ -1767,7 +1767,7 @@
     "zh": "点了点头",
     "py": "diǎn le diǎn tóu",
     "hv": "điểm liễu điểm đầu",
-    "vi": "gật gật đầu"
+    "vi": "gật đầu"
    },
    {
     "zh": "出现",
@@ -1821,7 +1821,7 @@
    },
    {
     "zh": "有一次，她一个人去医院，不会用手机付钱，排了两个小时的队。",
-    "py": "yǒu yí cì tā yí gè rén qù yī yuàn bú huì yòng shǒu jī fù qián pái le liǎng gè xiǎo shí de duì",
+    "py": "yǒu yí cì tā yí ge rén qù yī yuàn bú huì yòng shǒu jī fù qián pái le liǎng ge xiǎo shí de duì",
     "vi": "Có lần bà đi viện một mình, không biết trả tiền bằng điện thoại, phải xếp hàng hai tiếng."
    },
    {
@@ -1831,7 +1831,7 @@
    },
    {
     "zh": "我每个周末去看她，先教她打视频电话，然后教她支付。",
-    "py": "wǒ měi gè zhōu mò qù kàn tā xiān jiāo tā dǎ shì pín diàn huà rán hòu jiāo tā zhī fù",
+    "py": "wǒ měi ge zhōu mò qù kàn tā xiān jiāo tā dǎ shì pín diàn huà rán hòu jiāo tā zhī fù",
     "vi": "Cuối tuần nào tôi cũng đến thăm bà, dạy bà gọi video trước, rồi dạy thanh toán."
    },
    {
@@ -1851,7 +1851,7 @@
    },
    {
     "zh": "三个月以后，奶奶不仅会用手机买菜，还会给我发笑话。",
-    "py": "sān gè yuè yǐ hòu nǎi nai bù jǐn huì yòng shǒu jī mǎi cài hái huì gěi wǒ fā xiào hua",
+    "py": "sān ge yuè yǐ hòu nǎi nai bù jǐn huì yòng shǒu jī mǎi cài hái huì gěi wǒ fā xiào hua",
     "vi": "Ba tháng sau, bà không chỉ biết đi chợ bằng điện thoại mà còn gửi chuyện cười cho tôi."
    },
    {
@@ -1870,32 +1870,32 @@
     "q": "Vì sao bà quyết định học dùng điện thoại?",
     "options": [
      "Phải xếp hàng hai tiếng ở bệnh viện",
-     "Cháu mua điện thoại mới",
-     "Muốn đọc tin tức"
+     "Được cháu mua cho điện thoại mới",
+     "Muốn đọc tin tức mỗi buổi sáng"
     ]
    },
    {
     "q": "Bà học bằng cách nào?",
     "options": [
      "Ghi từng bước vào sổ và vẽ hình",
-     "Xem video",
-     "Đi học lớp ở phường"
+     "Xem video dạy trên mạng",
+     "Đi học một lớp ở gần nhà"
     ]
    },
    {
     "q": "Bây giờ bà làm gì mỗi ngày?",
     "options": [
      "Dạy các cụ khác dùng điện thoại",
-     "Bán hàng trên mạng",
-     "Đi viện kiểm tra"
+     "Bán hàng cho khách ở trên mạng",
+     "Đi bệnh viện kiểm tra sức khoẻ"
     ]
    },
    {
     "q": "Bà học xong những gì sau ba tháng?",
     "options": [
      "Đi chợ và gửi chuyện cười bằng điện thoại",
-     "Viết chữ",
-     "Sửa điện thoại"
+     "Viết chữ và vẽ hình trên máy tính",
+     "Tự sửa điện thoại và máy tính"
     ]
    }
   ],
@@ -1948,7 +1948,7 @@
   "lines": [
    {
     "zh": "那是一个冬天的晚上，我加班到十点，外面忽然下起了大雨。",
-    "py": "nà shì yí gè dōng tiān de wǎn shang wǒ jiā bān dào shí diǎn wài miàn hū rán xià qǐ le dà yǔ",
+    "py": "nà shì yí ge dōng tiān de wǎn shang wǒ jiā bān dào shí diǎn wài miàn hū rán xià qǐ le dà yǔ",
     "vi": "Đó là một tối mùa đông, tôi tăng ca đến mười giờ, bên ngoài bỗng đổ mưa to."
    },
    {
@@ -1958,7 +1958,7 @@
    },
    {
     "zh": "等了半个小时，雨不但没停，反而更大了。",
-    "py": "děng le bàn gè xiǎo shí yǔ bú dàn méi tíng fǎn ér gèng dà le",
+    "py": "děng le bàn ge xiǎo shí yǔ bú dàn méi tíng fǎn ér gèng dà le",
     "vi": "Đợi nửa tiếng, mưa không những không tạnh mà còn to hơn."
    },
    {
@@ -1993,12 +1993,12 @@
    },
    {
     "zh": "只要下雨，我就会看看周围，有没有人需要帮助。",
-    "py": "zhǐ yào xià yǔ wǒ jiù huì kàn kàn zhōu wéi yǒu méi yǒu rén xū yào bāng zhù",
+    "py": "zhǐ yào xià yǔ wǒ jiù huì kàn kan zhōu wéi yǒu méi yǒu rén xū yào bāng zhù",
     "vi": "Cứ trời mưa là tôi nhìn quanh xem có ai cần giúp không."
    },
    {
     "zh": "上个月，我把一把伞送给了一个学生。他问我怎么还，我说：“不用还，以后你也送给别人吧。”",
-    "py": "shàng gè yuè wǒ bǎ yì bǎ sǎn sòng gěi le yí gè xué sheng tā wèn wǒ zěn me huán wǒ shuō bú yòng huán yǐ hòu nǐ yě sòng gěi bié ren ba",
+    "py": "shàng gè yuè wǒ bǎ yì bǎ sǎn sòng gěi le yí ge xué sheng tā wèn wǒ zěn me huán wǒ shuō bú yòng huán yǐ hòu nǐ yě sòng gěi bié ren ba",
     "vi": "Tháng trước, tôi tặng một cái ô cho một cậu học sinh. Cậu hỏi trả thế nào, tôi nói: \"Không cần trả, sau này em cũng tặng người khác nhé.\""
    }
   ],
@@ -2007,8 +2007,8 @@
     "q": "Vì sao người kể đứng ở cửa công ty?",
     "options": [
      "Mưa to, không có ô, không gọi được xe",
-     "Đợi đồng nghiệp",
-     "Quên chìa khoá"
+     "Đợi đồng nghiệp xuống cùng về nhà",
+     "Quên chìa khoá ở trong văn phòng"
     ]
    },
    {
@@ -2031,8 +2031,8 @@
     "q": "Cậu học sinh phải trả ô thế nào?",
     "options": [
      "Tặng lại cho người khác",
-     "Mang đến công ty",
-     "Gửi bưu điện"
+     "Mang đến công ty trả lại",
+     "Gửi trả qua bưu điện"
     ]
    }
   ],
@@ -2091,17 +2091,17 @@
   "lines": [
    {
     "zh": "我刚开始学汉语的时候，恨不得一个月就能说得跟中国人一样流利。",
-    "py": "wǒ gāng kāi shǐ xué hàn yǔ de shí hou hèn bu dé yí gè yuè jiù néng shuō de gēn zhōng guó rén yí yàng liú lì",
+    "py": "wǒ gāng kāi shǐ xué hàn yǔ de shí hou hèn bu dé yí ge yuè jiù néng shuō de gēn zhōng guó rén yí yàng liú lì",
     "vi": "Hồi mới học tiếng Trung, tôi chỉ mong một tháng là nói lưu loát như người Trung Quốc."
    },
    {
     "zh": "我买了十几本书，下载了各种学习软件，每天学五六个小时。",
-    "py": "wǒ mǎi le shí jǐ běn shū xià zài le gè zhǒng xué xí ruǎn jiàn měi tiān xué wǔ liù gè xiǎo shí",
+    "py": "wǒ mǎi le shí jǐ běn shū xià zài le gè zhǒng xué xí ruǎn jiàn měi tiān xué wǔ liù ge xiǎo shí",
     "vi": "Tôi mua mười mấy quyển sách, tải đủ thứ phần mềm, mỗi ngày học năm sáu tiếng."
    },
    {
     "zh": "结果，不到两个月我就累得受不了，看到汉字就头疼，只好暂停。",
-    "py": "jié guǒ bú dào liǎng gè yuè wǒ jiù lèi de shòu bu liǎo kàn dào hàn zì jiù tóu téng zhǐ hǎo zàn tíng",
+    "py": "jié guǒ bú dào liǎng ge yuè wǒ jiù lèi de shòu bu liǎo kàn dào hàn zì jiù tóu téng zhǐ hǎo zàn tíng",
     "vi": "Kết quả chưa đầy hai tháng tôi mệt không chịu nổi, thấy chữ Hán là đau đầu, đành tạm dừng."
    },
    {
@@ -2116,12 +2116,12 @@
    },
    {
     "zh": "他却仍然不紧不慢地检查每一个地方，最后才把车交给我。",
-    "py": "tā què réng rán bù jǐn bú màn de jiǎn chá měi yí gè dì fang zuì hòu cái bǎ chē jiāo gěi wǒ",
+    "py": "tā què réng rán bù jǐn bú màn de jiǎn chá měi yí ge dì fang zuì hòu cái bǎ chē jiāo gěi wǒ",
     "vi": "Thế mà bác vẫn thong thả kiểm tra từng chỗ một, cuối cùng mới giao xe cho tôi."
    },
    {
     "zh": "他说：“小伙子，慢慢来，比较快。现在省五分钟，路上车坏了，你要花一个小时。”",
-    "py": "tā shuō xiǎo huǒ zi màn màn lái bǐ jiào kuài xiàn zài shěng wǔ fēn zhōng lù shang chē huài le nǐ yào huā yí gè xiǎo shí",
+    "py": "tā shuō xiǎo huǒ zi màn màn lái bǐ jiào kuài xiàn zài shěng wǔ fēn zhōng lù shang chē huài le nǐ yào huā yí ge xiǎo shí",
     "vi": "Bác nói: \"Chàng trai, cứ từ từ lại nhanh hơn. Giờ tiết kiệm năm phút, xe hỏng giữa đường thì cậu mất một tiếng.\""
    },
    {
@@ -2131,7 +2131,7 @@
    },
    {
     "zh": "于是我改变了方法：每天只学半个小时，但是无论多忙都坚持。",
-    "py": "yú shì wǒ gǎi biàn le fāng fǎ měi tiān zhǐ xué bàn gè xiǎo shí dàn shì wú lùn duō máng dōu jiān chí",
+    "py": "yú shì wǒ gǎi biàn le fāng fǎ měi tiān zhǐ xué bàn ge xiǎo shí dàn shì wú lùn duō máng dōu jiān chí",
     "vi": "Thế là tôi đổi cách học: mỗi ngày chỉ học nửa tiếng, nhưng dù bận thế nào cũng kiên trì."
    },
    {
@@ -2141,7 +2141,7 @@
    },
    {
     "zh": "第一次自己点菜，第一次跟邻居聊天儿，第一次听懂笑话，每个“第一次”都让我兴奋。",
-    "py": "dì yī cì zì jǐ diǎn cài dì yī cì gēn lín jū liáo tiān r dì yī cì tīng dǒng xiào hua měi gè dì yī cì dōu ràng wǒ xīng fèn",
+    "py": "dì yī cì zì jǐ diǎn cài dì yī cì gēn lín jū liáo tiān r dì yī cì tīng dǒng xiào hua měi ge dì yī cì dōu ràng wǒ xīng fèn",
     "vi": "Lần đầu tự gọi món, lần đầu nói chuyện với hàng xóm, lần đầu nghe hiểu chuyện cười, \"lần đầu\" nào cũng khiến tôi phấn khích."
    },
    {
@@ -2151,7 +2151,7 @@
    },
    {
     "zh": "上周，一个刚学汉语的同事问我有什么秘密。",
-    "py": "shàng zhōu yí gè gāng xué hàn yǔ de tóng shì wèn wǒ yǒu shén me mì mì",
+    "py": "shàng zhōu yí ge gāng xué hàn yǔ de tóng shì wèn wǒ yǒu shén me mì mì",
     "vi": "Tuần trước, một đồng nghiệp mới học tiếng Trung hỏi tôi có bí quyết gì."
    },
    {
@@ -2165,8 +2165,8 @@
     "q": "Vì sao lúc đầu người kể phải tạm dừng?",
     "options": [
      "Học quá nhiều nên kiệt sức",
-     "Không có tiền mua sách",
-     "Phải đi công tác"
+     "Không có tiền mua sách học",
+     "Phải đi công tác xa nhà"
     ]
    },
    {
@@ -2181,16 +2181,16 @@
     "q": "Cách học mới là gì?",
     "options": [
      "Mỗi ngày nửa tiếng, không bỏ ngày nào",
-     "Mỗi ngày sáu tiếng",
-     "Chỉ học cuối tuần"
+     "Mỗi ngày sáu tiếng, nghỉ cuối tuần",
+     "Chỉ học thật nhiều vào cuối tuần"
     ]
    },
    {
     "q": "Người kể đo tiến bộ bằng cách nào?",
     "options": [
      "Xem hôm nay làm được gì bằng tiếng Trung",
-     "Đếm số từ đã học",
-     "Đếm số sách đã đọc"
+     "Đếm xem đã học được bao nhiêu từ mới",
+     "Đếm số quyển sách đã đọc xong"
     ]
    }
   ],

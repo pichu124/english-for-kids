@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "请问，这个路口往东走还是往西走？",
-   "py": "qǐng wèn zhè gè lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
+   "py": "qǐng wèn zhè ge lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
    "vi": "Xin hỏi, ngã tư này đi về phía đông hay phía tây ạ?"
   },
   {
@@ -118,7 +118,7 @@
    "vi": "đông nam",
    "ex": {
     "zh": "公园在学校的东南边。",
-    "py": "gōng yuán zài xué xiào de dōng nán biān",
+    "py": "gōng yuán zài xué xiào de dōng nán bian",
     "vi": "Công viên ở phía đông nam của trường."
    }
   },
@@ -206,7 +206,7 @@
    "vi": "thành phố",
    "ex": {
     "zh": "这个城市很漂亮。",
-    "py": "zhè gè chéng shì hěn piào liang",
+    "py": "zhè ge chéng shì hěn piào liang",
     "vi": "Thành phố này rất đẹp."
    }
   },
@@ -408,7 +408,7 @@
  "speak": [
   {
    "zh": "请问，这个路口往东走还是往西走？",
-   "py": "qǐng wèn zhè gè lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
+   "py": "qǐng wèn zhè ge lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
    "vi": "Xin hỏi, ngã tư này đi về phía đông hay phía tây ạ?"
   },
   {

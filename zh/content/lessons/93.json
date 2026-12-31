@@ -2,7 +2,7 @@
  "id": "93",
  "level": 4,
  "title": "不管多难，我都要试试",
- "titlePy": "bù guǎn duō nán wǒ dōu yào shì shì",
+ "titlePy": "bù guǎn duō nán wǒ dōu yào shì shi",
  "titleVi": "Vượt khó",
  "goal": "Nói \"dù… vẫn…\", \"đã… thì…\" cho trôi chảy.",
  "scene": "Vương Minh sắp leo núi dù trời xấu.",
@@ -26,13 +26,13 @@
   {
    "who": "B",
    "zh": "对，不管多难，我都要试试。",
-   "py": "duì bù guǎn duō nán wǒ dōu yào shì shì",
+   "py": "duì bù guǎn duō nán wǒ dōu yào shì shi",
    "vi": "Ừ, dù khó đến mấy tôi cũng phải thử."
   },
   {
    "who": "A",
    "zh": "尽管你身体好，可是一个人去还是危险。",
-   "py": "jǐn guǎn nǐ shēn tǐ hǎo kě shì yí gè rén qù hái shi wēi xiǎn",
+   "py": "jǐn guǎn nǐ shēn tǐ hǎo kě shì yí ge rén qù hái shi wēi xiǎn",
    "vi": "Mặc dù cậu khoẻ, nhưng đi một mình vẫn nguy hiểm."
   },
   {
@@ -299,7 +299,7 @@
  "speak": [
   {
    "zh": "对，不管多难，我都要试试。",
-   "py": "duì bù guǎn duō nán wǒ dōu yào shì shì",
+   "py": "duì bù guǎn duō nán wǒ dōu yào shì shi",
    "vi": "Ừ, dù khó đến mấy tôi cũng phải thử."
   },
   {

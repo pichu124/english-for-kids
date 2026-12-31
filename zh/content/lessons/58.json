@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "请介绍一下自己，你来自哪个国家？",
-   "py": "qǐng jiè shào yí xià zì jǐ nǐ lái zì nǎ gè guó jiā",
+   "py": "qǐng jiè shào yí xià zì jǐ nǐ lái zì nǎ ge guó jiā",
    "vi": "Em giới thiệu bản thân đi, em đến từ nước nào?"
   },
   {
@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "因为我喜爱中国文化，想多了解这个国家。",
-   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè gè guó jiā",
+   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè ge guó jiā",
    "vi": "Vì em yêu văn hoá Trung Quốc, muốn hiểu thêm về đất nước này."
   },
   {
@@ -95,7 +95,7 @@
    "vi": "du học sinh",
    "ex": {
     "zh": "我们班有五个留学生。",
-    "py": "wǒ men bān yǒu wǔ gè liú xué shēng",
+    "py": "wǒ men bān yǒu wǔ ge liú xué shēng",
     "vi": "Lớp tôi có năm du học sinh."
    }
   },
@@ -172,7 +172,7 @@
    "vi": "cơ hội",
    "ex": {
     "zh": "这个机会很难得。",
-    "py": "zhè gè jī huì hěn nán dé",
+    "py": "zhè ge jī huì hěn nán dé",
     "vi": "Cơ hội này rất hiếm có."
    }
   },
@@ -350,7 +350,7 @@
   },
   {
    "zh": "因为我喜爱中国文化，想多了解这个国家。",
-   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè gè guó jiā",
+   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè ge guó jiā",
    "vi": "Vì em yêu văn hoá Trung Quốc, muốn hiểu thêm về đất nước này."
   }
  ],

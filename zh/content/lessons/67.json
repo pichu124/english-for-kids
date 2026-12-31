@@ -90,7 +90,7 @@
    "vi": "phỏng vấn",
    "ex": {
     "zh": "明天我有一个面试。",
-    "py": "míng tiān wǒ yǒu yí gè miàn shì",
+    "py": "míng tiān wǒ yǒu yí ge miàn shì",
     "vi": "Mai tôi có buổi phỏng vấn."
    }
   },
@@ -440,7 +440,7 @@
    },
    {
     "zh": "这个专业很适合他。",
-    "py": "zhè gè zhuān yè hěn shì hé tā",
+    "py": "zhè ge zhuān yè hěn shì hé tā",
     "vi": "Ngành này rất hợp với anh ấy."
    },
    {
@@ -503,6 +503,9 @@
     "不",
     "去",
     "了"
+   ],
+   "alt": [
+    "我们要是下雨，就不去了"
    ],
    "end": "。",
    "vi": "Nếu mưa thì chúng tôi không đi nữa."

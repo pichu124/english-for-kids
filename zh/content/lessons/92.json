@@ -2,7 +2,7 @@
  "id": "92",
  "level": 4,
  "title": "这个主意真不错",
- "titlePy": "zhè gè zhǔ yi zhēn bú cuò",
+ "titlePy": "zhè ge zhǔ yi zhēn bú cuò",
  "titleVi": "Nêu ý kiến",
  "goal": "Đề nghị, đồng ý, phản đối mà vẫn lịch sự.",
  "scene": "Cuộc họp nhỏ về sản phẩm mới.",
@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "这个主意真不错！有人反对吗？",
-   "py": "zhè gè zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
+   "py": "zhè ge zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
    "vi": "Ý này hay đấy! Có ai phản đối không?"
   },
   {
@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "他指出的问题很重要，我们再谈谈。",
-   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tán",
+   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tan",
    "vi": "Vấn đề cậu ấy chỉ ra rất quan trọng, ta bàn thêm."
   },
   {
@@ -73,7 +73,7 @@
    "vi": "đưa ra, nêu ra",
    "ex": {
     "zh": "他提出了一个问题。",
-    "py": "tā tí chū le yí gè wèn tí",
+    "py": "tā tí chū le yí ge wèn tí",
     "vi": "Anh ấy nêu ra một vấn đề."
    }
   },
@@ -129,7 +129,7 @@
    "vi": "giống nhau",
    "ex": {
     "zh": "这两个字的发音相同。",
-    "py": "zhè liǎng gè zì de fā yīn xiāng tóng",
+    "py": "zhè liǎng ge zì de fā yīn xiāng tóng",
     "vi": "Hai chữ này phát âm giống nhau."
    }
   },
@@ -152,7 +152,7 @@
    "ex": {
     "zh": "他点了点头。",
     "py": "tā diǎn le diǎn tóu",
-    "vi": "Anh ấy gật gật đầu."
+    "vi": "Anh ấy gật đầu."
    }
   },
   {
@@ -195,7 +195,7 @@
    "vi": "về, đối với",
    "ex": {
     "zh": "对于这个问题，我没有意见。",
-    "py": "duì yú zhè gè wèn tí wǒ méi yǒu yì jiàn",
+    "py": "duì yú zhè ge wèn tí wǒ méi yǒu yì jiàn",
     "vi": "Về vấn đề này tôi không có ý kiến."
    }
   },
@@ -228,7 +228,7 @@
    "vi": "sửa, đổi",
    "ex": {
     "zh": "这个字写错了，改一下吧。",
-    "py": "zhè gè zì xiě cuò le gǎi yí xià ba",
+    "py": "zhè ge zì xiě cuò le gǎi yí xià ba",
     "vi": "Chữ này viết sai rồi, sửa đi."
    }
   }
@@ -352,12 +352,12 @@
   },
   {
    "zh": "这个主意真不错！有人反对吗？",
-   "py": "zhè gè zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
+   "py": "zhè ge zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
    "vi": "Ý này hay đấy! Có ai phản đối không?"
   },
   {
    "zh": "他指出的问题很重要，我们再谈谈。",
-   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tán",
+   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tan",
    "vi": "Vấn đề cậu ấy chỉ ra rất quan trọng, ta bàn thêm."
   }
  ],

@@ -21,13 +21,19 @@ export type Item = {
   /** Put in order; `ok` = every accepted sentence. */
   pieces?: string[]; ok?: string[]; end?: string;
 };
+/** Wrong meanings that share words with the line heard, so catching one word is not enough. */
+function near(d: { zh: string; vi: string }, lines: { zh: string; vi: string }[]): string[] {
+  const mine = new Set(hanOf(d.zh)), score = (x: { zh: string }) => new Set(hanOf(x.zh).filter((c) => mine.has(c))).size / Math.sqrt(hanOf(x.zh).length);
+  const best = shuffle(lines.filter((x) => x.vi !== d.vi)).map((x) => ({ vi: x.vi, n: score(x) })).sort((a, b) => b.n - a.n).slice(0, 10);
+  return others(d.vi, best.map((x) => x.vi), 3);
+}
 const opts = (right: string, wrong: string[], zh = false) => shuffle([right, ...wrong]).map((value) => ({ value, zh }));
 
 export function paper(level: number): Item[] {
   const mine = lessons.filter((l) => (l.level ?? 1) === level);
   const lines = mine.flatMap((l: Lesson) => l.dialogue.map((d) => ({ ...d, v: l.cast[d.who].v }))).filter((d) => hanOf(d.zh).length > 3);
-  const pick = shuffle(lines).slice(0, 8), vis = lines.map((d) => d.vi);
-  const heard: Item[] = pick.slice(0, 5).map((d) => ({ part: 'Nghe', ask: 'Câu bạn nghe nghĩa là gì?', line: { zh: d.zh, v: d.v }, zh: d.zh, vi: d.vi, answer: d.vi, options: opts(d.vi, others(d.vi, vis, 3)) }));
+  const pick = shuffle(lines).slice(0, 5), told = new Set(pick.map((d) => hanOf(d.zh).join('')));
+  const heard: Item[] = pick.map((d) => ({ part: 'Nghe', ask: 'Câu bạn nghe nghĩa là gì?', line: { zh: d.zh, v: d.v }, zh: d.zh, vi: d.vi, answer: d.vi, options: opts(d.vi, near(d, lines)) }));
   const talk: Item[] = shuffle(talks.filter((t) => levelOf(t.after) === level)).slice(0, 2).flatMap((t) => t.quiz.map((q): Item => ({ part: 'Nghe', ask: q.q, talk: t, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
   const vocab: Item[] = shuffle(words.filter((w) => mine.some((l) => l.id === w.lesson) && !w.group)).slice(0, 4).map((w) => {
     const q = wordQuestion(w, 'nghia', words);
@@ -36,7 +42,7 @@ export function paper(level: number): Item[] {
   const gaps: Item[] = shuffle(mine.flatMap((l) => l.grammar.quiz.filter((q) => q.q.includes('___') && !q.plain && q.options.every((o) => hanOf(o).length)))).slice(0, 6)
     .map((q) => ({ part: 'Đọc', ask: 'Chọn từ điền vào chỗ trống', zh: q.q, vi: q.vi, answer: q.answer, options: opts(q.answer, q.options.filter((o) => o !== q.answer), true) }));
   const text: Item[] = shuffle(readings.filter((r) => levelOf(r.after) === level)).slice(0, 1).flatMap((r) => r.quiz.map((q): Item => ({ part: 'Đọc', ask: q.q, reading: r, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
-  const order: Item[] = shuffle(mine.flatMap((l) => l.order)).slice(0, 4).map((o) => {
+  const order: Item[] = shuffle(mine.flatMap((l) => l.order).filter((o) => !told.has(hanOf(o.parts.join('')).join('')))).slice(0, 4).map((o) => {
     const flat = (s: string) => hanOf(s).join('');
     return { part: 'Viết', ask: 'Xếp thành câu đúng', vi: o.vi, answer: o.parts.join('') + o.end, pieces: shuffle(o.parts), ok: [o.parts.join(''), ...(o.alt ?? [])].map(flat), end: o.end };
   });
@@ -77,26 +83,41 @@ export function examScreen(level: number, app: HTMLElement): void {
   };
   let clock: ReturnType<typeof setInterval> | undefined;
 
+  // one player per talk: it goes on playing while its questions are turned over
+  let shown: Item | null = null, note = h('p', {});
+  const players = new Map<Talk, HTMLElement>();
+  const twice = 'Mỗi đoạn chỉ nghe được hai lần.';
+  const player = (t: Talk) => {
+    let p = players.get(t);
+    if (!p) players.set(t, (p = talkPlayer(t, () => { const yes = allowed(t); if (!yes) note.textContent = twice; return yes; }, (ms) => { if (ms < 2500) plays.set(t, plays.get(t)! - 1); })));
+    return p;
+  };
   const show = (i: number): void => {
-    hush();
     const q = items[i];
+    if (!q.talk || q.talk !== shown?.talk) hush();
+    shown = q;
     part(i / items.length);
-    const note = h('p', { class: 'small', 'aria-live': 'polite' });
-    const play = () => { if (allowed(q)) void say(q.line!.zh, { v: q.line!.v }); else note.textContent = 'Mỗi đoạn chỉ nghe được hai lần.'; };
+    note = h('p', { class: 'small', 'aria-live': 'polite' });
+    const play = () => { if (allowed(q)) void say(q.line!.zh, { v: q.line!.v }); else note.textContent = twice; };
     const body: (Node | null)[] = [];
-    if (q.line) body.push(h('div', { class: 'talkbox' }, iconBtn('play', 'Nghe câu', play)));
-    if (q.talk) body.push(talkPlayer(q.talk, () => { const yes = allowed(q.talk); if (!yes) note.textContent = 'Mỗi đoạn chỉ nghe được hai lần.'; return yes; }));
+    if (q.line) body.push(h('div', { class: 'talkbox' }, iconBtn('play', 'Nghe câu', play, 'hearone')));
+    if (q.talk) body.push(player(q.talk));
     if (q.reading) body.push(h('div', { class: 'passage', tabindex: 0 }, q.reading.lines.map((x) => h('p', {}, han(x.zh))), q.reading.extra ? h('p', { class: 'small' }, q.reading.extra.map((w, k) => [k ? '; ' : 'Từ phụ: ', han(w.zh), ` ${w.vi}`]).flat()) : null));
-    const last = i === items.length - 1, blank = () => answers.filter((a) => a === undefined).length;
+    const last = i === items.length - 1;
     const go = btn(last ? 'Nộp bài' : 'Tiếp', () => {
       if (!last) return show(i + 1);
-      const n = blank();
-      if (n && !go.dataset.sure) { go.dataset.sure = '1'; note.textContent = `Còn ${n} câu bỏ trống. Bấm lần nữa để nộp luôn.`; return; }
+      const blank = answers.flatMap((a, k) => (a === undefined ? [k] : []));
+      if (blank.length && !go.dataset.sure) {
+        go.dataset.sure = '1';
+        note.replaceChildren(`Còn ${blank.length} câu bỏ trống hoặc chưa xếp xong. Bấm số để quay lại câu đó, hoặc bấm nộp lần nữa.`, h('span', { class: 'row' }, blank.map((k) => btn(String(k + 1), () => show(k), 'ghost num'))));
+        note.scrollIntoView({ block: 'nearest' });
+        return;
+      }
       end(false);
     }, 'main');
     const back = btn('Câu trước', () => show(i - 1), 'ghost');
     back.disabled = !i;
-    host.replaceChildren(h('p', { class: 'hintline' }, `${q.part} · câu ${i + 1}/${items.length}`), h('div', { class: 'prompt exam' }, ...body.filter((x): x is Node => !!x), h('p', { class: 'ask' }, q.ask), q.zh && !q.line ? h('p', {}, han(q.zh, hanOf(q.zh).length < 5 ? 'huge' : 'mid')) : null, q.pieces ? h('p', { class: 'mean' }, q.vi) : null),
+    host.replaceChildren(h('p', { class: 'hintline' }, `${q.part} · câu ${i + 1}/${items.length}`), h('div', { class: 'prompt exam' }, ...body.filter((x): x is Node => !!x), h('p', { class: 'ask' }, q.ask), q.zh && !q.line ? h('p', {}, han(q.zh, hanOf(q.zh).length < 5 ? 'huge' : 'mid')) : null, q.pieces || (q.zh?.includes('___') && q.vi) ? h('p', { class: 'mean' }, q.vi) : null),
       q.pieces ? pieces(q, i) : h('div', { class: 'opts c1' }, q.options!.map((o) => {
         const b = h('button', { class: 'opt', type: 'button', 'data-ok': o.value === q.answer ? '1' : null, 'aria-pressed': String(answers[i] === o.value), onclick: () => { answers[i] = o.value; b.parentElement!.querySelectorAll('.opt').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); } }, o.zh ? han(o.value, 'mid') : o.value);
         return b;
@@ -130,11 +151,11 @@ export function examScreen(level: number, app: HTMLElement): void {
     save((s) => { s.done[id] = Math.max(s.done[id] ?? 0, m.score); s.days[dayKey()] = (s.days[dayKey()] ?? 0) + 1; });
     const wrong = items.map((q, i) => ({ q, a: answers[i] })).filter((x) => !isRight(x.q, x.a));
     const weak = (Object.entries(m.parts) as [Part, Mark][]).sort((a, b) => a[1].right / a[1].total - b[1].right / b[1].total)[0];
-    const tip: Record<Part, [string, string]> = { Nghe: ['#/nghe', 'Luyện nghe tốc độ thật'], Đọc: ['#/doc', 'Đọc truyện ngắn'], Viết: ['#/go', 'Tập gõ pinyin'] };
+    const tip: Record<Part, [string, string]> = { Nghe: ['#/nghe', 'Luyện nghe tốc độ thật'], Đọc: ['#/doc', 'Đọc truyện ngắn'], Viết: ['#/', 'Mở lại một bài đã học và làm phần Luyện tập'] };
     host.replaceChildren(poster(m.score >= PASS ? 'medal' : 'notebook', [], 'done'), head(`${m.score}/100 điểm`, `${late ? 'Hết giờ. ' : ''}${m.score >= PASS ? `Từ ${PASS} trở lên là đạt.` : `Mức đạt là ${PASS}.`}`),
       h('ul', { class: 'marks' }, (Object.entries(m.parts) as [Part, Mark][]).map(([k, p]) => h('li', {}, h('strong', {}, k), h('span', { class: 'meter', style: `--p:${p.right / p.total}` }), h('span', {}, `${p.right}/${p.total}`)))),
       wrong.length ? h('h2', {}, `Xem lại ${wrong.length} câu`) : h('p', {}, 'Bạn làm đúng hết.'),
-      h('ol', { class: 'wrongs' }, wrong.map(({ q, a }) => h('li', {}, h('p', {}, q.ask, q.talk || q.reading ? ` (${(q.talk ?? q.reading)!.titleVi})` : ''), q.zh ? h('p', {}, han(q.zh, 'mid'), q.line ? iconBtn('play', 'Nghe lại', () => void say(q.line!.zh, { v: q.line!.v })) : null) : null, q.vi && q.vi !== q.answer ? h('p', { class: 'small' }, q.vi) : null,
+      h('ol', { class: 'wrongs' }, wrong.map(({ q, a }) => h('li', {}, h('p', {}, q.ask, q.talk || q.reading ? [' ', h('a', { href: q.talk ? `#/nghe/${q.talk.id}` : `#/doc/${q.reading!.id}` }, `Mở lại: ${(q.talk ?? q.reading)!.titleVi}`)] : ''), q.zh ? h('p', {}, han(q.zh, 'mid'), q.line ? iconBtn('play', 'Nghe lại', () => void say(q.line!.zh, { v: q.line!.v })) : null) : null, q.vi && q.vi !== q.answer ? h('p', { class: 'small' }, q.vi) : null,
         h('p', {}, 'Đáp án: ', q.pieces || q.options?.[0].zh ? han(q.answer, 'mid') : h('strong', {}, q.answer)), h('p', { class: 'small' }, a === undefined ? 'Bạn bỏ trống.' : ['Bạn chọn: ', q.pieces || q.options?.[0].zh ? han(a) : a])))),
       weak[1].right < weak[1].total ? h('p', {}, `Phần cần luyện nhất là ${weak[0].toLowerCase()}. `, h('a', { href: tip[weak[0]][0] }, tip[weak[0]][1])) : '',
       h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/thi' }, 'Về danh sách đề'), btn('Làm đề khác', () => examScreen(level, app), 'main')));

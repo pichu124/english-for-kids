@@ -1,11 +1,11 @@
 /** Beside the lessons: short readings, role plays and typing. */
-import { h, shuffle, wait } from '../../src/lib/dom';
+import { h, shuffle } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported } from '../../src/shared/listen-core';
 import { readings as docs, situations, talks, words, wordOf, type Reading, type Situation, type Talk, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { bubble, speaker } from './lesson';
 import { finish, get } from './store';
-import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, poster, quiz } from './ui';
+import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, playAll, poster, quiz } from './ui';
 import { candidates, codeOf } from './typing';
 
 export const frame = (app: HTMLElement, back: string, name: string) => {
@@ -26,27 +26,14 @@ export function listScreen(kind: 'doc' | 'noi' | 'nghe'): HTMLElement {
 export function readingScreen(r: Reading, app: HTMLElement): void {
   void fetchLines(r.lines.map((x) => (r.v === 'm' ? `${x.zh}|m` : x.zh)));
   const { host, part } = frame(app, '#/doc', 'Đọc');
-  let run = 0;
   const rows = r.lines.map((x) => {
     const peek = h('button', { class: 'peek', type: 'button', 'aria-expanded': 'false', onclick: () => peek.setAttribute('aria-expanded', String(li.classList.toggle('show'))) }, hanzi(x.zh, x.py), h('span', { class: 'vi' }, x.vi));
     const li = h('li', { class: 'line' }, peek, listenBtns(x.zh, r.v));
     return li;
   });
   const box = h('ol', { class: 'dialogue reading' }, rows);
-  box.addEventListener('click', () => { run++; rows.forEach((x) => x.classList.remove('on')); });
-  const all = btn('Nghe cả bài', async () => {
-    const me = ++run;
-    for (const [i, x] of r.lines.entries()) {
-      if (me !== run || !box.isConnected) return;
-      rows.forEach((y, j) => y.classList.toggle('on', i === j));
-      rows[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      await say(x.zh, { v: r.v });
-      await wait(400);
-    }
-    if (me === run) rows.forEach((x) => x.classList.remove('on'));
-  }, 'ghost');
+  const all = playAll('Nghe cả bài', r.lines.map((x) => ({ zh: x.zh, v: r.v })), 400, box, rows);
   const ask = () => {
-    run++;
     hush();
     scrollTo(0, 0);
     quiz(host, r.quiz.map((q) => ({ prompt: () => h('p', { class: 'ask' }, q.q), answer: q.options[0], options: shuffle(q.options).map((v) => ({ value: v, label: () => v })) })), (res) => {
@@ -94,14 +81,14 @@ export function situationScreen(s: Situation, app: HTMLElement): void {
       return b;
     });
     desk.replaceChildren(h('p', { class: 'ask want' }, h('small', {}, 'Bạn muốn'), t.want), h('div', { class: `opts c1${get().settings.pinyin ? '' : ' nopy'}` }, opts), why);
-    desk.scrollIntoView({ block: 'end' });
+    // their line stays in view above the choices, unless the screen is too short for both
+    const above = log.lastElementChild ?? desk, tall = desk.getBoundingClientRect().bottom - above.getBoundingClientRect().top;
+    (tall < innerHeight - 70 ? above : desk).scrollIntoView({ block: 'start' });
   };
   const end = () => {
     finish(s.id);
     part(1);
-    let run = 0;
-    const lines = s.turns.map((t) => (t.they ? { zh: t.they.zh, v: s.v } : { zh: t.say!.zh, v: 'f' as const }));
-    const all = btn('Nghe lại cả đoạn', async () => { const me = ++run; for (const x of lines) { if (me !== run || !log.isConnected) return; await say(x.zh, { v: x.v }); await wait(350); } }, 'ghost');
+    const all = playAll('Nghe lại cả đoạn', s.turns.map((t) => (t.they ? { zh: t.they.zh, v: s.v } : { zh: t.say!.zh, v: 'f' as const })), 350, log);
     desk.replaceChildren(h('div', { class: 'verdict' }, h('strong', {}, `Chọn hợp ngay lần đầu ${first}/${mine.length} câu.`)), h('div', { class: 'row' }, all, btn('Làm lại', () => situationScreen(s, app), 'ghost')), h('div', { class: 'foot' }, h('a', { class: 'btn main', href: '#/noi' }, 'Về danh sách')));
     desk.scrollIntoView({ block: 'end' });
   };
@@ -151,7 +138,9 @@ export function typingScreen(app: HTMLElement): void {
     const typing = (e: KeyboardEvent) => {
       if (!host.isConnected || !keys.isConnected) return removeEventListener('keydown', typing);
       if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (/^[a-z]$/i.test(e.key)) press(e.key.toLowerCase());
+      const free = document.activeElement?.tagName !== 'BUTTON' && document.activeElement?.tagName !== 'A';
+      if ((e.key === ' ' || e.key === 'Enter') && free && typed) { e.preventDefault(); (row.firstElementChild as HTMLElement | null)?.click(); }
+      else if (/^[a-z]$/i.test(e.key)) press(e.key.toLowerCase());
       else if (e.key === 'Backspace') { e.preventDefault(); press('<'); }
       else if (/^[1-9]$/.test(e.key)) (row.children[+e.key - 1] as HTMLElement | undefined)?.click();
     };

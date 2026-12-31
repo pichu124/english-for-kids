@@ -140,7 +140,7 @@
    "vi": "cuối cùng",
    "ex": {
     "zh": "他最后一个到。",
-    "py": "tā zuì hòu yí gè dào",
+    "py": "tā zuì hòu yí ge dào",
     "vi": "Anh ấy đến cuối cùng."
    }
   },
@@ -339,6 +339,9 @@
     "点",
     "才",
     "起床"
+   ],
+   "alt": [
+    "十点他才起床"
    ],
    "end": "。",
    "vi": "Mười giờ anh ấy mới dậy."

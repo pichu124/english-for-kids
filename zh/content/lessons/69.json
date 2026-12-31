@@ -115,7 +115,7 @@
    "zh": "公路",
    "py": "gōng lù",
    "hv": "công lộ",
-   "vi": "đường quốc lộ",
+   "vi": "đường bộ, đường ô tô",
    "ex": {
     "zh": "这条公路很长。",
     "py": "zhè tiáo gōng lù hěn cháng",
@@ -228,7 +228,7 @@
    "vi": "hành khách",
    "ex": {
     "zh": "车上有三十个乘客。",
-    "py": "chē shàng yǒu sān shí gè chéng kè",
+    "py": "chē shàng yǒu sān shí ge chéng kè",
     "vi": "Trên xe có ba mươi hành khách."
    }
   },
@@ -294,7 +294,7 @@
    "vi": "vượt quá",
    "ex": {
     "zh": "超过五个人就要等。",
-    "py": "chāo guò wǔ gè rén jiù yào děng",
+    "py": "chāo guò wǔ ge rén jiù yào děng",
     "vi": "Quá năm người thì phải đợi."
    }
   },
@@ -404,7 +404,7 @@
    "vi": "nguy hiểm",
    "ex": {
     "zh": "一个人爬山很危险。",
-    "py": "yí gè rén pá shān hěn wēi xiǎn",
+    "py": "yí ge rén pá shān hěn wēi xiǎn",
     "vi": "Leo núi một mình rất nguy hiểm."
    }
   },
@@ -498,6 +498,9 @@
     "还",
     "来得及",
     "吗"
+   ],
+   "alt": [
+    "现在还来得及出发吗"
    ],
    "end": "？",
    "vi": "Bây giờ xuất phát còn kịp không?"

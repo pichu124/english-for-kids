@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "别急。先把基础打好，每天积累十个词语。",
-   "py": "bié jí xiān bǎ jī chǔ dǎ hǎo měi tiān jī lěi shí gè cí yǔ",
+   "py": "bié jí xiān bǎ jī chǔ dǎ hǎo měi tiān jī lěi shí ge cí yǔ",
    "vi": "Đừng vội. Xây nền cho chắc đã, mỗi ngày tích luỹ mười từ."
   },
   {
@@ -56,7 +56,7 @@
   {
    "who": "A",
    "zh": "有道理！今天我先翻译一篇课文试试。",
-   "py": "yǒu dào lǐ jīn tiān wǒ xiān fān yì yì piān kè wén shì shì",
+   "py": "yǒu dào lǐ jīn tiān wǒ xiān fān yì yì piān kè wén shì shi",
    "vi": "Có lý! Hôm nay tôi dịch thử một bài khoá xem sao."
   }
  ],
@@ -79,7 +79,7 @@
    "vi": "bình thường, phổ thông",
    "ex": {
     "zh": "我是一个普通人。",
-    "py": "wǒ shì yí gè pǔ tōng rén",
+    "py": "wǒ shì yí ge pǔ tōng rén",
     "vi": "Tôi là một người bình thường."
    }
   },
@@ -123,7 +123,7 @@
    "vi": "ngữ pháp",
    "ex": {
     "zh": "这个语法不难。",
-    "py": "zhè gè yǔ fǎ bù nán",
+    "py": "zhè ge yǔ fǎ bù nán",
     "vi": "Ngữ pháp này không khó."
    }
   },
@@ -178,7 +178,7 @@
    "vi": "từ ngữ",
    "ex": {
     "zh": "这个词语是什么意思？",
-    "py": "zhè gè cí yǔ shì shén me yì si",
+    "py": "zhè ge cí yǔ shì shén me yì si",
     "vi": "Từ này nghĩa là gì?"
    }
   },
@@ -289,7 +289,7 @@
    "vi": "khoá học, môn học",
    "ex": {
     "zh": "这个学期有五门课程。",
-    "py": "zhè gè xué qī yǒu wǔ mén kè chéng",
+    "py": "zhè ge xué qī yǒu wǔ mén kè chéng",
     "vi": "Học kỳ này có năm môn."
    }
   },
@@ -525,7 +525,7 @@
   },
   {
    "zh": "别急。先把基础打好，每天积累十个词语。",
-   "py": "bié jí xiān bǎ jī chǔ dǎ hǎo měi tiān jī lěi shí gè cí yǔ",
+   "py": "bié jí xiān bǎ jī chǔ dǎ hǎo měi tiān jī lěi shí ge cí yǔ",
    "vi": "Đừng vội. Xây nền cho chắc đã, mỗi ngày tích luỹ mười từ."
   },
   {

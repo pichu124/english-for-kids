@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "今天我请客，你先看看菜单。",
-   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kàn cài dān",
+   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kan cài dān",
    "vi": "Hôm nay tôi mời, bạn xem thực đơn trước đi."
   },
   {
@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "尝尝这个菜，有点儿甜。",
-   "py": "cháng chang zhè gè cài yǒu diǎn r tián",
+   "py": "cháng chang zhè ge cài yǒu diǎn r tián",
    "vi": "Nếm thử món này đi, hơi ngọt đấy."
   },
   {
@@ -172,7 +172,7 @@
    "vi": "cái thìa",
    "ex": {
     "zh": "请给我一个勺子。",
-    "py": "qǐng gěi wǒ yí gè sháo zi",
+    "py": "qǐng gěi wǒ yí ge sháo zi",
     "vi": "Cho tôi xin một cái thìa."
    }
   },
@@ -249,7 +249,7 @@
    "vi": "ngọt",
    "ex": {
     "zh": "这个西瓜很甜。",
-    "py": "zhè gè xī guā hěn tián",
+    "py": "zhè ge xī guā hěn tián",
     "vi": "Quả dưa hấu này rất ngọt."
    }
   },
@@ -400,7 +400,7 @@
  "speak": [
   {
    "zh": "今天我请客，你先看看菜单。",
-   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kàn cài dān",
+   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kan cài dān",
    "vi": "Hôm nay tôi mời, bạn xem thực đơn trước đi."
   },
   {

@@ -2,7 +2,7 @@
  "id": "68",
  "level": 4,
  "title": "这个任务能按时完成吗？",
- "titlePy": "zhè gè rèn wu néng àn shí wán chéng ma",
+ "titlePy": "zhè ge rèn wu néng àn shí wán chéng ma",
  "titleVi": "Việc văn phòng",
  "goal": "Giao việc, nhắc hạn và báo hoãn.",
  "scene": "Giám đốc giao việc cho Lan trước chuyến công tác.",
@@ -293,7 +293,7 @@
    "vi": "thảo luận",
    "ex": {
     "zh": "我们讨论一下这个问题。",
-    "py": "wǒ men tǎo lùn yí xià zhè gè wèn tí",
+    "py": "wǒ men tǎo lùn yí xià zhè ge wèn tí",
     "vi": "Chúng ta thảo luận vấn đề này một chút."
    }
   },
@@ -338,7 +338,7 @@
    "vi": "cơ quan; đơn vị",
    "ex": {
     "zh": "你在哪个单位工作？",
-    "py": "nǐ zài nǎ gè dān wèi gōng zuò",
+    "py": "nǐ zài nǎ ge dān wèi gōng zuò",
     "vi": "Bạn làm ở cơ quan nào?"
    }
   },
@@ -349,7 +349,7 @@
    "vi": "phòng ban",
    "ex": {
     "zh": "你在哪个部门？",
-    "py": "nǐ zài nǎ gè bù mén",
+    "py": "nǐ zài nǎ ge bù mén",
     "vi": "Bạn ở phòng ban nào?"
    }
   },

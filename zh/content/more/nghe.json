@@ -624,7 +624,7 @@
    {
     "who": "A",
     "zh": "这个想法好，比买东西有意思多了。",
-    "py": "zhè gè xiǎng fǎ hǎo bǐ mǎi dōng xi yǒu yì si duō le",
+    "py": "zhè ge xiǎng fǎ hǎo bǐ mǎi dōng xi yǒu yì si duō le",
     "vi": "Ý này hay, thú vị hơn mua đồ nhiều."
    }
   ],
@@ -693,7 +693,7 @@
    {
     "who": "A",
     "zh": "喂，您好，洗衣机坏了，您能来看看吗？",
-    "py": "wèi nín hǎo xǐ yī jī huài le nín néng lái kàn kàn ma",
+    "py": "wèi nín hǎo xǐ yī jī huài le nín néng lái kàn kan ma",
     "vi": "Alô, chào anh, máy giặt hỏng rồi, anh đến xem được không?"
    },
    {
@@ -737,7 +737,7 @@
     ]
    },
    {
-    "q": "Chủ nhà đến lúc nào?",
+    "q": "Người cho thuê nhà đến lúc nào?",
     "options": [
      "6 giờ chiều mai",
      "5 giờ chiều nay",
@@ -986,7 +986,7 @@
    {
     "who": "B",
     "zh": "刚才有个客人交给我一个，您看看是不是这个？",
-    "py": "gāng cái yǒu gè kè rén jiāo gěi wǒ yí gè nín kàn kàn shì bú shì zhè gè",
+    "py": "gāng cái yǒu gè kè rén jiāo gěi wǒ yí ge nín kàn kan shì bú shì zhè ge",
     "vi": "Vừa nãy có vị khách đưa tôi một cái, chị xem có phải cái này không?"
    },
    {
@@ -1370,13 +1370,13 @@
    {
     "who": "B",
     "zh": "这个主意不错。不过孩子三月要上课。",
-    "py": "zhè gè zhǔ yi bú cuò bú guò hái zi sān yuè yào shàng kè",
+    "py": "zhè ge zhǔ yi bú cuò bú guò hái zi sān yuè yào shàng kè",
     "vi": "Ý này hay. Nhưng tháng ba con phải đi học."
    },
    {
     "who": "A",
-    "zh": "咱们可以周五晚上出发，周日回来，只请半天假。",
-    "py": "zán men kě yǐ zhōu wǔ wǎn shang chū fā zhōu rì huí lái zhǐ qǐng bàn tiān jià",
+    "zh": "咱们可以周五下午出发，周日回来，只请半天假。",
+    "py": "zán men kě yǐ zhōu wǔ xià wǔ chū fā zhōu rì huí lái zhǐ qǐng bàn tiān jià",
     "vi": "Mình đi tối thứ sáu, chủ nhật về, chỉ xin nghỉ nửa buổi."
    },
    {
@@ -1457,13 +1457,13 @@
    {
     "who": "B",
     "zh": "十块钱五个。",
-    "py": "shí kuài qián wǔ gè",
+    "py": "shí kuài qián wǔ ge",
     "vi": "Mười tệ năm quả."
    },
    {
     "who": "A",
     "zh": "我要十个。",
-    "py": "wǒ yào shí gè",
+    "py": "wǒ yào shí ge",
     "vi": "Cho tôi mười quả."
    },
    {

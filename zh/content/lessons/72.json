@@ -2,7 +2,7 @@
  "id": "72",
  "level": 4,
  "title": "少用一个塑料袋",
- "titlePy": "shǎo yòng yí gè sù liào dài",
+ "titlePy": "shǎo yòng yí ge sù liào dài",
  "titleVi": "Bảo vệ môi trường",
  "goal": "Nói về ô nhiễm, rác thải và việc mình làm được.",
  "scene": "Lan và Vương Minh nhặt rác bên bờ sông.",
@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "保护环境是每个人的责任。",
-   "py": "bǎo hù huán jìng shì měi gè rén de zé rèn",
+   "py": "bǎo hù huán jìng shì měi ge rén de zé rèn",
    "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
   },
   {
@@ -201,7 +201,7 @@
    "vi": "nhẹ",
    "ex": {
     "zh": "这个箱子很轻。",
-    "py": "zhè gè xiāng zi hěn qīng",
+    "py": "zhè ge xiāng zi hěn qīng",
     "vi": "Cái thùng này rất nhẹ."
    }
   },
@@ -256,7 +256,7 @@
    "vi": "khiến cho",
    "ex": {
     "zh": "这个消息使大家很高兴。",
-    "py": "zhè gè xiāo xi shǐ dà jiā hěn gāo xìng",
+    "py": "zhè ge xiāo xi shǐ dà jiā hěn gāo xìng",
     "vi": "Tin này khiến mọi người rất vui."
    }
   },
@@ -484,7 +484,7 @@
  "speak": [
   {
    "zh": "保护环境是每个人的责任。",
-   "py": "bǎo hù huán jìng shì měi gè rén de zé rèn",
+   "py": "bǎo hù huán jìng shì měi ge rén de zé rèn",
    "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
   },
   {

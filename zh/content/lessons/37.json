@@ -2,7 +2,7 @@
  "id": "37",
  "level": 3,
  "title": "你最喜欢哪个季节？",
- "titlePy": "nǐ zuì xǐ huan nǎ gè jì jié",
+ "titlePy": "nǐ zuì xǐ huan nǎ ge jì jié",
  "titleVi": "Bốn mùa",
  "goal": "Nói về mùa, gió, nắng và thời tiết thay đổi.",
  "scene": "Tiểu Mỹ hỏi Lan về thời tiết ở Việt Nam.",
@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "你最喜欢哪个季节？",
-   "py": "nǐ zuì xǐ huan nǎ gè jì jié",
+   "py": "nǐ zuì xǐ huan nǎ ge jì jié",
    "vi": "Bạn thích mùa nào nhất?"
   },
   {
@@ -249,7 +249,7 @@
    "vi": "đặc biệt; rất",
    "ex": {
     "zh": "这个菜特别好吃。",
-    "py": "zhè gè cài tè bié hǎo chī",
+    "py": "zhè ge cài tè bié hǎo chī",
     "vi": "Món này ngon đặc biệt."
    }
   },
@@ -340,6 +340,9 @@
     "个",
     "季节"
    ],
+   "alt": [
+    "哪个季节你最喜欢"
+   ],
    "end": "？",
    "vi": "Bạn thích mùa nào nhất?"
   },
@@ -358,7 +361,7 @@
  "speak": [
   {
    "zh": "你最喜欢哪个季节？",
-   "py": "nǐ zuì xǐ huan nǎ gè jì jié",
+   "py": "nǐ zuì xǐ huan nǎ ge jì jié",
    "vi": "Bạn thích mùa nào nhất?"
   },
   {

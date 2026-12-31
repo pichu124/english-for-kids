@@ -67,8 +67,8 @@ const one = async (l) => {
   await withOrders(p);
   await go(p, `#/bai/${l.id}`);
   await p.click('text=Học từ mới');
-  for (let i = 0; i < 60 && !(await p.locator('text=Thử 2 câu').count()); i++) await p.locator('.foot .main').click();
-  await p.click('text=Thử 2 câu');
+  for (let i = 0; i < 60 && !(await p.locator('text=/Thử [0-9] câu/').count()); i++) await p.locator('.foot .main').click();
+  await p.click('text=/Thử [0-9] câu/');
   await answer(p, '.stepname:has-text("Luyện tập")', true);
   await answer(p, '.stepname:has-text("Nói")', true);
   for (let i = 0; i < l.speak.length; i++) {
@@ -180,6 +180,43 @@ const wide = (p) => p.evaluate(() => document.documentElement.scrollWidth - inne
   }
   await p.context().close();
 }
+// found by the seven reviewers: nothing of a review is lost, no blank page, no hidden button
+if (part === 2 || parts === 1) {
+  const p = await open();
+  const old = { box: 4, due: '2020-01-01' };
+  await p.addInitScript((o) => { if (location.protocol !== 'about:' && !localStorage.getItem('tiengtrung.v1')) localStorage.setItem('tiengtrung.v1', JSON.stringify({ done: { 'bai-1': 1 }, cards: { 呢: o, 吗: o, 你: o, 好: o } })); }, old);
+  const st = () => p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')));
+  await go(p, '#/on');
+  await p.locator('.opt[data-ok]').click();
+  ok(Object.values((await st()).cards).filter((c) => c.box === 5).length === 1, 'ôn: từ thanh nhẹ không làm trắng trang, trả lời câu nào lưu ngay câu đó');
+  const q = await p.context().newPage();
+  await q.goto(p.url().split('#')[0] + '#/cai-dat');
+  await p.locator('.foot .btn.main').click();
+  await p.locator('.opt[data-ok]:enabled').click();
+  await q.locator('text=Có phần viết chữ').click();
+  const s = await st();
+  ok(Object.values(s.cards).filter((c) => c.box === 5).length === 2 && s.settings.write === false, 'hai cửa sổ cùng mở: không ghi đè tiến độ của nhau');
+  await q.close();
+  await go(p, '#/bai/2');
+  ok(await p.locator('.seg').last().isDisabled(), 'chạm nhầm vạch cuối không làm bài thành đã học');
+  await p.locator('.seg').nth(3).click();
+  await go(p, '');
+  await p.click('text=Học tiếp bài 2');
+  await p.waitForTimeout(300);
+  ok((await st()).at.step === 'Ngữ pháp', 'bài bỏ dở: trang đầu mời học tiếp đúng bước');
+  for (const [w, hh] of [[390, 844], [320, 568], [844, 390]]) {
+    await p.setViewportSize({ width: w, height: hh });
+    await go(p, '#/am/s1');
+    await p.locator('.quizbox .btn.main').click();
+    await p.locator('.quizbox .opt[data-ok]').click();
+    await p.waitForTimeout(500);
+    const hit = await p.evaluate(() => { const b = document.querySelector('.quizbox .foot .btn'), r = b.getBoundingClientRect(); return document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2) === b; });
+    if (!hit) throw new Error(`nút Tiếp bị che ở ${w}`);
+  }
+  ok(!p.errors.length, `phát âm: nút Tiếp của phần thử tai không bị che ở ba cỡ màn hình ${p.errors}`);
+  await p.context().close();
+}
+
 if (part > 1) { await browser.close(); console.log('ALL OK'); process.exit(); }
 
 // speaking: partial, refused; word order: a wrong try, a second accepted order
@@ -272,7 +309,7 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
     }
     for (const id of [5, 31]) {
     await go(p, `#/bai/${id}`);
-    for (let i = 0; i < 6; i++) { await p.locator('.seg').nth(i).click(); const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w}, bài ${id} bước ${i + 1}`); }
+    for (let i = 0; i < 5; i++) { await p.locator('.seg').nth(i).click(); const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w}, bài ${id} bước ${i + 1}`); }
     }
   }
   ok(true, 'không màn hình nào tràn ngang ở 320, 390, 768');
@@ -328,7 +365,7 @@ if (part === 1) {
 {
   const p = await open();
   await go(p, '');
-  await p.click('text=Tra từ, sổ từ');
+  await p.click('.links >> text=Sổ từ');
   await p.fill('.search', 'benh vien');
   await p.locator('.wordlist li:has-text("bệnh viện")').first().waitFor();
   await p.locator('.wordlist .more').first().click();

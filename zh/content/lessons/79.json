@@ -27,7 +27,7 @@
    "who": "B",
    "zh": "我的盒子竟然送到别人家了！里面是给妈妈的礼物。",
    "py": "wǒ de hé zi jìng rán sòng dào bié ren jiā le lǐ miàn shì gěi mā ma de lǐ wù",
-   "vi": "Cái hộp của tôi lại giao nhầm đến nhà người khác! Trong đó là quà cho mẹ tôi."
+   "vi": "Cái hộp của tôi lại bị giao nhầm sang nhà người khác! Trong đó là quà cho mẹ tôi."
   },
   {
    "who": "A",
@@ -134,7 +134,7 @@
    "vi": "phí; tốn",
    "ex": {
     "zh": "这个车很费油。",
-    "py": "zhè gè chē hěn fèi yóu",
+    "py": "zhè ge chē hěn fèi yóu",
     "vi": "Xe này rất tốn xăng."
    }
   },
@@ -234,7 +234,7 @@
    "vi": "hiểu lầm",
    "ex": {
     "zh": "这是一个误会。",
-    "py": "zhè shì yí gè wù huì",
+    "py": "zhè shì yí ge wù huì",
     "vi": "Đây là một sự hiểu lầm."
    }
   },
@@ -378,7 +378,7 @@
     "q": "___是你！我以为是小美。",
     "options": [
      "原来",
-     "竟然",
+     "于是",
      "因此"
     ],
     "answer": "原来",
@@ -439,7 +439,7 @@
   {
    "zh": "我的盒子竟然送到别人家了！里面是给妈妈的礼物。",
    "py": "wǒ de hé zi jìng rán sòng dào bié ren jiā le lǐ miàn shì gěi mā ma de lǐ wù",
-   "vi": "Cái hộp của tôi lại giao nhầm đến nhà người khác! Trong đó là quà cho mẹ tôi."
+   "vi": "Cái hộp của tôi lại bị giao nhầm sang nhà người khác! Trong đó là quà cho mẹ tôi."
   },
   {
    "zh": "原来是误会。那现在怎么办？",

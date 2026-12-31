@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "当时我病了，加上工作忙，于是暂时休息了两个月。",
-   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng gè yuè",
+   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng ge yuè",
    "vi": "Hồi đó em ốm, cộng thêm việc bận, thế là tạm nghỉ hai tháng."
   },
   {
@@ -62,7 +62,7 @@
    "vi": "tạm thời",
    "ex": {
     "zh": "这个问题暂时没有办法解决。",
-    "py": "zhè gè wèn tí zàn shí méi yǒu bàn fǎ jiě jué",
+    "py": "zhè ge wèn tí zàn shí méi yǒu bàn fǎ jiě jué",
     "vi": "Vấn đề này tạm thời chưa có cách giải quyết."
    }
   },
@@ -298,7 +298,7 @@
  "speak": [
   {
    "zh": "当时我病了，加上工作忙，于是暂时休息了两个月。",
-   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng gè yuè",
+   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng ge yuè",
    "vi": "Hồi đó em ốm, cộng thêm việc bận, thế là tạm nghỉ hai tháng."
   },
   {

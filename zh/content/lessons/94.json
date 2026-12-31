@@ -2,7 +2,7 @@
  "id": "94",
  "level": 4,
  "title": "到底哪个是真的？",
- "titlePy": "dào dǐ nǎ gè shì zhēn de",
+ "titlePy": "dào dǐ nǎ ge shì zhēn de",
  "titleVi": "Phân biệt thật giả",
  "goal": "So sánh, hỏi cho ra lẽ và can ngăn.",
  "scene": "Tiểu Mỹ suýt mua phải túi giả.",
@@ -20,13 +20,13 @@
   {
    "who": "A",
    "zh": "这两个包看起来相同，到底哪个是真的？",
-   "py": "zhè liǎng gè bāo kàn qǐ lái xiāng tóng dào dǐ nǎ gè shì zhēn de",
+   "py": "zhè liǎng ge bāo kàn qǐ lái xiāng tóng dào dǐ nǎ ge shì zhēn de",
    "vi": "Hai cái túi này trông giống nhau, rốt cuộc cái nào là thật?"
   },
   {
    "who": "B",
    "zh": "跟真的相比，这个颜色不对，恐怕是假的。",
-   "py": "gēn zhēn de xiāng bǐ zhè gè yán sè bú duì kǒng pà shì jiǎ de",
+   "py": "gēn zhēn de xiāng bǐ zhè ge yán sè bú duì kǒng pà shì jiǎ de",
    "vi": "So với hàng thật, màu cái này không đúng, e là giả."
   },
   {
@@ -140,7 +140,7 @@
    "vi": "khác biệt; phân biệt",
    "ex": {
     "zh": "这两个词有什么区别？",
-    "py": "zhè liǎng gè cí yǒu shén me qū bié",
+    "py": "zhè liǎng ge cí yǒu shén me qū bié",
     "vi": "Hai từ này khác nhau thế nào?"
    }
   },
@@ -308,7 +308,7 @@
  "speak": [
   {
    "zh": "这两个包看起来相同，到底哪个是真的？",
-   "py": "zhè liǎng gè bāo kàn qǐ lái xiāng tóng dào dǐ nǎ gè shì zhēn de",
+   "py": "zhè liǎng ge bāo kàn qǐ lái xiāng tóng dào dǐ nǎ ge shì zhēn de",
    "vi": "Hai cái túi này trông giống nhau, rốt cuộc cái nào là thật?"
   },
   {

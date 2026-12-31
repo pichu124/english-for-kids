@@ -107,7 +107,7 @@
    "vi": "bận",
    "ex": {
     "zh": "我这个月很忙。",
-    "py": "wǒ zhè gè yuè hěn máng",
+    "py": "wǒ zhè ge yuè hěn máng",
     "vi": "Tháng này tôi rất bận."
    }
   },
@@ -129,7 +129,7 @@
    "vi": "câu hỏi; vấn đề",
    "ex": {
     "zh": "我有一个问题。",
-    "py": "wǒ yǒu yí gè wèn tí",
+    "py": "wǒ yǒu yí ge wèn tí",
     "vi": "Tôi có một câu hỏi."
    },
    "note": "Vừa là \"câu hỏi\" vừa là \"vấn đề\"."

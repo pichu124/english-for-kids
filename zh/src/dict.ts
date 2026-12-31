@@ -36,5 +36,5 @@ export function dictScreen(): HTMLElement {
     ...(r.lines.length ? [h('h2', {}, 'Câu có từ này'), h('ul', { class: 'examples' }, r.lines.map((x) => h('li', {}, hanzi(x.zh, x.py), listenBtns(x.zh), h('p', { class: 'vi' }, x.vi, ' ', h('a', { href: `#/bai/${x.lesson}` }, `Bài ${x.lesson}`)))))] : []));
   });
   const learnt = Object.keys(cards).length;
-  return h('main', { class: 'step page' }, h('header', { class: 'steph' }, h('h1', {}, 'Tra từ và sổ từ'), h('p', {}, `Đã học ${learnt}/${words.length} từ. Trả lời đúng thì từ quay lại sau ${BOXES.slice(1).join(', ')} ngày.`)), input, out, book);
+  return h('main', { class: 'step page' }, h('header', { class: 'steph' }, h('h1', {}, 'Sổ từ'), h('p', {}, `Đã học ${learnt}/${words.length} từ. Trả lời đúng thì từ quay lại sau ${BOXES.slice(1).join(', ')} ngày.`)), input, out, book);
 }

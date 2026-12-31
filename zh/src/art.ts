@@ -20,6 +20,8 @@ const cloud = (x: number, y: number, k: number, f: string) => `<g transform="tra
 
 /** name → [grounds it looks good on, drawing]. The picture is 120 × 120. */
 const MOTIF: Record<string, [string, string]> = {
+  tones: ['bjr', many(5, (i) => line(`M14 ${28 + i * 16}h92`, 'rgba(255,255,255,.35)', 2)) + line('M18 32h17', Y, 7) + line('M42 62l17-28', W, 7) + line('M65 60q9 40 19 4', K, 7) + line('M90 32l14 58', O, 7)],
+  letters: ['jrb', tilt(-7, rect(18, 30, 46, 58, W, 5) + `<text x="41" y="72" font-size="40" font-weight="700" fill="${R}" text-anchor="middle">q</text>`) + tilt(8, rect(58, 34, 46, 58, C, 5) + `<text x="81" y="76" font-size="40" font-weight="700" fill="${B}" text-anchor="middle">ü</text>`)],
   hello: ['bjp', path('M18 26h50a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H42L28 80V68H18a8 8 0 0 1-8-8V34a8 8 0 0 1 8-8Z', W) + char('你', 43, 58, 34, I) + path('M62 56h40a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8h-4v12L84 96H62a8 8 0 0 1-8-8V64a8 8 0 0 1 8-8Z', Y) + char('好', 82, 87, 32, I)],
   globe: ['ykr', circ(60, 58, 34, S) + path('M36 36q14-10 24-8t6 12-12 6-4 14-14 2-10-10ZM66 60q14-6 24 2-2 18-14 26-8-4-6-14t-4-14Z', J) + line('M60 96v10M42 106h36', I, 5) + line('M84 24a44 44 0 0 1 0 68', I, 4)],
   family: ['yks', oval(60, 112, 54, 20, J) + circ(38, 50, 15, '#f7c9a3') + path('M22 50a16 17 0 0 1 32-2q-14 1-18-6-4 8-14 8Z', I) + path('M18 100q0-34 20-34t20 34Z', R) + circ(82, 46, 16, '#f7c9a3') + path('M65 60V44a17 17 0 0 1 34 0v16q-4-6-4-16-14 0-20-7-2 8-6 9Z', '#4a2d20') + path('M61 100q0-38 21-38t21 38Z', B) + circ(60, 76, 11, '#f7c9a3') + path('M49 75a11 11 0 0 1 22 0q-12 0-15-6-2 5-7 6Z', I) + path('M46 106q0-20 14-20t14 20Z', Y)],
@@ -104,7 +106,7 @@ const MOTIF: Record<string, [string, string]> = {
 /** Lesson 1 to 100. */
 const LESSONS = `hello globe family clock basket phone bag tea noodles calendar apple shirt sunrise work cat book call music rain plane pills
 sign metro suitcase coffee shopping portrait health ball exam coffee cake ask laptop
-box house tree map panda plane dumpling money shoes grad heart mood hello notebook school chart medal tv lantern clock key wallet laptop globe brush phone
+box house tree map panda plane dumpling money shoes portrait heart mood hello notebook school chart medal tv lantern clock key wallet laptop globe brush phone
 house shopping pot dumpling family mood work chart taxi suitcase storm leaf health gym grad idea exam lock box moon
 love gift opera books mooncake chart shop rocket chef washer run idea mountain search tent picture clock bell metro party`.split(/\s+/);
 const MORE: Record<string, string> = {

@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "这个小区真安静，附近环境也好。",
-   "py": "zhè gè xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
+   "py": "zhè ge xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
    "vi": "Khu này yên tĩnh thật, môi trường xung quanh cũng tốt."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "ngôi nhà, căn nhà",
    "ex": {
     "zh": "他买了一个大房子。",
-    "py": "tā mǎi le yí gè dà fáng zi",
+    "py": "tā mǎi le yí ge dà fáng zi",
     "vi": "Anh ấy mua một căn nhà to."
    },
    "note": "房子 là cả căn nhà, 房间 là một phòng."
@@ -208,7 +208,7 @@
    "vi": "vườn hoa",
    "ex": {
     "zh": "小区里有一个花园。",
-    "py": "xiǎo qū lǐ yǒu yí gè huā yuán",
+    "py": "xiǎo qū lǐ yǒu yí ge huā yuán",
     "vi": "Trong khu có một vườn hoa."
    }
   },
@@ -219,7 +219,7 @@
    "vi": "thùng, va li",
    "ex": {
     "zh": "这个箱子是谁的？",
-    "py": "zhè gè xiāng zi shì shéi de",
+    "py": "zhè ge xiāng zi shì shéi de",
     "vi": "Cái va li này của ai?"
    }
   },
@@ -340,7 +340,7 @@
  "speak": [
   {
    "zh": "这个小区真安静，附近环境也好。",
-   "py": "zhè gè xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
+   "py": "zhè ge xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
    "vi": "Khu này yên tĩnh thật, môi trường xung quanh cũng tốt."
   },
   {

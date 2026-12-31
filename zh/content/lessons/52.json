@@ -32,13 +32,13 @@
   {
    "who": "A",
    "zh": "昨天有一个关于中国文化的节目，特别好看。",
-   "py": "zuó tiān yǒu yí gè guān yú zhōng guó wén huà de jié mù tè bié hǎo kàn",
+   "py": "zuó tiān yǒu yí ge guān yú zhōng guó wén huà de jié mù tè bié hǎo kàn",
    "vi": "Hôm qua có chương trình về văn hoá Trung Quốc, hay lắm."
   },
   {
    "who": "B",
    "zh": "是那个画家讲历史故事的节目吗？",
-   "py": "shì nà gè huà jiā jiǎng lì shǐ gù shi de jié mù ma",
+   "py": "shì nà ge huà jiā jiǎng lì shǐ gù shi de jié mù ma",
    "vi": "Có phải chương trình hoạ sĩ kể chuyện lịch sử không?"
   },
   {
@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "我也要看。表演京剧的那个节目呢？",
-   "py": "wǒ yě yào kàn biǎo yǎn jīng jù de nà gè jié mù ne",
+   "py": "wǒ yě yào kàn biǎo yǎn jīng jù de nà ge jié mù ne",
    "vi": "Tôi cũng phải xem. Còn chương trình diễn kinh kịch thì sao?"
   }
  ],
@@ -84,7 +84,7 @@
    "vi": "trang web",
    "ex": {
     "zh": "这个网站很有用。",
-    "py": "zhè gè wǎng zhàn hěn yǒu yòng",
+    "py": "zhè ge wǎng zhàn hěn yǒu yòng",
     "vi": "Trang web này rất hữu ích."
    }
   },
@@ -128,7 +128,7 @@
    "vi": "chương trình, tiết mục",
    "ex": {
     "zh": "这个节目几点开始？",
-    "py": "zhè gè jié mù jǐ diǎn kāi shǐ",
+    "py": "zhè ge jié mù jǐ diǎn kāi shǐ",
     "vi": "Chương trình này mấy giờ bắt đầu?"
    }
   },
@@ -216,7 +216,7 @@
    "vi": "nổi tiếng",
    "ex": {
     "zh": "这个饭店很有名。",
-    "py": "zhè gè fàn diàn hěn yǒu míng",
+    "py": "zhè ge fàn diàn hěn yǒu míng",
     "vi": "Nhà hàng này rất nổi tiếng."
    }
   },
@@ -304,7 +304,7 @@
    "vi": "khó nghe, chói tai",
    "ex": {
     "zh": "这个音乐真难听。",
-    "py": "zhè gè yīn yuè zhēn nán tīng",
+    "py": "zhè ge yīn yuè zhēn nán tīng",
     "vi": "Nhạc này chói tai thật."
    }
   }

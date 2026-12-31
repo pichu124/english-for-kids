@@ -38,7 +38,7 @@
   {
    "who": "B",
    "zh": "十一点。我一天睡七个小时。",
-   "py": "shí yī diǎn wǒ yì tiān shuì qī gè xiǎo shí",
+   "py": "shí yī diǎn wǒ yì tiān shuì qī ge xiǎo shí",
    "vi": "Mười một giờ. Mỗi ngày tôi ngủ bảy tiếng."
   },
   {
@@ -226,11 +226,11 @@
   {
    "zh": "小时",
    "py": "xiǎo shí",
-   "hv": "tiểu thì",
+   "hv": "tiểu thời",
    "vi": "tiếng đồng hồ",
    "ex": {
     "zh": "两个小时",
-    "py": "liǎng gè xiǎo shí",
+    "py": "liǎng ge xiǎo shí",
     "vi": "hai tiếng đồng hồ"
    },
    "note": "点 là mấy giờ, 小时 là mấy tiếng."
@@ -253,7 +253,7 @@
    "vi": "sau",
    "ex": {
     "zh": "两个小时后见。",
-    "py": "liǎng gè xiǎo shí hòu jiàn",
+    "py": "liǎng ge xiǎo shí hòu jiàn",
     "vi": "Hai tiếng nữa gặp."
    }
   },
@@ -292,7 +292,7 @@
   "examples": [
    {
     "zh": "我每天睡八个小时。",
-    "py": "wǒ měi tiān shuì bā gè xiǎo shí",
+    "py": "wǒ měi tiān shuì bā ge xiǎo shí",
     "vi": "Mỗi ngày tôi ngủ tám tiếng."
    },
    {

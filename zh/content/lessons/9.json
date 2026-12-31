@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "您好，我们要两个菜和一些饺子。",
-   "py": "nín hǎo wǒ men yào liǎng gè cài hé yì xiē jiǎo zi",
+   "py": "nín hǎo wǒ men yào liǎng ge cài hé yì xiē jiǎo zi",
    "vi": "Chào chị, cho chúng tôi hai món và ít sủi cảo."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "bánh bao",
    "ex": {
     "zh": "一个包子两块钱。",
-    "py": "yí gè bāo zi liǎng kuài qián",
+    "py": "yí ge bāo zi liǎng kuài qián",
     "vi": "Một cái bánh bao hai tệ."
    }
   },
@@ -129,7 +129,7 @@
    "vi": "ngon (đồ ăn)",
    "ex": {
     "zh": "这个菜很好吃。",
-    "py": "zhè gè cài hěn hǎo chī",
+    "py": "zhè ge cài hěn hǎo chī",
     "vi": "Món này rất ngon."
    },
    "note": "Đồ uống ngon thì nói 好喝."
@@ -205,7 +205,7 @@
    "vi": "cửa hàng, quán",
    "ex": {
     "zh": "这个店很大。",
-    "py": "zhè gè diàn hěn dà",
+    "py": "zhè ge diàn hěn dà",
     "vi": "Quán này rất lớn."
    }
   },
@@ -216,7 +216,7 @@
    "vi": "nhà hàng; khách sạn",
    "ex": {
     "zh": "这个饭店的菜很好吃。",
-    "py": "zhè gè fàn diàn de cài hěn hǎo chī",
+    "py": "zhè ge fàn diàn de cài hěn hǎo chī",
     "vi": "Món của nhà hàng này rất ngon."
    }
   },

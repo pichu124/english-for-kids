@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "我要两公斤，再来一个西瓜。",
-   "py": "wǒ yào liǎng gōng jīn zài lái yí gè xī guā",
+   "py": "wǒ yào liǎng gōng jīn zài lái yí ge xī guā",
    "vi": "Tôi lấy hai cân, thêm một quả dưa hấu."
   },
   {
@@ -63,7 +63,7 @@
    "ex": {
     "zh": "我买三斤香蕉。",
     "py": "wǒ mǎi sān jīn xiāng jiāo",
-    "vi": "Tôi mua ba cân ta chuối."
+    "vi": "Tôi mua một cân rưỡi chuối (ba 斤)."
    },
    "note": "Bẫy lớn khi đi chợ: 一斤 chỉ là 500 g. Một cân của mình là 一公斤 hoặc 两斤."
   },
@@ -140,7 +140,7 @@
    "vi": "bánh ga-tô",
    "ex": {
     "zh": "妈妈做了一个蛋糕。",
-    "py": "mā ma zuò le yí gè dàn gāo",
+    "py": "mā ma zuò le yí ge dàn gāo",
     "vi": "Mẹ làm một cái bánh ga-tô."
    }
   },
@@ -206,7 +206,7 @@
    "vi": "tổng cộng",
    "ex": {
     "zh": "一共三十个人。",
-    "py": "yí gòng sān shí gè rén",
+    "py": "yí gòng sān shí ge rén",
     "vi": "Tổng cộng ba mươi người."
    }
   },
@@ -391,7 +391,7 @@
   },
   {
    "zh": "我要两公斤，再来一个西瓜。",
-   "py": "wǒ yào liǎng gōng jīn zài lái yí gè xī guā",
+   "py": "wǒ yào liǎng gōng jīn zài lái yí ge xī guā",
    "vi": "Tôi lấy hai cân, thêm một quả dưa hấu."
   },
   {

@@ -29,12 +29,12 @@ export function levelScreen(app: HTMLElement): void {
     const title = !passed ? 'Bắt đầu từ bài 1' : next ? `Bạn vào được bài ${next.id}` : 'Bạn đã vững HSK 1 đến HSK 4';
     const mark = btn(next ? `Đánh dấu bài 1 đến ${before.length} là đã biết` : 'Đánh dấu tất cả là đã biết', () => { known(before.map((l) => l.id), before.flatMap((l) => l.words.map((w) => w.zh))); go(); }, 'main');
     host.replaceChildren(poster(next ? next.id : 'grad', [], 'done'), h('header', { class: 'steph' }, h('h1', {}, title), h('p', {}, !passed ? 'Nếu chưa quen thanh điệu, học phần Phát âm trước sẽ nhanh hơn.' : next ? `${next.titleVi}. ${next.goal}` : 'App dạy đến HSK 4. Bạn có thể ôn từ hoặc nghe lại hội thoại.')),
-      passed ? h('div', { class: 'prose' }, h('p', {}, 'Nếu đánh dấu, từ của các bài đó vào sổ ôn và quay lại rải rác trong những tuần tới, để tìm ra từ nào bạn đã quên. Bài nào cũng vẫn mở học lại được.'), h('p', { class: 'small' }, 'Bài kiểm tra ngắn, chỉ đủ để chọn chỗ bắt đầu, không phải điểm HSK.')) : '',
+      passed ? h('div', { class: 'prose' }, h('p', {}, 'Nếu đánh dấu, từ của các bài đó vào sổ từ và quay lại rải rác, mỗi ngày khoảng 12 từ, để tìm ra từ nào bạn đã quên. Bài nào cũng vẫn mở học lại được.'), h('p', { class: 'small' }, 'Bài kiểm tra ngắn, chỉ đủ để chọn chỗ bắt đầu, không phải điểm HSK.')) : '',
       h('div', { class: 'foot' }, ...(passed ? [mark, btn(next ? `Vào bài ${next.id}, không đánh dấu` : 'Về trang đầu', go, 'ghost')] : [btn('Vào bài 1', go, 'main')])));
   };
-  const run = (g: number): void => {
+  const run = (g: number, again = false): void => {
     if (g >= GROUPS.length) return result(g);
-    quiz(host, groupQuestions(GROUPS[g]), (r) => { scrollTo(0, 0); if (r.right >= NEED) run(g + 1); else result(g); }, (p) => bar.style.setProperty('--p', String((g + p) / GROUPS.length)), true);
+    quiz(host, groupQuestions(GROUPS[g]), (r) => { scrollTo(0, 0); if (r.right >= NEED) run(g + 1); else if (r.right === NEED - 1 && !again) run(g, true); else result(g); }, (p) => bar.style.setProperty('--p', String((g + p) / GROUPS.length)), true);
   };
   host.replaceChildren(poster('sign'), h('header', { class: 'steph' }, h('h1', {}, 'Bạn đang ở đâu?'), h('p', {}, `Từ 4 đến ${GROUPS.length * 4} câu, từ dễ đến khó. Gặp phần chưa biết là dừng, thường mất 2 đến 10 phút.`)), h('p', {}, 'Không chắc thì chọn "Tôi không biết", đoán mò sẽ xếp bạn vào bài quá khó.'), h('div', { class: 'foot' }, btn('Bắt đầu', () => run(0), 'main')));
 }

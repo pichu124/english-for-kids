@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "谢谢你的关心，我必须改变这个习惯。",
-   "py": "xiè xie nǐ de guān xīn wǒ bì xū gǎi biàn zhè gè xí guàn",
+   "py": "xiè xie nǐ de guān xīn wǒ bì xū gǎi biàn zhè ge xí guàn",
    "vi": "Cảm ơn bạn quan tâm, tôi phải thay đổi thói quen này."
   }
  ],
@@ -179,7 +179,7 @@
   {
    "zh": "锻炼",
    "py": "duàn liàn",
-   "hv": "đoàn luyện",
+   "hv": "đoán luyện",
    "vi": "tập luyện",
    "ex": {
     "zh": "爷爷每天锻炼身体。",

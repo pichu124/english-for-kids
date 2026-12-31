@@ -73,7 +73,7 @@
    "vi": "khác nhau",
    "ex": {
     "zh": "每个人都不同。",
-    "py": "měi gè rén dōu bù tóng",
+    "py": "měi ge rén dōu bù tóng",
     "vi": "Mỗi người mỗi khác."
    }
   },
@@ -95,7 +95,7 @@
    "vi": "chọn",
    "ex": {
     "zh": "你选哪个？",
-    "py": "nǐ xuǎn nǎ gè",
+    "py": "nǐ xuǎn nǎ ge",
     "vi": "Bạn chọn cái nào?"
    }
   },
@@ -161,7 +161,7 @@
    "vi": "thường dùng",
    "ex": {
     "zh": "这是一个常用词。",
-    "py": "zhè shì yí gè cháng yòng cí",
+    "py": "zhè shì yí ge cháng yòng cí",
     "vi": "Đây là một từ thường dùng."
    }
   },
@@ -205,7 +205,7 @@
    "vi": "khoảng, có lẽ",
    "ex": {
     "zh": "大概要两个小时。",
-    "py": "dà gài yào liǎng gè xiǎo shí",
+    "py": "dà gài yào liǎng ge xiǎo shí",
     "vi": "Khoảng mất hai tiếng."
    }
   },
@@ -238,7 +238,7 @@
    "vi": "khá, rất (khẩu ngữ)",
    "ex": {
     "zh": "这个菜挺好吃的。",
-    "py": "zhè gè cài tǐng hǎo chī de",
+    "py": "zhè ge cài tǐng hǎo chī de",
     "vi": "Món này khá ngon đấy."
    }
   },
@@ -304,7 +304,7 @@
    },
    {
     "zh": "这两个词的意思不同。",
-    "py": "zhè liǎng gè cí de yì si bù tóng",
+    "py": "zhè liǎng ge cí de yì si bù tóng",
     "vi": "Nghĩa hai từ này khác nhau."
    }
   ],

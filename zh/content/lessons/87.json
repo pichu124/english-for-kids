@@ -68,7 +68,7 @@
    "vi": "kinh tế",
    "ex": {
     "zh": "这个国家的经济很好。",
-    "py": "zhè gè guó jiā de jīng jì hěn hǎo",
+    "py": "zhè ge guó jiā de jīng jì hěn hǎo",
     "vi": "Kinh tế nước này rất tốt."
    }
   },
@@ -101,7 +101,7 @@
    "vi": "nhà máy",
    "ex": {
     "zh": "这个工厂有两千人。",
-    "py": "zhè gè gōng chǎng yǒu liǎng qiān rén",
+    "py": "zhè ge gōng chǎng yǒu liǎng qiān rén",
     "vi": "Nhà máy này có hai nghìn người."
    }
   },
@@ -333,7 +333,7 @@
    "vi": "đầu bếp",
    "ex": {
     "zh": "这个饭馆的厨师很有名。",
-    "py": "zhè gè fàn guǎn de chú shī hěn yǒu míng",
+    "py": "zhè ge fàn guǎn de chú shī hěn yǒu míng",
     "vi": "Đầu bếp quán này rất nổi tiếng."
    }
   },

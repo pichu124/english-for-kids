@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "我打不开这个网页，它让我输入密码，可我忘了。",
-   "py": "wǒ dǎ bù kāi zhè gè wǎng yè tā ràng wǒ shū rù mì mǎ kě wǒ wàng le",
+   "py": "wǒ dǎ bù kāi zhè ge wǎng yè tā ràng wǒ shū rù mì mǎ kě wǒ wàng le",
    "vi": "Tôi không mở được trang này, nó bắt nhập mật khẩu mà tôi quên mất."
   },
   {
@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "哎呀，数字错了一个！现在的技术真方便。",
-   "py": "āi yā shù zì cuò le yí gè xiàn zài de jì shù zhēn fāng biàn",
+   "py": "āi yā shù zì cuò le yí ge xiàn zài de jì shù zhēn fāng biàn",
    "vi": "Ôi, sai một số! Công nghệ bây giờ tiện thật."
   },
   {
@@ -79,7 +79,7 @@
    "vi": "trang web",
    "ex": {
     "zh": "这个网页打不开。",
-    "py": "zhè gè wǎng yè dǎ bù kāi",
+    "py": "zhè ge wǎng yè dǎ bù kāi",
     "vi": "Trang web này không mở được."
    }
   },
@@ -112,7 +112,7 @@
    "vi": "bạn trên mạng, cư dân mạng",
    "ex": {
     "zh": "很多网友喜欢这个视频。",
-    "py": "hěn duō wǎng yǒu xǐ huan zhè gè shì pín",
+    "py": "hěn duō wǎng yǒu xǐ huan zhè ge shì pín",
     "vi": "Nhiều cư dân mạng thích video này."
    }
   },
@@ -234,7 +234,7 @@
    "vi": "khoa học",
    "ex": {
     "zh": "这个说法不科学。",
-    "py": "zhè gè shuō fǎ bù kē xué",
+    "py": "zhè ge shuō fǎ bù kē xué",
     "vi": "Cách nói này không khoa học."
    }
   },
@@ -256,7 +256,7 @@
    "vi": "phương thức, cách",
    "ex": {
     "zh": "每个人的生活方式不同。",
-    "py": "měi gè rén de shēng huó fāng shì bù tóng",
+    "py": "měi ge rén de shēng huó fāng shì bù tóng",
     "vi": "Lối sống mỗi người khác nhau."
    }
   },
@@ -345,7 +345,7 @@
    "vi": "trong vòng",
    "ex": {
     "zh": "一个小时以内能到。",
-    "py": "yí gè xiǎo shí yǐ nèi néng dào",
+    "py": "yí ge xiǎo shí yǐ nèi néng dào",
     "vi": "Trong vòng một tiếng là đến."
    }
   },

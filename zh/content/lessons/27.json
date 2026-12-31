@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "这个男孩儿是谁？个子真高！",
-   "py": "zhè gè nán hái r shì shéi gè zi zhēn gāo",
+   "py": "zhè ge nán hái r shì shéi gè zi zhēn gāo",
    "vi": "Cậu bé này là ai? Cao thật!"
   },
   {
@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "那个小孩儿呢？",
-   "py": "nà gè xiǎo hái r ne",
+   "py": "nà ge xiǎo hái r ne",
    "vi": "Còn em bé kia?"
   },
   {
@@ -108,7 +108,7 @@
    "vi": "cậu bé",
    "ex": {
     "zh": "那个男孩儿七岁。",
-    "py": "nà gè nán hái r qī suì",
+    "py": "nà ge nán hái r qī suì",
     "vi": "Cậu bé kia bảy tuổi."
    }
   },
@@ -354,7 +354,7 @@
   },
   {
    "zh": "这个男孩儿是谁？个子真高！",
-   "py": "zhè gè nán hái r shì shéi gè zi zhēn gāo",
+   "py": "zhè ge nán hái r shì shéi gè zi zhēn gāo",
    "vi": "Cậu bé này là ai? Cao thật!"
   },
   {

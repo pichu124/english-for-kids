@@ -44,7 +44,7 @@
   {
    "who": "A",
    "zh": "那这个红色的包呢？",
-   "py": "nà zhè gè hóng sè de bāo ne",
+   "py": "nà zhè ge hóng sè de bāo ne",
    "vi": "Thế cái túi đỏ này thì sao?"
   },
   {
@@ -62,7 +62,7 @@
    "vi": "màu sắc",
    "ex": {
     "zh": "这个颜色很漂亮。",
-    "py": "zhè gè yán sè hěn piào liang",
+    "py": "zhè ge yán sè hěn piào liang",
     "vi": "Màu này rất đẹp."
    },
    "note": "Bẫy: không phải \"nhan sắc\" (vẻ đẹp phụ nữ), chỉ là màu."
@@ -163,7 +163,7 @@
    "vi": "đồng hồ đeo tay",
    "ex": {
     "zh": "这个手表很贵。",
-    "py": "zhè gè shǒu biǎo hěn guì",
+    "py": "zhè ge shǒu biǎo hěn guì",
     "vi": "Đồng hồ này rất đắt."
    }
   },

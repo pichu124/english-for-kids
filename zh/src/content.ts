@@ -78,7 +78,8 @@ const known = new Map<string, string[]>();
 /** The separate meanings of a word, each between spaces; worked out once, every question compares hundreds of words. */
 const glosses = (s: string): string[] => { let g = known.get(s); if (!g) known.set(s, (g = s.replace(/\([^)]*\)/g, '').split(/[;,]/).map((x) => x.trim()).filter(Boolean).map((x) => ` ${x} `))); return g; };
 /** Two words a learner cannot tell apart in a question: same sound, or one meaning inside the other (这儿, 这里). */
-export const confusable = (a: Word, b: Word) =>
+const SAME = ['突然 忽然', '景色 风景', '价格 价钱', '不但 不仅', '教师 老师', '全部 所有', '食品 食物', '家乡 老家', '因此 所以 于是', '整理 收拾', '可以 能够 能', '帮助 帮忙 帮', '不论 不管'].map((x) => x.split(' '));
+export const confusable = (a: Word, b: Word) => SAME.some((g) => g.includes(a.zh) && g.includes(b.zh)) ||
   a.zh === b.zh || a.py === b.py || glosses(a.vi).some((x) => glosses(b.vi).some((y) => x.includes(y) || y.includes(x)));
 
 export type Found = { words: ((Word & { lesson: string; score: number }))[]; lines: (Line & { lesson: string })[] };

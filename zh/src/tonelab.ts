@@ -70,6 +70,8 @@ export function toneLab(items: { zh: string; py: string }[]): HTMLElement {
       try {
         const r = await record(hanOf(it.zh).length > 1 ? 4000 : 2500);
         stop = r.stop;
+        if (!box.isConnected) stop();
+        else addEventListener('hashchange', r.stop, { once: true });
         rec.disabled = false; rec.textContent = 'Dừng'; rec.classList.add('live');
         msg.textContent = 'Đang thu, bạn nói đi…';
         const buf = await r.result;

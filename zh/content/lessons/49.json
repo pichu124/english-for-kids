@@ -20,7 +20,7 @@
   {
    "who": "A",
    "zh": "老师，我儿子这个学期怎么样？",
-   "py": "lǎo shī wǒ ér zi zhè gè xué qī zěn me yàng",
+   "py": "lǎo shī wǒ ér zi zhè ge xué qī zěn me yàng",
    "vi": "Cô ơi, học kỳ này con trai tôi thế nào ạ?"
   },
   {
@@ -73,7 +73,7 @@
    "vi": "lớp học",
    "ex": {
     "zh": "我们班级有三十个人。",
-    "py": "wǒ men bān jí yǒu sān shí gè rén",
+    "py": "wǒ men bān jí yǒu sān shí ge rén",
     "vi": "Lớp chúng tôi có ba mươi người."
    }
   },
@@ -95,7 +95,7 @@
    "vi": "học kỳ",
    "ex": {
     "zh": "这个学期很忙。",
-    "py": "zhè gè xué qī hěn máng",
+    "py": "zhè ge xué qī hěn máng",
     "vi": "Học kỳ này rất bận."
    }
   },
@@ -272,7 +272,7 @@
    "vi": "bài khó, vấn đề khó",
    "ex": {
     "zh": "这是一个难题。",
-    "py": "zhè shì yí gè nán tí",
+    "py": "zhè shì yí ge nán tí",
     "vi": "Đây là một vấn đề khó."
    }
   },
@@ -283,7 +283,7 @@
    "vi": "nhận ra, biết",
    "ex": {
     "zh": "你认得这个字吗？",
-    "py": "nǐ rèn de zhè gè zì ma",
+    "py": "nǐ rèn de zhè ge zì ma",
     "vi": "Bạn nhận ra chữ này không?"
    }
   }
@@ -366,14 +366,15 @@
    "end": "。",
    "vi": "Mai tôi muốn xin nghỉ.",
    "alt": [
-    "明天我想请假"
+    "明天我想请假",
+    "我想明天请假"
    ]
   }
  ],
  "speak": [
   {
    "zh": "老师，我儿子这个学期怎么样？",
-   "py": "lǎo shī wǒ ér zi zhè gè xué qī zěn me yàng",
+   "py": "lǎo shī wǒ ér zi zhè ge xué qī zěn me yàng",
    "vi": "Cô ơi, học kỳ này con trai tôi thế nào ạ?"
   },
   {

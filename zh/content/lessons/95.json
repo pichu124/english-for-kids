@@ -129,7 +129,7 @@
    "vi": "ngửi",
    "ex": {
     "zh": "你闻闻，真香！",
-    "py": "nǐ wén wén zhēn xiāng",
+    "py": "nǐ wén wen zhēn xiāng",
     "vi": "Ngửi mà xem, thơm quá!"
    },
    "note": "Bẫy: 闻 bây giờ là ngửi bằng mũi, không phải nghe."
@@ -207,7 +207,7 @@
    "vi": "khoảng cách, cách",
    "ex": {
     "zh": "两个城市的距离是五十公里。",
-    "py": "liǎng gè chéng shì de jù lí shì wǔ shí gōng lǐ",
+    "py": "liǎng ge chéng shì de jù lí shì wǔ shí gōng lǐ",
     "vi": "Khoảng cách hai thành phố là năm mươi cây số."
    }
   },
@@ -296,7 +296,7 @@
   "title": "Động từ + 上 / 下 / 走 và 前后, 左右",
   "body": [
    "**穿上, 戴上, 关上** (khít vào, dính vào) ↔ **脱下** (bỏ ra). **吹走, 拿走, 带走** = đi mất.",
-   "**前后** ước chừng cho thời điểm: 春节**前后**. **左右** cho cả thời điểm lẫn số lượng: 五点**左右**, 五个**左右**."
+   "**前后** ước chừng cho thời điểm: 春节**前后**. **左右** chỉ đứng sau con số, kể cả giờ: 五点**左右**, 五个**左右**."
   ],
   "examples": [
    {

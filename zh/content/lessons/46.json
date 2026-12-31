@@ -151,7 +151,7 @@
    "vi": "lạ, kỳ lạ",
    "ex": {
     "zh": "这个声音真奇怪。",
-    "py": "zhè gè shēng yīn zhēn qí guài",
+    "py": "zhè ge shēng yīn zhēn qí guài",
     "vi": "Âm thanh này lạ thật."
    }
   },
@@ -323,7 +323,7 @@
    },
    {
     "zh": "我认为这个办法很好。",
-    "py": "wǒ rèn wéi zhè gè bàn fǎ hěn hǎo",
+    "py": "wǒ rèn wéi zhè ge bàn fǎ hěn hǎo",
     "vi": "Tôi cho rằng cách này rất tốt."
    },
    {
@@ -399,7 +399,7 @@
  "write": [
   {
    "zh": "哭",
-   "hint": "Hai chữ 口 và 犬, dưới là một chấm."
+   "hint": "Hai chữ 口 ở trên, 犬 ở dưới. Đừng quên dấu chấm bên phải của 犬."
   },
   {
    "zh": "明",

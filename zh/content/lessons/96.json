@@ -49,8 +49,8 @@
   },
   {
    "who": "B",
-   "zh": "这个画家真棒，他的动作画得特别自然。",
-   "py": "zhè gè huà jiā zhēn bàng tā de dòng zuò huà de tè bié zì rán",
+   "zh": "这个画家真棒，人物的动作画得特别自然。",
+   "py": "zhè ge huà jiā zhēn bàng rén wù de dòng zuò huà de tè bié zì rán",
    "vi": "Hoạ sĩ này giỏi thật, động tác vẽ rất tự nhiên."
   }
  ],
@@ -183,7 +183,7 @@
    "vi": "động tác",
    "ex": {
     "zh": "这个动作很难。",
-    "py": "zhè gè dòng zuò hěn nán",
+    "py": "zhè ge dòng zuò hěn nán",
     "vi": "Động tác này rất khó."
    }
   },
@@ -305,6 +305,9 @@
     "中国人",
     "一样"
    ],
+   "alt": [
+    "他像中国人一样说汉语"
+   ],
    "end": "。",
    "vi": "Anh ấy nói tiếng Trung như người Trung Quốc."
   }
@@ -321,8 +324,8 @@
    "vi": "Hoạ sĩ mất nhiều năm mới xong. Em nhìn dáng vẻ bọn trẻ xem, đáng yêu quá!"
   },
   {
-   "zh": "这个画家真棒，他的动作画得特别自然。",
-   "py": "zhè gè huà jiā zhēn bàng tā de dòng zuò huà de tè bié zì rán",
+   "zh": "这个画家真棒，人物的动作画得特别自然。",
+   "py": "zhè ge huà jiā zhēn bàng rén wù de dòng zuò huà de tè bié zì rán",
    "vi": "Hoạ sĩ này giỏi thật, động tác vẽ rất tự nhiên."
   }
  ],

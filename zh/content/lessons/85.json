@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "真丰富！听说中国有五十六个民族？",
-   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù gè mín zú",
+   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù ge mín zú",
    "vi": "Phong phú thật! Nghe nói Trung Quốc có năm mươi sáu dân tộc?"
   },
   {
@@ -62,7 +62,7 @@
    "vi": "dân tộc",
    "ex": {
     "zh": "越南有五十四个民族。",
-    "py": "yuè nán yǒu wǔ shí sì gè mín zú",
+    "py": "yuè nán yǒu wǔ shí sì ge mín zú",
     "vi": "Việt Nam có năm mươi tư dân tộc."
    }
   },
@@ -84,7 +84,7 @@
    "vi": "bánh trung thu",
    "ex": {
     "zh": "这个月饼是甜的。",
-    "py": "zhè gè yuè bǐng shì tián de",
+    "py": "zhè ge yuè bǐng shì tián de",
     "vi": "Cái bánh trung thu này ngọt."
    }
   },
@@ -95,7 +95,7 @@
    "vi": "phong bao lì xì",
    "ex": {
     "zh": "奶奶给我一个红包。",
-    "py": "nǎi nai gěi wǒ yí gè hóng bāo",
+    "py": "nǎi nai gěi wǒ yí ge hóng bāo",
     "vi": "Bà cho tôi một phong bao lì xì."
    }
   },
@@ -183,7 +183,7 @@
    "vi": "miền bắc",
    "ex": {
     "zh": "越南北部有四个季节。",
-    "py": "yuè nán běi bù yǒu sì gè jì jié",
+    "py": "yuè nán běi bù yǒu sì ge jì jié",
     "vi": "Miền bắc Việt Nam có bốn mùa."
    }
   },
@@ -283,7 +283,7 @@
    "vi": "có (tác dụng), đóng (vai trò)",
    "ex": {
     "zh": "这个办法起到了作用。",
-    "py": "zhè gè bàn fǎ qǐ dào le zuò yòng",
+    "py": "zhè ge bàn fǎ qǐ dào le zuò yòng",
     "vi": "Cách này đã có tác dụng."
    }
   },
@@ -443,7 +443,7 @@
   },
   {
    "zh": "真丰富！听说中国有五十六个民族？",
-   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù gè mín zú",
+   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù ge mín zú",
    "vi": "Phong phú thật! Nghe nói Trung Quốc có năm mươi sáu dân tộc?"
   },
   {

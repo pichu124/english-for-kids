@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "在老家，跟爷爷奶奶一起。他们有八个孙子孙女！",
-   "py": "zài lǎo jiā gēn yé ye nǎi nai yì qǐ tā men yǒu bā gè sūn zi sūn nǚ",
+   "py": "zài lǎo jiā gēn yé ye nǎi nai yì qǐ tā men yǒu bā ge sūn zi sūn nǚ",
    "vi": "Ở quê, với ông bà. Ông bà có tám đứa cháu!"
   },
   {
@@ -154,7 +154,7 @@
    "vi": "anh em trai",
    "ex": {
     "zh": "他们兄弟三个都很高。",
-    "py": "tā men xiōng dì sān gè dōu hěn gāo",
+    "py": "tā men xiōng dì sān ge dōu hěn gāo",
     "vi": "Ba anh em họ đều cao."
    }
   },

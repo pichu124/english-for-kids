@@ -161,7 +161,7 @@
    "vi": "chuyện cười; chê cười",
    "ex": {
     "zh": "他讲了一个笑话。",
-    "py": "tā jiǎng le yí gè xiào hua",
+    "py": "tā jiǎng le yí ge xiào hua",
     "vi": "Anh ấy kể một chuyện cười."
    }
   },
@@ -172,7 +172,7 @@
    "vi": "buồn cười",
    "ex": {
     "zh": "这个故事很好笑。",
-    "py": "zhè gè gù shi hěn hǎo xiào",
+    "py": "zhè ge gù shi hěn hǎo xiào",
     "vi": "Chuyện này rất buồn cười."
    }
   },
@@ -205,7 +205,7 @@
    "vi": "phiền muộn",
    "ex": {
     "zh": "每个人都有烦恼。",
-    "py": "měi gè rén dōu yǒu fán nǎo",
+    "py": "měi ge rén dōu yǒu fán nǎo",
     "vi": "Ai cũng có nỗi phiền muộn."
    }
   },
@@ -271,7 +271,7 @@
    "vi": "cô gái",
    "ex": {
     "zh": "那个姑娘是谁？",
-    "py": "nà gè gū niang shì shéi",
+    "py": "nà ge gū niang shì shéi",
     "vi": "Cô gái kia là ai?"
    }
   },
@@ -282,7 +282,7 @@
    "vi": "chàng trai",
    "ex": {
     "zh": "这个小伙子很帅。",
-    "py": "zhè gè xiǎo huǒ zi hěn shuài",
+    "py": "zhè ge xiǎo huǒ zi hěn shuài",
     "vi": "Chàng trai này rất đẹp trai."
    }
   },

@@ -84,7 +84,7 @@
    "vi": "phim truyền hình",
    "ex": {
     "zh": "这个电视剧有四十集。",
-    "py": "zhè gè diàn shì jù yǒu sì shí jí",
+    "py": "zhè ge diàn shì jù yǒu sì shí jí",
     "vi": "Phim này có bốn mươi tập."
    }
   },
@@ -271,7 +271,7 @@
    "vi": "đàn",
    "ex": {
     "zh": "这个琴声音很好。",
-    "py": "zhè gè qín shēng yīn hěn hǎo",
+    "py": "zhè ge qín shēng yīn hěn hǎo",
     "vi": "Cây đàn này tiếng rất hay."
    }
   },
@@ -304,7 +304,7 @@
    "vi": "ca sĩ",
    "ex": {
     "zh": "你喜欢哪个歌手？",
-    "py": "nǐ xǐ huan nǎ gè gē shǒu",
+    "py": "nǐ xǐ huan nǎ ge gē shǒu",
     "vi": "Bạn thích ca sĩ nào?"
    }
   },
@@ -359,7 +359,7 @@
    "vi": "chán, buồn tẻ",
    "ex": {
     "zh": "一个人在家很无聊。",
-    "py": "yí gè rén zài jiā hěn wú liáo",
+    "py": "yí ge rén zài jiā hěn wú liáo",
     "vi": "Ở nhà một mình rất chán."
    }
   },
@@ -500,7 +500,8 @@
    "end": "。",
    "vi": "Mỗi ngày cô ấy chơi piano hai tiếng.",
    "alt": [
-    "每天她弹两个小时钢琴"
+    "每天她弹两个小时钢琴",
+    "钢琴她每天弹两个小时"
    ]
   }
  ],
