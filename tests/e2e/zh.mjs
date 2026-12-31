@@ -254,7 +254,7 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   await p.addInitScript(() => { if (!localStorage.getItem('tiengtrung.v1')) localStorage.setItem('tiengtrung.v1', JSON.stringify({ cards: { 你: { box: 1, due: '2020-01-01' }, 好: { box: 2, due: '2020-01-01' }, 是: { box: 4, due: '2020-01-02' }, 钱: { box: 3, due: '2020-01-02' } } })); });
   await go(p, '');
   await p.click('text=Ôn 4 từ đến hạn');
-  await answer(p, 'h1', true);
+  await answer(p, 'h1:has-text("Nhớ ngay")', true);
   const c = await p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')).cards);
   ok(c['你'].box === 1 && c['好'].box === 3 && c['是'].box === 5 && c['钱'].box === 4, 'ôn: sai về đầu, đúng giãn ra');
   await go(p, '#/on');

@@ -5,7 +5,7 @@ import { say } from './audio';
 
 const ICONS = {
   play: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none"/>',
-  slow: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 12h5" fill="none"/>',
+  slow: '',
   mic: '<rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none"/>',
   stop: '<rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/>',
   back: '<path d="M14.5 5.5 8 12l6.5 6.5" fill="none"/>',
@@ -18,7 +18,7 @@ const ICONS = {
 export const icon = (n: keyof typeof ICONS) => fromHTML<SVGElement>(`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`);
 
 export const btn = (label: string, onclick: () => void, cls = '') => h('button', { class: `btn ${cls}`, type: 'button', onclick }, label);
-export const iconBtn = (n: keyof typeof ICONS, label: string, onclick: () => void, cls = '') => h('button', { class: `ibtn ${cls}`, type: 'button', 'aria-label': label, title: label, onclick }, icon(n));
+export const iconBtn = (n: keyof typeof ICONS, label: string, onclick: () => void, cls = '') => h('button', { class: `ibtn ${n === 'slow' ? 'slow ' : ''}${cls}`, type: 'button', 'aria-label': label, title: label, onclick }, n === 'slow' ? 'chậm' : icon(n));
 /** Listen, and listen slowly. */
 export const listenBtns = (zh: string, v?: 'm' | 'f') =>
   h('span', { class: 'listen' }, iconBtn('play', `Nghe ${zh}`, () => void say(zh, { v })), iconBtn('slow', `Nghe chậm ${zh}`, () => void say(zh, { v, slow: true })));
@@ -58,6 +58,28 @@ export function contour(tones: number[], cls = ''): SVGElement {
   const w = 26, y = (v: number) => 27 - v * 5;
   const lines = tones.map((t, i) => `<path class="t${t}" d="M${CONTOUR[t].map(([x, v]) => `${(i * w + 4 + x * 18).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}"/>`).join('');
   return fromHTML(`<svg class="contour ${cls}" viewBox="0 0 ${tones.length * w} 26" style="--n:${tones.length}" aria-hidden="true">${lines}</svg>`);
+}
+
+/** One character in a square of a copybook. */
+export const tian = (c: string, cls = '') => h('span', { class: `tian${cls}`, lang: 'zh-CN', 'aria-hidden': 'true' }, c);
+/** A sentence as its melody: every tone drawn on the five lines, its character below. Press to hear it. */
+export function melody(zh: string, py: string): HTMLElement {
+  const syl = py.split(' ');
+  let i = 0;
+  const notes: HTMLElement[] = [];
+  for (const c of zh.replace(/。$/, '')) {
+    if (!isHan(c)) { notes[notes.length - 1]?.append(h('span', { class: 'pu' }, c)); continue; }
+    const t = toneOf(syl[i] ?? ''), y = (v: number) => 44 - v * 8;
+    const d = CONTOUR[t].map(([x, v]) => `${(6 + x * 28).toFixed(1)} ${y(v).toFixed(1)}`).join('L');
+    notes.push(h('span', { class: `note5 t${t}`, style: `--i:${i++}` }, fromHTML(`<svg viewBox="0 0 40 40" preserveAspectRatio="none" aria-hidden="true"><path class="staff" d="M0 4H40M0 12H40M0 20H40M0 28H40M0 36H40"/><path class="tone" pathLength="1" d="M${d}"/></svg>`), h('b', { lang: 'zh-CN' }, c)));
+  }
+  const b = h('button', { class: 'melody', type: 'button', 'aria-label': `Nghe ${zh}`, onclick: () => {
+    b.classList.remove('sing');
+    void b.offsetWidth;
+    b.classList.add('sing');
+    void say(zh);
+  } }, h('span', { class: 'notes' }, notes), h('span', { class: 'hear' }, icon('play')));
+  return b;
 }
 
 export type Question = {
