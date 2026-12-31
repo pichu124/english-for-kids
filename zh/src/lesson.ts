@@ -5,7 +5,8 @@ import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/
 import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, talks, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { due, finish, get, grade, learn, save } from './store';
-import { btn, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, quiz, type Question } from './ui';
+import { face, groundOf } from './art';
+import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, poster, quiz, type Question } from './ui';
 
 type Step = { name: string; run: (host: HTMLElement, next: () => void, part: (p: number) => void) => void };
 const head = (title: string, sub?: string) => h('header', { class: 'steph' }, h('h1', {}, title), sub ? h('p', {}, sub) : null);
@@ -44,11 +45,15 @@ const reviewStep = (list: string[]): Step => ({
   run: (host, next, part) => quiz(host, reviewQuestions(list), (r) => { for (const [k, ok] of Object.entries(r.byKey)) grade(k, ok); next(); }, part),
 });
 
+/** One turn of a conversation: the face of the speaker and what they say, A on the left, B on the right. */
+export const bubble = (side: 'A' | 'B', who: { name: string; v: 'm' | 'f' }, x: { zh: string; py: string; vi: string }, listen: Node = listenBtns(x.zh, who.v)) =>
+  h('li', { class: `line bub ${side}` }, face(who.name, who.v), h('div', { class: 'say' }, h('span', { class: 'who' }, who.name), hanzi(x.zh, x.py), h('p', { class: 'vi' }, x.vi), listen));
+
 const dialogueStep = (l: Lesson): Step => ({
   name: 'Hội thoại',
   run: (host, next) => {
     let run = 0;
-    const rows = l.dialogue.map((d) => h('li', { class: `line ${d.who}` }, h('span', { class: 'who' }, l.cast[d.who].name), h('div', { class: 'say' }, hanzi(d.zh, d.py), h('p', { class: 'vi' }, d.vi)), listenBtns(d.zh, l.cast[d.who].v)));
+    const rows = l.dialogue.map((d) => bubble(d.who as 'A' | 'B', l.cast[d.who], d));
     const box = h('ol', { class: 'dialogue' }, rows);
     const apply = () => { box.classList.toggle('nopy', !get().settings.pinyin); box.classList.toggle('novi', !get().settings.vi); };
     const toggle = (k: 'pinyin' | 'vi', label: string) => { const b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(get().settings[k]), onclick: () => { save((s) => { s.settings[k] = !s.settings[k]; }); b.setAttribute('aria-pressed', String(get().settings[k])); apply(); } }, label); return b; };
@@ -65,7 +70,7 @@ const dialogueStep = (l: Lesson): Step => ({
       rows.forEach((r) => r.classList.remove('on'));
     }, 'ghost');
     box.addEventListener('click', () => { run++; rows.forEach((r) => r.classList.remove('on')); });
-    host.replaceChildren(head(l.titleVi, l.scene), h('div', { class: 'row' }, all, toggle('pinyin', 'Pinyin'), toggle('vi', 'Nghĩa')), box, l.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, l.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '', h('div', { class: 'foot' }, btn('Học từ mới', next, 'main')));
+    host.replaceChildren(poster(l.id, Object.values(l.cast).map((c) => [c.name, c.v])), head(l.titleVi, l.scene), h('div', { class: 'row' }, all, toggle('pinyin', 'Pinyin'), toggle('vi', 'Nghĩa')), box, l.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, l.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '', h('div', { class: 'foot' }, btn('Học từ mới', next, 'main')));
   },
 });
 
@@ -227,7 +232,7 @@ const writeStep = (l: Lesson): Step => ({
       try {
         const data = await (await fetch(`./strokes/${w.zh.codePointAt(0)!.toString(16)}.json`)).json();
         const size = Math.min(300, pad.clientWidth || 300);
-        writer = HanziWriter.create(pad, w.zh, { width: size, height: size, padding: 14, showCharacter: false, showOutline: true, strokeColor: '#16302d', outlineColor: '#d3dedb', drawingColor: '#16302d', highlightColor: '#7aa79d', drawingWidth: 26, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 180, charDataLoader: () => data });
+        writer = HanziWriter.create(pad, w.zh, { width: size, height: size, padding: 14, showCharacter: false, showOutline: true, strokeColor: '#1d2438', outlineColor: '#d9dce3', drawingColor: '#1d2438', highlightColor: '#d98a7b', drawingWidth: 26, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 180, charDataLoader: () => data });
       } catch { msg.textContent = 'Chưa tải được nét chữ. Bạn có thể bỏ qua.'; return; }
       const test = () => {
         msg.textContent = 'Viết từng nét theo đúng thứ tự.';
@@ -256,9 +261,9 @@ const summaryStep = (l: Lesson): Step => ({
     learn(l.words.map((w) => w.zh));
     finish(`bai-${l.id}`);
     const nx = lessons[lessons.indexOf(l) + 1];
-    const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ href: `#/doc/${r.id}`, t: `Đọc: ${r.titleVi}` })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/noi/${s.id}`, t: `Tình huống: ${s.titleVi}` })), ...talks.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/nghe/${s.id}`, t: `Nghe: ${s.titleVi}` }))];
-    host.replaceChildren(head(`Xong bài ${l.id}`, l.goal), h('p', {}, `${l.words.length} từ của bài này đã vào sổ. Ngày mai quay lại ôn vài phút là nhớ lâu.`),
-      more.length ? h('div', { class: 'also' }, h('p', {}, 'Bạn vừa đủ từ cho:'), more.map((m) => h('a', { class: 'btn', href: m.href }, m.t))) : '',
+    const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ id: r.id, href: `#/doc/${r.id}`, t: r.titleVi, k: 'Đọc truyện' })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ id: s.id, href: `#/noi/${s.id}`, t: s.titleVi, k: 'Tình huống' })), ...talks.filter((s) => String(s.after) === l.id).map((s) => ({ id: s.id, href: `#/nghe/${s.id}`, t: s.titleVi, k: 'Nghe tốc độ thật' }))];
+    host.replaceChildren(poster(l.id, Object.values(l.cast).map((c) => [c.name, c.v]), 'done'), head(`Xong bài ${l.id}`, l.goal), h('p', {}, `${l.words.length} từ của bài này đã vào sổ. Ngày mai quay lại ôn vài phút là nhớ lâu.`),
+      more.length ? h('div', { class: 'also' }, h('p', {}, 'Bạn vừa đủ từ cho:'), h('ul', { class: 'covers slim' }, more.map((m) => cover(m.href, m.id, m.t, m.k)))) : '',
       h('ul', { class: 'wordlist' }, l.words.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi), iconBtn('play', `Nghe ${w.zh}`, () => void say(w.zh))))),
       h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), nx ? h('a', { class: 'btn main', href: `#/bai/${nx.id}` }, `Bài ${nx.id}: ${nx.titleVi}`) : null));
   },
@@ -268,7 +273,7 @@ export function lessonScreen(l: Lesson, app: HTMLElement): void {
   void fetchLines(linesOf(l));
   const old = due().filter((zh) => !l.words.some((w) => w.zh === zh)).slice(0, 8);
   const steps = [...(old.length ? [reviewStep(old)] : []), dialogueStep(l), wordsStep(l), grammarStep(l), practiceStep(l), speakStep(l), ...(get().settings.write ? [writeStep(l)] : []), summaryStep(l)];
-  const host = h('main', { class: 'step' });
+  const host = h('main', { class: 'step', style: `--g:${groundOf(l.id)}` });
   const bars = steps.map((s, i) => h('button', { class: 'seg', type: 'button', title: s.name, 'aria-label': `Bước ${i + 1}: ${s.name}`, onclick: () => open(i) }, h('i', {})));
   const name = h('span', { class: 'stepname' });
   const open = (i: number) => {

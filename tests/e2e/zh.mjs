@@ -176,7 +176,7 @@ const wide = (p) => p.evaluate(() => document.documentElement.scrollWidth - inne
     await p.click('text=Luyện thêm');
     await p.click('text=Tình huống >> nth=0');
     await p.locator('h1:has-text("Tình huống")').waitFor();
-    ok((await p.locator('.list .item').count()) === 10, 'trang đầu: vào được danh sách tình huống');
+    ok((await p.locator('.covers .cover').count()) === 10, 'trang đầu: vào được danh sách tình huống');
   }
   await p.context().close();
 }

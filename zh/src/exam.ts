@@ -3,7 +3,7 @@ import { h, shuffle } from '../../src/lib/dom';
 import { hanOf, lessons, levelOf, readings, talks, words, type Lesson, type Reading, type Talk } from './content';
 import { fetchLines, hush, say } from './audio';
 import { dayKey, get, save } from './store';
-import { btn, han, iconBtn, others } from './ui';
+import { btn, han, iconBtn, others, cover, poster } from './ui';
 import { frame, head } from './more';
 import { talkLines, talkPlayer } from './hear';
 import { wordQuestion } from './lesson';
@@ -55,7 +55,7 @@ export function marks(items: Item[], answers: (string | undefined)[]): { parts: 
 export function examList(): HTMLElement {
   const s = get();
   return h('main', { class: 'step page' }, head('Thi thử', 'Mỗi lần mở là một đề khác, có bấm giờ. Làm hết mới biết đúng sai.'),
-    h('ul', { class: 'list' }, [1, 2, 3, 4].map((n) => h('li', {}, h('a', { class: 'item', href: `#/thi/${n}` }, h('span', { class: 'lead' }, String(n)), h('span', { class: 'txt' }, h('strong', {}, `Đề HSK ${n}`), h('span', { class: 'sub' }, `${MINUTES[n]} phút: nghe, đọc, viết câu`)), s.done[`thi-${n}`] !== undefined ? h('span', { class: 'tick' }, `Cao nhất ${s.done[`thi-${n}`]}`) : null)))),
+    h('ul', { class: 'covers' }, [1, 2, 3, 4].map((n) => { const top = s.done[`thi-${n}`]; return cover(`#/thi/${n}`, ['ask', 'exam', 'medal', 'grad'][n - 1], `Đề HSK ${n}`, `${MINUTES[n]} phút: nghe, đọc, viết câu`, '', top !== undefined ? `Cao nhất ${top}` : undefined); })),
     h('p', { class: 'small' }, 'Đề do app tự ghép từ bài học, ngắn hơn đề thật và không phải đề của ban tổ chức HSK. Điểm ở đây chỉ để bạn biết phần nào còn yếu.'));
 }
 
@@ -131,7 +131,7 @@ export function examScreen(level: number, app: HTMLElement): void {
     const wrong = items.map((q, i) => ({ q, a: answers[i] })).filter((x) => !isRight(x.q, x.a));
     const weak = (Object.entries(m.parts) as [Part, Mark][]).sort((a, b) => a[1].right / a[1].total - b[1].right / b[1].total)[0];
     const tip: Record<Part, [string, string]> = { Nghe: ['#/nghe', 'Luyện nghe tốc độ thật'], Đọc: ['#/doc', 'Đọc truyện ngắn'], Viết: ['#/go', 'Tập gõ pinyin'] };
-    host.replaceChildren(head(`${m.score}/100 điểm`, `${late ? 'Hết giờ. ' : ''}${m.score >= PASS ? `Từ ${PASS} trở lên là đạt.` : `Mức đạt là ${PASS}.`}`),
+    host.replaceChildren(poster(m.score >= PASS ? 'medal' : 'notebook', [], 'done'), head(`${m.score}/100 điểm`, `${late ? 'Hết giờ. ' : ''}${m.score >= PASS ? `Từ ${PASS} trở lên là đạt.` : `Mức đạt là ${PASS}.`}`),
       h('ul', { class: 'marks' }, (Object.entries(m.parts) as [Part, Mark][]).map(([k, p]) => h('li', {}, h('strong', {}, k), h('span', { class: 'meter', style: `--p:${p.right / p.total}` }), h('span', {}, `${p.right}/${p.total}`)))),
       wrong.length ? h('h2', {}, `Xem lại ${wrong.length} câu`) : h('p', {}, 'Bạn làm đúng hết.'),
       h('ol', { class: 'wrongs' }, wrong.map(({ q, a }) => h('li', {}, h('p', {}, q.ask, q.talk || q.reading ? ` (${(q.talk ?? q.reading)!.titleVi})` : ''), q.zh ? h('p', {}, han(q.zh, 'mid'), q.line ? iconBtn('play', 'Nghe lại', () => void say(q.line!.zh, { v: q.line!.v })) : null) : null, q.vi && q.vi !== q.answer ? h('p', { class: 'small' }, q.vi) : null,
@@ -141,6 +141,6 @@ export function examScreen(level: number, app: HTMLElement): void {
     scrollTo(0, 0);
   };
   const count = (p: Part) => items.filter((q) => q.part === p).length;
-  host.replaceChildren(head(`Đề HSK ${level}`, `${items.length} câu trong ${MINUTES[level]} phút.`), h('div', { class: 'prose' }, h('p', {}, `Nghe ${count('Nghe')} câu, đọc ${count('Đọc')} câu, viết ${count('Viết')} câu. Mỗi đoạn nghe được phát hai lần.`), h('p', {}, 'Chưa chắc câu nào thì cứ đi tiếp, có thể quay lại sửa. Thoát ra giữa chừng là bỏ bài.')),
+  host.replaceChildren(poster(['ask', 'exam', 'medal', 'grad'][level - 1]), head(`Đề HSK ${level}`, `${items.length} câu trong ${MINUTES[level]} phút.`), h('div', { class: 'prose' }, h('p', {}, `Nghe ${count('Nghe')} câu, đọc ${count('Đọc')} câu, viết ${count('Viết')} câu. Mỗi đoạn nghe được phát hai lần.`), h('p', {}, 'Chưa chắc câu nào thì cứ đi tiếp, có thể quay lại sửa. Thoát ra giữa chừng là bỏ bài.')),
     h('div', { class: 'foot' }, btn('Bắt đầu tính giờ', () => { ends = Date.now() + MINUTES[level] * 60000; clock = setInterval(tick, 500); tick(); show(0); }, 'main')));
 }

@@ -7,6 +7,7 @@ import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
 import { isRight, marks, paper } from '../zh/src/exam';
 import { candidates, codeOf } from '../zh/src/typing';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
+import { drawn, motifs } from '../zh/src/art';
 import { addDays, get, known, reset, sanitize } from '../zh/src/store';
 // @ts-expect-error a plain script without types
 import { address, fileFor, wanted } from '../scripts/zh-voice.mjs';
@@ -72,6 +73,13 @@ describe('beside the lessons', () => {
     for (const w of words) expect(candidates(codeOf(w.py), words).map((x) => x.zh), w.zh).toContain(w.zh);
     expect(candidates('zg', words).map((w) => w.zh)).toContain('中国');
     expect([candidates('', words), candidates('zzz', words)]).toEqual([[], []]);
+  });
+});
+
+describe('pictures', () => {
+  it('has a drawn picture for every lesson, reading, role play and talk', () => {
+    const ids = [...lessons, ...readings, ...situations, ...talks].map((x) => x.id);
+    expect(ids.filter((id) => !motifs.includes(drawn(id) ?? ''))).toEqual([]);
   });
 });
 

@@ -3,9 +3,9 @@ import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported } from '../../src/shared/listen-core';
 import { readings as docs, situations, talks, words, wordOf, type Reading, type Situation, type Talk, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
-import { speaker } from './lesson';
+import { bubble, speaker } from './lesson';
 import { finish, get } from './store';
-import { btn, han, hanzi, icon, iconBtn, listenBtns, quiz } from './ui';
+import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, poster, quiz } from './ui';
 import { candidates, codeOf } from './typing';
 
 export const frame = (app: HTMLElement, back: string, name: string) => {
@@ -19,8 +19,8 @@ export const helpers = (x: { extra?: Word[] }) => (x.extra ? h('details', { clas
 /** The list of readings (`doc`), role plays (`noi`) or talks at natural speed (`nghe`). */
 export function listScreen(kind: 'doc' | 'noi' | 'nghe'): HTMLElement {
   const s = get();
-  const item = (x: Reading | Situation | Talk) => h('li', {}, h('a', { href: `#/${kind}/${x.id}`, class: 'item' }, h('span', { class: 'txt' }, 'title' in x ? han(x.title, 'mid') : null, h('strong', {}, x.titleVi), h('span', { class: 'sub' }, s.done[`bai-${x.after}`] ? 'Bạn đã học đủ từ' : `Đủ từ sau bài ${x.after}`)), s.done[x.id] ? h('span', { class: 'tick' }, 'Đã làm') : null));
-  return h('main', { class: 'step page' }, kind === 'doc' ? head('Đọc truyện ngắn', 'Từ bài tự giới thiệu vài câu đến truyện dài của người học HSK 4.') : kind === 'nghe' ? head('Nghe tốc độ thật', 'Những cuộc nói chuyện nhanh như ngoài đời. Nghe trước, xem lời sau.') : head('Tình huống', 'Bạn đóng một vai, chọn câu hợp ý rồi nói thành tiếng.'), h('ul', { class: 'list' }, (kind === 'doc' ? docs : kind === 'nghe' ? talks : situations).map(item)));
+  const item = (x: Reading | Situation | Talk) => cover(`#/${kind}/${x.id}`, x.id, x.titleVi, s.done[`bai-${x.after}`] ? 'title' in x ? han(x.title) : 'Bạn đã học đủ từ' : `Đủ từ sau bài ${x.after}`, s.done[x.id] ? ' done' : '', s.done[x.id] ? h('span', {}, icon('check'), h('span', { class: 'sr' }, 'Đã làm')) : undefined);
+  return h('main', { class: 'step page' }, kind === 'doc' ? head('Đọc truyện ngắn', 'Từ bài tự giới thiệu vài câu đến truyện dài của người học HSK 4.') : kind === 'nghe' ? head('Nghe tốc độ thật', 'Những cuộc nói chuyện nhanh như ngoài đời. Nghe trước, xem lời sau.') : head('Tình huống', 'Bạn đóng một vai, chọn câu hợp ý rồi nói thành tiếng.'), h('ul', { class: 'covers' }, (kind === 'doc' ? docs : kind === 'nghe' ? talks : situations).map(item)));
 }
 
 export function readingScreen(r: Reading, app: HTMLElement): void {
@@ -53,11 +53,11 @@ export function readingScreen(r: Reading, app: HTMLElement): void {
       finish(r.id);
       part(1);
       const next = docs[docs.indexOf(r) + 1];
-      host.replaceChildren(head(`Hiểu đúng ${res.right}/${res.total} câu`, res.right === res.total ? 'Bạn nắm được cả bài.' : 'Đọc lại một lượt, bấm vào câu còn lạ để xem nghĩa.'),
+      host.replaceChildren(poster('medal', [], 'done'), head(`Hiểu đúng ${res.right}/${res.total} câu`, res.right === res.total ? 'Bạn nắm được cả bài.' : 'Đọc lại một lượt, bấm vào câu còn lạ để xem nghĩa.'),
         h('div', { class: 'foot two' }, btn('Đọc lại', () => readingScreen(r, app), 'ghost'), h('a', { class: 'btn main', href: next ? `#/doc/${next.id}` : '#/doc' }, next ? next.titleVi : 'Về danh sách')));
     }, part);
   };
-  host.replaceChildren(head(r.titleVi, 'Đọc thử trước. Bấm vào câu nào thì hiện pinyin và nghĩa của câu đó.'), h('p', { class: 'doctitle' }, han(r.title, 'mid')), h('div', { class: 'row' }, all), box, helpers(r), h('div', { class: 'foot' }, btn('Trả lời câu hỏi', ask, 'main')));
+  host.replaceChildren(poster(r.id), head(r.titleVi, 'Đọc thử trước. Bấm vào câu nào thì hiện pinyin và nghĩa của câu đó.'), h('p', { class: 'doctitle' }, han(r.title, 'mid')), h('div', { class: 'row' }, all), box, helpers(r), h('div', { class: 'foot' }, btn('Trả lời câu hỏi', ask, 'main')));
 }
 
 export function situationScreen(s: Situation, app: HTMLElement): void {
@@ -67,7 +67,7 @@ export function situationScreen(s: Situation, app: HTMLElement): void {
   const log = h('ol', { class: `dialogue${get().settings.pinyin ? '' : ' nopy'}` });
   const desk = h('div', { class: 'desk' });
   let first = 0, n = 0;
-  const line = (who: string, side: 'A' | 'B', x: { zh: string; py: string; vi: string }, v: 'm' | 'f') => { const li = h('li', { class: `line ${side}` }, h('span', { class: 'who' }, who), h('div', { class: 'say' }, hanzi(x.zh, x.py), h('p', { class: 'vi' }, x.vi)), listenBtns(x.zh, v)); log.append(li); return li; };
+  const line = (who: string, side: 'A' | 'B', x: { zh: string; py: string; vi: string }, v: 'm' | 'f') => { const li = bubble(side, { name: who, v }, x); log.append(li); return li; };
   const show = (i: number): void => {
     cancelListening();
     const t = s.turns[i];
@@ -105,7 +105,7 @@ export function situationScreen(s: Situation, app: HTMLElement): void {
     desk.replaceChildren(h('div', { class: 'verdict' }, h('strong', {}, `Chọn hợp ngay lần đầu ${first}/${mine.length} câu.`)), h('div', { class: 'row' }, all, btn('Làm lại', () => situationScreen(s, app), 'ghost')), h('div', { class: 'foot' }, h('a', { class: 'btn main', href: '#/noi' }, 'Về danh sách')));
     desk.scrollIntoView({ block: 'end' });
   };
-  host.replaceChildren(head(s.titleVi, s.scene), helpers(s), log, desk, h('div', { class: 'foot' }));
+  host.replaceChildren(poster(s.id, [[s.who, s.v]]), head(s.titleVi, s.scene), helpers(s), log, desk, h('div', { class: 'foot' }));
   desk.replaceChildren(h('div', { class: 'foot' }, btn('Bắt đầu', () => show(0), 'main')));
 }
 
@@ -122,7 +122,7 @@ export function typingScreen(app: HTMLElement): void {
     const w = list[i];
     if (!w) {
       finish('go');
-      host.replaceChildren(head(`Gõ được ngay ${first}/${list.length} từ`, 'Trên điện thoại, thêm bàn phím "Tiếng Trung giản thể, Pinyin" trong phần cài đặt bàn phím là gõ được y như ở đây.'), h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), btn('10 từ nữa', () => typingScreen(app), 'main')));
+      host.replaceChildren(poster('keys', [], 'done'), head(`Gõ được ngay ${first}/${list.length} từ`, 'Trên điện thoại, thêm bàn phím "Tiếng Trung giản thể, Pinyin" trong phần cài đặt bàn phím là gõ được y như ở đây.'), h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), btn('10 từ nữa', () => typingScreen(app), 'main')));
       return;
     }
     let typed = '', missed = false, over = false;

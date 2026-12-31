@@ -6,7 +6,8 @@ import { fetchLines, hush, saved, say } from './audio';
 import { dictScreen } from './dict';
 import { levelScreen } from './level';
 import { addDays, dayKey, due, get, grade, reset, save } from './store';
-import { btn, han, icon, iconBtn, melody, quiz, tian } from './ui';
+import { btn, cover, han, icon, iconBtn, melody, poster, quiz } from './ui';
+import { groundOf, picture } from './art';
 import { examList, examScreen } from './exam';
 import { hearScreen } from './hear';
 import { listScreen, readingScreen, situationScreen, typingScreen } from './more';
@@ -32,39 +33,39 @@ function home(): void {
   const next = lessons.find((l) => !s.done[`bai-${l.id}`]);
   const heard = sounds.filter((x) => s.done[`am-${x.id}`]).length;
   const review = n ? link('#/on', `Ôn ${n} từ đến hạn`) : null;
+  const hero = start ? 'hello' : next ? next.id : 'medal';
   const today = start
-    ? [melody('妈麻马骂', 'mā má mǎ mà'), h('h1', {}, 'Bắt đầu với 4 thanh'), h('p', {}, 'Bấm vào hình trên để nghe. Mười phút cho quen tai, rồi vào bài 1.'),
+    ? [h('h1', {}, 'Bắt đầu với 4 thanh'), h('p', {}, 'Bấm vào hình dưới để nghe. Mười phút cho quen tai, rồi vào bài 1.'), melody('妈麻马骂', 'mā má mǎ mà'),
       h('div', { class: 'acts' }, review, link(`#/am/${sounds[0].id}`, 'Học 4 thanh', n ? 'ghost' : 'main'), link('#/bai/1', 'Vào luôn bài 1', 'ghost'))]
     : next
-      ? [melody(next.title, next.titlePy), h('h1', {}, next.titleVi), h('p', {}, `Bài ${next.id}. ${next.goal}`), h('div', { class: 'acts' }, review, link(`#/bai/${next.id}`, `Học bài ${next.id}`, n ? 'ghost' : 'main'))]
+      ? [h('h1', {}, next.titleVi), h('p', {}, `Bài ${next.id}. ${next.goal}`), melody(next.title, next.titlePy), h('div', { class: 'acts' }, review, link(`#/bai/${next.id}`, `Học bài ${next.id}`, n ? 'ghost' : 'main'))]
       : [h('h1', {}, `Bạn đã học hết ${lessons.length} bài`), h('p', {}, 'Giữ từ bằng ôn tập, rồi thử sức với đề HSK 4.'), h('div', { class: 'acts' }, review, link('#/thi/4', 'Thi thử HSK 4', n ? 'ghost' : 'main'), link('#/tu', 'Xem sổ từ', 'ghost'))];
-  const row = (href: string, state: string, cell: Node, title: string, sub: Node | string) =>
-    h('li', {}, h('a', { href, class: `lesson${state}` }, cell, h('span', { class: 'txt' }, h('strong', {}, title), h('span', { class: 'sub' }, sub)), state === ' done' ? h('span', { class: 'tick' }, icon('check'), h('span', { class: 'sr' }, 'Đã học')) : null));
-  const lesson = (l: Lesson) => { const st = s.done[`bai-${l.id}`] ? ' done' : next === l ? ' now' : ''; return row(`#/bai/${l.id}`, st, tian(l.write[0].zh, st), `${l.id}. ${l.titleVi}`, han(l.title)); };
+  const people = (start ? [['Lan', 'f'], ['Vương Minh', 'm']] : next ? Object.values(next.cast).map((c) => [c.name, c.v]) : []) as [string, 'm' | 'f'][];
+  const tick = () => h('span', {}, icon('check'), h('span', { class: 'sr' }, 'Đã học'));
+  const lesson = (l: Lesson) => { const done = s.done[`bai-${l.id}`]; return cover(`#/bai/${l.id}`, l.id, `${l.id}. ${l.titleVi}`, han(l.title), done ? ' done' : next === l ? ' now' : '', done ? tick() : next === l ? 'Học tiếp' : undefined); };
   const fold = (title: string, done: number, total: number, open: boolean, list: Node) => h('details', { class: 'fold', open }, h('summary', {}, h('h3', {}, title), h('span', { class: 'meter', style: `--p:${done / total}` }), h('small', {}, `${done}/${total} bài`)), list);
   // in the level being studied, finished lessons step aside so that the next one is on top
   const list = (all: Lesson[]) => {
     const old = all.filter((l) => s.done[`bai-${l.id}`]), rest = all.filter((l) => !s.done[`bai-${l.id}`]);
     return old.length > 1 && rest.length
-      ? h('div', {}, h('ul', { class: 'list' }, rest.map(lesson)), h('details', { class: 'old' }, h('summary', {}, `Xem lại ${old.length} bài đã học`), h('ul', { class: 'list' }, old.map(lesson))))
-      : h('ul', { class: 'list' }, all.map(lesson));
+      ? h('div', {}, h('ul', { class: 'covers' }, rest.map(lesson)), h('details', { class: 'old' }, h('summary', {}, `Xem lại ${old.length} bài đã học`), h('ul', { class: 'covers' }, old.map(lesson))))
+      : h('ul', { class: 'covers' }, all.map(lesson));
   };
   const lab = sounds.find((x) => x.blocks.some((b) => b.type === 'tonelab')) ?? sounds[0];
-  const tools: [string, string, string][] = [['#/nghe', '听', 'Nghe tốc độ thật'], ['#/doc', '读', 'Đọc truyện ngắn'], ['#/noi', '说', 'Tình huống'], ['#/go', '写', 'Gõ pinyin'], ['#/thi', '考', 'Thi thử'], [`#/am/${lab.id}`, '音', 'Soi giọng']];
+  const tools: [string, string, string][] = [['#/nghe', 'music', 'Nghe tốc độ thật'], ['#/doc', 'book', 'Đọc truyện ngắn'], ['#/noi', 'hello', 'Tình huống'], ['#/go', 'keys', 'Gõ pinyin'], ['#/thi', 'exam', 'Thi thử'], [`#/am/${lab.id}`, 'mic', 'Soi giọng']];
   app.replaceChildren(
     h('main', { class: 'home' },
-      h('header', { class: 'brand' }, h('span', {}, 'Tiếng Trung mỗi ngày'), h('a', { class: 'ibtn', href: '#/cai-dat', 'aria-label': 'Cài đặt' }, icon('gear'))),
+      h('header', { class: 'brand' }, h('span', {}, 'Tiếng Trung mỗi ngày'), h('a', { class: 'ibtn', href: '#/tu', 'aria-label': 'Tra từ, sổ từ' }, icon('search')), h('a', { class: 'ibtn', href: '#/cai-dat', 'aria-label': 'Cài đặt' }, icon('gear'))),
       h('div', { class: 'side' },
-        h('section', { class: 'today' }, today),
-        start ? h('p', { class: 'already' }, 'Đã học tiếng Trung rồi? ', h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ')) : week(s.days),
-        h('a', { class: 'find', href: '#/tu' }, icon('search'), 'Tra từ, sổ từ')),
+        h('section', { class: 'today' }, poster(hero, people), h('div', { class: 'body' }, today)),
+        start ? h('p', { class: 'already' }, 'Đã học tiếng Trung rồi? ', h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ')) : week(s.days)),
       h('div', { class: 'rest' },
         h('h2', {}, 'Luyện thêm'),
-        h('nav', { class: 'tools', 'aria-label': 'Luyện thêm' }, tools.map(([href, c, t]) => h('a', { href }, tian(c, ' tool'), h('span', {}, t)))),
+        h('nav', { class: 'tools', 'aria-label': 'Luyện thêm' }, tools.map(([href, c, t]) => h('a', { href, style: `--g:${groundOf(c)}` }, picture(c), h('span', {}, t)))),
         h('h2', {}, 'Bài học'),
-        fold('Phát âm', heard, sounds.length, heard < sounds.length && !s.done['bai-5'], h('ul', { class: 'list' }, sounds.map((x) => row(`#/am/${x.id}`, s.done[`am-${x.id}`] ? ' done' : '', h('span', { class: 'tian latin', lang: 'zh-Latn', 'aria-hidden': 'true' }, x.icon), x.title, x.sub)))),
+        fold('Phát âm', heard, sounds.length, heard < sounds.length && !s.done['bai-5'], h('ul', { class: 'covers' }, sounds.map((x, i) => cover(`#/am/${x.id}`, ['music', 'call', 'mic', 'bell', 'opera'][i % 5], x.title, x.sub, s.done[`am-${x.id}`] ? ' done' : '', s.done[`am-${x.id}`] ? tick() : undefined)))),
         levels.map((v) => fold(`HSK ${v.n}`, v.lessons.filter((l) => s.done[`bai-${l.id}`]).length, v.lessons.length, next ? v.lessons.includes(next) : false, list(v.lessons))),
-        h('p', { class: 'links' }, h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ'), h('a', { href: '#/cai-dat' }, 'Cài đặt và giới thiệu')))));
+        h('p', { class: 'links' }, h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ'), h('a', { href: '#/tu' }, 'Tra từ, sổ từ'), h('a', { href: '#/cai-dat' }, 'Cài đặt và giới thiệu')))));
 }
 
 function review(): void {
@@ -72,13 +73,13 @@ function review(): void {
   const host = h('main', { class: 'step' });
   const bar = h('i', {});
   app.replaceChildren(h('div', { class: 'top' }, iconBtn('close', 'Thoát', () => { location.hash = '#/'; }), h('div', { class: 'segs' }, h('span', { class: 'seg now' }, bar)), h('span', { class: 'stepname' }, 'Ôn')), host);
-  const end = (t: string, d: string) => host.replaceChildren(h('header', { class: 'steph' }, h('h1', {}, t), h('p', {}, d)), h('div', { class: 'foot' }, h('a', { class: 'btn main', href: '#/' }, 'Về trang đầu')));
+  const end = (t: string, d: string, pic = 'moon') => host.replaceChildren(poster(pic, [], 'done'), h('header', { class: 'steph' }, h('h1', {}, t), h('p', {}, d)), h('div', { class: 'foot' }, h('a', { class: 'btn main', href: '#/' }, 'Về trang đầu')));
   if (!list.length) return end('Hôm nay không có từ nào đến hạn', Object.keys(get().cards).length ? 'Quay lại ngày mai, hoặc học bài tiếp theo.' : 'Học xong một bài, từ mới sẽ vào đây và quay lại đúng lúc sắp quên.');
   quiz(host, reviewQuestions(list), (r) => {
     for (const [k, ok] of Object.entries(r.byKey)) grade(k, ok);
     save((s) => { s.days[dayKey()] = (s.days[dayKey()] ?? 0) + 1; });
     const left = due().length;
-    end(`Nhớ ngay ${r.right}/${r.total} từ`, left ? `Còn ${left} từ đến hạn, ôn tiếp nếu bạn còn sức.` : 'Từ nhớ rồi sẽ giãn ra, từ quên quay lại vào ngày mai.');
+    end(`Nhớ ngay ${r.right}/${r.total} từ`, left ? `Còn ${left} từ đến hạn, ôn tiếp nếu bạn còn sức.` : 'Từ nhớ rồi sẽ giãn ra, từ quên quay lại vào ngày mai.', 'medal');
   }, (p) => bar.style.setProperty('--p', String(p)));
 }
 

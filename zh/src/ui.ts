@@ -2,6 +2,7 @@
 import { h, fromHTML, shuffle } from '../../src/lib/dom';
 import { isHan, toneOf } from './content';
 import { say } from './audio';
+import { face, groundOf, picture } from './art';
 
 const ICONS = {
   play: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none"/>',
@@ -12,6 +13,8 @@ const ICONS = {
   close: '<path d="m6 6 12 12M18 6 6 18" fill="none"/>',
   next: '<path d="M9.5 5.5 16 12l-6.5 6.5" fill="none"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5" fill="none"/>',
+  star: '<path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.200-2.800-5.200 2.800 1-5.900-4.300-4.100 5.900-.800z"/>',
+  again: '<path d="M5.500 12a6.500 6.500 0 1 0 2-4.700M7 4v4h4" fill="none"/>',
   search: '<circle cx="10.5" cy="10.5" r="6" fill="none"/><path d="m15 15 5 5" fill="none"/>',
   gear: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9" fill="none"/><circle cx="15" cy="7" r="2" fill="none"/><circle cx="9" cy="17" r="2" fill="none"/>',
 } as const;
@@ -45,6 +48,12 @@ export function hanzi(zh: string, py: string, cls = ''): HTMLElement {
 export const han = (zh: string, cls = '') => h('span', { class: `han ${cls}`, lang: 'zh-CN' }, zh);
 export const pinyin = (py: string) => h('span', { class: 'py', lang: 'zh-Latn' }, py.split(' ').flatMap((s, i) => [i ? ' ' : null, h('span', { class: `t${toneOf(s)}` }, s)]));
 
+/** The poster on top of a screen: the picture of `id` across the full width, the people of the scene in front. */
+export const poster = (id: string, people: [string, 'm' | 'f'][] = [], cls = '') =>
+  h('div', { class: `poster ${cls}`, style: `--g:${groundOf(id)}`, 'aria-hidden': 'true' }, picture(id, 'wide'), people.length ? h('div', { class: 'people' }, people.slice(0, 3).map(([n, v]) => face(n, v))) : null);
+/** A picture card in a grid or list. */
+export const cover = (href: string, id: string, title: Node | string, sub: Node | string, state = '', badge?: Node | string) =>
+  h('li', {}, h('a', { href, class: `cover${state}`, style: `--g:${groundOf(id)}` }, h('span', { class: 'art' }, picture(id, 'card'), badge ? h('span', { class: 'badge' }, badge) : null), h('span', { class: 'txt' }, h('strong', {}, title), h('span', { class: 'sub' }, sub))));
 /** Text with **bold** and {Chinese} runs. */
 export const para = (s: string) =>
   h('p', {}, s.split(/(\*\*[^*]+\*\*)/).map((p) => (p.startsWith('**') ? h('strong', {}, runs(p.slice(2, -2))) : runs(p))));
@@ -60,8 +69,6 @@ export function contour(tones: number[], cls = ''): SVGElement {
   return fromHTML(`<svg class="contour ${cls}" viewBox="0 0 ${tones.length * w} 26" style="--n:${tones.length}" aria-hidden="true">${lines}</svg>`);
 }
 
-/** One character in a square of a copybook. */
-export const tian = (c: string, cls = '') => h('span', { class: `tian${cls}`, lang: 'zh-CN', 'aria-hidden': 'true' }, c);
 /** A sentence as its melody: every tone drawn on the five lines, its character below. Press to hear it. */
 export function melody(zh: string, py: string): HTMLElement {
   const syl = py.split(' ');
@@ -119,7 +126,7 @@ export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) 
       if (!ok && !test) queue.push({ q, again: true });
       for (const [i, el] of opts.entries()) { el.disabled = true; if (q.options[i].value === q.answer) el.classList.add('good'); }
       if (!ok) b.classList.add('miss');
-      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, ok ? 'Đúng rồi.' : test ? 'Chưa đúng.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
+      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, icon(ok ? 'check' : 'again'), ok ? 'Đúng rồi.' : test ? 'Chưa đúng.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
       foot.querySelector('button')?.focus({ preventScroll: true });
       foot.scrollIntoView({ block: 'nearest' });
       if (q.audio && !ok) void say(q.audio);
