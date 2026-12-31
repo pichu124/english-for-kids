@@ -22,10 +22,14 @@ export function wordQuestion(w: Word, kind: 'nghe' | 'chu' | 'nghia' | 'thanh', 
   const alt = [1, 2, 3, 4].map((k) => syl.map((s, j) => (j === i ? withTone(plainPy(s), k) : s)).join(' '));
   return { ...base, answer: alt[t - 1], cols: 2, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Từ này đọc thế nào?'), han(w.zh, 'huge'), h('p', { class: 'mean' }, w.vi)), options: alt.map((p) => ({ value: p, label: () => pinyin(p) })) };
 }
-function pick(w: Word, pool: Word[]): Word[] {
-  const same = pool.filter((x) => !confusable(x, w) && !!x.group === !!w.group);
-  const near = shuffle(same.filter((x) => hanOf(x.zh).length === hanOf(w.zh).length));
-  return [...near, ...shuffle(same.filter((x) => !near.includes(x)))].slice(0, 3);
+/** Three wrong answers, of the same length where possible. None can be mistaken for the right one, nor for each other. */
+export function pick(w: Word, pool: Word[]): Word[] {
+  const len = hanOf(w.zh).length, all = shuffle(pool.filter((x) => !!x.group === !!w.group)), out: Word[] = [];
+  for (const x of [...all.filter((x) => hanOf(x.zh).length === len), ...all.filter((x) => hanOf(x.zh).length !== len)]) {
+    if (out.length === 3) break;
+    if (![w, ...out].some((y) => confusable(x, y))) out.push(x);
+  }
+  return out;
 }
 /** Every recording a lesson needs. */
 export const linesOf = (l: Lesson): string[] => [

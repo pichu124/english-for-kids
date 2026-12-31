@@ -74,10 +74,12 @@ export function withTone(syl: string, tone: number): string {
 
 /** Lower case, no accents: how people type when they search. */
 export const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().trim();
-const glosses = (s: string) => s.replace(/\([^)]*\)/g, '').split(/[;,]/).map((x) => x.trim()).filter(Boolean);
+const known = new Map<string, string[]>();
+/** The separate meanings of a word, each between spaces; worked out once, every question compares hundreds of words. */
+const glosses = (s: string): string[] => { let g = known.get(s); if (!g) known.set(s, (g = s.replace(/\([^)]*\)/g, '').split(/[;,]/).map((x) => x.trim()).filter(Boolean).map((x) => ` ${x} `))); return g; };
 /** Two words a learner cannot tell apart in a question: same sound, or one meaning inside the other (这儿, 这里). */
 export const confusable = (a: Word, b: Word) =>
-  a.zh === b.zh || a.py === b.py || glosses(a.vi).some((x) => glosses(b.vi).some((y) => ` ${x} `.includes(` ${y} `) || ` ${y} `.includes(` ${x} `)));
+  a.zh === b.zh || a.py === b.py || glosses(a.vi).some((x) => glosses(b.vi).some((y) => x.includes(y) || y.includes(x)));
 
 export type Found = { words: ((Word & { lesson: string; score: number }))[]; lines: (Line & { lesson: string })[] };
 const extras = lessons.flatMap((l) => (l.extra ?? []).map((w) => ({ ...w, lesson: l.id }))).filter((w, i, all) => !words.some((x) => x.zh === w.zh) && all.findIndex((x) => x.zh === w.zh) === i);

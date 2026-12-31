@@ -6,6 +6,7 @@ import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpok
 import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
 import { isRight, marks, paper } from '../zh/src/exam';
 import { candidates, codeOf } from '../zh/src/typing';
+import { pick } from '../zh/src/lesson';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
 import { drawn, motifs } from '../zh/src/art';
 import { addDays, get, known, reset, sanitize } from '../zh/src/store';
@@ -121,6 +122,9 @@ describe('dictionary', () => {
   });
   it('keeps look-alike answers out of one question', () => {
     const w = (zh: string) => wordOf(zh)!;
+    // two words for "if": both may be wrong answers to a third word, but never side by side
+    for (let i = 0; i < 50; i++) expect(pick(w('名字'), ['如果', '要是', '猫', '狗'].map(w)).filter((x) => /nếu/.test(x.vi)).length).toBeLessThan(2);
+    for (const x of words.filter((_, i) => i % 7 === 0)) { const o = [x, ...pick(x, words)]; expect(o.length, x.zh).toBe(4); expect(new Set(o.map((y) => y.vi)).size, x.zh).toBe(4); }
     expect([confusable(w('这儿'), w('这里')), confusable(w('他'), w('她')), confusable(w('外边'), w('外面')), confusable(w('猫'), w('狗'))]).toEqual([true, true, true, false]);
   });
 });
