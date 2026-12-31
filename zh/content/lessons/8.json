@@ -192,7 +192,7 @@
   {
    "zh": "面包",
    "py": "miàn bāo",
-   "hv": "diện bao",
+   "hv": "miến bao",
    "vi": "bánh mì",
    "ex": {
     "zh": "我吃面包和鸡蛋。",
@@ -290,7 +290,10 @@
     "米饭"
    ],
    "end": "。",
-   "vi": "Anh ấy không muốn ăn cơm."
+   "vi": "Anh ấy không muốn ăn cơm.",
+   "alt": [
+    "米饭他不想吃"
+   ]
   }
  ],
  "speak": [

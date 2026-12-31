@@ -43,15 +43,15 @@
   },
   {
    "who": "A",
-   "zh": "我北京的朋友可以给你介绍好玩儿的地方。",
-   "py": "wǒ běi jīng de péng you kě yǐ gěi nǐ jiè shào hǎo wán r de dì fang",
+   "zh": "我在北京的朋友可以给你介绍好玩儿的地方。",
+   "py": "wǒ zài běi jīng de péng you kě yǐ gěi nǐ jiè shào hǎo wán r de dì fang",
    "vi": "Bạn tôi ở Bắc Kinh có thể giới thiệu chỗ chơi vui cho bạn."
   },
   {
    "who": "B",
-   "zh": "太好了！我希望快点儿开始。",
-   "py": "tài hǎo le wǒ xī wàng kuài diǎn r kāi shǐ",
-   "vi": "Tuyệt quá! Tôi mong mau bắt đầu."
+   "zh": "太好了！我希望旅游快点儿开始。",
+   "py": "tài hǎo le wǒ xī wàng lǚ yóu kuài diǎn r kāi shǐ",
+   "vi": "Tuyệt quá! Tôi mong chuyến đi mau bắt đầu."
   }
  ],
  "words": [
@@ -244,7 +244,7 @@
   }
  ],
  "grammar": {
-  "title": "已经…了 và 要",
+  "title": "已经…了 và động từ + 好了",
   "body": [
    "**已经 + động từ + 了** = đã… rồi: 机票已经买了.",
    "Động từ + **好了** = làm xong xuôi: 准备好了, 做好了."

@@ -48,7 +48,7 @@ W 电脑|diàn nǎo|điện não|máy tính|他没有电脑。|Anh ấy không c
 W 桌子|zhuō zi|trác tử|cái bàn|这个桌子很大。|Cái bàn này rất to.
 W 椅子|yǐ zi|ỷ tử|cái ghế|那个椅子很好。|Cái ghế kia rất tốt.
 W 东西|dōng xi|đông tây|đồ, thứ|这是什么东西？|Đây là cái gì vậy?|Bẫy: 西 đọc nhẹ thì là "đồ vật"; đọc đủ dōng xī là "đông tây".
-W 们|men|môn|(chỉ số nhiều của người)|老师们好！|Chào các thầy cô!|Chỉ dùng cho người, không dùng khi đã có số đếm.
+W 们|men|môn|(chỉ số nhiều của người)|老师们好！|Chào các thầy cô!|Dùng cho người (riêng 它们 dùng cho vật, con vật), không dùng khi đã có số đếm.
 W 我们|wǒ men|ngã môn|chúng tôi, chúng ta|我们是学生。|Chúng tôi là học sinh.
 W 你们|nǐ men|nhĩ môn|các bạn|你们好！|Chào các bạn!
 W 他们|tā men|tha môn|họ, bọn họ|他们是谁？|Họ là ai?
@@ -88,7 +88,7 @@ W 饭|fàn|phạn|cơm, bữa ăn|你吃饭了吗？|Bạn ăn cơm chưa?|Câu 
 W 米饭|mǐ fàn|mễ phạn|cơm trắng|我要一个米饭。|Cho tôi một bát cơm.
 W 菜|cài|thái|món ăn; rau|越南菜很好。|Món Việt Nam rất ngon.
 W 鸡蛋|jī dàn|kê đản|trứng gà|两个鸡蛋|hai quả trứng
-W 面包|miàn bāo|diện bao|bánh mì|我吃面包和鸡蛋。|Tôi ăn bánh mì và trứng.
+W 面包|miàn bāo|miến bao|bánh mì|我吃面包和鸡蛋。|Tôi ăn bánh mì và trứng.
 W 杯子|bēi zi|bôi tử|cái cốc|这个杯子多少钱？|Cái cốc này bao nhiêu tiền?
 W 不要|bú yào|bất yếu|đừng; không cần, không lấy|我不要茶。|Tôi không lấy trà.|不要 + động từ là "đừng": 不要去 = đừng đi.
 G Muốn: 想 và 要
@@ -100,7 +100,7 @@ E 他不想喝牛奶。|Anh ấy không muốn uống sữa.
 Q 你___喝什么？|Bạn muốn uống gì?|想,是,有
 Q 我___两个苹果，谢谢。|Cho tôi hai quả táo, cảm ơn.|要,叫,见
 O 我 想 喝 水。|Tôi muốn uống nước.
-O 他 不 想 吃 米饭。|Anh ấy không muốn ăn cơm.
+O 他 不 想 吃 米饭。|Anh ấy không muốn ăn cơm.|米饭他不想吃
 S 1,2,3
 H 水|Nét móc ở giữa trước, rồi hai bên.
 H 米|Như những hạt gạo toả ra bốn phía.
@@ -117,7 +117,7 @@ W 都|dōu|đô|đều|我们都是越南人。|Chúng tôi đều là người 
 W 还|hái|hoàn|còn, vẫn|你还要什么？|Bạn còn lấy gì nữa?
 W 饺子|jiǎo zi|giảo tử|sủi cảo|我妈妈的饺子很好吃。|Sủi cảo mẹ tôi làm rất ngon.
 W 包子|bāo zi|bao tử|bánh bao|一个包子两块钱。|Một cái bánh bao hai tệ.
-W 面条儿|miàn tiáo r|diện điều|mì sợi|他喜欢吃面条儿。|Anh ấy thích ăn mì.
+W 面条儿|miàn tiáo r|miến điều|mì sợi|他喜欢吃面条儿。|Anh ấy thích ăn mì.
 W 好吃|hǎo chī|hảo ngật|ngon (đồ ăn)|这个菜很好吃。|Món này rất ngon.|Đồ uống ngon thì nói 好喝.
 W 请|qǐng|thỉnh|mời; xin, làm ơn|请坐！|Mời ngồi!
 W 坐|zuò|toạ|ngồi; đi (xe, máy bay)|坐这儿吧。|Ngồi đây đi.
@@ -136,7 +136,7 @@ E 你还想吃什么？|Bạn còn muốn ăn gì nữa?
 E 我们去吃饭吧！|Mình đi ăn đi!
 Q 茶和水我___喝。|Trà và nước tôi đều uống.|都,还,吧
 Q 我们去饭店___！|Mình đi nhà hàng đi!|吧,呢,吗
-O 我们 都 喜欢 饺子。|Chúng tôi đều thích sủi cảo.
+O 我们 都 喜欢 饺子。|Chúng tôi đều thích sủi cảo.|饺子我们都喜欢
 O 你 还 要 什么？|Bạn còn lấy gì nữa?
 S 2,4,6
 H 吃|Miệng 口 ở bên trái.
@@ -181,7 +181,7 @@ H 月|Vầng trăng khuyết, hai vạch bên trong.
 H 日|Mặt trời: khung trước, gạch giữa, đóng đáy.
 # 11|苹果怎么卖？|Đi siêu thị|Mua đồ, hỏi giá và đếm tiền đến hàng nghìn.|Lan mua hoa quả ở siêu thị.|Lan,f|Người bán,m
 D A|请问，苹果怎么卖？|Cho hỏi, táo bán thế nào ạ?
-D B|这些五块，那些八块。|Chỗ này năm tệ, chỗ kia tám tệ.
+D B|这些五块一个，那些八块一个。|Loại này năm tệ một quả, loại kia tám tệ một quả.
 D A|我买这些。一共多少钱？|Tôi mua chỗ này. Tổng cộng bao nhiêu tiền?
 D B|一百零五块。|Một trăm linh năm tệ.
 D A|这么多！我没有那么多钱。|Nhiều thế! Tôi không có nhiều tiền thế.
@@ -192,7 +192,7 @@ W 商店|shāng diàn|thương điếm|cửa hàng|我去商店买东西。|Tôi
 W 超市|chāo shì|siêu thị|siêu thị|超市在哪儿？|Siêu thị ở đâu?
 W 怎么|zěn me||thế nào, bằng cách nào|这个字怎么写？|Chữ này viết thế nào?
 W 字|zì|tự|chữ|这是什么字？|Đây là chữ gì?
-W 写|xiě|tả|viết|他写字很好看。|Anh ấy viết chữ rất đẹp.
+W 写|xiě|tả|viết|他写的字很好看。|Anh ấy viết chữ rất đẹp.
 W 好看|hǎo kàn|hảo khán|đẹp, dễ nhìn|这个杯子很好看。|Cái cốc này rất đẹp.
 W 百|bǎi|bách|trăm|三百块|ba trăm tệ
 W 千|qiān|thiên|nghìn|两千五百块|hai nghìn năm trăm tệ
@@ -213,11 +213,11 @@ B **怎么 + động từ** = làm thế nào: 怎么卖 bán thế nào, 怎么
 B Số có hàng chục bằng không phải đọc 零: 105 = 一百**零**五, giống "một trăm **linh** năm".
 E 这个字怎么写？|Chữ này viết thế nào?
 E 你怎么去超市？|Bạn đi siêu thị bằng cách nào?
-E 我买三百块钱的东西。|Tôi mua đồ hết ba trăm tệ.
+E 我买了三百块钱的东西。|Tôi mua đồ hết ba trăm tệ.
 Q 苹果___卖？|Táo bán thế nào?|怎么,什么,多少
 Q 105 đọc là:||一百零五,一百五,一零百五|plain
 O 我 去 超市 买 东西。|Tôi đi siêu thị mua đồ.
-O 这个 字 怎么 写？|Chữ này viết thế nào?
+O 这个 字 怎么 写？|Chữ này viết thế nào?|怎么写这个字
 S 1,3,6
 H 买|Sáu nét, phần trên như nắp giỏ.
 H 百|Một gạch ngang trên chữ 白.
@@ -226,8 +226,8 @@ H 千|Phẩy ngắn trên chữ 十.
 D A|你觉得这件衣服怎么样？|Bạn thấy cái áo này thế nào?
 D B|很漂亮，但是有点儿大。|Rất đẹp, nhưng hơi to.
 D A|这件小一点儿，好看吗？|Cái này nhỏ hơn một chút, đẹp không?
-D B|真好看！你穿吧。|Đẹp thật! Bạn mặc thử đi.
-D A|多少钱？太贵了我不买。|Bao nhiêu tiền? Đắt quá thì tôi không mua.
+D B|真好看！你穿吧。|Đẹp thật! Bạn mặc đi.
+D A|多少钱？太贵我不买。|Bao nhiêu tiền? Đắt quá thì tôi không mua.
 D B|不贵，九十九块。|Không đắt, chín mươi chín tệ.
 W 衣服|yī fu|y phục|quần áo|我想买新衣服。|Tôi muốn mua quần áo mới.
 W 件|jiàn|kiện|cái, chiếc (áo); việc|一件衣服|một cái áo
@@ -326,14 +326,14 @@ W 对|duì|đối|đúng|你说得对。|Bạn nói đúng.
 W 说|shuō|thuyết|nói|他说什么？|Anh ấy nói gì?
 G 在 + nơi chốn + động từ
 B Tiếng Việt: "làm việc **ở bệnh viện**". Tiếng Trung đảo lại: **在医院**工作. Nơi chốn đứng trước việc làm.
-B Riêng 住 và 坐 thì nơi chốn có thể đứng sau: 我住**在**越南.
+B Với một số động từ như 住, 坐, nơi chốn có thể đứng sau: 我住**在**越南.
 E 妈妈在家做饭。|Mẹ nấu ăn ở nhà.
 E 我在公司吃午饭。|Tôi ăn trưa ở công ty.
 E 他住在学校里。|Anh ấy ở trong trường.
 Q 我___医院工作。|Tôi làm việc ở bệnh viện.|在,是,有
 Q 手机在桌子___。|Điện thoại ở trên bàn.|上,里,下
 O 他 在 医院 工作。|Anh ấy làm việc ở bệnh viện.
-O 你 几 点 下班？|Mấy giờ bạn tan làm?
+O 你 几 点 下班？|Mấy giờ bạn tan làm?|几点你下班
 S 1,2,5
 H 工|Ba nét: ngang, sổ, ngang.
 H 上|Nét sổ, ngang ngắn, rồi ngang dài.
@@ -375,7 +375,7 @@ S 1,3,5
 H 外|夕 (buổi tối) và 卜.
 H 看|Bàn tay 手 che trên mắt 目 để nhìn xa.
 H 只|口 ở trên, hai chân ở dưới.
-# 16|你会说汉语吗？|Học tiếng Trung|Nói mình biết làm gì và đang học gì.|Một bạn Trung Quốc bắt chuyện với Lan.|Tiểu Mỹ,f|Vương Minh,m
+# 16|你会说汉语吗？|Học tiếng Trung|Nói mình biết làm gì và đang học gì.|Một bạn Trung Quốc bắt chuyện với Lan.|Tiểu Mỹ,f|Lan,f
 D A|你会说汉语吗？|Bạn biết nói tiếng Trung không?
 D B|会一点儿，我在学习汉语。|Biết một chút, tôi đang học tiếng Trung.
 D A|你会写汉字吗？|Bạn biết viết chữ Hán không?
@@ -483,7 +483,7 @@ E 我上大学的时候住在学校。|Hồi học đại học tôi ở trong t
 E 你什么时候休息？|Khi nào bạn nghỉ?
 Q 上课的___不要说话。|Trong giờ học đừng nói chuyện.|时候,时间,小时
 Q 你___时候来？|Khi nào bạn đến?|什么,怎么,多少
-O 你 什么 时候 来？|Khi nào bạn đến?
+O 你 什么 时候 来？|Khi nào bạn đến?|什么时候你来
 O 我 喜欢 唱 中文 歌。|Tôi thích hát bài tiếng Trung.
 S 1,2,5
 H 休|Người 亻 tựa vào cây 木: nghỉ ngơi.
@@ -492,8 +492,8 @@ H 唱|口 (miệng) và 昌.
 # 19|明天天气怎么样？|Thời tiết|Hỏi và nói về thời tiết.|Lan định rủ bạn đi chơi.|Lan,f|Vương Minh,m
 D A|明天天气怎么样？|Mai thời tiết thế nào?
 D B|明天下雨，非常冷。|Mai mưa, rất lạnh.
-D A|真的吗？今天那么热！|Thật à? Hôm nay nóng thế cơ mà!
-D B|对，白天热，晚上会下雨。|Ừ, ban ngày nóng, buổi tối sẽ mưa.
+D A|真的吗？今天这么热！|Thật à? Hôm nay nóng thế cơ mà!
+D B|对，今天热，晚上会下雨。|Ừ, hôm nay nóng, buổi tối sẽ mưa.
 D A|那我们星期天再去玩吧。|Vậy chủ nhật mình hẵng đi chơi.
 D B|好，星期天天气会很好。|Được, chủ nhật thời tiết sẽ rất đẹp.
 W 天气|tiān qì|thiên khí|thời tiết|今天天气真好！|Hôm nay thời tiết đẹp thật!
@@ -502,7 +502,7 @@ W 下雨|xià yǔ|hạ vũ|mưa, đổ mưa|外边下雨了。|Bên ngoài mưa 
 W 雪|xuě|tuyết|tuyết|越南很少下雪。|Việt Nam rất ít khi có tuyết.
 W 非常|fēi cháng|phi thường|vô cùng, rất|我非常高兴。|Tôi vô cùng vui.|Nhẹ hơn "phi thường" tiếng Việt: chỉ là "rất, vô cùng".
 W 再|zài|tái|lại, nữa; rồi hẵng|请再说一次。|Xin nói lại một lần nữa.
-W 国|guó|quốc|nước, quốc gia|你去哪国？|Bạn đi nước nào?
+W 国|guó|quốc|nước, quốc gia|你是哪国人？|Bạn là người nước nào?
 X 次|cì|thứ|lần
 X 高|gāo|cao|cao
 X 真的|zhēn de|chân đích|thật
@@ -547,7 +547,7 @@ E 你坐什么车来的？|Bạn đi xe gì đến?
 Q 我___飞机去北京。|Tôi đi Bắc Kinh bằng máy bay.|坐,开,做
 Q 你几点___家？|Mấy giờ bạn về nhà?|回,来,坐
 O 我 坐 火车 去 北京。|Tôi đi tàu đến Bắc Kinh.
-O 你 几 点 到 家？|Mấy giờ bạn về đến nhà?
+O 你 几 点 到 家？|Mấy giờ bạn về đến nhà?|几点你到家
 S 1,2,6
 H 车|Bốn nét, nét sổ dài viết cuối.
 H 门|Chấm, sổ, rồi nét móc: khung cửa.

@@ -37,9 +37,9 @@
   },
   {
    "who": "B",
-   "zh": "虽然车坏了，但是我自己能去。",
-   "py": "suī rán chē huài le dàn shì wǒ zì jǐ néng qù",
-   "vi": "Tuy xe hỏng nhưng tôi tự đi được."
+   "zh": "虽然我很想去，但是你昨天太忙了。",
+   "py": "suī rán wǒ hěn xiǎng qù dàn shì nǐ zuó tiān tài máng le",
+   "vi": "Tuy tôi rất muốn đi nhưng hôm qua bạn bận quá."
   },
   {
    "who": "A",
@@ -50,7 +50,7 @@
   {
    "who": "B",
    "zh": "好了。今天天晴，我们出门走走吧！",
-   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zǒu ba",
+   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zou ba",
    "vi": "Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!"
   }
  ],
@@ -308,7 +308,7 @@
   },
   {
    "zh": "好了。今天天晴，我们出门走走吧！",
-   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zǒu ba",
+   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zou ba",
    "vi": "Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!"
   }
  ],

@@ -32,7 +32,7 @@
   {
    "who": "A",
    "zh": "可以，你自己打开看看吧。",
-   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kàn ba",
+   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kan ba",
    "vi": "Được, bạn tự mở ra xem đi."
   },
   {
@@ -49,9 +49,9 @@
   },
   {
    "who": "B",
-   "zh": "大家上来坐吧，楼上还有很多吃的。",
-   "py": "dà jiā shàng lái zuò ba lóu shàng hái yǒu hěn duō chī de",
-   "vi": "Mọi người lên ngồi đi, trên lầu còn nhiều đồ ăn lắm."
+   "zh": "大家上去坐吧，楼上还有很多吃的。",
+   "py": "dà jiā shàng qù zuò ba lóu shàng hái yǒu hěn duō chī de",
+   "vi": "Mọi người lên nhà ngồi đi, tầng trên còn nhiều đồ ăn lắm."
   }
  ],
  "words": [
@@ -241,7 +241,7 @@
    },
    {
     "zh": "你听听这个歌。",
-    "py": "nǐ tīng tīng zhè gè gē",
+    "py": "nǐ tīng ting zhè gè gē",
     "vi": "Bạn nghe thử bài này đi."
    },
    {
@@ -311,7 +311,7 @@
   },
   {
    "zh": "可以，你自己打开看看吧。",
-   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kàn ba",
+   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kan ba",
    "vi": "Được, bạn tự mở ra xem đi."
   }
  ],

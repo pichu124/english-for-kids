@@ -246,7 +246,10 @@
     "家"
    ],
    "end": "？",
-   "vi": "Mấy giờ bạn về đến nhà?"
+   "vi": "Mấy giờ bạn về đến nhà?",
+   "alt": [
+    "几点你到家"
+   ]
   }
  ],
  "speak": [

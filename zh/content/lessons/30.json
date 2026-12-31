@@ -329,7 +329,10 @@
     "名字"
    ],
    "end": "。",
-   "vi": "Tôi quên tên anh ấy rồi."
+   "vi": "Tôi quên tên anh ấy rồi.",
+   "alt": [
+    "他的名字我忘了"
+   ]
   }
  ],
  "speak": [

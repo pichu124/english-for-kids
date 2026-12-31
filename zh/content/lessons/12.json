@@ -39,12 +39,12 @@
    "who": "B",
    "zh": "真好看！你穿吧。",
    "py": "zhēn hǎo kàn nǐ chuān ba",
-   "vi": "Đẹp thật! Bạn mặc thử đi."
+   "vi": "Đẹp thật! Bạn mặc đi."
   },
   {
    "who": "A",
-   "zh": "多少钱？太贵了我不买。",
-   "py": "duō shao qián tài guì le wǒ bù mǎi",
+   "zh": "多少钱？太贵我不买。",
+   "py": "duō shao qián tài guì wǒ bù mǎi",
    "vi": "Bao nhiêu tiền? Đắt quá thì tôi không mua."
   },
   {
@@ -311,7 +311,7 @@
   {
    "zh": "真好看！你穿吧。",
    "py": "zhēn hǎo kàn nǐ chuān ba",
-   "vi": "Đẹp thật! Bạn mặc thử đi."
+   "vi": "Đẹp thật! Bạn mặc đi."
   }
  ],
  "write": [

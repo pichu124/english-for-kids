@@ -25,9 +25,9 @@
   },
   {
    "who": "B",
-   "zh": "这些五块，那些八块。",
-   "py": "zhè xiē wǔ kuài nà xiē bā kuài",
-   "vi": "Chỗ này năm tệ, chỗ kia tám tệ."
+   "zh": "这些五块一个，那些八块一个。",
+   "py": "zhè xiē wǔ kuài yí gè nà xiē bā kuài yí gè",
+   "vi": "Loại này năm tệ một quả, loại kia tám tệ một quả."
   },
   {
    "who": "A",
@@ -127,8 +127,8 @@
    "hv": "tả",
    "vi": "viết",
    "ex": {
-    "zh": "他写字很好看。",
-    "py": "tā xiě zì hěn hǎo kàn",
+    "zh": "他写的字很好看。",
+    "py": "tā xiě de zì hěn hǎo kàn",
     "vi": "Anh ấy viết chữ rất đẹp."
    }
   },
@@ -302,8 +302,8 @@
     "vi": "Bạn đi siêu thị bằng cách nào?"
    },
    {
-    "zh": "我买三百块钱的东西。",
-    "py": "wǒ mǎi sān bǎi kuài qián de dōng xi",
+    "zh": "我买了三百块钱的东西。",
+    "py": "wǒ mǎi le sān bǎi kuài qián de dōng xi",
     "vi": "Tôi mua đồ hết ba trăm tệ."
    }
   ],
@@ -350,7 +350,10 @@
     "写"
    ],
    "end": "？",
-   "vi": "Chữ này viết thế nào?"
+   "vi": "Chữ này viết thế nào?",
+   "alt": [
+    "怎么写这个字"
+   ]
   }
  ],
  "speak": [

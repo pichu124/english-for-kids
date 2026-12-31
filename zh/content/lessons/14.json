@@ -238,7 +238,7 @@
   "title": "在 + nơi chốn + động từ",
   "body": [
    "Tiếng Việt: \"làm việc **ở bệnh viện**\". Tiếng Trung đảo lại: **在医院**工作. Nơi chốn đứng trước việc làm.",
-   "Riêng 住 và 坐 thì nơi chốn có thể đứng sau: 我住**在**越南."
+   "Với một số động từ như 住, 坐, nơi chốn có thể đứng sau: 我住**在**越南."
   ],
   "examples": [
    {
@@ -299,7 +299,10 @@
     "下班"
    ],
    "end": "？",
-   "vi": "Mấy giờ bạn tan làm?"
+   "vi": "Mấy giờ bạn tan làm?",
+   "alt": [
+    "几点你下班"
+   ]
   }
  ],
  "speak": [

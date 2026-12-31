@@ -49,8 +49,8 @@
   },
   {
    "who": "B",
-   "zh": "那么贵！我不买，我们去商场外面看看。",
-   "py": "nà me guì wǒ bù mǎi wǒ men qù shāng chǎng wài miàn kàn kàn",
+   "zh": "这么贵！我不买，我们去商场外面看看。",
+   "py": "zhè me guì wǒ bù mǎi wǒ men qù shāng chǎng wài miàn kàn kan",
    "vi": "Đắt thế! Tôi không mua, mình ra ngoài trung tâm xem đi."
   }
  ],
@@ -331,7 +331,10 @@
     "颜色"
    ],
    "end": "？",
-   "vi": "Bạn thích màu gì nhất?"
+   "vi": "Bạn thích màu gì nhất?",
+   "alt": [
+    "什么颜色你最喜欢"
+   ]
   }
  ],
  "speak": [

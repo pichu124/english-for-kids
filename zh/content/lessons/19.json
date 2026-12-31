@@ -31,15 +31,15 @@
   },
   {
    "who": "A",
-   "zh": "真的吗？今天那么热！",
-   "py": "zhēn de ma jīn tiān nà me rè",
+   "zh": "真的吗？今天这么热！",
+   "py": "zhēn de ma jīn tiān zhè me rè",
    "vi": "Thật à? Hôm nay nóng thế cơ mà!"
   },
   {
    "who": "B",
-   "zh": "对，白天热，晚上会下雨。",
-   "py": "duì bái tiān rè wǎn shang huì xià yǔ",
-   "vi": "Ừ, ban ngày nóng, buổi tối sẽ mưa."
+   "zh": "对，今天热，晚上会下雨。",
+   "py": "duì jīn tiān rè wǎn shang huì xià yǔ",
+   "vi": "Ừ, hôm nay nóng, buổi tối sẽ mưa."
   },
   {
    "who": "A",
@@ -128,9 +128,9 @@
    "hv": "quốc",
    "vi": "nước, quốc gia",
    "ex": {
-    "zh": "你去哪国？",
-    "py": "nǐ qù nǎ guó",
-    "vi": "Bạn đi nước nào?"
+    "zh": "你是哪国人？",
+    "py": "nǐ shì nǎ guó rén",
+    "vi": "Bạn là người nước nào?"
    }
   }
  ],

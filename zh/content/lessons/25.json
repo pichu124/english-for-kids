@@ -26,7 +26,7 @@
   {
    "who": "B",
    "zh": "对，我经常很晚回来。",
-   "py": "duì wǒ jīng cháng hěn wǎn huí lai",
+   "py": "duì wǒ jīng cháng hěn wǎn huí lái",
    "vi": "Ừ, tôi thường về rất muộn."
   },
   {
@@ -86,7 +86,7 @@
    "ex": {
     "zh": "我有时走路去。",
     "py": "wǒ yǒu shí zǒu lù qù",
-    "vi": "Có lúc tôi đi bộ đi."
+    "vi": "Có lúc tôi đi bộ."
    }
   },
   {
@@ -193,12 +193,12 @@
   },
   {
    "zh": "回来",
-   "py": "huí lai",
+   "py": "huí lái",
    "hv": "hồi lai",
    "vi": "về đây",
    "ex": {
     "zh": "妈妈回来了。",
-    "py": "mā ma huí lai le",
+    "py": "mā ma huí lái le",
     "vi": "Mẹ về rồi."
    }
   },
@@ -293,7 +293,10 @@
     "忙"
    ],
    "end": "。",
-   "vi": "Ngày nào anh ấy cũng bận."
+   "vi": "Ngày nào anh ấy cũng bận.",
+   "alt": [
+    "每天他都很忙"
+   ]
   },
   {
    "parts": [
@@ -313,7 +316,7 @@
   },
   {
    "zh": "对，我经常很晚回来。",
-   "py": "duì wǒ jīng cháng hěn wǎn huí lai",
+   "py": "duì wǒ jīng cháng hěn wǎn huí lái",
    "vi": "Ừ, tôi thường về rất muộn."
   },
   {

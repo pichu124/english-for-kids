@@ -14,7 +14,7 @@ W 左边|zuǒ bian|tả biên|bên trái|我坐在他的左边。|Tôi ngồi b�
 W 右|yòu|hữu|phải (bên phải)|右手|tay phải
 W 右边|yòu bian|hữu biên|bên phải|商店在右边。|Cửa hàng ở bên phải.
 W 前面|qián miàn|tiền diện|phía trước|前面有一个超市。|Phía trước có một siêu thị.
-W 后面|hòu mian|hậu diện|phía sau|学校后面是医院。|Phía sau trường là bệnh viện.
+W 后面|hòu miàn|hậu diện|phía sau|学校后面是医院。|Phía sau trường là bệnh viện.
 W 旁边|páng biān|bàng biên|bên cạnh|我家旁边有书店。|Cạnh nhà tôi có hiệu sách.
 W 离|lí|ly|cách (bao xa)|我家离公司很近。|Nhà tôi rất gần công ty.
 W 远|yuǎn|viễn|xa|学校不远。|Trường không xa.
@@ -66,7 +66,7 @@ X 先|xiān|tiên|trước, trước tiên
 G Đi vào, đi ra: 来 hay 去?
 B **来** = về phía người nói, **去** = xa người nói. 进**来** nếu bạn đang ở trong, 进**去** nếu bạn đang ở ngoài.
 B Hỏi chọn một trong hai: A **还是** B？ Chỉ dùng để hỏi.
-E 我在里边，你进来吧。|Tôi ở trong này, bạn vào đi.
+E 我在里边{bian}，你进来吧。|Tôi ở trong này, bạn vào đi.
 E 他从家里出去了。|Anh ấy từ nhà đi ra ngoài rồi.
 E 你坐地铁还是坐公交车？|Bạn đi tàu điện ngầm hay xe buýt?
 Q 你喝茶___喝咖啡？|Bạn uống trà hay cà phê?|还是,和,也
@@ -83,8 +83,8 @@ D A|听说你要出国旅游？|Nghe nói bạn sắp đi du lịch nước ngo�
 D B|对，我想去北京，机票已经买了。|Ừ, tôi muốn đi Bắc Kinh, vé máy bay mua rồi.
 D A|酒店呢？准备好了吗？|Còn khách sạn? Chuẩn bị xong chưa?
 D B|准备好了，离机场不远。|Chuẩn bị xong rồi, cách sân bay không xa.
-D A|我北京的朋友可以给你介绍好玩儿的地方。|Bạn tôi ở Bắc Kinh có thể giới thiệu chỗ chơi vui cho bạn.
-D B|太好了！我希望快点儿开始。|Tuyệt quá! Tôi mong mau bắt đầu.
+D A|我在北京的朋友可以给你介绍好玩儿的地方。|Bạn tôi ở Bắc Kinh có thể giới thiệu chỗ chơi vui cho bạn.
+D B|太好了！我希望旅游快点儿开始。|Tuyệt quá! Tôi mong chuyến đi mau bắt đầu.
 W 旅游|lǚ yóu|lữ du|du lịch|我喜欢旅游。|Tôi thích du lịch.
 W 出国|chū guó|xuất quốc|ra nước ngoài|他明年出国。|Sang năm anh ấy ra nước ngoài.
 W 外国|wài guó|ngoại quốc|nước ngoài|他有很多外国朋友。|Anh ấy có rất nhiều bạn nước ngoài.
@@ -103,7 +103,7 @@ W 万|wàn|vạn|mười nghìn, vạn|机票一万块。|Vé máy bay mười n
 X 张|zhāng|trương|tấm, tờ
 X 听说|tīng shuō|thính thuyết|nghe nói
 X 地方|dì fang|địa phương|nơi, chỗ
-G 已经…了 và 要
+G 已经…了 và động từ + 好了
 B **已经 + động từ + 了** = đã… rồi: 机票已经买了.
 B Động từ + **好了** = làm xong xuôi: 准备好了, 做好了.
 E 我已经吃饭了。|Tôi ăn cơm rồi.
@@ -126,7 +126,7 @@ D A|好，你忙的时候，有时也要休息一会儿。|Được, lúc bận 
 D B|知道了，我一会儿就回去。|Biết rồi, lát nữa tôi về ngay.
 W 每|měi|mỗi|mỗi|我每天七点起床。|Mỗi ngày tôi dậy lúc bảy giờ.|Đi với 每 thường có 都: 每天都 = ngày nào cũng.
 W 经常|jīng cháng|kinh thường|thường xuyên|他经常打电话。|Anh ấy thường gọi điện.
-W 有时|yǒu shí|hữu thời|có lúc, thỉnh thoảng|我有时走路去。|Có lúc tôi đi bộ đi.
+W 有时|yǒu shí|hữu thời|có lúc, thỉnh thoảng|我有时走路去。|Có lúc tôi đi bộ.
 W 时|shí|thời|lúc, khi (văn viết)|上课时不要说话。|Khi học đừng nói chuyện.
 W 周|zhōu|chu|tuần; thứ|周三我休息。|Thứ tư tôi nghỉ.|周一 = 星期一. Chủ nhật là 周日.
 W 这么|zhè me||thế này, đến thế|你的汉字这么好看！|Chữ Hán của bạn đẹp thế!
@@ -136,7 +136,7 @@ W 过|guò|quá|qua; đón (lễ, sinh nhật)|我过去问一下。|Để tôi 
 W 过年|guò nián|quá niên|ăn Tết, đón năm mới|你回家过年吗？|Bạn có về nhà ăn Tết không?|Khác "quá niên" tiếng Việt: chỉ là đón Tết.
 W 可能|kě néng|khả năng|có lẽ, có thể|他可能不来。|Có lẽ anh ấy không đến.|Khác "khả năng" (năng lực) tiếng Việt: 可能 là "có lẽ".
 W 一起|yì qǐ|nhất khởi|cùng nhau|我们一起去吧！|Mình cùng đi nhé!
-W 回来|huí lai|hồi lai|về đây|妈妈回来了。|Mẹ về rồi.
+W 回来|huí lái|hồi lai|về đây|妈妈回来了。|Mẹ về rồi.
 W 回去|huí qù|hồi khứ|về (chỗ kia)|太晚了，我回去了。|Muộn quá rồi, tôi về đây.
 W 过来|guò lái|quá lai|lại đây|你过来看！|Bạn lại đây xem!
 W 过去|guò qù|quá khứ|qua đó; quá khứ|我们过去吧。|Mình qua đó đi.
@@ -148,7 +148,7 @@ E 快要上课了，快进去吧！|Sắp vào học rồi, vào mau đi!
 E 每个人都有名字。|Ai cũng có tên.
 Q 我每天___喝茶。|Ngày nào tôi cũng uống trà.|都,也,还
 Q 快要下雨___。|Sắp mưa rồi.|了,吗,吧
-O 他 每 天 都 很 忙。|Ngày nào anh ấy cũng bận.
+O 他 每 天 都 很 忙。|Ngày nào anh ấy cũng bận.|每天他都很忙
 O 快要 过年 了。|Sắp Tết rồi.
 S 1,2,3
 H 每|Bảy nét, phía dưới là 母 (mẹ).
@@ -160,7 +160,7 @@ D B|不错，但是白色的比黑色的好看。|Không tệ, nhưng cái trắ
 D A|你最喜欢什么颜色？|Bạn thích màu gì nhất?
 D B|我最喜欢红色，过年时穿真漂亮。|Tôi thích màu đỏ nhất, mặc dịp Tết đẹp lắm.
 D A|那这个红色的包呢？|Thế cái túi đỏ này thì sao?
-D B|那么贵！我不买，我们去商场外面看看。|Đắt thế! Tôi không mua, mình ra ngoài trung tâm xem đi.
+D B|这么贵！我不买，我们去商场外面看看{kan}。|Đắt thế! Tôi không mua, mình ra ngoài trung tâm xem đi.
 W 颜色|yán sè|nhan sắc|màu sắc|这个颜色很漂亮。|Màu này rất đẹp.|Bẫy: không phải "nhan sắc" (vẻ đẹp phụ nữ), chỉ là màu.
 W 黑色|hēi sè|hắc sắc|màu đen|我要黑色的。|Tôi lấy cái màu đen.
 W 白色|bái sè|bạch sắc|màu trắng|白色的手机|điện thoại màu trắng
@@ -189,7 +189,7 @@ E 我最喜欢吃饺子。|Tôi thích ăn sủi cảo nhất.
 Q 我___他高。|Tôi cao hơn anh ấy.|比,最,离
 Q Câu nào đúng?||今天比昨天热,今天比昨天很热,今天热比昨天|plain
 O 今天 比 昨天 冷。|Hôm nay lạnh hơn hôm qua.
-O 你 最 喜欢 什么 颜色？|Bạn thích màu gì nhất?
+O 你 最 喜欢 什么 颜色？|Bạn thích màu gì nhất?|什么颜色你最喜欢
 S 1,2,3
 H 比|Bốn nét: hai người đứng cạnh nhau để so.
 H 白|日 thêm một phẩy trên đầu.
@@ -212,7 +212,7 @@ W 个子|gè zi|cá tử|vóc người, chiều cao|他个子不高。|Anh ấy 
 W 高|gāo|cao|cao|你比我高。|Bạn cao hơn tôi.
 W 头|tóu|đầu|đầu|我的头很大。|Đầu tôi rất to.
 W 眼睛|yǎn jing|nhãn tinh|mắt|她的眼睛真漂亮。|Mắt cô ấy đẹp thật.
-W 手|shǒu|thủ|tay|你的手很冷。|Tay bạn rất lạnh.
+W 手|shǒu|thủ|tay|我的手很小。|Tay tôi rất nhỏ.
 W 笑|xiào|tiếu|cười|你笑什么？|Bạn cười gì thế?
 W 姓|xìng|tính|họ; mang họ|您贵姓？|Xin hỏi quý danh?|您贵姓？ là cách hỏi họ lịch sự nhất.
 W 姓名|xìng míng|tính danh|họ tên|请写你的姓名。|Hãy viết họ tên của bạn.
@@ -237,7 +237,7 @@ H 高|Mười nét: như toà lầu cao.
 H 头|Năm nét, hai chấm viết trước.
 H 笑|Bộ trúc ⺮ ở trên: như trúc nghiêng trong gió.
 # 28|你怎么了？哪儿疼？|Đi khám bệnh|Kể triệu chứng, hiểu lời bác sĩ, mua thuốc.|Lan đi khám ở bệnh viện.|Bác sĩ,m|Lan,f
-D A|你怎么了？哪儿疼？|Chị sao rồi? Đau ở đâu?
+D A|你怎么了？哪儿疼？|Chị bị sao thế? Đau ở đâu?
 D B|医生，我头疼，身体不舒服。|Bác sĩ, tôi đau đầu, người khó chịu.
 D A|晚上睡得好吗？|Buổi tối ngủ có ngon không?
 D B|睡得很少，工作太累了。|Ngủ rất ít, công việc mệt quá.
@@ -348,7 +348,7 @@ E 对不起，我听不懂。|Xin lỗi, tôi nghe không hiểu.
 Q 我听不___，请再说一次。|Tôi nghe không hiểu, xin nói lại.|懂,完,错
 Q 这个词我写___了。|Từ này tôi viết sai rồi.|错,懂,忘
 O 这 个 词 是 什么 意思？|Từ này nghĩa là gì?
-O 我 忘 了 他 的 名字。|Tôi quên tên anh ấy rồi.
+O 我 忘 了 他 的 名字。|Tôi quên tên anh ấy rồi.|他的名字我忘了
 S 1,2,6
 H 词|Bộ lời nói 讠 bên trái.
 H 完|Mái nhà 宀 trên chữ 元.
@@ -365,7 +365,7 @@ W 奶茶|nǎi chá|nãi trà|trà sữa|她每天喝奶茶。|Ngày nào cô ấ
 W 红茶|hóng chá|hồng trà|hồng trà, trà đen|我要一杯红茶。|Cho tôi một cốc hồng trà.
 W 绿茶|lǜ chá|lục trà|trà xanh|爷爷喜欢喝绿茶。|Ông thích uống trà xanh.
 W 饭馆|fàn guǎn|phạn quán|quán ăn|这个饭馆不贵。|Quán ăn này không đắt.
-W 面|miàn|diện|mì; mặt|我想吃面。|Tôi muốn ăn mì.
+W 面|miàn|miến (mì), diện (mặt)|mì; mặt|我想吃面。|Tôi muốn ăn mì.
 W 肉|ròu|nhục|thịt|他不吃肉。|Anh ấy không ăn thịt.|Nói 肉 không thôi thường là thịt lợn.
 W 鱼|yú|ngư|cá|这条鱼很大。|Con cá này rất to.
 W 拿|ná|nã|cầm, lấy|你拿的是什么？|Bạn cầm cái gì thế?
@@ -397,10 +397,10 @@ H 面|Chín nét, trông như khuôn mặt.
 # 32|祝你生日快乐！|Sinh nhật|Mời, chúc mừng và tặng quà sinh nhật.|Mọi người đến nhà Lan.|Vương Minh,m|Lan,f
 D A|祝你生日快乐！这是送给你的。|Chúc bạn sinh nhật vui vẻ! Cái này tặng bạn.
 D B|谢谢！我可以打开吗？|Cảm ơn! Tôi mở được không?
-D A|可以，你自己打开看看吧。|Được, bạn tự mở ra xem đi.
+D A|可以，你自己打开看看{kan}吧。|Được, bạn tự mở ra xem đi.
 D B|是花！还有一张画，画的是一只鸟。|Là hoa! Còn một bức tranh, vẽ một con chim.
 D A|你喜欢啊？那太好了！|Bạn thích à? Vậy tốt quá!
-D B|大家上来坐吧，楼上还有很多吃的。|Mọi người lên ngồi đi, trên lầu còn nhiều đồ ăn lắm.
+D B|大家上去坐吧，楼上还有很多吃的。|Mọi người lên nhà ngồi đi, tầng trên còn nhiều đồ ăn lắm.
 W 生日|shēng rì|sinh nhật|sinh nhật|你的生日是几号？|Sinh nhật bạn ngày mấy?
 W 快乐|kuài lè|khoái lạc|vui vẻ, hạnh phúc|祝大家新年快乐！|Chúc mọi người năm mới vui vẻ!|Bẫy: hoàn toàn trong sáng, không như "khoái lạc" tiếng Việt.
 W 送|sòng|tống|tặng; đưa, tiễn|他送我一本书。|Anh ấy tặng tôi một quyển sách.|Bẫy: không phải "tống đi", mà là tặng, hoặc tiễn.
@@ -421,7 +421,7 @@ G 送 và 给, động từ lặp lại
 B **送 + người + vật** = tặng ai cái gì: 他送我一本书. Cũng nói 送给.
 B **Lặp động từ** để nói nhẹ nhàng "thử… một chút": 看看, 问问, 想想.
 E 我想送妈妈一些花。|Tôi muốn tặng mẹ ít hoa.
-E 你听听这个歌。|Bạn nghe thử bài này đi.
+E 你听听{ting}这个歌。|Bạn nghe thử bài này đi.
 E 这是我送给你的。|Cái này tôi tặng bạn.
 Q 祝你生日___！|Chúc bạn sinh nhật vui vẻ!|快乐,高兴,喜欢
 Q 他___我一本书。|Anh ấy tặng tôi một quyển sách.|送,让,打
@@ -435,9 +435,9 @@ H 乐|Năm nét, nét móc giữa viết thứ ba.
 D A|昨天你为什么没来？|Hôm qua sao bạn không đến?
 D B|不好意思，因为我的车坏了，所以没去。|Ngại quá, vì xe tôi hỏng nên không đi.
 D A|你怎么没告诉我？我可以帮忙。|Sao không nói với tôi? Tôi giúp được mà.
-D B|虽然车坏了，但是我自己能去。|Tuy xe hỏng nhưng tôi tự đi được.
+D B|虽然我很想去，但是你昨天太忙了。|Tuy tôi rất muốn đi nhưng hôm qua bạn bận quá.
 D A|后来呢？事情都好了吗？|Rồi sao nữa? Việc ổn cả chưa?
-D B|好了。今天天晴，我们出门走走吧！|Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!
+D B|好了。今天天晴，我们出门走走{zou}吧！|Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!
 W 为什么|wèi shén me|vị thậm ma|tại sao|你为什么学汉语？|Vì sao bạn học tiếng Trung?
 W 因为|yīn wèi|nhân vị|vì, bởi vì|因为下雨，我没去。|Vì trời mưa, tôi không đi.
 W 所以|suǒ yǐ|sở dĩ|nên, cho nên|我病了，所以没上班。|Tôi ốm nên không đi làm.|Bẫy: "sở dĩ" tiếng Việt đứng trước kết quả đã biết, 所以 chỉ đơn giản là "nên".
@@ -472,7 +472,7 @@ D A|你的汉语说得真好！怎么学的？|Bạn nói tiếng Trung giỏi t
 D B|我每天在网上学半个小时。|Ngày nào tôi cũng học nửa tiếng trên mạng.
 D A|我上网就想看电影，学得很慢。|Tôi lên mạng là muốn xem phim, học chậm lắm.
 D B|慢慢地学，别着急。|Cứ học từ từ, đừng sốt ruột.
-D A|你正看着什么呢？|Bạn đang xem gì đấy?
+D A|你正在看什么呢？|Bạn đang xem gì đấy?
 D B|我正准备下一次考试，HSK 三！|Tôi đang chuẩn bị cho kỳ thi tiếp theo, HSK 3!
 W 上网|shàng wǎng|thượng võng|lên mạng|我不经常上网。|Tôi không hay lên mạng.
 W 网上|wǎng shàng|võng thượng|trên mạng|我在网上买衣服。|Tôi mua quần áo trên mạng.
