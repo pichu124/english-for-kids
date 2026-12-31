@@ -1,0 +1,348 @@
+{
+ "id": "56",
+ "level": 3,
+ "title": "我的钱包被人拿走了",
+ "titlePy": "wǒ de qián bāo bèi rén ná zǒu le",
+ "titleVi": "Chuyện không may",
+ "goal": "Kể điều bị xảy ra với mình, nhờ giúp đỡ.",
+ "scene": "Lan mất ví, kể với Vương Minh.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么了？发生什么事了？",
+   "py": "nǐ zěn me le fā shēng shén me shì le",
+   "vi": "Bạn sao thế? Xảy ra chuyện gì vậy?"
+  },
+  {
+   "who": "B",
+   "zh": "我的钱包被人拿走了！",
+   "py": "wǒ de qián bāo bèi rén ná zǒu le",
+   "vi": "Ví của tôi bị người ta lấy mất rồi!"
+  },
+  {
+   "who": "A",
+   "zh": "什么时候发现的？",
+   "py": "shén me shí hou fā xiàn de",
+   "vi": "Bạn phát hiện lúc nào?"
+  },
+  {
+   "who": "B",
+   "zh": "刚才买东西的时候。我不记得放在哪儿了。",
+   "py": "gāng cái mǎi dōng xi de shí hou wǒ bú jì de fàng zài nǎ r le",
+   "vi": "Vừa nãy lúc mua đồ. Tôi không nhớ để ở đâu nữa."
+  },
+  {
+   "who": "A",
+   "zh": "别急，先给银行打电话。要不要我借你一点儿钱？",
+   "py": "bié jí xiān gěi yín háng dǎ diàn huà yào bú yào wǒ jiè nǐ yì diǎn r qián",
+   "vi": "Đừng cuống, gọi cho ngân hàng trước. Có cần tôi cho vay ít tiền không?"
+  },
+  {
+   "who": "B",
+   "zh": "谢谢你！我是不是忘在你车上了？",
+   "py": "xiè xie nǐ wǒ shì bú shì wàng zài nǐ chē shàng le",
+   "vi": "Cảm ơn bạn! Hay là tôi để quên trên xe bạn nhỉ?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "被",
+   "py": "bèi",
+   "hv": "bị",
+   "vi": "bị, được",
+   "ex": {
+    "zh": "我的伞被他拿走了。",
+    "py": "wǒ de sǎn bèi tā ná zǒu le",
+    "vi": "Ô của tôi bị anh ấy cầm đi mất."
+   }
+  },
+  {
+   "zh": "发生",
+   "py": "fā shēng",
+   "hv": "phát sinh",
+   "vi": "xảy ra",
+   "ex": {
+    "zh": "昨天发生了一件大事。",
+    "py": "zuó tiān fā shēng le yí jiàn dà shì",
+    "vi": "Hôm qua xảy ra một chuyện lớn."
+   }
+  },
+  {
+   "zh": "发现",
+   "py": "fā xiàn",
+   "hv": "phát hiện",
+   "vi": "phát hiện",
+   "ex": {
+    "zh": "我发现他不在。",
+    "py": "wǒ fā xiàn tā bú zài",
+    "vi": "Tôi phát hiện anh ấy không có ở đó."
+   }
+  },
+  {
+   "zh": "记",
+   "py": "jì",
+   "hv": "ký",
+   "vi": "ghi, nhớ",
+   "ex": {
+    "zh": "我把号码记下来了。",
+    "py": "wǒ bǎ hào mǎ jì xià lái le",
+    "vi": "Tôi ghi số lại rồi."
+   }
+  },
+  {
+   "zh": "忘记",
+   "py": "wàng jì",
+   "hv": "vong ký",
+   "vi": "quên",
+   "ex": {
+    "zh": "别忘记带护照。",
+    "py": "bié wàng jì dài hù zhào",
+    "vi": "Đừng quên mang hộ chiếu."
+   }
+  },
+  {
+   "zh": "借",
+   "py": "jiè",
+   "hv": "tá",
+   "vi": "mượn, cho mượn",
+   "ex": {
+    "zh": "我可以借你的笔吗？",
+    "py": "wǒ kě yǐ jiè nǐ de bǐ ma",
+    "vi": "Tôi mượn bút của bạn được không?"
+   },
+   "note": "借给 là cho ai mượn, 跟…借 là mượn của ai."
+  },
+  {
+   "zh": "分开",
+   "py": "fēn kāi",
+   "hv": "phân khai",
+   "vi": "tách ra, chia tay",
+   "ex": {
+    "zh": "他们分开了。",
+    "py": "tā men fēn kāi le",
+    "vi": "Họ chia tay rồi."
+   }
+  },
+  {
+   "zh": "变成",
+   "py": "biàn chéng",
+   "hv": "biến thành",
+   "vi": "biến thành",
+   "ex": {
+    "zh": "水变成了冰。",
+    "py": "shuǐ biàn chéng le bīng",
+    "vi": "Nước biến thành băng."
+   }
+  },
+  {
+   "zh": "受",
+   "py": "shòu",
+   "hv": "thụ",
+   "vi": "chịu, nhận",
+   "ex": {
+    "zh": "我受不了了。",
+    "py": "wǒ shòu bù liǎo le",
+    "vi": "Tôi chịu hết nổi rồi."
+   }
+  },
+  {
+   "zh": "受到",
+   "py": "shòu dào",
+   "hv": "thụ đáo",
+   "vi": "nhận, chịu",
+   "ex": {
+    "zh": "他受到大家的欢迎。",
+    "py": "tā shòu dào dà jiā de huān yíng",
+    "vi": "Anh ấy được mọi người yêu mến."
+   }
+  },
+  {
+   "zh": "影响",
+   "py": "yǐng xiǎng",
+   "hv": "ảnh hưởng",
+   "vi": "ảnh hưởng",
+   "ex": {
+    "zh": "别影响他学习。",
+    "py": "bié yǐng xiǎng tā xué xí",
+    "vi": "Đừng ảnh hưởng anh ấy học."
+   }
+  },
+  {
+   "zh": "帮助",
+   "py": "bāng zhù",
+   "hv": "bang trợ",
+   "vi": "giúp đỡ",
+   "ex": {
+    "zh": "谢谢你的帮助。",
+    "py": "xiè xie nǐ de bāng zhù",
+    "vi": "Cảm ơn sự giúp đỡ của bạn."
+   }
+  },
+  {
+   "zh": "清楚",
+   "py": "qīng chu",
+   "hv": "thanh sở",
+   "vi": "rõ ràng",
+   "ex": {
+    "zh": "我听不清楚。",
+    "py": "wǒ tīng bù qīng chu",
+    "vi": "Tôi nghe không rõ."
+   }
+  },
+  {
+   "zh": "干",
+   "py": "gàn",
+   "hv": "cán",
+   "vi": "làm (khẩu ngữ)",
+   "ex": {
+    "zh": "你在干什么？",
+    "py": "nǐ zài gàn shén me",
+    "vi": "Bạn đang làm gì đấy?"
+   },
+   "note": "干 đọc gān là khô (干净), đọc gàn là làm."
+  },
+  {
+   "zh": "别人",
+   "py": "bié ren",
+   "hv": "biệt nhân",
+   "vi": "người khác",
+   "ex": {
+    "zh": "别告诉别人。",
+    "py": "bié gào su bié ren",
+    "vi": "Đừng nói với người khác."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "钱包",
+   "py": "qián bāo",
+   "hv": "tiền bao",
+   "vi": "ví tiền"
+  },
+  {
+   "zh": "记得",
+   "py": "jì de",
+   "hv": "ký đắc",
+   "vi": "nhớ"
+  },
+  {
+   "zh": "不了",
+   "py": "bù liǎo",
+   "hv": "bất liễu",
+   "vi": "không nổi"
+  }
+ ],
+ "grammar": {
+  "title": "Câu bị động 被",
+  "body": [
+   "**Vật/người chịu + 被 + (ai) + động từ + kết quả**: 我的手机**被**他拿走了 = điện thoại tôi bị anh ấy lấy đi. Không biết ai thì nói 被人 hoặc bỏ hẳn: 被拿走了.",
+   "被 và 把 là hai mặt của một việc: 他**把**手机拿走了 ↔ 手机**被**他拿走了."
+  ],
+  "examples": [
+   {
+    "zh": "蛋糕被弟弟吃完了。",
+    "py": "dàn gāo bèi dì di chī wán le",
+    "vi": "Bánh bị em trai ăn hết rồi."
+   },
+   {
+    "zh": "他被老师叫走了。",
+    "py": "tā bèi lǎo shī jiào zǒu le",
+    "vi": "Anh ấy bị thầy gọi đi rồi."
+   },
+   {
+    "zh": "门被风刮开了。",
+    "py": "mén bèi fēng guā kāi le",
+    "vi": "Cửa bị gió thổi bật ra."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "蛋糕___弟弟吃完了。",
+    "options": [
+     "被",
+     "把",
+     "跟"
+    ],
+    "answer": "被",
+    "vi": "Bánh bị em trai ăn hết rồi."
+   },
+   {
+    "q": "弟弟___蛋糕吃完了。",
+    "options": [
+     "把",
+     "被",
+     "对"
+    ],
+    "answer": "把",
+    "vi": "Em trai ăn hết bánh rồi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "的",
+    "钱包",
+    "被",
+    "人",
+    "拿走",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Ví của tôi bị người ta lấy mất."
+  },
+  {
+   "parts": [
+    "谢谢",
+    "你",
+    "的",
+    "帮助"
+   ],
+   "end": "。",
+   "vi": "Cảm ơn sự giúp đỡ của bạn."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你怎么了？发生什么事了？",
+   "py": "nǐ zěn me le fā shēng shén me shì le",
+   "vi": "Bạn sao thế? Xảy ra chuyện gì vậy?"
+  },
+  {
+   "zh": "我的钱包被人拿走了！",
+   "py": "wǒ de qián bāo bèi rén ná zǒu le",
+   "vi": "Ví của tôi bị người ta lấy mất rồi!"
+  },
+  {
+   "zh": "什么时候发现的？",
+   "py": "shén me shí hou fā xiàn de",
+   "vi": "Bạn phát hiện lúc nào?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "清",
+   "hint": "Bộ nước 氵 và 青."
+  },
+  {
+   "zh": "记",
+   "hint": "Bộ lời nói 讠 và 己."
+  },
+  {
+   "zh": "借",
+   "hint": "Bộ người 亻 và 昔."
+  }
+ ]
+}

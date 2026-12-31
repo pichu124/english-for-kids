@@ -1,0 +1,411 @@
+{
+ "id": "45",
+ "level": 3,
+ "title": "你应该去医院检查",
+ "titlePy": "nǐ yīng gāi qù yī yuàn jiǎn chá",
+ "titleVi": "Sức khoẻ và lời khuyên",
+ "goal": "Khuyên nhủ, quan tâm người ốm, thói quen tốt.",
+ "scene": "Lan gọi điện hỏi thăm Vương Minh.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你声音怎么了？感冒了吗？",
+   "py": "nǐ shēng yīn zěn me le gǎn mào le ma",
+   "vi": "Giọng bạn sao thế? Bị cảm à?"
+  },
+  {
+   "who": "B",
+   "zh": "嗯，昨天晚上开始发烧。",
+   "py": "èn zuó tiān wǎn shang kāi shǐ fā shāo",
+   "vi": "Ừ, bắt đầu sốt từ tối qua."
+  },
+  {
+   "who": "A",
+   "zh": "你应该去医院检查一下，我很担心。",
+   "py": "nǐ yīng gāi qù yī yuàn jiǎn chá yí xià wǒ hěn dān xīn",
+   "vi": "Bạn nên đi viện khám xem, tôi lo lắm."
+  },
+  {
+   "who": "B",
+   "zh": "放心吧，医生说不用住院，多休息就行。",
+   "py": "fàng xīn ba yī shēng shuō bú yòng zhù yuàn duō xiū xi jiù xíng",
+   "vi": "Yên tâm, bác sĩ bảo không cần nằm viện, nghỉ nhiều là được."
+  },
+  {
+   "who": "A",
+   "zh": "你要注意身体，每天锻炼，别睡得太晚。",
+   "py": "nǐ yào zhù yì shēn tǐ měi tiān duàn liàn bié shuì de tài wǎn",
+   "vi": "Bạn phải chú ý sức khoẻ, ngày nào cũng tập, đừng ngủ muộn quá."
+  },
+  {
+   "who": "B",
+   "zh": "谢谢你的关心，我必须改变这个习惯。",
+   "py": "xiè xie nǐ de guān xīn wǒ bì xū gǎi biàn zhè gè xí guàn",
+   "vi": "Cảm ơn bạn quan tâm, tôi phải thay đổi thói quen này."
+  }
+ ],
+ "words": [
+  {
+   "zh": "感冒",
+   "py": "gǎn mào",
+   "hv": "cảm mạo",
+   "vi": "bị cảm",
+   "ex": {
+    "zh": "我感冒了。",
+    "py": "wǒ gǎn mào le",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "zh": "发烧",
+   "py": "fā shāo",
+   "hv": "phát thiêu",
+   "vi": "sốt",
+   "ex": {
+    "zh": "孩子发烧了。",
+    "py": "hái zi fā shāo le",
+    "vi": "Con bị sốt."
+   }
+  },
+  {
+   "zh": "检查",
+   "py": "jiǎn chá",
+   "hv": "kiểm tra",
+   "vi": "kiểm tra, khám",
+   "ex": {
+    "zh": "老师检查作业。",
+    "py": "lǎo shī jiǎn chá zuò yè",
+    "vi": "Thầy kiểm tra bài tập."
+   }
+  },
+  {
+   "zh": "住院",
+   "py": "zhù yuàn",
+   "hv": "trú viện",
+   "vi": "nằm viện",
+   "ex": {
+    "zh": "他住院三天了。",
+    "py": "tā zhù yuàn sān tiān le",
+    "vi": "Anh ấy nằm viện ba ngày rồi."
+   }
+  },
+  {
+   "zh": "出院",
+   "py": "chū yuàn",
+   "hv": "xuất viện",
+   "vi": "xuất viện",
+   "ex": {
+    "zh": "奶奶明天出院。",
+    "py": "nǎi nai míng tiān chū yuàn",
+    "vi": "Mai bà xuất viện."
+   }
+  },
+  {
+   "zh": "病人",
+   "py": "bìng rén",
+   "hv": "bệnh nhân",
+   "vi": "bệnh nhân",
+   "ex": {
+    "zh": "医院里病人很多。",
+    "py": "yī yuàn lǐ bìng rén hěn duō",
+    "vi": "Trong viện rất đông bệnh nhân."
+   }
+  },
+  {
+   "zh": "健康",
+   "py": "jiàn kāng",
+   "hv": "kiện khang",
+   "vi": "khoẻ mạnh",
+   "ex": {
+    "zh": "祝您身体健康！",
+    "py": "zhù nín shēn tǐ jiàn kāng",
+    "vi": "Chúc ông mạnh khoẻ!"
+   }
+  },
+  {
+   "zh": "照顾",
+   "py": "zhào gu",
+   "hv": "chiếu cố",
+   "vi": "chăm sóc",
+   "ex": {
+    "zh": "妈妈在照顾孩子。",
+    "py": "mā ma zài zhào gu hái zi",
+    "vi": "Mẹ đang chăm con."
+   }
+  },
+  {
+   "zh": "关心",
+   "py": "guān xīn",
+   "hv": "quan tâm",
+   "vi": "quan tâm",
+   "ex": {
+    "zh": "他很关心我。",
+    "py": "tā hěn guān xīn wǒ",
+    "vi": "Anh ấy rất quan tâm tôi."
+   }
+  },
+  {
+   "zh": "担心",
+   "py": "dān xīn",
+   "hv": "đảm tâm",
+   "vi": "lo lắng",
+   "ex": {
+    "zh": "别担心，没事。",
+    "py": "bié dān xīn méi shì",
+    "vi": "Đừng lo, không sao đâu."
+   }
+  },
+  {
+   "zh": "放心",
+   "py": "fàng xīn",
+   "hv": "phóng tâm",
+   "vi": "yên tâm",
+   "ex": {
+    "zh": "你放心吧！",
+    "py": "nǐ fàng xīn ba",
+    "vi": "Bạn yên tâm đi!"
+   }
+  },
+  {
+   "zh": "锻炼",
+   "py": "duàn liàn",
+   "hv": "đoàn luyện",
+   "vi": "tập luyện",
+   "ex": {
+    "zh": "爷爷每天锻炼身体。",
+    "py": "yé ye měi tiān duàn liàn shēn tǐ",
+    "vi": "Ngày nào ông cũng tập thể dục."
+   }
+  },
+  {
+   "zh": "习惯",
+   "py": "xí guàn",
+   "hv": "tập quán",
+   "vi": "thói quen; quen",
+   "ex": {
+    "zh": "我已经习惯了。",
+    "py": "wǒ yǐ jīng xí guàn le",
+    "vi": "Tôi quen rồi."
+   }
+  },
+  {
+   "zh": "注意",
+   "py": "zhù yì",
+   "hv": "chú ý",
+   "vi": "chú ý",
+   "ex": {
+    "zh": "请注意安全。",
+    "py": "qǐng zhù yì ān quán",
+    "vi": "Hãy chú ý an toàn."
+   }
+  },
+  {
+   "zh": "小心",
+   "py": "xiǎo xīn",
+   "hv": "tiểu tâm",
+   "vi": "cẩn thận",
+   "ex": {
+    "zh": "小心！有车！",
+    "py": "xiǎo xīn yǒu chē",
+    "vi": "Cẩn thận! Có xe!"
+   },
+   "note": "Bẫy: không phải \"tiểu tâm, hẹp hòi\" mà là cẩn thận."
+  },
+  {
+   "zh": "应该",
+   "py": "yīng gāi",
+   "hv": "ưng cai",
+   "vi": "nên, đáng lẽ",
+   "ex": {
+    "zh": "你应该多喝水。",
+    "py": "nǐ yīng gāi duō hē shuǐ",
+    "vi": "Bạn nên uống nhiều nước."
+   }
+  },
+  {
+   "zh": "该",
+   "py": "gāi",
+   "hv": "cai",
+   "vi": "nên, đến lúc phải",
+   "ex": {
+    "zh": "太晚了，我该走了。",
+    "py": "tài wǎn le wǒ gāi zǒu le",
+    "vi": "Muộn rồi, tôi phải đi thôi."
+   }
+  },
+  {
+   "zh": "必须",
+   "py": "bì xū",
+   "hv": "tất tu",
+   "vi": "bắt buộc phải",
+   "ex": {
+    "zh": "明天你必须来。",
+    "py": "míng tiān nǐ bì xū lái",
+    "vi": "Mai bạn nhất định phải đến."
+   }
+  },
+  {
+   "zh": "声音",
+   "py": "shēng yīn",
+   "hv": "thanh âm",
+   "vi": "âm thanh, giọng",
+   "ex": {
+    "zh": "你的声音很好听。",
+    "py": "nǐ de shēng yīn hěn hǎo tīng",
+    "vi": "Giọng bạn rất hay."
+   }
+  },
+  {
+   "zh": "安全",
+   "py": "ān quán",
+   "hv": "an toàn",
+   "vi": "an toàn",
+   "ex": {
+    "zh": "这里很安全。",
+    "py": "zhè lǐ hěn ān quán",
+    "vi": "Ở đây rất an toàn."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "嗯",
+   "py": "èn",
+   "vi": "ừ"
+  },
+  {
+   "zh": "行",
+   "py": "xíng",
+   "hv": "hành",
+   "vi": "được"
+  },
+  {
+   "zh": "改变",
+   "py": "gǎi biàn",
+   "hv": "cải biến",
+   "vi": "thay đổi"
+  },
+  {
+   "zh": "作业",
+   "py": "zuò yè",
+   "hv": "tác nghiệp",
+   "vi": "bài tập"
+  },
+  {
+   "zh": "才",
+   "py": "cái",
+   "hv": "tài",
+   "vi": "mới (muộn, ít)"
+  }
+ ],
+ "grammar": {
+  "title": "Khuyên và bắt buộc: 应该, 该…了, 必须",
+  "body": [
+   "**应该** = nên (lời khuyên). **必须** = bắt buộc phải. Cả hai đứng trước động từ.",
+   "**该 + động từ + 了** = đến lúc phải: 该走了, 该睡觉了."
+  ],
+  "examples": [
+   {
+    "zh": "你不应该喝酒。",
+    "py": "nǐ bù yīng gāi hē jiǔ",
+    "vi": "Bạn không nên uống rượu."
+   },
+   {
+    "zh": "十点了，该睡觉了。",
+    "py": "shí diǎn le gāi shuì jiào le",
+    "vi": "Mười giờ rồi, đến lúc ngủ rồi."
+   },
+   {
+    "zh": "开车的时候必须小心。",
+    "py": "kāi chē de shí hou bì xū xiǎo xīn",
+    "vi": "Khi lái xe phải cẩn thận."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你感冒了，___多休息。",
+    "options": [
+     "应该",
+     "好像",
+     "已经"
+    ],
+    "answer": "应该",
+    "vi": "Bạn bị cảm rồi, nên nghỉ nhiều."
+   },
+   {
+    "q": "太晚了，我___走了。",
+    "options": [
+     "该",
+     "别",
+     "才"
+    ],
+    "answer": "该",
+    "vi": "Muộn rồi, tôi phải đi thôi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "应该",
+    "多",
+    "喝",
+    "水"
+   ],
+   "end": "。",
+   "vi": "Bạn nên uống nhiều nước."
+  },
+  {
+   "parts": [
+    "妈妈",
+    "在",
+    "照顾",
+    "病人"
+   ],
+   "end": "。",
+   "vi": "Mẹ đang chăm sóc bệnh nhân."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你声音怎么了？感冒了吗？",
+   "py": "nǐ shēng yīn zěn me le gǎn mào le ma",
+   "vi": "Giọng bạn sao thế? Bị cảm à?"
+  },
+  {
+   "zh": "你应该去医院检查一下，我很担心。",
+   "py": "nǐ yīng gāi qù yī yuàn jiǎn chá yí xià wǒ hěn dān xīn",
+   "vi": "Bạn nên đi viện khám xem, tôi lo lắm."
+  },
+  {
+   "zh": "你要注意身体，每天锻炼，别睡得太晚。",
+   "py": "nǐ yào zhù yì shēn tǐ měi tiān duàn liàn bié shuì de tài wǎn",
+   "vi": "Bạn phải chú ý sức khoẻ, ngày nào cũng tập, đừng ngủ muộn quá."
+  }
+ ],
+ "write": [
+  {
+   "zh": "心",
+   "hint": "Bốn nét: trái tim, ba chấm và nét móc."
+  },
+  {
+   "zh": "必",
+   "hint": "Năm nét: chữ 心 thêm một phẩy."
+  },
+  {
+   "zh": "全",
+   "hint": "Sáu nét, trên là 人, dưới là 王."
+  }
+ ]
+}

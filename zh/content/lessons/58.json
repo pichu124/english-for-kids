@@ -1,0 +1,371 @@
+{
+ "id": "58",
+ "level": 3,
+ "title": "我来自越南",
+ "titlePy": "wǒ lái zì yuè nán",
+ "titleVi": "Du học và nơi xa",
+ "goal": "Kể mình từ đâu đến, học gì, hiểu biết thêm.",
+ "scene": "Lan phát biểu làm quen ở lớp mới.",
+ "cast": {
+  "A": {
+   "name": "Thầy Trương",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请介绍一下自己，你来自哪个国家？",
+   "py": "qǐng jiè shào yí xià zì jǐ nǐ lái zì nǎ gè guó jiā",
+   "vi": "Em giới thiệu bản thân đi, em đến từ nước nào?"
+  },
+  {
+   "who": "B",
+   "zh": "我来自越南，出生在河内。",
+   "py": "wǒ lái zì yuè nán chū shēng zài hé nèi",
+   "vi": "Em đến từ Việt Nam, sinh ra ở Hà Nội."
+  },
+  {
+   "who": "A",
+   "zh": "你为什么选择来中国留学？",
+   "py": "nǐ wèi shén me xuǎn zé lái zhōng guó liú xué",
+   "vi": "Vì sao em chọn sang Trung Quốc du học?"
+  },
+  {
+   "who": "B",
+   "zh": "因为我喜爱中国文化，想多了解这个国家。",
+   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè gè guó jiā",
+   "vi": "Vì em yêu văn hoá Trung Quốc, muốn hiểu thêm về đất nước này."
+  },
+  {
+   "who": "A",
+   "zh": "这是个好机会。你身边有越南朋友吗？",
+   "py": "zhè shì gè hǎo jī huì nǐ shēn biān yǒu yuè nán péng you ma",
+   "vi": "Đây là cơ hội tốt. Bên cạnh em có bạn người Việt không?"
+  },
+  {
+   "who": "B",
+   "zh": "有，图书馆里到处都是留学生！",
+   "py": "yǒu tú shū guǎn lǐ dào chù dōu shì liú xué shēng",
+   "vi": "Có ạ, trong thư viện đâu đâu cũng là du học sinh!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "来自",
+   "py": "lái zì",
+   "hv": "lai tự",
+   "vi": "đến từ",
+   "ex": {
+    "zh": "他来自南方。",
+    "py": "tā lái zì nán fāng",
+    "vi": "Anh ấy đến từ miền Nam."
+   }
+  },
+  {
+   "zh": "出生",
+   "py": "chū shēng",
+   "hv": "xuất sinh",
+   "vi": "sinh ra",
+   "ex": {
+    "zh": "我出生在河内。",
+    "py": "wǒ chū shēng zài hé nèi",
+    "vi": "Tôi sinh ra ở Hà Nội."
+   }
+  },
+  {
+   "zh": "留学",
+   "py": "liú xué",
+   "hv": "lưu học",
+   "vi": "du học",
+   "ex": {
+    "zh": "她想去中国留学。",
+    "py": "tā xiǎng qù zhōng guó liú xué",
+    "vi": "Cô ấy muốn sang Trung Quốc du học."
+   }
+  },
+  {
+   "zh": "留学生",
+   "py": "liú xué shēng",
+   "hv": "lưu học sinh",
+   "vi": "du học sinh",
+   "ex": {
+    "zh": "我们班有五个留学生。",
+    "py": "wǒ men bān yǒu wǔ gè liú xué shēng",
+    "vi": "Lớp tôi có năm du học sinh."
+   }
+  },
+  {
+   "zh": "外地",
+   "py": "wài dì",
+   "hv": "ngoại địa",
+   "vi": "nơi khác, tỉnh khác",
+   "ex": {
+    "zh": "他在外地工作。",
+    "py": "tā zài wài dì gōng zuò",
+    "vi": "Anh ấy làm việc ở tỉnh khác."
+   }
+  },
+  {
+   "zh": "外语",
+   "py": "wài yǔ",
+   "hv": "ngoại ngữ",
+   "vi": "ngoại ngữ",
+   "ex": {
+    "zh": "你会几种外语？",
+    "py": "nǐ huì jǐ zhǒng wài yǔ",
+    "vi": "Bạn biết mấy ngoại ngữ?"
+   }
+  },
+  {
+   "zh": "语言",
+   "py": "yǔ yán",
+   "hv": "ngữ ngôn",
+   "vi": "ngôn ngữ",
+   "ex": {
+    "zh": "学语言要多说。",
+    "py": "xué yǔ yán yào duō shuō",
+    "vi": "Học ngôn ngữ phải nói nhiều."
+   }
+  },
+  {
+   "zh": "图书馆",
+   "py": "tú shū guǎn",
+   "hv": "đồ thư quán",
+   "vi": "thư viện",
+   "ex": {
+    "zh": "图书馆很安静。",
+    "py": "tú shū guǎn hěn ān jìng",
+    "vi": "Thư viện rất yên tĩnh."
+   }
+  },
+  {
+   "zh": "了解",
+   "py": "liǎo jiě",
+   "hv": "liễu giải",
+   "vi": "hiểu rõ, tìm hiểu",
+   "ex": {
+    "zh": "我不太了解他。",
+    "py": "wǒ bú tài liǎo jiě tā",
+    "vi": "Tôi không hiểu anh ấy lắm."
+   }
+  },
+  {
+   "zh": "喜爱",
+   "py": "xǐ ài",
+   "hv": "hỷ ái",
+   "vi": "yêu thích",
+   "ex": {
+    "zh": "孩子们喜爱小动物。",
+    "py": "hái zi men xǐ ài xiǎo dòng wù",
+    "vi": "Bọn trẻ yêu thích con vật nhỏ."
+   }
+  },
+  {
+   "zh": "机会",
+   "py": "jī huì",
+   "hv": "cơ hội",
+   "vi": "cơ hội",
+   "ex": {
+    "zh": "这个机会很难得。",
+    "py": "zhè gè jī huì hěn nán dé",
+    "vi": "Cơ hội này rất hiếm có."
+   }
+  },
+  {
+   "zh": "身边",
+   "py": "shēn biān",
+   "hv": "thân biên",
+   "vi": "bên cạnh mình",
+   "ex": {
+    "zh": "他身边有很多朋友。",
+    "py": "tā shēn biān yǒu hěn duō péng you",
+    "vi": "Quanh anh ấy có rất nhiều bạn."
+   }
+  },
+  {
+   "zh": "到处",
+   "py": "dào chù",
+   "hv": "đáo xứ",
+   "vi": "khắp nơi",
+   "ex": {
+    "zh": "这里到处都是花。",
+    "py": "zhè lǐ dào chù dōu shì huā",
+    "vi": "Ở đây đâu đâu cũng là hoa."
+   }
+  },
+  {
+   "zh": "发展",
+   "py": "fā zhǎn",
+   "hv": "phát triển",
+   "vi": "phát triển",
+   "ex": {
+    "zh": "城市发展得很快。",
+    "py": "chéng shì fā zhǎn de hěn kuài",
+    "vi": "Thành phố phát triển rất nhanh."
+   }
+  },
+  {
+   "zh": "面前",
+   "py": "miàn qián",
+   "hv": "diện tiền",
+   "vi": "trước mặt",
+   "ex": {
+    "zh": "他站在我面前。",
+    "py": "tā zhàn zài wǒ miàn qián",
+    "vi": "Anh ấy đứng trước mặt tôi."
+   }
+  },
+  {
+   "zh": "向",
+   "py": "xiàng",
+   "hv": "hướng",
+   "vi": "về phía, hướng tới",
+   "ex": {
+    "zh": "我向老师问好。",
+    "py": "wǒ xiàng lǎo shī wèn hǎo",
+    "vi": "Tôi chào hỏi thầy."
+   }
+  },
+  {
+   "zh": "为",
+   "py": "wèi",
+   "hv": "vị",
+   "vi": "vì, cho",
+   "ex": {
+    "zh": "我为你高兴。",
+    "py": "wǒ wèi nǐ gāo xìng",
+    "vi": "Tôi mừng cho bạn."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "自己",
+   "py": "zì jǐ",
+   "hv": "tự kỷ",
+   "vi": "bản thân, tự mình"
+  },
+  {
+   "zh": "难得",
+   "py": "nán dé",
+   "hv": "nan đắc",
+   "vi": "hiếm có"
+  },
+  {
+   "zh": "问好",
+   "py": "wèn hǎo",
+   "hv": "vấn hảo",
+   "vi": "hỏi thăm, chào hỏi"
+  },
+  {
+   "zh": "站",
+   "py": "zhàn",
+   "hv": "trạm",
+   "vi": "đứng; bến"
+  }
+ ],
+ "grammar": {
+  "title": "来自, 出生在, 到处都",
+  "body": [
+   "**来自 + nơi** = đến từ; **出生在 + nơi/năm** = sinh ở, sinh năm. Nơi chốn đứng **sau** động từ.",
+   "**到处都是 + danh từ** = khắp nơi toàn là: 到处**都**是人."
+  ],
+  "examples": [
+   {
+    "zh": "我们来自不同的国家。",
+    "py": "wǒ men lái zì bù tóng de guó jiā",
+    "vi": "Chúng tôi đến từ những nước khác nhau."
+   },
+   {
+    "zh": "她出生在一九九八年。",
+    "py": "tā chū shēng zài yī jiǔ jiǔ bā nián",
+    "vi": "Cô ấy sinh năm 1998."
+   },
+   {
+    "zh": "节日里到处都是人。",
+    "py": "jié rì lǐ dào chù dōu shì rén",
+    "vi": "Ngày lễ đâu đâu cũng là người."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我来___越南。",
+    "options": [
+     "自",
+     "到",
+     "从"
+    ],
+    "answer": "自",
+    "vi": "Tôi đến từ Việt Nam."
+   },
+   {
+    "q": "公园里___都是人。",
+    "options": [
+     "到处",
+     "一直",
+     "只有"
+    ],
+    "answer": "到处",
+    "vi": "Trong công viên đâu đâu cũng là người."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "来自",
+    "越南"
+   ],
+   "end": "。",
+   "vi": "Tôi đến từ Việt Nam."
+  },
+  {
+   "parts": [
+    "她",
+    "想",
+    "去",
+    "中国",
+    "留学"
+   ],
+   "end": "。",
+   "vi": "Cô ấy muốn sang Trung Quốc du học."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我来自越南，出生在河内。",
+   "py": "wǒ lái zì yuè nán chū shēng zài hé nèi",
+   "vi": "Em đến từ Việt Nam, sinh ra ở Hà Nội."
+  },
+  {
+   "zh": "你为什么选择来中国留学？",
+   "py": "nǐ wèi shén me xuǎn zé lái zhōng guó liú xué",
+   "vi": "Vì sao em chọn sang Trung Quốc du học?"
+  },
+  {
+   "zh": "因为我喜爱中国文化，想多了解这个国家。",
+   "py": "yīn wèi wǒ xǐ ài zhōng guó wén huà xiǎng duō liǎo jiě zhè gè guó jiā",
+   "vi": "Vì em yêu văn hoá Trung Quốc, muốn hiểu thêm về đất nước này."
+  }
+ ],
+ "write": [
+  {
+   "zh": "言",
+   "hint": "Bảy nét, dưới là 口."
+  },
+  {
+   "zh": "留",
+   "hint": "Mười nét, dưới là 田."
+  },
+  {
+   "zh": "向",
+   "hint": "Sáu nét, 口 nằm trong khung."
+  }
+ ]
+}

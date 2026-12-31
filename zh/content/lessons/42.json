@@ -1,0 +1,417 @@
+{
+ "id": "42",
+ "level": 3,
+ "title": "苹果多少钱一斤？",
+ "titlePy": "píng guǒ duō shao qián yì jīn",
+ "titleVi": "Đi chợ và ngân hàng",
+ "goal": "Mua theo cân, trả bằng thẻ, mua quà.",
+ "scene": "Lan mua đồ mừng sinh nhật bạn.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người bán",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "苹果多少钱一斤？",
+   "py": "píng guǒ duō shao qián yì jīn",
+   "vi": "Táo bao nhiêu tiền nửa cân ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "六块五毛一斤，很新鲜。",
+   "py": "liù kuài wǔ máo yì jīn hěn xīn xiān",
+   "vi": "Sáu tệ rưỡi nửa cân, tươi lắm."
+  },
+  {
+   "who": "A",
+   "zh": "我要两公斤，再来一个西瓜。",
+   "py": "wǒ yào liǎng gōng jīn zài lái yí gè xī guā",
+   "vi": "Tôi lấy hai cân, thêm một quả dưa hấu."
+  },
+  {
+   "who": "B",
+   "zh": "一共差不多五十块。您用什么卡？",
+   "py": "yí gòng chà bu duō wǔ shí kuài nín yòng shén me kǎ",
+   "vi": "Tổng cộng khoảng năm mươi tệ. Chị dùng thẻ gì?"
+  },
+  {
+   "who": "A",
+   "zh": "信用卡可以吗？不可以的话，我去银行。",
+   "py": "xìn yòng kǎ kě yǐ ma bù kě yǐ de huà wǒ qù yín háng",
+   "vi": "Thẻ tín dụng được không? Nếu không được thì tôi ra ngân hàng."
+  },
+  {
+   "who": "B",
+   "zh": "可以刷卡。那边还有蛋糕，做礼物很好。",
+   "py": "kě yǐ shuā kǎ nà biān hái yǒu dàn gāo zuò lǐ wù hěn hǎo",
+   "vi": "Quẹt thẻ được. Bên kia còn có bánh ngọt, làm quà rất hợp."
+  }
+ ],
+ "words": [
+  {
+   "zh": "斤",
+   "py": "jīn",
+   "hv": "cân",
+   "vi": "nửa cân (500 g)",
+   "ex": {
+    "zh": "我买三斤香蕉。",
+    "py": "wǒ mǎi sān jīn xiāng jiāo",
+    "vi": "Tôi mua ba cân ta chuối."
+   },
+   "note": "Bẫy lớn khi đi chợ: 一斤 chỉ là 500 g. Một cân của mình là 一公斤 hoặc 两斤."
+  },
+  {
+   "zh": "公斤",
+   "py": "gōng jīn",
+   "hv": "công cân",
+   "vi": "ki-lô-gam",
+   "ex": {
+    "zh": "我六十公斤。",
+    "py": "wǒ liù shí gōng jīn",
+    "vi": "Tôi nặng sáu mươi cân."
+   }
+  },
+  {
+   "zh": "毛",
+   "py": "máo",
+   "hv": "mao",
+   "vi": "hào (một phần mười tệ); lông",
+   "ex": {
+    "zh": "三块五毛",
+    "py": "sān kuài wǔ máo",
+    "vi": "ba tệ năm hào"
+   }
+  },
+  {
+   "zh": "角",
+   "py": "jiǎo",
+   "hv": "giác",
+   "vi": "hào (văn viết); góc",
+   "ex": {
+    "zh": "一元等于十角。",
+    "py": "yì yuán děng yú shí jiǎo",
+    "vi": "Một tệ bằng mười hào."
+   }
+  },
+  {
+   "zh": "新鲜",
+   "py": "xīn xiān",
+   "hv": "tân tiên",
+   "vi": "tươi",
+   "ex": {
+    "zh": "这条鱼很新鲜。",
+    "py": "zhè tiáo yú hěn xīn xiān",
+    "vi": "Con cá này rất tươi."
+   }
+  },
+  {
+   "zh": "西瓜",
+   "py": "xī guā",
+   "hv": "tây qua",
+   "vi": "dưa hấu",
+   "ex": {
+    "zh": "夏天吃西瓜很舒服。",
+    "py": "xià tiān chī xī guā hěn shū fu",
+    "vi": "Mùa hè ăn dưa hấu rất đã."
+   }
+  },
+  {
+   "zh": "香蕉",
+   "py": "xiāng jiāo",
+   "hv": "hương tiêu",
+   "vi": "chuối",
+   "ex": {
+    "zh": "香蕉很甜。",
+    "py": "xiāng jiāo hěn tián",
+    "vi": "Chuối rất ngọt."
+   }
+  },
+  {
+   "zh": "蛋糕",
+   "py": "dàn gāo",
+   "hv": "đản cao",
+   "vi": "bánh ga-tô",
+   "ex": {
+    "zh": "妈妈做了一个蛋糕。",
+    "py": "mā ma zuò le yí gè dàn gāo",
+    "vi": "Mẹ làm một cái bánh ga-tô."
+   }
+  },
+  {
+   "zh": "方便面",
+   "py": "fāng biàn miàn",
+   "hv": "phương tiện miến",
+   "vi": "mì ăn liền",
+   "ex": {
+    "zh": "晚上我吃方便面。",
+    "py": "wǎn shang wǒ chī fāng biàn miàn",
+    "vi": "Buổi tối tôi ăn mì gói."
+   }
+  },
+  {
+   "zh": "外卖",
+   "py": "wài mài",
+   "hv": "ngoại mại",
+   "vi": "đồ ăn giao tận nơi",
+   "ex": {
+    "zh": "今天我们叫外卖吧。",
+    "py": "jīn tiān wǒ men jiào wài mài ba",
+    "vi": "Hôm nay mình gọi đồ ăn đi."
+   }
+  },
+  {
+   "zh": "礼物",
+   "py": "lǐ wù",
+   "hv": "lễ vật",
+   "vi": "món quà",
+   "ex": {
+    "zh": "这是给你的礼物。",
+    "py": "zhè shì gěi nǐ de lǐ wù",
+    "vi": "Đây là quà cho bạn."
+   }
+  },
+  {
+   "zh": "纸",
+   "py": "zhǐ",
+   "hv": "chỉ",
+   "vi": "giấy",
+   "ex": {
+    "zh": "请给我一张纸。",
+    "py": "qǐng gěi wǒ yì zhāng zhǐ",
+    "vi": "Cho tôi xin một tờ giấy."
+   }
+  },
+  {
+   "zh": "张",
+   "py": "zhāng",
+   "hv": "trương",
+   "vi": "tờ, tấm, cái (vật phẳng)",
+   "ex": {
+    "zh": "两张电影票",
+    "py": "liǎng zhāng diàn yǐng piào",
+    "vi": "hai tấm vé xem phim"
+   }
+  },
+  {
+   "zh": "一共",
+   "py": "yí gòng",
+   "hv": "nhất cộng",
+   "vi": "tổng cộng",
+   "ex": {
+    "zh": "一共三十个人。",
+    "py": "yí gòng sān shí gè rén",
+    "vi": "Tổng cộng ba mươi người."
+   }
+  },
+  {
+   "zh": "差不多",
+   "py": "chà bu duō",
+   "hv": "sai bất đa",
+   "vi": "gần như, xấp xỉ",
+   "ex": {
+    "zh": "我们差不多高。",
+    "py": "wǒ men chà bu duō gāo",
+    "vi": "Chúng tôi cao gần bằng nhau."
+   }
+  },
+  {
+   "zh": "银行",
+   "py": "yín háng",
+   "hv": "ngân hàng",
+   "vi": "ngân hàng",
+   "ex": {
+    "zh": "银行几点开门？",
+    "py": "yín háng jǐ diǎn kāi mén",
+    "vi": "Ngân hàng mấy giờ mở cửa?"
+   }
+  },
+  {
+   "zh": "卡",
+   "py": "kǎ",
+   "hv": "ca",
+   "vi": "thẻ",
+   "ex": {
+    "zh": "我的卡丢了。",
+    "py": "wǒ de kǎ diū le",
+    "vi": "Tôi mất thẻ rồi."
+   }
+  },
+  {
+   "zh": "银行卡",
+   "py": "yín háng kǎ",
+   "hv": "ngân hàng ca",
+   "vi": "thẻ ngân hàng",
+   "ex": {
+    "zh": "我忘带银行卡了。",
+    "py": "wǒ wàng dài yín háng kǎ le",
+    "vi": "Tôi quên mang thẻ ngân hàng rồi."
+   }
+  },
+  {
+   "zh": "信用卡",
+   "py": "xìn yòng kǎ",
+   "hv": "tín dụng ca",
+   "vi": "thẻ tín dụng",
+   "ex": {
+    "zh": "这里能刷信用卡吗？",
+    "py": "zhè lǐ néng shuā xìn yòng kǎ ma",
+    "vi": "Ở đây quẹt thẻ tín dụng được không?"
+   }
+  },
+  {
+   "zh": "用",
+   "py": "yòng",
+   "hv": "dụng",
+   "vi": "dùng",
+   "ex": {
+    "zh": "我用手机买票。",
+    "py": "wǒ yòng shǒu jī mǎi piào",
+    "vi": "Tôi dùng điện thoại mua vé."
+   }
+  },
+  {
+   "zh": "的话",
+   "py": "de huà",
+   "hv": "đích thoại",
+   "vi": "nếu… thì",
+   "ex": {
+    "zh": "下雨的话，我不去。",
+    "py": "xià yǔ de huà wǒ bú qù",
+    "vi": "Nếu mưa thì tôi không đi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "等于",
+   "py": "děng yú",
+   "hv": "đẳng vu",
+   "vi": "bằng"
+  },
+  {
+   "zh": "丢",
+   "py": "diū",
+   "hv": "đâu",
+   "vi": "mất, vứt"
+  },
+  {
+   "zh": "种",
+   "py": "zhǒng",
+   "hv": "chủng",
+   "vi": "loại"
+  }
+ ],
+ "grammar": {
+  "title": "Giá theo đơn vị, và …的话",
+  "body": [
+   "Hỏi giá: **多少钱 + 一 + đơn vị**: 多少钱一斤, 多少钱一张. Trả lời: 六块**一斤**.",
+   "**…的话** đặt cuối vế điều kiện = nếu: 便宜**的话**，我买两个."
+  ],
+  "examples": [
+   {
+    "zh": "这种纸多少钱一张？",
+    "py": "zhè zhǒng zhǐ duō shao qián yì zhāng",
+    "vi": "Loại giấy này bao nhiêu một tờ?"
+   },
+   {
+    "zh": "你有时间的话，来我家玩吧。",
+    "py": "nǐ yǒu shí jiān de huà lái wǒ jiā wán ba",
+    "vi": "Nếu có thời gian thì đến nhà tôi chơi."
+   },
+   {
+    "zh": "牛奶五块钱一瓶。",
+    "py": "niú nǎi wǔ kuài qián yì píng",
+    "vi": "Sữa năm tệ một chai."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "苹果多少钱一___？",
+    "options": [
+     "斤",
+     "张",
+     "辆"
+    ],
+    "answer": "斤",
+    "vi": "Táo bao nhiêu nửa cân?"
+   },
+   {
+    "q": "Một ki-lô là mấy 斤?",
+    "options": [
+     "两斤",
+     "一斤",
+     "十斤"
+    ],
+    "answer": "两斤",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "苹果",
+    "多少",
+    "钱",
+    "一",
+    "斤"
+   ],
+   "end": "？",
+   "vi": "Táo bao nhiêu nửa cân?",
+   "alt": [
+    "多少钱一斤苹果",
+    "苹果一斤多少钱",
+    "一斤苹果多少钱"
+   ]
+  },
+  {
+   "parts": [
+    "下雨",
+    "的话",
+    "我",
+    "不",
+    "去"
+   ],
+   "end": "。",
+   "vi": "Nếu mưa thì tôi không đi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "苹果多少钱一斤？",
+   "py": "píng guǒ duō shao qián yì jīn",
+   "vi": "Táo bao nhiêu tiền nửa cân ạ?"
+  },
+  {
+   "zh": "我要两公斤，再来一个西瓜。",
+   "py": "wǒ yào liǎng gōng jīn zài lái yí gè xī guā",
+   "vi": "Tôi lấy hai cân, thêm một quả dưa hấu."
+  },
+  {
+   "zh": "信用卡可以吗？不可以的话，我去银行。",
+   "py": "xìn yòng kǎ kě yǐ ma bù kě yǐ de huà wǒ qù yín háng",
+   "vi": "Thẻ tín dụng được không? Nếu không được thì tôi ra ngân hàng."
+  }
+ ],
+ "write": [
+  {
+   "zh": "斤",
+   "hint": "Bốn nét: hình cái rìu."
+  },
+  {
+   "zh": "用",
+   "hint": "Năm nét, nét sổ giữa viết cuối."
+  },
+  {
+   "zh": "毛",
+   "hint": "Bốn nét, nét móc dài viết cuối."
+  }
+ ]
+}

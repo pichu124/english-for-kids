@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "d1",
+  "title": "我的家",
+  "titlePy": "wǒ de jiā",
+  "titleVi": "Nhà của tôi",
+  "after": 6,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "你好！我叫阿兰，我是越南人。",
+    "py": "nǐ hǎo wǒ jiào ā lán wǒ shì yuè nán rén",
+    "vi": "Xin chào! Tôi tên Lan, tôi là người Việt Nam."
+   },
+   {
+    "zh": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+    "py": "wǒ jiā yǒu wǔ kǒu rén bà ba mā ma gē ge mèi mei hé wǒ",
+    "vi": "Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi."
+   },
+   {
+    "zh": "哥哥二十八岁，他有两个孩子。",
+    "py": "gē ge èr shí bā suì tā yǒu liǎng gè hái zi",
+    "vi": "Anh trai hai mươi tám tuổi, anh có hai con."
+   },
+   {
+    "zh": "妹妹是学生，她没有男朋友。",
+    "py": "mèi mei shì xué sheng tā méi yǒu nán péng you",
+    "vi": "Em gái là học sinh, em chưa có bạn trai."
+   },
+   {
+    "zh": "我很高兴认识你！",
+    "py": "wǒ hěn gāo xìng rèn shi nǐ",
+    "vi": "Rất vui được làm quen với bạn!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nhà Lan có mấy người?",
+    "options": [
+     "5 người",
+     "4 người",
+     "2 người"
+    ]
+   },
+   {
+    "q": "Ai có hai con?",
+    "options": [
+     "Anh trai",
+     "Em gái",
+     "Lan"
+    ]
+   },
+   {
+    "q": "Em gái làm gì?",
+    "options": [
+     "Đi học",
+     "Làm giáo viên",
+     "Trông con"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2",
+  "title": "好吃的饺子",
+  "titlePy": "hǎo chī de jiǎo zi",
+  "titleVi": "Quán sủi cảo ngon",
+  "after": 13,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "今天是星期六，我九点起床。",
+    "py": "jīn tiān shì xīng qī liù wǒ jiǔ diǎn qǐ chuáng",
+    "vi": "Hôm nay thứ bảy, tôi dậy lúc chín giờ."
+   },
+   {
+    "zh": "我不想做饭，我去饭店吃饺子。",
+    "py": "wǒ bù xiǎng zuò fàn wǒ qù fàn diàn chī jiǎo zi",
+    "vi": "Tôi không muốn nấu cơm, tôi ra quán ăn sủi cảo."
+   },
+   {
+    "zh": "那家饭店很小，但是饺子真好吃，也不贵。",
+    "py": "nà jiā fàn diàn hěn xiǎo dàn shì jiǎo zi zhēn hǎo chī yě bú guì",
+    "vi": "Quán đó rất nhỏ nhưng sủi cảo ngon thật, cũng không đắt."
+   },
+   {
+    "zh": "我要了二十个饺子，还喝了一杯茶。",
+    "py": "wǒ yào le èr shí gè jiǎo zi hái hē le yì bēi chá",
+    "vi": "Tôi gọi hai mươi cái sủi cảo, còn uống một cốc trà."
+   },
+   {
+    "zh": "一共十八块钱。",
+    "py": "yí gòng shí bā kuài qián",
+    "vi": "Tổng cộng mười tám tệ."
+   },
+   {
+    "zh": "下午我去超市，买了一些水果和牛奶。",
+    "py": "xià wǔ wǒ qù chāo shì mǎi le yì xiē shuǐ guǒ hé niú nǎi",
+    "vi": "Buổi chiều tôi đi siêu thị, mua ít hoa quả và sữa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao người kể ra quán?",
+    "options": [
+     "Không muốn nấu cơm",
+     "Có bạn rủ",
+     "Siêu thị đóng cửa"
+    ]
+   },
+   {
+    "q": "Quán ăn thế nào?",
+    "options": [
+     "Nhỏ, ngon, không đắt",
+     "To và đắt",
+     "Nhỏ nhưng dở"
+    ]
+   },
+   {
+    "q": "Hết bao nhiêu tiền?",
+    "options": [
+     "18 tệ",
+     "20 tệ",
+     "80 tệ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d3",
+  "title": "学汉语",
+  "titlePy": "xué hàn yǔ",
+  "titleVi": "Học tiếng Trung",
+  "after": 17,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "我和小美是同学，我们都学汉语。",
+    "py": "wǒ hé xiǎo měi shì tóng xué wǒ men dōu xué hàn yǔ",
+    "vi": "Tôi và Tiểu Mỹ là bạn học, chúng tôi đều học tiếng Trung."
+   },
+   {
+    "zh": "每天早上我们上课，下午没有课。",
+    "py": "měi tiān zǎo shang wǒ men shàng kè xià wǔ méi yǒu kè",
+    "vi": "Sáng nào chúng tôi cũng học, chiều không có tiết."
+   },
+   {
+    "zh": "我觉得说汉语不难，写汉字很难。",
+    "py": "wǒ jué de shuō hàn yǔ bù nán xiě hàn zì hěn nán",
+    "vi": "Tôi thấy nói tiếng Trung không khó, viết chữ Hán rất khó."
+   },
+   {
+    "zh": "小美会写很多汉字，她的字很好看。",
+    "py": "xiǎo měi huì xiě hěn duō hàn zì tā de zì hěn hǎo kàn",
+    "vi": "Tiểu Mỹ viết được nhiều chữ Hán, chữ bạn ấy rất đẹp."
+   },
+   {
+    "zh": "晚上我给她打电话，我们说中文。",
+    "py": "wǎn shang wǒ gěi tā dǎ diàn huà wǒ men shuō zhōng wén",
+    "vi": "Buổi tối tôi gọi cho bạn ấy, chúng tôi nói tiếng Trung."
+   },
+   {
+    "zh": "现在我能看中文电影了！",
+    "py": "xiàn zài wǒ néng kàn zhōng wén diàn yǐng le",
+    "vi": "Bây giờ tôi xem được phim tiếng Trung rồi!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Với người kể, cái gì khó?",
+    "options": [
+     "Viết chữ Hán",
+     "Nói",
+     "Xem phim"
+    ]
+   },
+   {
+    "q": "Buổi tối hai người làm gì?",
+    "options": [
+     "Gọi điện nói tiếng Trung",
+     "Cùng đi xem phim",
+     "Lên lớp"
+    ]
+   },
+   {
+    "q": "Tiểu Mỹ giỏi gì?",
+    "options": [
+     "Viết chữ Hán",
+     "Hát",
+     "Nấu ăn"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "难",
+    "py": "nán",
+    "hv": "nan",
+    "vi": "khó"
+   }
+  ]
+ },
+ {
+  "id": "d4",
+  "title": "下雪了",
+  "titlePy": "xià xuě le",
+  "titleVi": "Tuyết rơi rồi",
+  "after": 21,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "昨天天气非常冷，我没去上班，因为我病了。",
+    "py": "zuó tiān tiān qì fēi cháng lěng wǒ méi qù shàng bān yīn wèi wǒ bìng le",
+    "vi": "Hôm qua trời rất lạnh, tôi không đi làm vì tôi ốm."
+   },
+   {
+    "zh": "早上我去医院看病，医院里人很多。",
+    "py": "zǎo shang wǒ qù yī yuàn kàn bìng yī yuàn lǐ rén hěn duō",
+    "vi": "Buổi sáng tôi đi khám, trong bệnh viện rất đông."
+   },
+   {
+    "zh": "医生问我：“你怎么了？”",
+    "py": "yī shēng wèn wǒ nǐ zěn me le",
+    "vi": "Bác sĩ hỏi tôi: \"Anh làm sao thế?\""
+   },
+   {
+    "zh": "我说：“我很冷，不想吃东西。”",
+    "py": "wǒ shuō wǒ hěn lěng bù xiǎng chī dōng xi",
+    "vi": "Tôi nói: \"Tôi rất lạnh, không muốn ăn gì.\""
+   },
+   {
+    "zh": "医生说：“没事，多喝水，多休息。”",
+    "py": "yī shēng shuō méi shì duō hē shuǐ duō xiū xi",
+    "vi": "Bác sĩ nói: \"Không sao, uống nhiều nước, nghỉ nhiều.\""
+   },
+   {
+    "zh": "回家的时候下雪了，我非常高兴，越南没有雪！",
+    "py": "huí jiā de shí hou xià xuě le wǒ fēi cháng gāo xìng yuè nán méi yǒu xuě",
+    "vi": "Lúc về nhà thì tuyết rơi, tôi vui lắm, Việt Nam không có tuyết!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao anh ấy không đi làm?",
+    "options": [
+     "Bị ốm",
+     "Tuyết rơi",
+     "Bận việc nhà"
+    ]
+   },
+   {
+    "q": "Bác sĩ khuyên gì?",
+    "options": [
+     "Uống nước, nghỉ ngơi",
+     "Uống thuốc",
+     "Nằm viện"
+    ]
+   },
+   {
+    "q": "Vì sao lúc về anh ấy vui?",
+    "options": [
+     "Thấy tuyết",
+     "Khỏi ốm",
+     "Gặp bạn"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "因为",
+    "py": "yīn wèi",
+    "hv": "nhân vị",
+    "vi": "vì"
+   }
+  ]
+ },
+ {
+  "id": "d5",
+  "title": "坐地铁",
+  "titlePy": "zuò dì tiě",
+  "titleVi": "Đi tàu điện ngầm",
+  "after": 25,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "我家离公司很远，每天坐地铁上班。",
+    "py": "wǒ jiā lí gōng sī hěn yuǎn měi tiān zuò dì tiě shàng bān",
+    "vi": "Nhà tôi xa công ty, ngày nào cũng đi tàu điện ngầm đi làm."
+   },
+   {
+    "zh": "早上地铁站人非常多，有时要等十分钟。",
+    "py": "zǎo shang dì tiě zhàn rén fēi cháng duō yǒu shí yào děng shí fēn zhōng",
+    "vi": "Buổi sáng ga rất đông, có khi phải đợi mười phút."
+   },
+   {
+    "zh": "今天我起床晚了，快要九点了，我还在路上。",
+    "py": "jīn tiān wǒ qǐ chuáng wǎn le kuài yào jiǔ diǎn le wǒ hái zài lù shang",
+    "vi": "Hôm nay tôi dậy muộn, sắp chín giờ rồi mà tôi vẫn trên đường."
+   },
+   {
+    "zh": "出站以后我往右走，走了很久，没看见公司。",
+    "py": "chū zhàn yǐ hòu wǒ wǎng yòu zǒu zǒu le hěn jiǔ méi kàn jiàn gōng sī",
+    "vi": "Ra khỏi ga tôi rẽ phải, đi rất lâu mà không thấy công ty."
+   },
+   {
+    "zh": "我问旁边的人：“请问，这是哪一站？”",
+    "py": "wǒ wèn páng biān de rén qǐng wèn zhè shì nǎ yí zhàn",
+    "vi": "Tôi hỏi người bên cạnh: \"Xin hỏi, đây là ga nào?\""
+   },
+   {
+    "zh": "我下错站了！还是打车吧。",
+    "py": "wǒ xià cuò zhàn le hái shi dǎ chē ba",
+    "vi": "Tôi xuống nhầm ga rồi! Thôi đi taxi vậy."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Người kể thường đi làm bằng gì?",
+    "options": [
+     "Tàu điện ngầm",
+     "Taxi",
+     "Đi bộ"
+    ]
+   },
+   {
+    "q": "Hôm nay có chuyện gì?",
+    "options": [
+     "Nhầm ga",
+     "Hết tiền",
+     "Tàu hỏng"
+    ]
+   },
+   {
+    "q": "Cuối cùng người kể làm gì?",
+    "options": [
+     "Bắt taxi",
+     "Về nhà",
+     "Đi bộ tiếp"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "以后",
+    "py": "yǐ hòu",
+    "hv": "dĩ hậu",
+    "vi": "sau khi"
+   },
+   {
+    "zh": "久",
+    "py": "jiǔ",
+    "hv": "cửu",
+    "vi": "lâu"
+   },
+   {
+    "zh": "错",
+    "py": "cuò",
+    "hv": "thác",
+    "vi": "sai, nhầm"
+   }
+  ]
+ },
+ {
+  "id": "d6",
+  "title": "小猫不见了",
+  "titlePy": "xiǎo māo bú jiàn le",
+  "titleVi": "Con mèo đi đâu?",
+  "after": 28,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "我女儿有一只白色的小猫，眼睛是绿色的。",
+    "py": "wǒ nǚ ér yǒu yì zhī bái sè de xiǎo māo yǎn jing shì lǜ sè de",
+    "vi": "Con gái tôi có một con mèo con màu trắng, mắt màu xanh lá."
+   },
+   {
+    "zh": "今天早上，小猫不在家，女儿哭了。",
+    "py": "jīn tiān zǎo shang xiǎo māo bú zài jiā nǚ ér kū le",
+    "vi": "Sáng nay mèo con không có nhà, con gái khóc."
+   },
+   {
+    "zh": "我们在房间里找，在床下面找，都没有。",
+    "py": "wǒ men zài fáng jiān lǐ zhǎo zài chuáng xià miàn zhǎo dōu méi yǒu",
+    "vi": "Chúng tôi tìm trong phòng, tìm dưới giường, đều không có."
+   },
+   {
+    "zh": "我们去外面问人：“您看见一只白猫了吗？”",
+    "py": "wǒ men qù wài miàn wèn rén nín kàn jiàn yì zhī bái māo le ma",
+    "vi": "Chúng tôi ra ngoài hỏi: \"Bác có thấy một con mèo trắng không?\""
+   },
+   {
+    "zh": "一位奶奶笑了，说：“你看，它在你的书包里！”",
+    "py": "yí wèi nǎi nai xiào le shuō nǐ kàn tā zài nǐ de shū bāo lǐ",
+    "vi": "Một bà cụ cười, nói: \"Cháu nhìn kìa, nó ở trong cặp của cháu!\""
+   },
+   {
+    "zh": "女儿也笑了。原来小猫想跟她一起去上学。",
+    "py": "nǚ ér yě xiào le yuán lái xiǎo māo xiǎng gēn tā yì qǐ qù shàng xué",
+    "vi": "Con gái cũng cười. Hoá ra mèo con muốn đi học cùng."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Con mèo trông thế nào?",
+    "options": [
+     "Trắng, mắt xanh lá",
+     "Đen, mắt xanh lá",
+     "Trắng, mắt đen"
+    ]
+   },
+   {
+    "q": "Con mèo ở đâu?",
+    "options": [
+     "Trong cặp sách",
+     "Dưới giường",
+     "Ngoài cửa"
+    ]
+   },
+   {
+    "q": "Ai tìm ra?",
+    "options": [
+     "Một bà cụ",
+     "Bố",
+     "Con gái"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "哭",
+    "py": "kū",
+    "hv": "khốc",
+    "vi": "khóc"
+   },
+   {
+    "zh": "原来",
+    "py": "yuán lái",
+    "hv": "nguyên lai",
+    "vi": "hoá ra"
+   },
+   {
+    "zh": "跟",
+    "py": "gēn",
+    "hv": "cân",
+    "vi": "cùng, với"
+   },
+   {
+    "zh": "白",
+    "py": "bái",
+    "hv": "bạch",
+    "vi": "trắng"
+   }
+  ]
+ },
+ {
+  "id": "d7",
+  "title": "妈妈的生日",
+  "titlePy": "mā ma de shēng rì",
+  "titleVi": "Sinh nhật mẹ",
+  "after": 34,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "明天是妈妈的生日，我和弟弟想送她礼物。",
+    "py": "míng tiān shì mā ma de shēng rì wǒ hé dì di xiǎng sòng tā lǐ wù",
+    "vi": "Mai là sinh nhật mẹ, tôi và em trai muốn tặng mẹ quà."
+   },
+   {
+    "zh": "弟弟说：“妈妈喜欢花，我们买花吧。”",
+    "py": "dì di shuō mā ma xǐ huan huā wǒ men mǎi huā ba",
+    "vi": "Em trai nói: \"Mẹ thích hoa, mình mua hoa đi.\""
+   },
+   {
+    "zh": "我觉得花虽然漂亮，但是太贵了。",
+    "py": "wǒ jué de huā suī rán piào liang dàn shì tài guì le",
+    "vi": "Tôi thấy hoa tuy đẹp nhưng đắt quá."
+   },
+   {
+    "zh": "所以我们决定自己做晚饭。",
+    "py": "suǒ yǐ wǒ men jué dìng zì jǐ zuò wǎn fàn",
+    "vi": "Vì thế chúng tôi quyết định tự nấu bữa tối."
+   },
+   {
+    "zh": "我做了鱼和两个菜，弟弟洗了杯子。",
+    "py": "wǒ zuò le yú hé liǎng gè cài dì di xǐ le bēi zi",
+    "vi": "Tôi nấu cá và hai món nữa, em trai rửa cốc."
+   },
+   {
+    "zh": "妈妈回来的时候，非常高兴，她说：“这是最好的生日！”",
+    "py": "mā ma huí lái de shí hou fēi cháng gāo xìng tā shuō zhè shì zuì hǎo de shēng rì",
+    "vi": "Lúc về mẹ vui lắm, mẹ nói: \"Đây là sinh nhật tuyệt nhất!\""
+   },
+   {
+    "zh": "后来她告诉我：“鱼有点儿甜，你是不是放错了？”",
+    "py": "hòu lái tā gào su wǒ yú yǒu diǎn r tián nǐ shì bú shì fàng cuò le",
+    "vi": "Sau đó mẹ bảo tôi: \"Cá hơi ngọt, có phải con cho nhầm không?\""
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao hai chị em không mua hoa?",
+    "options": [
+     "Đắt quá",
+     "Mẹ không thích",
+     "Hết hoa"
+    ]
+   },
+   {
+    "q": "Em trai làm gì?",
+    "options": [
+     "Rửa cốc",
+     "Nấu cá",
+     "Mua quà"
+    ]
+   },
+   {
+    "q": "Món cá có gì lạ?",
+    "options": [
+     "Hơi ngọt",
+     "Hơi cay",
+     "Chưa chín"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "礼物",
+    "py": "lǐ wù",
+    "hv": "lễ vật",
+    "vi": "quà"
+   },
+   {
+    "zh": "决定",
+    "py": "jué dìng",
+    "hv": "quyết định",
+    "vi": "quyết định"
+   },
+   {
+    "zh": "放",
+    "py": "fàng",
+    "hv": "phóng",
+    "vi": "cho vào, đặt"
+   }
+  ]
+ },
+ {
+  "id": "d8",
+  "title": "新邻居",
+  "titlePy": "xīn lín jū",
+  "titleVi": "Hàng xóm mới",
+  "after": 40,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "上个月我搬家了，新房子在一个安静的小区里。",
+    "py": "shàng gè yuè wǒ bān jiā le xīn fáng zi zài yí gè ān jìng de xiǎo qū lǐ",
+    "vi": "Tháng trước tôi chuyển nhà, nhà mới ở một khu yên tĩnh."
+   },
+   {
+    "zh": "搬家那天，电梯坏了，我住六层，箱子又大又重。",
+    "py": "bān jiā nà tiān diàn tī huài le wǒ zhù liù céng xiāng zi yòu dà yòu zhòng",
+    "vi": "Hôm chuyển nhà thang máy hỏng, tôi ở tầng sáu, thùng thì vừa to vừa nặng."
+   },
+   {
+    "zh": "一个年轻人看见了，马上过来帮我把箱子搬上去。",
+    "py": "yí gè nián qīng rén kàn jiàn le mǎ shàng guò lái bāng wǒ bǎ xiāng zi bān shàng qù",
+    "vi": "Một bạn trẻ thấy vậy liền đến giúp tôi khiêng thùng lên."
+   },
+   {
+    "zh": "他说：“我住在你楼下，有事就来找我。”",
+    "py": "tā shuō wǒ zhù zài nǐ lóu xià yǒu shì jiù lái zhǎo wǒ",
+    "vi": "Bạn ấy nói: \"Tôi ở dưới nhà bạn, có việc gì cứ tìm tôi.\""
+   },
+   {
+    "zh": "我请他喝茶，他说他以前也在河内住过。",
+    "py": "wǒ qǐng tā hē chá tā shuō tā yǐ qián yě zài hé nèi zhù guo",
+    "vi": "Tôi mời bạn ấy uống trà, bạn ấy bảo trước đây cũng từng sống ở Hà Nội."
+   },
+   {
+    "zh": "现在我们常一起去公园跑步。",
+    "py": "xiàn zài wǒ men cháng yì qǐ qù gōng yuán pǎo bù",
+    "vi": "Bây giờ chúng tôi hay cùng ra công viên chạy bộ."
+   },
+   {
+    "zh": "中国人说：“远亲不如近邻。”真对！",
+    "py": "zhōng guó rén shuō yuǎn qīn bù rú jìn lín zhēn duì",
+    "vi": "Người Trung Quốc có câu: \"Bán anh em xa mua láng giềng gần.\" Đúng thật!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hôm chuyển nhà gặp khó gì?",
+    "options": [
+     "Thang máy hỏng",
+     "Trời mưa",
+     "Mất thùng đồ"
+    ]
+   },
+   {
+    "q": "Người giúp sống ở đâu?",
+    "options": [
+     "Ngay tầng dưới",
+     "Khu khác",
+     "Hà Nội"
+    ]
+   },
+   {
+    "q": "Câu cuối ý nói gì?",
+    "options": [
+     "Hàng xóm gần rất quý",
+     "Nên về thăm họ hàng",
+     "Không nên chuyển nhà"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "又",
+    "py": "yòu",
+    "hv": "hựu",
+    "vi": "(又…又…) vừa… vừa…"
+   },
+   {
+    "zh": "年轻人",
+    "py": "nián qīng rén",
+    "hv": "niên khinh nhân",
+    "vi": "người trẻ"
+   },
+   {
+    "zh": "马上",
+    "py": "mǎ shàng",
+    "hv": "mã thượng",
+    "vi": "ngay"
+   },
+   {
+    "zh": "以前",
+    "py": "yǐ qián",
+    "hv": "dĩ tiền",
+    "vi": "trước đây"
+   },
+   {
+    "zh": "远亲",
+    "py": "yuǎn qīn",
+    "hv": "viễn thân",
+    "vi": "họ hàng ở xa"
+   },
+   {
+    "zh": "不如",
+    "py": "bù rú",
+    "hv": "bất như",
+    "vi": "không bằng"
+   },
+   {
+    "zh": "近邻",
+    "py": "jìn lín",
+    "hv": "cận lân",
+    "vi": "hàng xóm gần"
+   }
+  ]
+ },
+ {
+  "id": "d9",
+  "title": "一斤还是一公斤？",
+  "titlePy": "yì jīn hái shi yì gōng jīn",
+  "titleVi": "Nửa cân hay một cân?",
+  "after": 45,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "刚到中国的时候，我第一次去市场买水果。",
+    "py": "gāng dào zhōng guó de shí hou wǒ dì yī cì qù shì chǎng mǎi shuǐ guǒ",
+    "vi": "Hồi mới sang Trung Quốc, lần đầu tôi đi chợ mua hoa quả."
+   },
+   {
+    "zh": "香蕉三块钱一斤，我觉得很便宜，就要了两斤。",
+    "py": "xiāng jiāo sān kuài qián yì jīn wǒ jué de hěn pián yi jiù yào le liǎng jīn",
+    "vi": "Chuối ba tệ một \"cân\", tôi thấy rẻ nên lấy hai \"cân\"."
+   },
+   {
+    "zh": "回家以后，我发现香蕉太少了，只有一公斤。",
+    "py": "huí jiā yǐ hòu wǒ fā xiàn xiāng jiāo tài shǎo le zhǐ yǒu yì gōng jīn",
+    "vi": "Về nhà tôi mới thấy chuối ít quá, chỉ có một ki-lô."
+   },
+   {
+    "zh": "我很生气，跟邻居阿姨说：“那个人骗我！”",
+    "py": "wǒ hěn shēng qì gēn lín jū ā yí shuō nà gè rén piàn wǒ",
+    "vi": "Tôi rất giận, nói với cô hàng xóm: \"Người đó lừa cháu!\""
+   },
+   {
+    "zh": "阿姨笑了：“中国的一斤是五百克，他没骗你。”",
+    "py": "ā yí xiào le zhōng guó de yì jīn shì wǔ bǎi kè tā méi piàn nǐ",
+    "vi": "Cô cười: \"Một cân ở Trung Quốc là năm trăm gam, người ta không lừa cháu đâu.\""
+   },
+   {
+    "zh": "我的脸红了。从那天以后，我再也没忘记这件事。",
+    "py": "wǒ de liǎn hóng le cóng nà tiān yǐ hòu wǒ zài yě méi wàng jì zhè jiàn shì",
+    "vi": "Tôi đỏ mặt. Từ hôm đó tôi không bao giờ quên chuyện này nữa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Người kể mua bao nhiêu chuối?",
+    "options": [
+     "1 ki-lô",
+     "2 ki-lô",
+     "3 ki-lô"
+    ]
+   },
+   {
+    "q": "Vì sao người kể giận?",
+    "options": [
+     "Tưởng bị cân thiếu",
+     "Chuối hỏng",
+     "Chuối đắt"
+    ]
+   },
+   {
+    "q": "Người bán có lừa không?",
+    "options": [
+     "Không, 一斤 là 500 g",
+     "Có, thiếu nửa cân",
+     "Có, tính sai tiền"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "刚",
+    "py": "gāng",
+    "hv": "cương",
+    "vi": "vừa mới"
+   },
+   {
+    "zh": "市场",
+    "py": "shì chǎng",
+    "hv": "thị trường",
+    "vi": "chợ"
+   },
+   {
+    "zh": "发现",
+    "py": "fā xiàn",
+    "hv": "phát hiện",
+    "vi": "phát hiện"
+   },
+   {
+    "zh": "只有",
+    "py": "zhǐ yǒu",
+    "hv": "chỉ hữu",
+    "vi": "chỉ có"
+   },
+   {
+    "zh": "生气",
+    "py": "shēng qì",
+    "hv": "sinh khí",
+    "vi": "tức giận"
+   },
+   {
+    "zh": "骗",
+    "py": "piàn",
+    "hv": "phiến",
+    "vi": "lừa"
+   },
+   {
+    "zh": "克",
+    "py": "kè",
+    "hv": "khắc",
+    "vi": "gam"
+   },
+   {
+    "zh": "忘记",
+    "py": "wàng jì",
+    "hv": "vong ký",
+    "vi": "quên"
+   }
+  ]
+ },
+ {
+  "id": "d10",
+  "title": "丢了的钱包",
+  "titlePy": "diū le de qián bāo",
+  "titleVi": "Chiếc ví bị rơi",
+  "after": 50,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "周六我坐公交车去看比赛，下车以后，发现钱包不见了。",
+    "py": "zhōu liù wǒ zuò gōng jiāo chē qù kàn bǐ sài xià chē yǐ hòu fā xiàn qián bāo bú jiàn le",
+    "vi": "Thứ bảy tôi đi xe buýt đến xem thi đấu, xuống xe mới thấy mất ví."
+   },
+   {
+    "zh": "里面有三百块钱、银行卡，还有我女朋友的照片。",
+    "py": "lǐ miàn yǒu sān bǎi kuài qián yín háng kǎ hái yǒu wǒ nǚ péng you de zhào piàn",
+    "vi": "Trong đó có ba trăm tệ, thẻ ngân hàng và cả ảnh bạn gái tôi."
+   },
+   {
+    "zh": "我很着急，先给银行打电话，然后回到车站问。",
+    "py": "wǒ hěn zháo jí xiān gěi yín háng dǎ diàn huà rán hòu huí dào chē zhàn wèn",
+    "vi": "Tôi rất cuống, gọi ngân hàng trước, rồi quay lại bến xe hỏi."
+   },
+   {
+    "zh": "车站的人说：“别担心，司机刚把一个黑色的钱包送来。”",
+    "py": "chē zhàn de rén shuō bié dān xīn sī jī gāng bǎ yí gè hēi sè de qián bāo sòng lái",
+    "vi": "Người ở bến nói: \"Đừng lo, tài xế vừa đem đến một chiếc ví đen.\""
+   },
+   {
+    "zh": "我打开一看，钱和卡都在！",
+    "py": "wǒ dǎ kāi yí kàn qián hé kǎ dōu zài",
+    "vi": "Tôi mở ra xem, tiền và thẻ còn nguyên!"
+   },
+   {
+    "zh": "我想给司机一百块钱，他不要，他说：“谁都会帮忙的。”",
+    "py": "wǒ xiǎng gěi sī jī yì bǎi kuài qián tā bú yào tā shuō shéi dōu huì bāng máng de",
+    "vi": "Tôi muốn biếu tài xế một trăm tệ, anh ấy không nhận, bảo: \"Ai cũng sẽ giúp thôi.\""
+   },
+   {
+    "zh": "那天我没看到比赛，可是心里很高兴。",
+    "py": "nà tiān wǒ méi kàn dào bǐ sài kě shì xīn lǐ hěn gāo xìng",
+    "vi": "Hôm đó tôi không xem được trận đấu nhưng trong lòng rất vui."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Việc đầu tiên anh ấy làm là gì?",
+    "options": [
+     "Gọi cho ngân hàng",
+     "Quay lại bến xe",
+     "Gọi bạn gái"
+    ]
+   },
+   {
+    "q": "Ai đưa ví lại?",
+    "options": [
+     "Tài xế",
+     "Bạn gái",
+     "Một hành khách"
+    ]
+   },
+   {
+    "q": "Trong ví mất gì không?",
+    "options": [
+     "Không mất gì",
+     "Mất 100 tệ",
+     "Mất thẻ"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "比赛",
+    "py": "bǐ sài",
+    "hv": "tỷ tái",
+    "vi": "trận đấu"
+   },
+   {
+    "zh": "发现",
+    "py": "fā xiàn",
+    "hv": "phát hiện",
+    "vi": "phát hiện"
+   },
+   {
+    "zh": "钱包",
+    "py": "qián bāo",
+    "hv": "tiền bao",
+    "vi": "ví"
+   },
+   {
+    "zh": "然后",
+    "py": "rán hòu",
+    "hv": "nhiên hậu",
+    "vi": "sau đó"
+   },
+   {
+    "zh": "刚",
+    "py": "gāng",
+    "hv": "cương",
+    "vi": "vừa mới"
+   }
+  ]
+ },
+ {
+  "id": "d11",
+  "title": "慢慢来",
+  "titlePy": "màn màn lái",
+  "titleVi": "Cứ từ từ",
+  "after": 55,
+  "v": "f",
+  "lines": [
+   {
+    "zh": "我是一个急性子，做什么都想快。",
+    "py": "wǒ shì yí gè jí xìng zi zuò shén me dōu xiǎng kuài",
+    "vi": "Tôi là người nóng vội, làm gì cũng muốn nhanh."
+   },
+   {
+    "zh": "刚开始学汉语的时候，我每天背五十个生词，第二天就忘了一半。",
+    "py": "gāng kāi shǐ xué hàn yǔ de shí hou wǒ měi tiān bèi wǔ shí gè shēng cí dì èr tiān jiù wàng le yí bàn",
+    "vi": "Hồi mới học tiếng Trung, mỗi ngày tôi học thuộc năm mươi từ, hôm sau đã quên một nửa."
+   },
+   {
+    "zh": "我问老师有没有更快的办法。",
+    "py": "wǒ wèn lǎo shī yǒu méi yǒu gèng kuài de bàn fǎ",
+    "vi": "Tôi hỏi thầy có cách nào nhanh hơn không."
+   },
+   {
+    "zh": "老师没回答，只是给我讲了一个故事。",
+    "py": "lǎo shī méi huí dá zhǐ shì gěi wǒ jiǎng le yí gè gù shi",
+    "vi": "Thầy không trả lời, chỉ kể cho tôi một câu chuyện."
+   },
+   {
+    "zh": "有一个人觉得田里的小苗长得太慢，就把它们一棵一棵地拔高。",
+    "py": "yǒu yí gè rén jué de tián lǐ de xiǎo miáo zhǎng de tài màn jiù bǎ tā men yì kē yì kē de bá gāo",
+    "vi": "Có một người thấy mạ ngoài ruộng lớn chậm quá, bèn nhổ từng cây cho cao lên."
+   },
+   {
+    "zh": "他累极了，心里却很高兴。可是第二天，小苗都死了。",
+    "py": "tā lèi jí le xīn lǐ què hěn gāo xìng kě shì dì èr tiān xiǎo miáo dōu sǐ le",
+    "vi": "Ông mệt lử mà trong lòng rất vui. Nhưng hôm sau, mạ chết hết."
+   },
+   {
+    "zh": "我明白了老师的意思。现在我每天只学十个词，但是天天复习。",
+    "py": "wǒ míng bai le lǎo shī de yì si xiàn zài wǒ měi tiān zhǐ xué shí gè cí dàn shì tiān tiān fù xí",
+    "vi": "Tôi hiểu ý thầy. Giờ mỗi ngày tôi chỉ học mười từ, nhưng ngày nào cũng ôn."
+   },
+   {
+    "zh": "只要不停下来，慢一点儿也没关系。",
+    "py": "zhǐ yào bù tíng xià lái màn yì diǎn r yě méi guān xi",
+    "vi": "Chỉ cần không dừng lại, chậm một chút cũng không sao."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trước kia người kể học thế nào?",
+    "options": [
+     "50 từ một ngày",
+     "10 từ một ngày",
+     "Không học từ"
+    ]
+   },
+   {
+    "q": "Vì sao mạ chết?",
+    "options": [
+     "Bị nhổ cao lên",
+     "Thiếu nước",
+     "Trời lạnh"
+    ]
+   },
+   {
+    "q": "Bài học là gì?",
+    "options": [
+     "Đều đặn hơn là vội",
+     "Học càng nhiều càng tốt",
+     "Nên đổi thầy"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "急性子",
+    "py": "jí xìng zi",
+    "hv": "cấp tính tử",
+    "vi": "người nóng vội"
+   },
+   {
+    "zh": "背",
+    "py": "bèi",
+    "hv": "bối",
+    "vi": "học thuộc"
+   },
+   {
+    "zh": "生词",
+    "py": "shēng cí",
+    "hv": "sinh từ",
+    "vi": "từ mới"
+   },
+   {
+    "zh": "田",
+    "py": "tián",
+    "hv": "điền",
+    "vi": "ruộng"
+   },
+   {
+    "zh": "苗",
+    "py": "miáo",
+    "hv": "miêu",
+    "vi": "mạ, cây non"
+   },
+   {
+    "zh": "长得",
+    "py": "zhǎng de",
+    "hv": "trưởng đắc",
+    "vi": "lớn (thế nào)"
+   },
+   {
+    "zh": "拔",
+    "py": "bá",
+    "hv": "bạt",
+    "vi": "nhổ"
+   },
+   {
+    "zh": "却",
+    "py": "què",
+    "hv": "khước",
+    "vi": "lại, nhưng"
+   }
+  ]
+ },
+ {
+  "id": "d12",
+  "title": "留学第一年",
+  "titlePy": "liú xué dì yī nián",
+  "titleVi": "Năm đầu du học",
+  "after": 60,
+  "v": "m",
+  "lines": [
+   {
+    "zh": "我来自越南，去年九月来北京留学。",
+    "py": "wǒ lái zì yuè nán qù nián jiǔ yuè lái běi jīng liú xué",
+    "vi": "Tôi đến từ Việt Nam, tháng chín năm ngoái sang Bắc Kinh du học."
+   },
+   {
+    "zh": "刚来的时候，我连菜单都看不懂，只能指着照片点菜。",
+    "py": "gāng lái de shí hou wǒ lián cài dān dōu kàn bù dǒng zhǐ néng zhǐ zhe zhào piàn diǎn cài",
+    "vi": "Lúc mới sang, đến thực đơn tôi cũng không đọc được, đành chỉ vào ảnh để gọi món."
+   },
+   {
+    "zh": "有一次，我以为自己点了鸡肉，结果来了一碗面条儿。",
+    "py": "yǒu yí cì wǒ yǐ wéi zì jǐ diǎn le jī ròu jié guǒ lái le yì wǎn miàn tiáo r",
+    "vi": "Có lần tôi tưởng mình gọi thịt gà, kết quả ra một bát mì."
+   },
+   {
+    "zh": "为了提高汉语水平，我参加了学校的羽毛球比赛，认识了很多中国朋友。",
+    "py": "wèi le tí gāo hàn yǔ shuǐ píng wǒ cān jiā le xué xiào de yǔ máo qiú bǐ sài rèn shi le hěn duō zhōng guó péng you",
+    "vi": "Để nâng trình độ tiếng Trung, tôi tham gia giải cầu lông của trường, quen được nhiều bạn Trung Quốc."
+   },
+   {
+    "zh": "他们不但教我汉语，而且带我去看长城。",
+    "py": "tā men bú dàn jiāo wǒ hàn yǔ ér qiě dài wǒ qù kàn cháng chéng",
+    "vi": "Họ không những dạy tôi tiếng Trung mà còn dẫn tôi đi xem Trường Thành."
+   },
+   {
+    "zh": "冬天的时候，我被北京的冷吓到了，不过第一次看见大雪，我高兴得跳了起来。",
+    "py": "dōng tiān de shí hou wǒ bèi běi jīng de lěng xià dào le bú guò dì yī cì kàn jiàn dà xuě wǒ gāo xìng de tiào le qǐ lái",
+    "vi": "Mùa đông, tôi phát hoảng vì cái lạnh Bắc Kinh, nhưng lần đầu thấy tuyết lớn, tôi mừng đến nhảy lên."
+   },
+   {
+    "zh": "现在我不用看照片就能点菜，还能跟服务员聊几句。",
+    "py": "xiàn zài wǒ bú yòng kàn zhào piàn jiù néng diǎn cài hái néng gēn fú wù yuán liáo jǐ jù",
+    "vi": "Giờ tôi không cần nhìn ảnh vẫn gọi món được, còn nói chuyện vài câu với phục vụ."
+   },
+   {
+    "zh": "我发现，学语言最重要的不是书，而是人。",
+    "py": "wǒ fā xiàn xué yǔ yán zuì zhòng yào de bú shì shū ér shì rén",
+    "vi": "Tôi nhận ra, học ngôn ngữ quan trọng nhất không phải là sách mà là con người."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lúc đầu gọi món bằng cách nào?",
+    "options": [
+     "Chỉ vào ảnh",
+     "Nhờ bạn gọi",
+     "Dùng tiếng Anh"
+    ]
+   },
+   {
+    "q": "Quen bạn mới nhờ đâu?",
+    "options": [
+     "Giải cầu lông",
+     "Lớp nấu ăn",
+     "Quán mì"
+    ]
+   },
+   {
+    "q": "Theo người kể, học ngôn ngữ cần nhất là gì?",
+    "options": [
+     "Con người",
+     "Sách",
+     "Bằng cấp"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "连",
+    "py": "lián",
+    "hv": "liên",
+    "vi": "(连…都) đến… cũng"
+   },
+   {
+    "zh": "指",
+    "py": "zhǐ",
+    "hv": "chỉ",
+    "vi": "chỉ vào"
+   },
+   {
+    "zh": "结果",
+    "py": "jié guǒ",
+    "hv": "kết quả",
+    "vi": "kết quả là"
+   },
+   {
+    "zh": "点菜",
+    "py": "diǎn cài",
+    "hv": "điểm thái",
+    "vi": "gọi món"
+   },
+   {
+    "zh": "长城",
+    "py": "cháng chéng",
+    "hv": "Trường Thành",
+    "vi": "Vạn Lý Trường Thành"
+   },
+   {
+    "zh": "吓到",
+    "py": "xià dào",
+    "hv": "hách đáo",
+    "vi": "làm sợ"
+   },
+   {
+    "zh": "而是",
+    "py": "ér shì",
+    "hv": "nhi thị",
+    "vi": "(不是…而是…) mà là"
+   }
+  ]
+ }
+]

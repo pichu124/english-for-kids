@@ -1,0 +1,371 @@
+{
+ "id": "35",
+ "level": 3,
+ "title": "我把箱子放在哪儿？",
+ "titlePy": "wǒ bǎ xiāng zi fàng zài nǎ r",
+ "titleVi": "Chuyển nhà",
+ "goal": "Nói về nhà mới, hàng xóm, và để đồ vào đâu.",
+ "scene": "Vương Minh giúp Lan chuyển nhà.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这个小区真安静，附近环境也好。",
+   "py": "zhè gè xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
+   "vi": "Khu này yên tĩnh thật, môi trường xung quanh cũng tốt."
+  },
+  {
+   "who": "B",
+   "zh": "是啊，我一直想搬家，旧房子太小了。",
+   "py": "shì a wǒ yì zhí xiǎng bān jiā jiù fáng zi tài xiǎo le",
+   "vi": "Ừ, tôi muốn chuyển nhà từ lâu rồi, nhà cũ bé quá."
+  },
+  {
+   "who": "A",
+   "zh": "这些箱子很重，我把它们放在哪儿？",
+   "py": "zhè xiē xiāng zi hěn zhòng wǒ bǎ tā men fàng zài nǎ r",
+   "vi": "Mấy cái thùng này nặng lắm, tôi để ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "放在屋子里吧。我们坐电梯上去，我住六层。",
+   "py": "fàng zài wū zi lǐ ba wǒ men zuò diàn tī shàng qù wǒ zhù liù céng",
+   "vi": "Để trong phòng đi. Mình đi thang máy lên, tôi ở tầng sáu."
+  },
+  {
+   "who": "A",
+   "zh": "你认识邻居了吗？",
+   "py": "nǐ rèn shi lín jū le ma",
+   "vi": "Bạn làm quen với hàng xóm chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "认识了，他们帮我把桌子搬上去了。",
+   "py": "rèn shi le tā men bāng wǒ bǎ zhuō zi bān shàng qù le",
+   "vi": "Quen rồi, họ giúp tôi khiêng cái bàn lên đấy."
+  }
+ ],
+ "words": [
+  {
+   "zh": "搬",
+   "py": "bān",
+   "hv": "ban",
+   "vi": "khiêng, chuyển",
+   "ex": {
+    "zh": "帮我搬一下桌子。",
+    "py": "bāng wǒ bān yí xià zhuō zi",
+    "vi": "Giúp tôi khiêng cái bàn một chút."
+   }
+  },
+  {
+   "zh": "搬家",
+   "py": "bān jiā",
+   "hv": "ban gia",
+   "vi": "chuyển nhà",
+   "ex": {
+    "zh": "他们上个月搬家了。",
+    "py": "tā men shàng gè yuè bān jiā le",
+    "vi": "Tháng trước họ chuyển nhà rồi."
+   }
+  },
+  {
+   "zh": "房子",
+   "py": "fáng zi",
+   "hv": "phòng tử",
+   "vi": "ngôi nhà, căn nhà",
+   "ex": {
+    "zh": "他买了一个大房子。",
+    "py": "tā mǎi le yí gè dà fáng zi",
+    "vi": "Anh ấy mua một căn nhà to."
+   },
+   "note": "房子 là cả căn nhà, 房间 là một phòng."
+  },
+  {
+   "zh": "屋子",
+   "py": "wū zi",
+   "hv": "ốc tử",
+   "vi": "phòng, trong nhà",
+   "ex": {
+    "zh": "屋子里没有人。",
+    "py": "wū zi lǐ méi yǒu rén",
+    "vi": "Trong phòng không có ai."
+   }
+  },
+  {
+   "zh": "小区",
+   "py": "xiǎo qū",
+   "hv": "tiểu khu",
+   "vi": "khu dân cư, khu chung cư",
+   "ex": {
+    "zh": "我们小区很大。",
+    "py": "wǒ men xiǎo qū hěn dà",
+    "vi": "Khu nhà tôi rất rộng."
+   }
+  },
+  {
+   "zh": "邻居",
+   "py": "lín jū",
+   "hv": "lân cư",
+   "vi": "hàng xóm",
+   "ex": {
+    "zh": "我的邻居是医生。",
+    "py": "wǒ de lín jū shì yī shēng",
+    "vi": "Hàng xóm của tôi là bác sĩ."
+   }
+  },
+  {
+   "zh": "附近",
+   "py": "fù jìn",
+   "hv": "phụ cận",
+   "vi": "gần đây, xung quanh",
+   "ex": {
+    "zh": "附近有超市吗？",
+    "py": "fù jìn yǒu chāo shì ma",
+    "vi": "Gần đây có siêu thị không?"
+   }
+  },
+  {
+   "zh": "环境",
+   "py": "huán jìng",
+   "hv": "hoàn cảnh",
+   "vi": "môi trường",
+   "ex": {
+    "zh": "这儿的环境很好。",
+    "py": "zhè r de huán jìng hěn hǎo",
+    "vi": "Môi trường ở đây rất tốt."
+   },
+   "note": "Bẫy: không phải \"hoàn cảnh\" sống khó khăn hay sung sướng, mà là môi trường xung quanh."
+  },
+  {
+   "zh": "安静",
+   "py": "ān jìng",
+   "hv": "an tĩnh",
+   "vi": "yên tĩnh",
+   "ex": {
+    "zh": "请安静！",
+    "py": "qǐng ān jìng",
+    "vi": "Xin giữ yên lặng!"
+   }
+  },
+  {
+   "zh": "楼梯",
+   "py": "lóu tī",
+   "hv": "lâu thê",
+   "vi": "cầu thang",
+   "ex": {
+    "zh": "我们走楼梯吧。",
+    "py": "wǒ men zǒu lóu tī ba",
+    "vi": "Mình đi cầu thang bộ đi."
+   }
+  },
+  {
+   "zh": "电梯",
+   "py": "diàn tī",
+   "hv": "điện thê",
+   "vi": "thang máy",
+   "ex": {
+    "zh": "电梯坏了。",
+    "py": "diàn tī huài le",
+    "vi": "Thang máy hỏng rồi."
+   }
+  },
+  {
+   "zh": "层",
+   "py": "céng",
+   "hv": "tầng",
+   "vi": "tầng",
+   "ex": {
+    "zh": "我家在五层。",
+    "py": "wǒ jiā zài wǔ céng",
+    "vi": "Nhà tôi ở tầng năm."
+   }
+  },
+  {
+   "zh": "旧",
+   "py": "jiù",
+   "hv": "cựu",
+   "vi": "cũ",
+   "ex": {
+    "zh": "这本书很旧。",
+    "py": "zhè běn shū hěn jiù",
+    "vi": "Quyển sách này rất cũ."
+   },
+   "note": "旧 dùng cho đồ vật, người già thì nói 老."
+  },
+  {
+   "zh": "花园",
+   "py": "huā yuán",
+   "hv": "hoa viên",
+   "vi": "vườn hoa",
+   "ex": {
+    "zh": "小区里有一个花园。",
+    "py": "xiǎo qū lǐ yǒu yí gè huā yuán",
+    "vi": "Trong khu có một vườn hoa."
+   }
+  },
+  {
+   "zh": "箱子",
+   "py": "xiāng zi",
+   "hv": "tương tử",
+   "vi": "thùng, va li",
+   "ex": {
+    "zh": "这个箱子是谁的？",
+    "py": "zhè gè xiāng zi shì shéi de",
+    "vi": "Cái va li này của ai?"
+   }
+  },
+  {
+   "zh": "放",
+   "py": "fàng",
+   "hv": "phóng",
+   "vi": "đặt, để",
+   "ex": {
+    "zh": "书放在桌子上。",
+    "py": "shū fàng zài zhuō zi shàng",
+    "vi": "Sách để trên bàn."
+   }
+  },
+  {
+   "zh": "把",
+   "py": "bǎ",
+   "hv": "bả",
+   "vi": "(đưa đồ vật lên trước động từ)",
+   "ex": {
+    "zh": "把门打开。",
+    "py": "bǎ mén dǎ kāi",
+    "vi": "Mở cửa ra."
+   }
+  },
+  {
+   "zh": "一直",
+   "py": "yì zhí",
+   "hv": "nhất trực",
+   "vi": "suốt, luôn; đi thẳng",
+   "ex": {
+    "zh": "一直往前走。",
+    "py": "yì zhí wǎng qián zǒu",
+    "vi": "Cứ đi thẳng."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "重",
+   "py": "zhòng",
+   "hv": "trọng",
+   "vi": "nặng"
+  }
+ ],
+ "grammar": {
+  "title": "Câu chữ 把",
+  "body": [
+   "**Ai + 把 + vật + động từ + kết quả**: làm gì với món đồ khiến nó đổi chỗ, đổi trạng thái. 我把书放在桌子上 = tôi để sách lên bàn.",
+   "Sau động từ phải có phần kết quả: 放**在哪儿**, 打**开**, 搬**上来**. Không nói cụt 我把书放."
+  ],
+  "examples": [
+   {
+    "zh": "请把门打开。",
+    "py": "qǐng bǎ mén dǎ kāi",
+    "vi": "Làm ơn mở cửa ra."
+   },
+   {
+    "zh": "他把箱子放在车上了。",
+    "py": "tā bǎ xiāng zi fàng zài chē shàng le",
+    "vi": "Anh ấy để va li lên xe rồi."
+   },
+   {
+    "zh": "我把手机忘在家里了。",
+    "py": "wǒ bǎ shǒu jī wàng zài jiā lǐ le",
+    "vi": "Tôi để quên điện thoại ở nhà."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___书放在桌子上。",
+    "options": [
+     "把",
+     "比",
+     "跟"
+    ],
+    "answer": "把",
+    "vi": "Tôi để sách lên bàn."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "他把门打开了",
+     "他把打开门了",
+     "他门把打开了"
+    ],
+    "answer": "他把门打开了",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "把",
+    "箱子",
+    "放",
+    "在",
+    "车",
+    "上"
+   ],
+   "end": "。",
+   "vi": "Anh ấy để va li lên xe."
+  },
+  {
+   "parts": [
+    "我",
+    "家",
+    "附近",
+    "有",
+    "超市"
+   ],
+   "end": "。",
+   "vi": "Gần nhà tôi có siêu thị."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这个小区真安静，附近环境也好。",
+   "py": "zhè gè xiǎo qū zhēn ān jìng fù jìn huán jìng yě hǎo",
+   "vi": "Khu này yên tĩnh thật, môi trường xung quanh cũng tốt."
+  },
+  {
+   "zh": "放在屋子里吧。我们坐电梯上去，我住六层。",
+   "py": "fàng zài wū zi lǐ ba wǒ men zuò diàn tī shàng qù wǒ zhù liù céng",
+   "vi": "Để trong phòng đi. Mình đi thang máy lên, tôi ở tầng sáu."
+  },
+  {
+   "zh": "认识了，他们帮我把桌子搬上去了。",
+   "py": "rèn shi le tā men bāng wǒ bǎ zhuō zi bān shàng qù le",
+   "vi": "Quen rồi, họ giúp tôi khiêng cái bàn lên đấy."
+  }
+ ],
+ "write": [
+  {
+   "zh": "安",
+   "hint": "Mái nhà 宀, bên dưới là 女: nhà có người, yên ổn."
+  },
+  {
+   "zh": "把",
+   "hint": "Bộ tay 扌 bên trái: dùng tay cầm."
+  },
+  {
+   "zh": "放",
+   "hint": "方 và 攵."
+  }
+ ]
+}

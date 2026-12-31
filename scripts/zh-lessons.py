@@ -13,6 +13,10 @@
   Q question|meaning|right,wrong,wrong[|plain]  O pieces in order|meaning|other right order
   S 1,3,4  dialogue lines to say                H character|hint for writing
 Pinyin of sentences comes from the words of the course (longest match) and the rules for 不 and 一.
+Readings and situations: zh/content/src/more/{doc,noi}.txt → zh/content/more/*.json.
+  # id|title|name in Vietnamese|after lesson|voice               T Chinese|Vietnamese   Q question|right;wrong;wrong
+  # id|name in Vietnamese|title|after lesson|scene|who,voice     T they say   Y what to say, in Vietnamese|line|meaning
+  N an unsuitable line|why (two after each Y)                    X helper word, as above
 A sentence that needs another reading: write it in braces after the character, 长{zhǎng}.
 """
 import glob, json, os, re, sys
@@ -20,7 +24,7 @@ import glob, json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'zh', 'content')
 HAN = re.compile('[\u4e00-\u9fff]')
 TONE4 = re.compile('[àèìòùǜ]')
-NAMES = {'阿兰': 'ā lán', '王明': 'wáng míng', '王': 'wáng', '李': 'lǐ', '小美': 'xiǎo měi', '您': 'nín', '了': 'le', '没': 'méi', '过': 'guo', '儿': 'r', '跳': 'tiào'}
+NAMES = {'阿兰': 'ā lán', '王明': 'wáng míng', '王': 'wáng', '李': 'lǐ', '小美': 'xiǎo měi', '您': 'nín', '了': 'le', '没': 'méi', '过': 'guo', '儿': 'r', '跳': 'tiào', '不同意': 'bù tóng yì', '扫地': 'sǎo dì', '假': 'jià', '做客户': 'zuò kè hù', '过马路': 'guò mǎ lù'}
 problems = []
 
 def load(f): return json.load(open(f, encoding='utf8'))
@@ -68,6 +72,48 @@ def parse():
             else: lessons[-1]['rows'].append((k, rest, at))
     return sorted(lessons, key=lambda l: int(l['head'][0]))
 
+def extras(book, upto):
+    """Readings and situations; returns their lines for the pinyin check."""
+    lines = []
+    os.makedirs(ROOT + '/more', exist_ok=True)
+    for f in ('doc', 'noi'):
+        items = []
+        for n, raw in enumerate(open(f'{ROOT}/src/more/{f}.txt', encoding='utf8'), 1):
+            raw = raw.rstrip('\n')
+            if not raw.strip(): continue
+            k, r, at = raw[0], raw[2:].split('|'), f'{f}.txt:{n}'
+            if k == '#': items.append((r, [])); continue
+            items[-1][1].append((k, r, at))
+            if k == 'X':
+                if len(r[1].split(' ')) != len(han(r[0])): problems.append(f'{at}: số âm không khớp: {r[0]} {r[1]}')
+        out = []
+        for head, rows in items:
+            local = Book(); local.d = {**book.d, **{r[0]: r[1] for k, r, _ in rows if k == 'X'}}
+            seen = upto[int(head[3])] | set(''.join(r[0] for k, r, _ in rows if k == 'X'))
+            def line(zh, vi, at):
+                t, py = local.read(zh, at)
+                miss = [c for c in han(t) if c not in seen]
+                if miss: problems.append(f'{at}: {"".join(miss)} chưa dạy tới bài {head[3]}, trong {t}')
+                x = dict(zh=t, py=py, vi=vi); lines.append(dict(x, id=head[0])); return x
+            extra = [dict(zh=r[0], py=r[1], hv=r[2], vi=r[3]) for k, r, _ in rows if k == 'X']
+            if f == 'doc':
+                item = dict(id=head[0], title=head[1], titlePy=local.read(head[1], head[0])[1], titleVi=head[2], after=int(head[3]), v=head[4],
+                            lines=[line(r[0], r[1], at) for k, r, at in rows if k == 'T'], quiz=[dict(q=r[0], options=r[1].split(';')) for k, r, _ in rows if k == 'Q'])
+                if any(len(q['options']) != 3 for q in item['quiz']) or len(item['quiz']) < 3: problems.append(f'{head[0]}: thiếu câu hỏi')
+            else:
+                turns = []
+                for k, r, at in rows:
+                    if k == 'T': turns.append(dict(they=line(r[0], r[1], at)))
+                    if k == 'Y': turns.append(dict(want=r[0], say=line(r[1], r[2], at), no=[]))
+                    if k == 'N': turns[-1]['no'].append(dict(zh=(x := line(r[0], '', at))['zh'], py=x['py'], why=r[1]))
+                if any('no' in x and len(x['no']) != 2 for x in turns): problems.append(f'{head[0]}: mỗi lượt cần hai câu không hợp')
+                item = dict(id=head[0], titleVi=head[1], title=head[2], titlePy=local.read(head[2], head[0])[1], after=int(head[3]), scene=head[4], who=head[5].split(',')[0], v=head[5].split(',')[1], turns=turns)
+            if extra: item['extra'] = extra
+            out.append(item)
+        json.dump(out, open(f'{ROOT}/more/{f}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        print(f'{f}: {len(out)}')
+    return lines
+
 def main():
     book, seen, taught = Book(), set('阿兰王明李您没了小美'), {}
     old = sorted((load(f) for f in glob.glob(ROOT + '/lessons/*.json') if int(re.search(r'(\d+)\.json', f)[1]) <= 5), key=lambda l: int(l['id']))
@@ -77,7 +123,7 @@ def main():
     for l in src:
         for k, r, at in l['rows']:
             if k in 'WX': book.add(r[0], r[1])
-    made = []
+    made, upto = [], {}
     for l in src:
         id_, title, name, goal, scene, a, b = l['head'][:7]
         rows = lambda k: [(r, at) for kk, r, at in l['rows'] if kk == k]
@@ -126,17 +172,19 @@ def main():
         for w in out['write']:
             if w['zh'] not in seen: problems.append(f'bài {id_}: viết {w["zh"]} chưa dạy')
         made.append(out)
+        upto[int(id_)] = set(seen)
         json.dump(out, open(f'{ROOT}/lessons/{id_}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    more = extras(book, upto)
     if '--check' in sys.argv:
         from pypinyin import pinyin, Style
         done = set()
         for l in made:
-            for x in l['dialogue'] + [w['ex'] for w in l['words'] if 'ex' in w] + l['grammar']['examples'] + [dict(zh=w['zh'], py=w['py']) for w in l['words']]:
+            for x in l['dialogue'] + [w['ex'] for w in l['words'] if 'ex' in w] + l['grammar']['examples'] + [dict(zh=w['zh'], py=w['py']) for w in l['words']] + (more if l is made[-1] else []):
                 if x['zh'] in done: continue
                 done.add(x['zh'])
                 theirs = [p[0] for p in pinyin(''.join(han(x['zh'])), style=Style.TONE)]
                 diff = [f'{c}:{m}/{t}' for c, m, t in zip(han(x['zh']), x['py'].split(' '), theirs) if m != t and c not in '一不' and not (c == '儿')]
-                if diff: print('  ?', l['id'], x['zh'], ' '.join(diff))
+                if diff: print('  ?', x.get('id', l['id']), x['zh'], ' '.join(diff))
     print(len(made), 'bài,', sum(len(l['words']) for l in made), 'từ mới, tổng', len(taught))
     for p in problems: print('LỖI', p)
     return taught
@@ -144,7 +192,7 @@ def main():
 if __name__ == '__main__':
     t = main()
     if '--hsk' in sys.argv:
-        for lv in (1, 2):
+        for lv in (1, 2, 3):
             want = [x['simplified'] for x in load(sys.argv[sys.argv.index('--hsk') + 1] + f'/{lv}.json')]
             print(f'HSK {lv} thiếu:', ' '.join(w for w in want if w not in t))
     sys.exit(bool(problems))

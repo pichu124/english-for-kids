@@ -1,0 +1,173 @@
+# d1|我的家|Nhà của tôi|6|f
+T 你好！我叫阿兰，我是越南人。|Xin chào! Tôi tên Lan, tôi là người Việt Nam.
+T 我家有五口人：爸爸、妈妈、哥哥、妹妹和我。|Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi.
+T 哥哥二十八岁，他有两个孩子。|Anh trai hai mươi tám tuổi, anh có hai con.
+T 妹妹是学生，她没有男朋友。|Em gái là học sinh, em chưa có bạn trai.
+T 我很高兴认识你！|Rất vui được làm quen với bạn!
+Q Nhà Lan có mấy người?|5 người;4 người;2 người
+Q Ai có hai con?|Anh trai;Em gái;Lan
+Q Em gái làm gì?|Đi học;Làm giáo viên;Trông con
+# d2|好吃的饺子|Quán sủi cảo ngon|13|m
+T 今天是星期六，我九点起床。|Hôm nay thứ bảy, tôi dậy lúc chín giờ.
+T 我不想做饭，我去饭店吃饺子。|Tôi không muốn nấu cơm, tôi ra quán ăn sủi cảo.
+T 那家饭店很小，但是饺子真好吃，也不贵。|Quán đó rất nhỏ nhưng sủi cảo ngon thật, cũng không đắt.
+T 我要了二十个饺子，还喝了一杯茶。|Tôi gọi hai mươi cái sủi cảo, còn uống một cốc trà.
+T 一共十八块钱。|Tổng cộng mười tám tệ.
+T 下午我去超市，买了一些水果和牛奶。|Buổi chiều tôi đi siêu thị, mua ít hoa quả và sữa.
+Q Vì sao người kể ra quán?|Không muốn nấu cơm;Có bạn rủ;Siêu thị đóng cửa
+Q Quán ăn thế nào?|Nhỏ, ngon, không đắt;To và đắt;Nhỏ nhưng dở
+Q Hết bao nhiêu tiền?|18 tệ;20 tệ;80 tệ
+# d3|学汉语|Học tiếng Trung|17|f
+T 我和小美是同学，我们都学汉语。|Tôi và Tiểu Mỹ là bạn học, chúng tôi đều học tiếng Trung.
+T 每天早上我们上课，下午没有课。|Sáng nào chúng tôi cũng học, chiều không có tiết.
+T 我觉得说汉语不难，写汉字很难。|Tôi thấy nói tiếng Trung không khó, viết chữ Hán rất khó.
+T 小美会写很多汉字，她的字很好看。|Tiểu Mỹ viết được nhiều chữ Hán, chữ bạn ấy rất đẹp.
+T 晚上我给她打电话，我们说中文。|Buổi tối tôi gọi cho bạn ấy, chúng tôi nói tiếng Trung.
+T 现在我能看中文电影了！|Bây giờ tôi xem được phim tiếng Trung rồi!
+X 难|nán|nan|khó
+Q Với người kể, cái gì khó?|Viết chữ Hán;Nói;Xem phim
+Q Buổi tối hai người làm gì?|Gọi điện nói tiếng Trung;Cùng đi xem phim;Lên lớp
+Q Tiểu Mỹ giỏi gì?|Viết chữ Hán;Hát;Nấu ăn
+# d4|下雪了|Tuyết rơi rồi|21|m
+T 昨天天气非常冷，我没去上班，因为我病了。|Hôm qua trời rất lạnh, tôi không đi làm vì tôi ốm.
+T 早上我去医院看病，医院里人很多。|Buổi sáng tôi đi khám, trong bệnh viện rất đông.
+T 医生问我：“你怎么了？”|Bác sĩ hỏi tôi: "Anh làm sao thế?"
+T 我说：“我很冷，不想吃东西。”|Tôi nói: "Tôi rất lạnh, không muốn ăn gì."
+T 医生说：“没事，多喝水，多休息。”|Bác sĩ nói: "Không sao, uống nhiều nước, nghỉ nhiều."
+T 回家的时候下雪了，我非常高兴，越南没有雪！|Lúc về nhà thì tuyết rơi, tôi vui lắm, Việt Nam không có tuyết!
+X 因为|yīn wèi|nhân vị|vì
+Q Vì sao anh ấy không đi làm?|Bị ốm;Tuyết rơi;Bận việc nhà
+Q Bác sĩ khuyên gì?|Uống nước, nghỉ ngơi;Uống thuốc;Nằm viện
+Q Vì sao lúc về anh ấy vui?|Thấy tuyết;Khỏi ốm;Gặp bạn
+# d5|坐地铁|Đi tàu điện ngầm|25|f
+T 我家离公司很远，每天坐地铁上班。|Nhà tôi xa công ty, ngày nào cũng đi tàu điện ngầm đi làm.
+T 早上地铁站人非常多，有时要等十分钟。|Buổi sáng ga rất đông, có khi phải đợi mười phút.
+T 今天我起床晚了，快要九点了，我还在路上。|Hôm nay tôi dậy muộn, sắp chín giờ rồi mà tôi vẫn trên đường.
+T 出站以后我往右走，走了很久，没看见公司。|Ra khỏi ga tôi rẽ phải, đi rất lâu mà không thấy công ty.
+T 我问旁边的人：“请问，这是哪一站？”|Tôi hỏi người bên cạnh: "Xin hỏi, đây là ga nào?"
+T 我下错站了！还是打车吧。|Tôi xuống nhầm ga rồi! Thôi đi taxi vậy.
+X 以后|yǐ hòu|dĩ hậu|sau khi
+X 久|jiǔ|cửu|lâu
+X 错|cuò|thác|sai, nhầm
+Q Người kể thường đi làm bằng gì?|Tàu điện ngầm;Taxi;Đi bộ
+Q Hôm nay có chuyện gì?|Nhầm ga;Hết tiền;Tàu hỏng
+Q Cuối cùng người kể làm gì?|Bắt taxi;Về nhà;Đi bộ tiếp
+# d6|小猫不见了|Con mèo đi đâu?|28|m
+T 我女儿有一只白色的小猫，眼睛是绿色的。|Con gái tôi có một con mèo con màu trắng, mắt màu xanh lá.
+T 今天早上，小猫不在家，女儿哭了。|Sáng nay mèo con không có nhà, con gái khóc.
+T 我们在房间里找，在床下面找，都没有。|Chúng tôi tìm trong phòng, tìm dưới giường, đều không có.
+T 我们去外面问人：“您看见一只白猫了吗？”|Chúng tôi ra ngoài hỏi: "Bác có thấy một con mèo trắng không?"
+T 一位奶奶笑了，说：“你看，它在你的书包里！”|Một bà cụ cười, nói: "Cháu nhìn kìa, nó ở trong cặp của cháu!"
+T 女儿也笑了。原来小猫想跟她一起去上学。|Con gái cũng cười. Hoá ra mèo con muốn đi học cùng.
+X 哭|kū|khốc|khóc
+X 原来|yuán lái|nguyên lai|hoá ra
+X 跟|gēn|cân|cùng, với
+X 白|bái|bạch|trắng
+Q Con mèo trông thế nào?|Trắng, mắt xanh lá;Đen, mắt xanh lá;Trắng, mắt đen
+Q Con mèo ở đâu?|Trong cặp sách;Dưới giường;Ngoài cửa
+Q Ai tìm ra?|Một bà cụ;Bố;Con gái
+# d7|妈妈的生日|Sinh nhật mẹ|34|f
+T 明天是妈妈的生日，我和弟弟想送她礼物。|Mai là sinh nhật mẹ, tôi và em trai muốn tặng mẹ quà.
+T 弟弟说：“妈妈喜欢花，我们买花吧。”|Em trai nói: "Mẹ thích hoa, mình mua hoa đi."
+T 我觉得花虽然漂亮，但是太贵了。|Tôi thấy hoa tuy đẹp nhưng đắt quá.
+T 所以我们决定自己做晚饭。|Vì thế chúng tôi quyết định tự nấu bữa tối.
+T 我做了鱼和两个菜，弟弟洗了杯子。|Tôi nấu cá và hai món nữa, em trai rửa cốc.
+T 妈妈回来的时候，非常高兴，她说：“这是最好的生日！”|Lúc về mẹ vui lắm, mẹ nói: "Đây là sinh nhật tuyệt nhất!"
+T 后来她告诉我：“鱼有点儿甜，你是不是放错了？”|Sau đó mẹ bảo tôi: "Cá hơi ngọt, có phải con cho nhầm không?"
+X 礼物|lǐ wù|lễ vật|quà
+X 决定|jué dìng|quyết định|quyết định
+X 放|fàng|phóng|cho vào, đặt
+Q Vì sao hai chị em không mua hoa?|Đắt quá;Mẹ không thích;Hết hoa
+Q Em trai làm gì?|Rửa cốc;Nấu cá;Mua quà
+Q Món cá có gì lạ?|Hơi ngọt;Hơi cay;Chưa chín
+# d8|新邻居|Hàng xóm mới|40|m
+T 上个月我搬家了，新房子在一个安静的小区里。|Tháng trước tôi chuyển nhà, nhà mới ở một khu yên tĩnh.
+T 搬家那天，电梯坏了，我住六层，箱子又大又重。|Hôm chuyển nhà thang máy hỏng, tôi ở tầng sáu, thùng thì vừa to vừa nặng.
+T 一个年轻人看见了，马上过来帮我把箱子搬上去。|Một bạn trẻ thấy vậy liền đến giúp tôi khiêng thùng lên.
+T 他说：“我住在你楼下，有事就来找我。”|Bạn ấy nói: "Tôi ở dưới nhà bạn, có việc gì cứ tìm tôi."
+T 我请他喝茶，他说他以前也在河内住过。|Tôi mời bạn ấy uống trà, bạn ấy bảo trước đây cũng từng sống ở Hà Nội.
+T 现在我们常一起去公园跑步。|Bây giờ chúng tôi hay cùng ra công viên chạy bộ.
+T 中国人说：“远亲不如近邻。”真对！|Người Trung Quốc có câu: "Bán anh em xa mua láng giềng gần." Đúng thật!
+X 又|yòu|hựu|(又…又…) vừa… vừa…
+X 年轻人|nián qīng rén|niên khinh nhân|người trẻ
+X 马上|mǎ shàng|mã thượng|ngay
+X 以前|yǐ qián|dĩ tiền|trước đây
+X 远亲|yuǎn qīn|viễn thân|họ hàng ở xa
+X 不如|bù rú|bất như|không bằng
+X 近邻|jìn lín|cận lân|hàng xóm gần
+Q Hôm chuyển nhà gặp khó gì?|Thang máy hỏng;Trời mưa;Mất thùng đồ
+Q Người giúp sống ở đâu?|Ngay tầng dưới;Khu khác;Hà Nội
+Q Câu cuối ý nói gì?|Hàng xóm gần rất quý;Nên về thăm họ hàng;Không nên chuyển nhà
+# d9|一斤还是一公斤？|Nửa cân hay một cân?|45|f
+T 刚到中国的时候，我第一次去市场买水果。|Hồi mới sang Trung Quốc, lần đầu tôi đi chợ mua hoa quả.
+T 香蕉三块钱一斤，我觉得很便宜，就要了两斤。|Chuối ba tệ một "cân", tôi thấy rẻ nên lấy hai "cân".
+T 回家以后，我发现香蕉太少了，只有一公斤。|Về nhà tôi mới thấy chuối ít quá, chỉ có một ki-lô.
+T 我很生气，跟邻居阿姨说：“那个人骗我！”|Tôi rất giận, nói với cô hàng xóm: "Người đó lừa cháu!"
+T 阿姨笑了：“中国的一斤是五百克，他没骗你。”|Cô cười: "Một cân ở Trung Quốc là năm trăm gam, người ta không lừa cháu đâu."
+T 我的脸红了。从那天以后，我再也没忘记这件事。|Tôi đỏ mặt. Từ hôm đó tôi không bao giờ quên chuyện này nữa.
+X 刚|gāng|cương|vừa mới
+X 市场|shì chǎng|thị trường|chợ
+X 发现|fā xiàn|phát hiện|phát hiện
+X 只有|zhǐ yǒu|chỉ hữu|chỉ có
+X 生气|shēng qì|sinh khí|tức giận
+X 骗|piàn|phiến|lừa
+X 克|kè|khắc|gam
+X 忘记|wàng jì|vong ký|quên
+Q Người kể mua bao nhiêu chuối?|1 ki-lô;2 ki-lô;3 ki-lô
+Q Vì sao người kể giận?|Tưởng bị cân thiếu;Chuối hỏng;Chuối đắt
+Q Người bán có lừa không?|Không, 一斤 là 500 g;Có, thiếu nửa cân;Có, tính sai tiền
+# d10|丢了的钱包|Chiếc ví bị rơi|50|m
+T 周六我坐公交车去看比赛，下车以后，发现钱包不见了。|Thứ bảy tôi đi xe buýt đến xem thi đấu, xuống xe mới thấy mất ví.
+T 里面有三百块钱、银行卡，还有我女朋友的照片。|Trong đó có ba trăm tệ, thẻ ngân hàng và cả ảnh bạn gái tôi.
+T 我很着急，先给银行打电话，然后回到车站问。|Tôi rất cuống, gọi ngân hàng trước, rồi quay lại bến xe hỏi.
+T 车站的人说：“别担心，司机刚把一个黑色的钱包送来。”|Người ở bến nói: "Đừng lo, tài xế vừa đem đến một chiếc ví đen."
+T 我打开一看，钱和卡都在！|Tôi mở ra xem, tiền và thẻ còn nguyên!
+T 我想给司机一百块钱，他不要，他说：“谁都会帮忙的。”|Tôi muốn biếu tài xế một trăm tệ, anh ấy không nhận, bảo: "Ai cũng sẽ giúp thôi."
+T 那天我没看到比赛，可是心里很高兴。|Hôm đó tôi không xem được trận đấu nhưng trong lòng rất vui.
+X 比赛|bǐ sài|tỷ tái|trận đấu
+X 发现|fā xiàn|phát hiện|phát hiện
+X 钱包|qián bāo|tiền bao|ví
+X 然后|rán hòu|nhiên hậu|sau đó
+X 刚|gāng|cương|vừa mới
+Q Việc đầu tiên anh ấy làm là gì?|Gọi cho ngân hàng;Quay lại bến xe;Gọi bạn gái
+Q Ai đưa ví lại?|Tài xế;Bạn gái;Một hành khách
+Q Trong ví mất gì không?|Không mất gì;Mất 100 tệ;Mất thẻ
+# d11|慢慢来|Cứ từ từ|55|f
+T 我是一个急性子，做什么都想快。|Tôi là người nóng vội, làm gì cũng muốn nhanh.
+T 刚开始学汉语的时候，我每天背五十个生词，第二天就忘了一半。|Hồi mới học tiếng Trung, mỗi ngày tôi học thuộc năm mươi từ, hôm sau đã quên một nửa.
+T 我问老师有没有更快的办法。|Tôi hỏi thầy có cách nào nhanh hơn không.
+T 老师没回答，只是给我讲了一个故事。|Thầy không trả lời, chỉ kể cho tôi một câu chuyện.
+T 有一个人觉得田里的小苗长{zhǎng}得太慢，就把它们一棵一棵地拔高。|Có một người thấy mạ ngoài ruộng lớn chậm quá, bèn nhổ từng cây cho cao lên.
+T 他累极了，心里却很高兴。可是第二天，小苗都死了。|Ông mệt lử mà trong lòng rất vui. Nhưng hôm sau, mạ chết hết.
+T 我明白了老师的意思。现在我每天只{zhǐ}学十个词，但是天天复习。|Tôi hiểu ý thầy. Giờ mỗi ngày tôi chỉ học mười từ, nhưng ngày nào cũng ôn.
+T 只要不停下来，慢一点儿也没关系。|Chỉ cần không dừng lại, chậm một chút cũng không sao.
+X 急性子|jí xìng zi|cấp tính tử|người nóng vội
+X 背|bèi|bối|học thuộc
+X 生词|shēng cí|sinh từ|từ mới
+X 田|tián|điền|ruộng
+X 苗|miáo|miêu|mạ, cây non
+X 长得|zhǎng de|trưởng đắc|lớn (thế nào)
+X 拔|bá|bạt|nhổ
+X 却|què|khước|lại, nhưng
+Q Trước kia người kể học thế nào?|50 từ một ngày;10 từ một ngày;Không học từ
+Q Vì sao mạ chết?|Bị nhổ cao lên;Thiếu nước;Trời lạnh
+Q Bài học là gì?|Đều đặn hơn là vội;Học càng nhiều càng tốt;Nên đổi thầy
+# d12|留学第一年|Năm đầu du học|60|m
+T 我来自越南，去年九月来北京留学。|Tôi đến từ Việt Nam, tháng chín năm ngoái sang Bắc Kinh du học.
+T 刚来的时候，我连菜单都看不懂，只能指着照片点菜。|Lúc mới sang, đến thực đơn tôi cũng không đọc được, đành chỉ vào ảnh để gọi món.
+T 有一次，我以为自己点了鸡肉，结果来了一碗面条儿。|Có lần tôi tưởng mình gọi thịt gà, kết quả ra một bát mì.
+T 为了提高汉语水平，我参加了学校的羽毛球比赛，认识了很多中国朋友。|Để nâng trình độ tiếng Trung, tôi tham gia giải cầu lông của trường, quen được nhiều bạn Trung Quốc.
+T 他们不但教我汉语，而且带我去看长城。|Họ không những dạy tôi tiếng Trung mà còn dẫn tôi đi xem Trường Thành.
+T 冬天的时候，我被北京的冷吓到了，不过第一次看见大雪，我高兴得跳了起来。|Mùa đông, tôi phát hoảng vì cái lạnh Bắc Kinh, nhưng lần đầu thấy tuyết lớn, tôi mừng đến nhảy lên.
+T 现在我不用看照片就能点菜，还能跟服务员聊几句。|Giờ tôi không cần nhìn ảnh vẫn gọi món được, còn nói chuyện vài câu với phục vụ.
+T 我发现，学语言最重要的不是书，而是人。|Tôi nhận ra, học ngôn ngữ quan trọng nhất không phải là sách mà là con người.
+X 连|lián|liên|(连…都) đến… cũng
+X 指|zhǐ|chỉ|chỉ vào
+X 结果|jié guǒ|kết quả|kết quả là
+X 点菜|diǎn cài|điểm thái|gọi món
+X 长城|cháng chéng|Trường Thành|Vạn Lý Trường Thành
+X 吓到|xià dào|hách đáo|làm sợ
+X 而是|ér shì|nhi thị|(不是…而是…) mà là
+Q Lúc đầu gọi món bằng cách nào?|Chỉ vào ảnh;Nhờ bạn gọi;Dùng tiếng Anh
+Q Quen bạn mới nhờ đâu?|Giải cầu lông;Lớp nấu ăn;Quán mì
+Q Theo người kể, học ngôn ngữ cần nhất là gì?|Con người;Sách;Bằng cấp

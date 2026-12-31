@@ -1,0 +1,396 @@
+{
+ "id": "39",
+ "level": 3,
+ "title": "大熊猫真可爱！",
+ "titlePy": "dà xióng māo zhēn kě ài",
+ "titleVi": "Đi sở thú, công viên",
+ "goal": "Nói về con vật, cây cỏ, núi sông.",
+ "scene": "Anh Lý đưa con gái đi sở thú.",
+ "cast": {
+  "A": {
+   "name": "Con gái",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "爸爸，动物园里有大熊猫吗？",
+   "py": "bà ba dòng wù yuán lǐ yǒu dà xióng māo ma",
+   "vi": "Bố ơi, trong sở thú có gấu trúc không?"
+  },
+  {
+   "who": "B",
+   "zh": "有，你看，它在树上呢！",
+   "py": "yǒu nǐ kàn tā zài shù shàng ne",
+   "vi": "Có, con nhìn kìa, nó ở trên cây đấy!"
+  },
+  {
+   "who": "A",
+   "zh": "真可爱！它会爬树啊？",
+   "py": "zhēn kě ài tā huì pá shù a",
+   "vi": "Đáng yêu quá! Nó biết trèo cây à?"
+  },
+  {
+   "who": "B",
+   "zh": "会。那边草地上还有马、牛和羊。",
+   "py": "huì nà biān cǎo dì shàng hái yǒu mǎ niú hé yáng",
+   "vi": "Biết. Bên kia trên bãi cỏ còn có ngựa, bò và dê."
+  },
+  {
+   "who": "A",
+   "zh": "我怕马，它们太高了。",
+   "py": "wǒ pà mǎ tā men tài gāo le",
+   "vi": "Con sợ ngựa, chúng cao quá."
+  },
+  {
+   "who": "B",
+   "zh": "别害怕，爸爸在这儿。看完动物我们去河边玩。",
+   "py": "bié hài pà bà ba zài zhè r kàn wán dòng wù wǒ men qù hé biān wán",
+   "vi": "Đừng sợ, có bố đây. Xem thú xong mình ra bờ sông chơi."
+  }
+ ],
+ "words": [
+  {
+   "zh": "动物",
+   "py": "dòng wù",
+   "hv": "động vật",
+   "vi": "động vật",
+   "ex": {
+    "zh": "你喜欢什么动物？",
+    "py": "nǐ xǐ huan shén me dòng wù",
+    "vi": "Bạn thích con vật gì?"
+   }
+  },
+  {
+   "zh": "动物园",
+   "py": "dòng wù yuán",
+   "hv": "động vật viên",
+   "vi": "sở thú",
+   "ex": {
+    "zh": "孩子想去动物园。",
+    "py": "hái zi xiǎng qù dòng wù yuán",
+    "vi": "Con muốn đi sở thú."
+   }
+  },
+  {
+   "zh": "大熊猫",
+   "py": "dà xióng māo",
+   "hv": "đại hùng miêu",
+   "vi": "gấu trúc",
+   "ex": {
+    "zh": "大熊猫是黑色和白色的。",
+    "py": "dà xióng māo shì hēi sè hé bái sè de",
+    "vi": "Gấu trúc có màu đen trắng."
+   }
+  },
+  {
+   "zh": "可爱",
+   "py": "kě ài",
+   "hv": "khả ái",
+   "vi": "đáng yêu",
+   "ex": {
+    "zh": "你的孩子真可爱！",
+    "py": "nǐ de hái zi zhēn kě ài",
+    "vi": "Con bạn đáng yêu thật!"
+   }
+  },
+  {
+   "zh": "马",
+   "py": "mǎ",
+   "hv": "mã",
+   "vi": "con ngựa",
+   "ex": {
+    "zh": "他会骑马。",
+    "py": "tā huì qí mǎ",
+    "vi": "Anh ấy biết cưỡi ngựa."
+   }
+  },
+  {
+   "zh": "牛",
+   "py": "niú",
+   "hv": "ngưu",
+   "vi": "con bò, trâu",
+   "ex": {
+    "zh": "牛在吃草。",
+    "py": "niú zài chī cǎo",
+    "vi": "Con bò đang ăn cỏ."
+   }
+  },
+  {
+   "zh": "羊",
+   "py": "yáng",
+   "hv": "dương",
+   "vi": "con dê, cừu",
+   "ex": {
+    "zh": "山上有很多羊。",
+    "py": "shān shàng yǒu hěn duō yáng",
+    "vi": "Trên núi có rất nhiều dê."
+   }
+  },
+  {
+   "zh": "鸡",
+   "py": "jī",
+   "hv": "kê",
+   "vi": "con gà; thịt gà",
+   "ex": {
+    "zh": "我不吃鸡肉。",
+    "py": "wǒ bù chī jī ròu",
+    "vi": "Tôi không ăn thịt gà."
+   }
+  },
+  {
+   "zh": "草",
+   "py": "cǎo",
+   "hv": "thảo",
+   "vi": "cỏ",
+   "ex": {
+    "zh": "这里的草很高。",
+    "py": "zhè lǐ de cǎo hěn gāo",
+    "vi": "Cỏ ở đây rất cao."
+   }
+  },
+  {
+   "zh": "草地",
+   "py": "cǎo dì",
+   "hv": "thảo địa",
+   "vi": "bãi cỏ",
+   "ex": {
+    "zh": "孩子在草地上跑。",
+    "py": "hái zi zài cǎo dì shàng pǎo",
+    "vi": "Bọn trẻ chạy trên bãi cỏ."
+   }
+  },
+  {
+   "zh": "树",
+   "py": "shù",
+   "hv": "thụ",
+   "vi": "cây",
+   "ex": {
+    "zh": "门口有一棵大树。",
+    "py": "mén kǒu yǒu yì kē dà shù",
+    "vi": "Trước cửa có một cây to."
+   }
+  },
+  {
+   "zh": "公园",
+   "py": "gōng yuán",
+   "hv": "công viên",
+   "vi": "công viên",
+   "ex": {
+    "zh": "我常去公园跑步。",
+    "py": "wǒ cháng qù gōng yuán pǎo bù",
+    "vi": "Tôi hay ra công viên chạy bộ."
+   }
+  },
+  {
+   "zh": "山",
+   "py": "shān",
+   "hv": "sơn",
+   "vi": "núi",
+   "ex": {
+    "zh": "我们去爬山吧。",
+    "py": "wǒ men qù pá shān ba",
+    "vi": "Mình đi leo núi đi."
+   }
+  },
+  {
+   "zh": "河",
+   "py": "hé",
+   "hv": "hà",
+   "vi": "sông",
+   "ex": {
+    "zh": "这条河很长。",
+    "py": "zhè tiáo hé hěn cháng",
+    "vi": "Con sông này rất dài."
+   }
+  },
+  {
+   "zh": "海",
+   "py": "hǎi",
+   "hv": "hải",
+   "vi": "biển",
+   "ex": {
+    "zh": "我想去看海。",
+    "py": "wǒ xiǎng qù kàn hǎi",
+    "vi": "Tôi muốn đi ngắm biển."
+   }
+  },
+  {
+   "zh": "爬",
+   "py": "pá",
+   "hv": "bà",
+   "vi": "leo, trèo, bò",
+   "ex": {
+    "zh": "小猫爬到树上去了。",
+    "py": "xiǎo māo pá dào shù shàng qù le",
+    "vi": "Con mèo con trèo lên cây rồi."
+   }
+  },
+  {
+   "zh": "怕",
+   "py": "pà",
+   "hv": "phạ",
+   "vi": "sợ",
+   "ex": {
+    "zh": "我不怕冷。",
+    "py": "wǒ bú pà lěng",
+    "vi": "Tôi không sợ lạnh."
+   }
+  },
+  {
+   "zh": "害怕",
+   "py": "hài pà",
+   "hv": "hại phạ",
+   "vi": "sợ hãi",
+   "ex": {
+    "zh": "她很害怕狗。",
+    "py": "tā hěn hài pà gǒu",
+    "vi": "Cô ấy rất sợ chó."
+   }
+  },
+  {
+   "zh": "不用",
+   "py": "bú yòng",
+   "hv": "bất dụng",
+   "vi": "không cần",
+   "ex": {
+    "zh": "不用怕。",
+    "py": "bú yòng pà",
+    "vi": "Không cần sợ."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "棵",
+   "py": "kē",
+   "hv": "khoả",
+   "vi": "(lượng từ của cây)"
+  },
+  {
+   "zh": "骑",
+   "py": "qí",
+   "hv": "kỵ",
+   "vi": "cưỡi, đi (xe đạp)"
+  },
+  {
+   "zh": "河边",
+   "py": "hé biān",
+   "hv": "hà biên",
+   "vi": "bờ sông"
+  },
+  {
+   "zh": "匹",
+   "py": "pǐ",
+   "hv": "thất",
+   "vi": "(lượng từ của ngựa)"
+  }
+ ],
+ "grammar": {
+  "title": "Có cái gì ở đâu: nơi chốn + động từ + 着 / 有",
+  "body": [
+   "Tả cảnh: **nơi chốn đứng đầu câu**: 树上**有**一只猫, 草地上**坐着**很多人.",
+   "Lượng từ con vật: 一**只**猫, 一**只**羊, 一**头**牛, 一**匹**马. Chưa nhớ thì dùng 只 cho phần lớn con vật."
+  ],
+  "examples": [
+   {
+    "zh": "草地上坐着很多人。",
+    "py": "cǎo dì shàng zuò zhe hěn duō rén",
+    "vi": "Trên bãi cỏ có rất nhiều người ngồi."
+   },
+   {
+    "zh": "山上有很多树。",
+    "py": "shān shàng yǒu hěn duō shù",
+    "vi": "Trên núi có rất nhiều cây."
+   },
+   {
+    "zh": "公园里有一条小河。",
+    "py": "gōng yuán lǐ yǒu yì tiáo xiǎo hé",
+    "vi": "Trong công viên có một con sông nhỏ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "草地上坐___很多人。",
+    "options": [
+     "着",
+     "得",
+     "过来"
+    ],
+    "answer": "着",
+    "vi": "Trên bãi cỏ có nhiều người ngồi."
+   },
+   {
+    "q": "别___，它很可爱。",
+    "options": [
+     "怕",
+     "爬",
+     "跑"
+    ],
+    "answer": "怕",
+    "vi": "Đừng sợ, nó đáng yêu lắm."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "山",
+    "上",
+    "有",
+    "很",
+    "多",
+    "羊"
+   ],
+   "end": "。",
+   "vi": "Trên núi có rất nhiều dê."
+  },
+  {
+   "parts": [
+    "我们",
+    "去",
+    "公园",
+    "玩",
+    "吧"
+   ],
+   "end": "。",
+   "vi": "Mình đi công viên chơi đi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "爸爸，动物园里有大熊猫吗？",
+   "py": "bà ba dòng wù yuán lǐ yǒu dà xióng māo ma",
+   "vi": "Bố ơi, trong sở thú có gấu trúc không?"
+  },
+  {
+   "zh": "真可爱！它会爬树啊？",
+   "py": "zhēn kě ài tā huì pá shù a",
+   "vi": "Đáng yêu quá! Nó biết trèo cây à?"
+  },
+  {
+   "zh": "别害怕，爸爸在这儿。看完动物我们去河边玩。",
+   "py": "bié hài pà bà ba zài zhè r kàn wán dòng wù wǒ men qù hé biān wán",
+   "vi": "Đừng sợ, có bố đây. Xem thú xong mình ra bờ sông chơi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "马",
+   "hint": "Ba nét: đầu ngựa, rồi thân và đuôi."
+  },
+  {
+   "zh": "羊",
+   "hint": "Sáu nét, hai chấm trên là hai sừng."
+  },
+  {
+   "zh": "山",
+   "hint": "Ba nét: ngọn giữa cao nhất viết trước."
+  }
+ ]
+}

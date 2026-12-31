@@ -1,0 +1,374 @@
+{
+ "id": "55",
+ "level": 3,
+ "title": "只要努力，就能学好",
+ "titlePy": "zhǐ yào nǔ lì jiù néng xué hǎo",
+ "titleVi": "Nếu, chỉ cần, ngoài ra",
+ "goal": "Nối hai vế câu cho ý trọn vẹn hơn.",
+ "scene": "Lan khuyên Tiểu Mỹ học tiếng Việt.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "如果我想学越南语，应该怎么开始？",
+   "py": "rú guǒ wǒ xiǎng xué yuè nán yǔ yīng gāi zěn me kāi shǐ",
+   "vi": "Nếu tớ muốn học tiếng Việt thì nên bắt đầu thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "只要每天练习，就一定能学好。",
+   "py": "zhǐ yào měi tiān liàn xí jiù yí dìng néng xué hǎo",
+   "vi": "Chỉ cần ngày nào cũng luyện là nhất định học được."
+  },
+  {
+   "who": "A",
+   "zh": "可我只有晚上才有时间。",
+   "py": "kě wǒ zhǐ yǒu wǎn shang cái yǒu shí jiān",
+   "vi": "Nhưng tớ chỉ buổi tối mới có thời gian."
+  },
+  {
+   "who": "B",
+   "zh": "晚上也行。你可以一边做饭一边听。",
+   "py": "wǎn shang yě xíng nǐ kě yǐ yì biān zuò fàn yì biān tīng",
+   "vi": "Buổi tối cũng được. Bạn có thể vừa nấu cơm vừa nghe."
+  },
+  {
+   "who": "A",
+   "zh": "除了听以外，还要做什么？",
+   "py": "chú le tīng yǐ wài hái yào zuò shén me",
+   "vi": "Ngoài nghe ra còn phải làm gì?"
+  },
+  {
+   "who": "B",
+   "zh": "多说！我不但可以教你，而且可以天天跟你聊。",
+   "py": "duō shuō wǒ bú dàn kě yǐ jiāo nǐ ér qiě kě yǐ tiān tiān gēn nǐ liáo",
+   "vi": "Nói nhiều vào! Tớ không những dạy bạn được mà còn nói chuyện với bạn mỗi ngày."
+  }
+ ],
+ "words": [
+  {
+   "zh": "如果",
+   "py": "rú guǒ",
+   "hv": "như quả",
+   "vi": "nếu",
+   "ex": {
+    "zh": "如果下雨，我就不去。",
+    "py": "rú guǒ xià yǔ wǒ jiù bú qù",
+    "vi": "Nếu mưa thì tôi không đi."
+   }
+  },
+  {
+   "zh": "只要",
+   "py": "zhǐ yào",
+   "hv": "chỉ yếu",
+   "vi": "chỉ cần",
+   "ex": {
+    "zh": "只要你来，我就高兴。",
+    "py": "zhǐ yào nǐ lái wǒ jiù gāo xìng",
+    "vi": "Chỉ cần bạn đến là tôi vui."
+   }
+  },
+  {
+   "zh": "只有",
+   "py": "zhǐ yǒu",
+   "hv": "chỉ hữu",
+   "vi": "chỉ có",
+   "ex": {
+    "zh": "只有他知道。",
+    "py": "zhǐ yǒu tā zhī dào",
+    "vi": "Chỉ có anh ấy biết."
+   }
+  },
+  {
+   "zh": "只能",
+   "py": "zhǐ néng",
+   "hv": "chỉ năng",
+   "vi": "chỉ có thể, đành",
+   "ex": {
+    "zh": "没有车，只能走路。",
+    "py": "méi yǒu chē zhǐ néng zǒu lù",
+    "vi": "Không có xe, đành đi bộ."
+   }
+  },
+  {
+   "zh": "只是",
+   "py": "zhǐ shì",
+   "hv": "chỉ thị",
+   "vi": "chỉ là",
+   "ex": {
+    "zh": "我只是有点儿累。",
+    "py": "wǒ zhǐ shì yǒu diǎn r lèi",
+    "vi": "Tôi chỉ hơi mệt thôi."
+   }
+  },
+  {
+   "zh": "不但",
+   "py": "bú dàn",
+   "hv": "bất đãn",
+   "vi": "không những",
+   "ex": {
+    "zh": "他不但会说，还会写。",
+    "py": "tā bú dàn huì shuō hái huì xiě",
+    "vi": "Anh ấy không những biết nói mà còn biết viết."
+   }
+  },
+  {
+   "zh": "而且",
+   "py": "ér qiě",
+   "hv": "nhi thả",
+   "vi": "mà còn, hơn nữa",
+   "ex": {
+    "zh": "这家店便宜，而且好吃。",
+    "py": "zhè jiā diàn pián yi ér qiě hǎo chī",
+    "vi": "Quán này rẻ, hơn nữa còn ngon."
+   }
+  },
+  {
+   "zh": "除了",
+   "py": "chú le",
+   "hv": "trừ liễu",
+   "vi": "ngoài… ra",
+   "ex": {
+    "zh": "除了他，大家都来了。",
+    "py": "chú le tā dà jiā dōu lái le",
+    "vi": "Trừ anh ấy ra, mọi người đều đến."
+   }
+  },
+  {
+   "zh": "以外",
+   "py": "yǐ wài",
+   "hv": "dĩ ngoại",
+   "vi": "ngoài ra",
+   "ex": {
+    "zh": "除了汉语以外，他还会英语。",
+    "py": "chú le hàn yǔ yǐ wài tā hái huì yīng yǔ",
+    "vi": "Ngoài tiếng Trung ra, anh ấy còn biết tiếng Anh."
+   }
+  },
+  {
+   "zh": "为了",
+   "py": "wèi le",
+   "hv": "vị liễu",
+   "vi": "để, vì",
+   "ex": {
+    "zh": "为了健康，他每天跑步。",
+    "py": "wèi le jiàn kāng tā měi tiān pǎo bù",
+    "vi": "Vì sức khoẻ, ngày nào anh ấy cũng chạy bộ."
+   }
+  },
+  {
+   "zh": "一边",
+   "py": "yì biān",
+   "hv": "nhất biên",
+   "vi": "vừa… (vừa…)",
+   "ex": {
+    "zh": "他一边走一边看手机。",
+    "py": "tā yì biān zǒu yì biān kàn shǒu jī",
+    "vi": "Anh ấy vừa đi vừa xem điện thoại."
+   }
+  },
+  {
+   "zh": "或者",
+   "py": "huò zhě",
+   "hv": "hoặc giả",
+   "vi": "hoặc",
+   "ex": {
+    "zh": "明天或者后天都行。",
+    "py": "míng tiān huò zhě hòu tiān dōu xíng",
+    "vi": "Mai hoặc ngày kia đều được."
+   },
+   "note": "Câu hỏi lựa chọn dùng 还是, câu kể dùng 或者."
+  },
+  {
+   "zh": "或",
+   "py": "huò",
+   "hv": "hoặc",
+   "vi": "hoặc (văn viết)",
+   "ex": {
+    "zh": "喝茶或咖啡都可以。",
+    "py": "hē chá huò kā fēi dōu kě yǐ",
+    "vi": "Uống trà hoặc cà phê đều được."
+   }
+  },
+  {
+   "zh": "一定",
+   "py": "yí dìng",
+   "hv": "nhất định",
+   "vi": "nhất định",
+   "ex": {
+    "zh": "我一定来。",
+    "py": "wǒ yí dìng lái",
+    "vi": "Tôi nhất định đến."
+   }
+  },
+  {
+   "zh": "行",
+   "py": "xíng",
+   "hv": "hành",
+   "vi": "được, ổn",
+   "ex": {
+    "zh": "明天去，行吗？",
+    "py": "míng tiān qù xíng ma",
+    "vi": "Mai đi, được không?"
+   }
+  },
+  {
+   "zh": "可",
+   "py": "kě",
+   "hv": "khả",
+   "vi": "nhưng; được",
+   "ex": {
+    "zh": "我想去，可太远了。",
+    "py": "wǒ xiǎng qù kě tài yuǎn le",
+    "vi": "Tôi muốn đi nhưng xa quá."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "越南语",
+   "py": "yuè nán yǔ",
+   "hv": "Việt Nam ngữ",
+   "vi": "tiếng Việt"
+  },
+  {
+   "zh": "英语",
+   "py": "yīng yǔ",
+   "hv": "Anh ngữ",
+   "vi": "tiếng Anh"
+  },
+  {
+   "zh": "走路",
+   "py": "zǒu lù",
+   "hv": "tẩu lộ",
+   "vi": "đi bộ"
+  }
+ ],
+ "grammar": {
+  "title": "Các cặp nối câu",
+  "body": [
+   "Điều kiện: **如果…就…** nếu… thì…; **只要…就…** chỉ cần… là…; **只有…才…** chỉ có… mới….",
+   "Bổ sung: **不但…而且…** không những… mà còn…; **除了…以外，还/都…** ngoài… ra, còn/đều….",
+   "Cùng lúc: **一边…一边…** vừa… vừa…."
+  ],
+  "examples": [
+   {
+    "zh": "如果你忙，我就明天来。",
+    "py": "rú guǒ nǐ máng wǒ jiù míng tiān lái",
+    "vi": "Nếu bạn bận thì mai tôi đến."
+   },
+   {
+    "zh": "只有多说，才能学好。",
+    "py": "zhǐ yǒu duō shuō cái néng xué hǎo",
+    "vi": "Chỉ có nói nhiều mới học giỏi được."
+   },
+   {
+    "zh": "她不但漂亮，而且聪明。",
+    "py": "tā bú dàn piào liang ér qiě cōng ming",
+    "vi": "Cô ấy không những xinh mà còn thông minh."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "只要努力，___能学好。",
+    "options": [
+     "就",
+     "才",
+     "还"
+    ],
+    "answer": "就",
+    "vi": "Chỉ cần cố gắng là học được."
+   },
+   {
+    "q": "只有多练，___能学好。",
+    "options": [
+     "才",
+     "就",
+     "再"
+    ],
+    "answer": "才",
+    "vi": "Chỉ có luyện nhiều mới học giỏi."
+   },
+   {
+    "q": "你喝茶___咖啡？",
+    "options": [
+     "还是",
+     "或者",
+     "而且"
+    ],
+    "answer": "还是",
+    "vi": "Bạn uống trà hay cà phê?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "一边",
+    "吃",
+    "饭",
+    "一边",
+    "看",
+    "电视"
+   ],
+   "end": "。",
+   "vi": "Anh ấy vừa ăn cơm vừa xem tivi.",
+   "alt": [
+    "他一边看电视一边吃饭"
+   ]
+  },
+  {
+   "parts": [
+    "除了",
+    "他，",
+    "大家",
+    "都",
+    "来",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Trừ anh ấy ra, mọi người đều đến."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "只要每天练习，就一定能学好。",
+   "py": "zhǐ yào měi tiān liàn xí jiù yí dìng néng xué hǎo",
+   "vi": "Chỉ cần ngày nào cũng luyện là nhất định học được."
+  },
+  {
+   "zh": "晚上也行。你可以一边做饭一边听。",
+   "py": "wǎn shang yě xíng nǐ kě yǐ yì biān zuò fàn yì biān tīng",
+   "vi": "Buổi tối cũng được. Bạn có thể vừa nấu cơm vừa nghe."
+  },
+  {
+   "zh": "除了听以外，还要做什么？",
+   "py": "chú le tīng yǐ wài hái yào zuò shén me",
+   "vi": "Ngoài nghe ra còn phải làm gì?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "如",
+   "hint": "女 và 口."
+  },
+  {
+   "zh": "或",
+   "hint": "Tám nét, chấm viết cuối."
+  },
+  {
+   "zh": "而",
+   "hint": "Sáu nét, như bộ râu rủ xuống."
+  }
+ ]
+}

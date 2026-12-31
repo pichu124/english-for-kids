@@ -1,0 +1,376 @@
+{
+ "id": "53",
+ "level": 3,
+ "title": "咱们一块儿过新年",
+ "titlePy": "zán men yí kuài r guo xīn nián",
+ "titleVi": "Lễ tết và ngày nghỉ",
+ "goal": "Nói ngày lễ, hẹn đi chơi, nói hôm kia, ngày kia.",
+ "scene": "Lan mời Tiểu Mỹ ăn Tết.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "后天就放假了，你打算去哪儿？",
+   "py": "hòu tiān jiù fàng jià le nǐ dǎ suàn qù nǎ r",
+   "vi": "Ngày kia nghỉ rồi, bạn định đi đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "这个假期我不想出门，休假就是要休息。",
+   "py": "zhè gè jià qī wǒ bù xiǎng chū mén xiū jià jiù shì yào xiū xi",
+   "vi": "Kỳ nghỉ này tôi không muốn ra ngoài, nghỉ phép là để nghỉ."
+  },
+  {
+   "who": "A",
+   "zh": "来我家吧，咱们一块儿过新年！",
+   "py": "lái wǒ jiā ba zán men yí kuài r guò xīn nián",
+   "vi": "Đến nhà tôi đi, mình cùng nhau đón năm mới!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！越南人怎么过节？",
+   "py": "hǎo a yuè nán rén zěn me guò jié",
+   "vi": "Hay quá! Người Việt ăn Tết thế nào?"
+  },
+  {
+   "who": "A",
+   "zh": "家家都有花，大家一起吃饭，一起看晚会。",
+   "py": "jiā jiā dōu yǒu huā dà jiā yì qǐ chī fàn yì qǐ kàn wǎn huì",
+   "vi": "Nhà nào cũng có hoa, mọi người cùng ăn cơm, cùng xem chương trình đón năm mới."
+  },
+  {
+   "who": "B",
+   "zh": "真有意思！每个国家的节日都不一样。",
+   "py": "zhēn yǒu yì si měi gè guó jiā de jié rì dōu bù yí yàng",
+   "vi": "Thú vị thật! Ngày lễ mỗi nước mỗi khác."
+  }
+ ],
+ "words": [
+  {
+   "zh": "节日",
+   "py": "jié rì",
+   "hv": "tiết nhật",
+   "vi": "ngày lễ",
+   "ex": {
+    "zh": "春节是最重要的节日。",
+    "py": "chūn jié shì zuì zhòng yào de jié rì",
+    "vi": "Tết là ngày lễ quan trọng nhất."
+   }
+  },
+  {
+   "zh": "节",
+   "py": "jié",
+   "hv": "tiết",
+   "vi": "ngày lễ; tiết học",
+   "ex": {
+    "zh": "今天是什么节？",
+    "py": "jīn tiān shì shén me jié",
+    "vi": "Hôm nay là ngày lễ gì?"
+   }
+  },
+  {
+   "zh": "过节",
+   "py": "guò jié",
+   "hv": "quá tiết",
+   "vi": "ăn Tết, đón lễ",
+   "ex": {
+    "zh": "他回家过节。",
+    "py": "tā huí jiā guò jié",
+    "vi": "Anh ấy về nhà ăn Tết."
+   }
+  },
+  {
+   "zh": "新年",
+   "py": "xīn nián",
+   "hv": "tân niên",
+   "vi": "năm mới",
+   "ex": {
+    "zh": "新年快乐！",
+    "py": "xīn nián kuài lè",
+    "vi": "Chúc mừng năm mới!"
+   }
+  },
+  {
+   "zh": "晚会",
+   "py": "wǎn huì",
+   "hv": "vãn hội",
+   "vi": "dạ hội, liên hoan tối",
+   "ex": {
+    "zh": "今天晚上有晚会。",
+    "py": "jīn tiān wǎn shang yǒu wǎn huì",
+    "vi": "Tối nay có liên hoan."
+   }
+  },
+  {
+   "zh": "假期",
+   "py": "jià qī",
+   "hv": "giá kỳ",
+   "vi": "kỳ nghỉ",
+   "ex": {
+    "zh": "假期太短了。",
+    "py": "jià qī tài duǎn le",
+    "vi": "Kỳ nghỉ ngắn quá."
+   }
+  },
+  {
+   "zh": "休假",
+   "py": "xiū jià",
+   "hv": "hưu giá",
+   "vi": "nghỉ phép",
+   "ex": {
+    "zh": "经理休假了。",
+    "py": "jīng lǐ xiū jià le",
+    "vi": "Quản lý nghỉ phép rồi."
+   }
+  },
+  {
+   "zh": "周末",
+   "py": "zhōu mò",
+   "hv": "chu mạt",
+   "vi": "cuối tuần",
+   "ex": {
+    "zh": "周末你做什么？",
+    "py": "zhōu mò nǐ zuò shén me",
+    "vi": "Cuối tuần bạn làm gì?"
+   }
+  },
+  {
+   "zh": "后天",
+   "py": "hòu tiān",
+   "hv": "hậu thiên",
+   "vi": "ngày kia",
+   "ex": {
+    "zh": "后天我去上海。",
+    "py": "hòu tiān wǒ qù shàng hǎi",
+    "vi": "Ngày kia tôi đi Thượng Hải."
+   }
+  },
+  {
+   "zh": "前天",
+   "py": "qián tiān",
+   "hv": "tiền thiên",
+   "vi": "hôm kia",
+   "ex": {
+    "zh": "他前天来的。",
+    "py": "tā qián tiān lái de",
+    "vi": "Anh ấy đến từ hôm kia."
+   }
+  },
+  {
+   "zh": "前年",
+   "py": "qián nián",
+   "hv": "tiền niên",
+   "vi": "năm kia",
+   "ex": {
+    "zh": "我是前年结婚的。",
+    "py": "wǒ shì qián nián jié hūn de",
+    "vi": "Năm kia tôi kết hôn."
+   }
+  },
+  {
+   "zh": "后年",
+   "py": "hòu nián",
+   "hv": "hậu niên",
+   "vi": "năm sau nữa",
+   "ex": {
+    "zh": "他后年上大学。",
+    "py": "tā hòu nián shàng dà xué",
+    "vi": "Hai năm nữa em ấy vào đại học."
+   }
+  },
+  {
+   "zh": "国家",
+   "py": "guó jiā",
+   "hv": "quốc gia",
+   "vi": "đất nước",
+   "ex": {
+    "zh": "你去过几个国家？",
+    "py": "nǐ qù guo jǐ gè guó jiā",
+    "vi": "Bạn đi mấy nước rồi?"
+   }
+  },
+  {
+   "zh": "世界",
+   "py": "shì jiè",
+   "hv": "thế giới",
+   "vi": "thế giới",
+   "ex": {
+    "zh": "世界真大。",
+    "py": "shì jiè zhēn dà",
+    "vi": "Thế giới rộng thật."
+   }
+  },
+  {
+   "zh": "咱们",
+   "py": "zán men",
+   "hv": "cha môn",
+   "vi": "chúng ta (gồm cả người nghe)",
+   "ex": {
+    "zh": "咱们走吧。",
+    "py": "zán men zǒu ba",
+    "vi": "Chúng ta đi thôi."
+   },
+   "note": "咱们 luôn gồm cả người nghe, 我们 thì có thể không."
+  },
+  {
+   "zh": "一块儿",
+   "py": "yí kuài r",
+   "hv": "nhất khối nhi",
+   "vi": "cùng nhau",
+   "ex": {
+    "zh": "咱们一块儿吃饭吧。",
+    "py": "zán men yí kuài r chī fàn ba",
+    "vi": "Mình cùng ăn cơm đi."
+   }
+  },
+  {
+   "zh": "开花",
+   "py": "kāi huā",
+   "hv": "khai hoa",
+   "vi": "nở hoa",
+   "ex": {
+    "zh": "树开花了。",
+    "py": "shù kāi huā le",
+    "vi": "Cây nở hoa rồi."
+   }
+  },
+  {
+   "zh": "好多",
+   "py": "hǎo duō",
+   "hv": "hảo đa",
+   "vi": "rất nhiều",
+   "ex": {
+    "zh": "好多人来了。",
+    "py": "hǎo duō rén lái le",
+    "vi": "Rất nhiều người đến."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "春节",
+   "py": "chūn jié",
+   "hv": "xuân tiết",
+   "vi": "Tết Nguyên đán"
+  },
+  {
+   "zh": "重要",
+   "py": "zhòng yào",
+   "hv": "trọng yếu",
+   "vi": "quan trọng"
+  }
+ ],
+ "grammar": {
+  "title": "Hôm kia, ngày kia và 家家, 人人",
+  "body": [
+   "Mốc ngày: **前天** hôm kia, 昨天, 今天, 明天, **后天** ngày kia. Mốc năm: **前年**, 去年, 今年, 明年, **后年**.",
+   "Lặp danh từ = ai cũng, nhà nào cũng, đi với 都: **家家都**, **人人都**, **天天都**."
+  ],
+  "examples": [
+   {
+    "zh": "他天天都锻炼。",
+    "py": "tā tiān tiān dōu duàn liàn",
+    "vi": "Ngày nào anh ấy cũng tập luyện."
+   },
+   {
+    "zh": "人人都喜欢过节。",
+    "py": "rén rén dōu xǐ huan guò jié",
+    "vi": "Ai cũng thích ngày lễ."
+   },
+   {
+    "zh": "我前天给他打电话了。",
+    "py": "wǒ qián tiān gěi tā dǎ diàn huà le",
+    "vi": "Hôm kia tôi gọi cho anh ấy rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "今天是周一，后天是___。",
+    "options": [
+     "周三",
+     "周二",
+     "周日"
+    ],
+    "answer": "周三",
+    "vi": "Hôm nay thứ hai, ngày kia là thứ tư."
+   },
+   {
+    "q": "家家___有花。",
+    "options": [
+     "都",
+     "还",
+     "就"
+    ],
+    "answer": "都",
+    "vi": "Nhà nào cũng có hoa."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "咱们",
+    "一块儿",
+    "过",
+    "新年",
+    "吧"
+   ],
+   "end": "。",
+   "vi": "Mình cùng đón năm mới đi."
+  },
+  {
+   "parts": [
+    "每",
+    "个",
+    "国家",
+    "的",
+    "节日",
+    "都",
+    "不",
+    "一样"
+   ],
+   "end": "。",
+   "vi": "Ngày lễ mỗi nước mỗi khác."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "后天就放假了，你打算去哪儿？",
+   "py": "hòu tiān jiù fàng jià le nǐ dǎ suàn qù nǎ r",
+   "vi": "Ngày kia nghỉ rồi, bạn định đi đâu?"
+  },
+  {
+   "zh": "来我家吧，咱们一块儿过新年！",
+   "py": "lái wǒ jiā ba zán men yí kuài r guò xīn nián",
+   "vi": "Đến nhà tôi đi, mình cùng nhau đón năm mới!"
+  },
+  {
+   "zh": "真有意思！每个国家的节日都不一样。",
+   "py": "zhēn yǒu yì si měi gè guó jiā de jié rì dōu bù yí yàng",
+   "vi": "Thú vị thật! Ngày lễ mỗi nước mỗi khác."
+  }
+ ],
+ "write": [
+  {
+   "zh": "后",
+   "hint": "Sáu nét."
+  },
+  {
+   "zh": "节",
+   "hint": "Năm nét, bộ cỏ 艹 ở trên."
+  },
+  {
+   "zh": "前",
+   "hint": "Chín nét, hai chấm viết trước."
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "id": "50",
+ "level": 3,
+ "title": "会议几点结束？",
+ "titlePy": "huì yì jǐ diǎn jié shù",
+ "titleVi": "Ở văn phòng",
+ "goal": "Họp hành, email, giải quyết công việc.",
+ "scene": "Lan bàn việc với đồng nghiệp.",
+ "cast": {
+  "A": {
+   "name": "Đồng nghiệp",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "经理的邮件你收到了吗？",
+   "py": "jīng lǐ de yóu jiàn nǐ shōu dào le ma",
+   "vi": "Bạn nhận được email của quản lý chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "收到了。下午两点开会，对吗？",
+   "py": "shōu dào le xià wǔ liǎng diǎn kāi huì duì ma",
+   "vi": "Nhận được rồi. Hai giờ chiều họp đúng không?"
+  },
+  {
+   "who": "A",
+   "zh": "对，可是名单还没完成，怎么办？",
+   "py": "duì kě shì míng dān hái méi wán chéng zěn me bàn",
+   "vi": "Đúng, nhưng danh sách chưa xong, làm thế nào bây giờ?"
+  },
+  {
+   "who": "B",
+   "zh": "别急，我马上帮你解决。",
+   "py": "bié jí wǒ mǎ shàng bāng nǐ jiě jué",
+   "vi": "Đừng cuống, tôi giúp bạn giải quyết ngay."
+  },
+  {
+   "who": "A",
+   "zh": "太好了！会议几点结束？",
+   "py": "tài hǎo le huì yì jǐ diǎn jié shù",
+   "vi": "Tốt quá! Mấy giờ họp xong?"
+  },
+  {
+   "who": "B",
+   "zh": "四点。经理同意我们五点下班。",
+   "py": "sì diǎn jīng lǐ tóng yì wǒ men wǔ diǎn xià bān",
+   "vi": "Bốn giờ. Quản lý đồng ý cho mình tan làm lúc năm giờ."
+  }
+ ],
+ "words": [
+  {
+   "zh": "办公室",
+   "py": "bàn gōng shì",
+   "hv": "biện công thất",
+   "vi": "văn phòng",
+   "ex": {
+    "zh": "他在办公室等你。",
+    "py": "tā zài bàn gōng shì děng nǐ",
+    "vi": "Anh ấy đợi bạn ở văn phòng."
+   }
+  },
+  {
+   "zh": "同事",
+   "py": "tóng shì",
+   "hv": "đồng sự",
+   "vi": "đồng nghiệp",
+   "ex": {
+    "zh": "我的同事都很热情。",
+    "py": "wǒ de tóng shì dōu hěn rè qíng",
+    "vi": "Đồng nghiệp của tôi đều nhiệt tình."
+   }
+  },
+  {
+   "zh": "经理",
+   "py": "jīng lǐ",
+   "hv": "kinh lý",
+   "vi": "giám đốc, quản lý",
+   "ex": {
+    "zh": "他是我们的经理。",
+    "py": "tā shì wǒ men de jīng lǐ",
+    "vi": "Anh ấy là quản lý của chúng tôi."
+   }
+  },
+  {
+   "zh": "会议",
+   "py": "huì yì",
+   "hv": "hội nghị",
+   "vi": "cuộc họp",
+   "ex": {
+    "zh": "会议三点开始。",
+    "py": "huì yì sān diǎn kāi shǐ",
+    "vi": "Ba giờ cuộc họp bắt đầu."
+   }
+  },
+  {
+   "zh": "开会",
+   "py": "kāi huì",
+   "hv": "khai hội",
+   "vi": "họp",
+   "ex": {
+    "zh": "他们在开会。",
+    "py": "tā men zài kāi huì",
+    "vi": "Họ đang họp."
+   }
+  },
+  {
+   "zh": "工作日",
+   "py": "gōng zuò rì",
+   "hv": "công tác nhật",
+   "vi": "ngày làm việc",
+   "ex": {
+    "zh": "今天不是工作日。",
+    "py": "jīn tiān bú shì gōng zuò rì",
+    "vi": "Hôm nay không phải ngày làm việc."
+   }
+  },
+  {
+   "zh": "邮件",
+   "py": "yóu jiàn",
+   "hv": "bưu kiện",
+   "vi": "email, thư",
+   "ex": {
+    "zh": "我给你发了邮件。",
+    "py": "wǒ gěi nǐ fā le yóu jiàn",
+    "vi": "Tôi gửi email cho bạn rồi."
+   }
+  },
+  {
+   "zh": "邮箱",
+   "py": "yóu xiāng",
+   "hv": "bưu tương",
+   "vi": "hòm thư, địa chỉ email",
+   "ex": {
+    "zh": "你的邮箱是什么？",
+    "py": "nǐ de yóu xiāng shì shén me",
+    "vi": "Email của bạn là gì?"
+   }
+  },
+  {
+   "zh": "发",
+   "py": "fā",
+   "hv": "phát",
+   "vi": "gửi, phát",
+   "ex": {
+    "zh": "请发给我。",
+    "py": "qǐng fā gěi wǒ",
+    "vi": "Gửi cho tôi nhé."
+   }
+  },
+  {
+   "zh": "收",
+   "py": "shōu",
+   "hv": "thu",
+   "vi": "nhận, thu",
+   "ex": {
+    "zh": "请收下我的礼物。",
+    "py": "qǐng shōu xià wǒ de lǐ wù",
+    "vi": "Xin nhận món quà của tôi."
+   }
+  },
+  {
+   "zh": "收到",
+   "py": "shōu dào",
+   "hv": "thu đáo",
+   "vi": "nhận được",
+   "ex": {
+    "zh": "我收到你的信了。",
+    "py": "wǒ shōu dào nǐ de xìn le",
+    "vi": "Tôi nhận được thư của bạn rồi."
+   }
+  },
+  {
+   "zh": "号码",
+   "py": "hào mǎ",
+   "hv": "hiệu mã",
+   "vi": "số (điện thoại)",
+   "ex": {
+    "zh": "你的手机号码是多少？",
+    "py": "nǐ de shǒu jī hào mǎ shì duō shao",
+    "vi": "Số điện thoại của bạn là bao nhiêu?"
+   }
+  },
+  {
+   "zh": "名单",
+   "py": "míng dān",
+   "hv": "danh đơn",
+   "vi": "danh sách tên",
+   "ex": {
+    "zh": "名单上没有我。",
+    "py": "míng dān shàng méi yǒu wǒ",
+    "vi": "Trong danh sách không có tôi."
+   }
+  },
+  {
+   "zh": "完成",
+   "py": "wán chéng",
+   "hv": "hoàn thành",
+   "vi": "hoàn thành",
+   "ex": {
+    "zh": "工作都完成了。",
+    "py": "gōng zuò dōu wán chéng le",
+    "vi": "Công việc xong hết rồi."
+   }
+  },
+  {
+   "zh": "结束",
+   "py": "jié shù",
+   "hv": "kết thúc",
+   "vi": "kết thúc",
+   "ex": {
+    "zh": "电影结束了。",
+    "py": "diàn yǐng jié shù le",
+    "vi": "Phim hết rồi."
+   }
+  },
+  {
+   "zh": "解决",
+   "py": "jiě jué",
+   "hv": "giải quyết",
+   "vi": "giải quyết",
+   "ex": {
+    "zh": "问题解决了。",
+    "py": "wèn tí jiě jué le",
+    "vi": "Vấn đề đã giải quyết."
+   }
+  },
+  {
+   "zh": "办",
+   "py": "bàn",
+   "hv": "biện",
+   "vi": "làm, lo liệu",
+   "ex": {
+    "zh": "这件事不好办。",
+    "py": "zhè jiàn shì bù hǎo bàn",
+    "vi": "Việc này khó làm."
+   }
+  },
+  {
+   "zh": "办法",
+   "py": "bàn fǎ",
+   "hv": "biện pháp",
+   "vi": "cách",
+   "ex": {
+    "zh": "我没有办法。",
+    "py": "wǒ méi yǒu bàn fǎ",
+    "vi": "Tôi không có cách nào."
+   }
+  },
+  {
+   "zh": "怎么办",
+   "py": "zěn me bàn",
+   "hv": "chẩm ma biện",
+   "vi": "làm thế nào bây giờ",
+   "ex": {
+    "zh": "没有票，怎么办？",
+    "py": "méi yǒu piào zěn me bàn",
+    "vi": "Không có vé, làm thế nào đây?"
+   }
+  },
+  {
+   "zh": "同意",
+   "py": "tóng yì",
+   "hv": "đồng ý",
+   "vi": "đồng ý",
+   "ex": {
+    "zh": "妈妈不同意。",
+    "py": "mā ma bù tóng yì",
+    "vi": "Mẹ không đồng ý."
+   }
+  },
+  {
+   "zh": "马上",
+   "py": "mǎ shàng",
+   "hv": "mã thượng",
+   "vi": "ngay lập tức",
+   "ex": {
+    "zh": "我马上来。",
+    "py": "wǒ mǎ shàng lái",
+    "vi": "Tôi đến ngay."
+   }
+  },
+  {
+   "zh": "可是",
+   "py": "kě shì",
+   "hv": "khả thị",
+   "vi": "nhưng",
+   "ex": {
+    "zh": "我想去，可是没有时间。",
+    "py": "wǒ xiǎng qù kě shì méi yǒu shí jiān",
+    "vi": "Tôi muốn đi nhưng không có thời gian."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "信",
+   "py": "xìn",
+   "hv": "tín",
+   "vi": "thư; tin"
+  }
+ ],
+ "grammar": {
+  "title": "Kết quả 到, 完 và 马上",
+  "body": [
+   "**收到** = nhận được, **做完** = làm xong. Phủ định dùng 没 và bỏ 了: **没**收到, **没**做完.",
+   "**马上 + 就 + động từ + 了** = sắp, ngay bây giờ: 我马上**就**到**了**."
+  ],
+  "examples": [
+   {
+    "zh": "我没收到你的邮件。",
+    "py": "wǒ méi shōu dào nǐ de yóu jiàn",
+    "vi": "Tôi không nhận được email của bạn."
+   },
+   {
+    "zh": "会议马上就开始了。",
+    "py": "huì yì mǎ shàng jiù kāi shǐ le",
+    "vi": "Cuộc họp sắp bắt đầu rồi."
+   },
+   {
+    "zh": "这个问题怎么解决？",
+    "py": "zhè gè wèn tí zěn me jiě jué",
+    "vi": "Vấn đề này giải quyết thế nào?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我还___收到邮件。",
+    "options": [
+     "没",
+     "不",
+     "别"
+    ],
+    "answer": "没",
+    "vi": "Tôi vẫn chưa nhận được email."
+   },
+   {
+    "q": "等一下，我___就来。",
+    "options": [
+     "马上",
+     "一直",
+     "总是"
+    ],
+    "answer": "马上",
+    "vi": "Đợi chút, tôi đến ngay."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "会议",
+    "几",
+    "点",
+    "结束"
+   ],
+   "end": "？",
+   "vi": "Mấy giờ họp xong?",
+   "alt": [
+    "几点会议结束"
+   ]
+  },
+  {
+   "parts": [
+    "我",
+    "没",
+    "收到",
+    "你",
+    "的",
+    "邮件"
+   ],
+   "end": "。",
+   "vi": "Tôi không nhận được email của bạn."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "经理的邮件你收到了吗？",
+   "py": "jīng lǐ de yóu jiàn nǐ shōu dào le ma",
+   "vi": "Bạn nhận được email của quản lý chưa?"
+  },
+  {
+   "zh": "对，可是名单还没完成，怎么办？",
+   "py": "duì kě shì míng dān hái méi wán chéng zěn me bàn",
+   "vi": "Đúng, nhưng danh sách chưa xong, làm thế nào bây giờ?"
+  },
+  {
+   "zh": "太好了！会议几点结束？",
+   "py": "tài hǎo le huì yì jǐ diǎn jié shù",
+   "vi": "Tốt quá! Mấy giờ họp xong?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "办",
+   "hint": "Bốn nét: 力 với hai chấm hai bên."
+  },
+  {
+   "zh": "名",
+   "hint": "夕 trên 口."
+  },
+  {
+   "zh": "收",
+   "hint": "Sáu nét, bên phải là 攵."
+  }
+ ]
+}

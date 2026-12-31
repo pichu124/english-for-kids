@@ -209,3 +209,27 @@ legend { font-weight: 700; padding: 0; }
 .extra { margin: 0 0 12px; }
 .extra summary { min-height: 46px; display: list-item; padding: 10px 0; color: var(--accent); cursor: pointer; }
 .extra li { display: grid; grid-template-columns: minmax(96px, auto) 1fr; gap: 14px; align-items: end; padding: 6px 0; }
+
+/* readings, role plays, typing */
+.also { display: grid; gap: 10px; margin: 16px 0; }
+.item .lead .han { font-size: 1.7rem; font-weight: 400; }
+.reading .line { border-left-color: var(--line); }
+.peek { border: 0; padding: 0; background: transparent; text-align: left; display: grid; gap: 4px; }
+.reading .line:not(.show) .vi, .reading .line:not(.show) .hz i { display: none; }
+.reading .hz .ch { min-width: 0; padding: 0 .04em; border-bottom: 0; }
+.reading .show .hz .ch { padding: 0 .12em; }
+.desk { display: grid; gap: 12px; }
+.want { text-align: center; }
+.want small { display: block; font-weight: 400; }
+.desk .opt .hz { justify-content: center; }
+.desk .opt .hz b { font-size: 1.35rem; }
+.desk .mic { width: 104px; height: 104px; }
+.desk .foot { margin-top: 0; }
+.typed { min-height: 48px; padding: 8px 14px; border-bottom: 2px solid var(--accent); font-size: 1.4rem; letter-spacing: .04em; text-align: center; white-space: pre; }
+.cands { display: flex; gap: 4px; overflow-x: auto; min-height: 58px; align-items: center; }
+.cand { flex: none; min-width: 54px; min-height: 52px; padding: 4px 12px; border: 0; border-radius: 10px; background: var(--sheet); }
+.keys { display: grid; gap: 8px; }
+.keys > div { display: flex; justify-content: center; gap: 4px; }
+.key { flex: 1 1 0; max-width: 50px; height: 50px; padding: 0; border: 0; border-radius: 8px; background: var(--sheet); font-size: 1.25rem; box-shadow: 0 1px 0 var(--line); }
+.key.wide { max-width: 70px; flex-grow: 1.5; display: grid; place-items: center; }
+.key:active { background: #d5e4df; }

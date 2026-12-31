@@ -1,0 +1,242 @@
+# n1|Gọi món ở quán nhỏ|点菜|13|Bạn vào một quán sủi cảo buổi trưa.|Chủ quán,f
+T 你好，请坐！你想吃什么？|Xin chào, mời ngồi! Bạn muốn ăn gì?
+Y Gọi hai mươi cái sủi cảo|我要二十个饺子。|Tôi lấy hai mươi cái sủi cảo.
+N 我二十岁。|Câu này nói tuổi: tôi hai mươi tuổi.
+N 我不要饺子。|Thế này là không lấy sủi cảo.
+T 好的。喝点儿什么？|Vâng. Bạn uống gì không?
+Y Xin một cốc nước|我要一杯水，谢谢。|Tôi lấy một cốc nước, cảm ơn.
+N 我不喝水，谢谢。|Câu này là từ chối nước.
+N 你喝什么？|Câu này hỏi lại người ta uống gì.
+T 饺子来了！好吃吗？|Sủi cảo đây! Ngon không?
+Y Khen ngon|真好吃！|Ngon thật!
+N 真好看！|好看 là đẹp mắt, khen món ăn thì nói 好吃.
+N 不好吃。|Chê thẳng thế này thì chủ quán buồn đấy.
+T 谢谢！还要别的吗？|Cảm ơn! Còn cần gì nữa không?
+Y Nói không cần, hỏi tổng cộng bao nhiêu|不要了。一共多少钱？|Thôi ạ. Tổng cộng bao nhiêu tiền?
+N 不要了。你几岁？|Hỏi tuổi chủ quán thì lạ lắm.
+N 太贵了！|Chưa nghe giá mà đã chê đắt.
+T 一共二十五块。|Tổng cộng hai mươi lăm tệ.
+Y Đưa tiền và chào|给你钱。再见！|Gửi bạn tiền. Tạm biệt!
+N 我没有钱。|Câu này là tôi không có tiền.
+N 不客气。|不客气 là để đáp lại lời cảm ơn.
+X 杯|bēi|bôi|cốc
+X 别的|bié de|biệt đích|cái khác
+X 给|gěi|cấp|đưa, cho
+X 一共|yí gòng|nhất cộng|tổng cộng
+# n2|Mua áo và mặc cả|买衣服|17|Bạn thích một chiếc áo ở chợ.|Người bán,f
+T 您好，喜欢哪件？|Chào chị, chị thích cái nào?
+Y Hỏi cái áo này bao nhiêu tiền|这件衣服多少钱？|Cái áo này bao nhiêu tiền?
+N 这件衣服几点？|几点 là mấy giờ.
+N 这件衣服是谁的？|Câu này hỏi áo của ai.
+T 两百块，很漂亮！|Hai trăm tệ, đẹp lắm!
+Y Chê đắt, xin bớt|太贵了，便宜一点儿吧。|Đắt quá, bớt chút đi.
+N 太便宜了，我要两件。|Khen rẻ thì khó mà mặc cả.
+N 我没有衣服。|Câu này là tôi không có quần áo.
+T 那一百八，可以吗？|Thế một trăm tám, được không?
+Y Trả giá một trăm năm mươi|一百五，可以吗？|Một trăm rưỡi được không?
+N 一百八，太少了。|少 là ít, nói thế thành chê giá thấp.
+N 一百五十岁？|岁 là tuổi, tiền thì dùng 块.
+T 好吧，一百五给您！|Thôi được, một trăm rưỡi để cho chị!
+Y Hỏi có cỡ to hơn một chút không|有大一点儿的吗？|Có cái to hơn một chút không?
+N 你多大？|Câu này hỏi tuổi.
+N 我的家很大。|Câu này nói nhà tôi rất to.
+T 有，给您。穿一下看看{kan}。|Có, đây ạ. Chị mặc thử xem.
+Y Khen đẹp lắm, nói sẽ mua|很好看，我买了。|Đẹp lắm, tôi mua.
+N 很好听，我买了。|好听 là nghe hay, áo thì 好看.
+N 很好看，我卖了。|卖 là bán. Mua là 买, thanh 3.
+X 看看|kàn kan|khán khán|xem thử
+X 一下|yí xià|nhất hạ|một chút
+# n3|Đi taxi|坐出租车|23|Bạn vừa ra khỏi ga và gọi một chiếc taxi.|Tài xế,m
+T 您好，去哪儿？|Chào chị, đi đâu ạ?
+Y Nói muốn đến ga tàu|师傅，我去火车站。|Bác tài, tôi đến ga tàu.
+N 师傅，你去哪儿？|Thành ra hỏi tài xế đi đâu.
+N 我在火车站。|Câu này là tôi đang ở ga.
+T 好的。您几点的火车？|Được. Tàu của chị mấy giờ?
+Y Tàu ba giờ, xin đi nhanh một chút|三点的，请快一点儿。|Ba giờ, xin đi nhanh một chút.
+N 三点的，请慢一点儿。|慢 là chậm, coi chừng lỡ tàu.
+N 三个小时。|Câu này là ba tiếng, không phải ba giờ.
+T 没问题。现在路上车不多。|Không vấn đề. Giờ đường ít xe.
+Y Hỏi từ đây đến đó có xa không|从这儿到火车站远吗？|Từ đây đến ga có xa không?
+N 火车站大吗？|Câu này hỏi ga có to không.
+N 火车票贵吗？|Câu này hỏi vé tàu có đắt không.
+T 不远，十分钟就到。|Không xa, mười phút là đến.
+Y Bảo dừng ở phía trước|请在前面停车。|Xin dừng xe ở phía trước.
+N 请在前面开车。|开车 là lái xe, dừng xe là 停车.
+N 请在后面上车。|Câu này là lên xe ở phía sau.
+T 到了，三十二块。|Đến rồi, ba mươi hai tệ.
+Y Hỏi trả bằng điện thoại được không|可以用手机付钱吗？|Trả bằng điện thoại được không?
+N 你的手机多少钱？|Câu này hỏi điện thoại của tài xế giá bao nhiêu.
+N 我可以打电话吗？|Câu này xin gọi điện thoại.
+X 师傅|shī fu|sư phụ|bác tài, anh thợ
+X 停车|tíng chē|đình xa|dừng xe
+X 用|yòng|dụng|dùng
+X 付钱|fù qián|phó tiền|trả tiền
+X 从|cóng|tòng|từ
+# n4|Nhận phòng khách sạn|在酒店|28|Bạn đến quầy lễ tân lúc tối.|Lễ tân,f
+T 晚上好！您有预订吗？|Chào buổi tối! Anh chị có đặt trước không?
+Y Nói đã đặt một phòng|我预订了一个房间。|Tôi đã đặt một phòng.
+N 我想买一个房间。|买 là mua đứt cả căn phòng đấy.
+N 我没有房间。|Câu này là tôi không có phòng.
+T 好的，请问您姓什么？|Vâng, xin hỏi anh chị họ gì?
+Y Nói họ Nguyễn, đưa hộ chiếu|我姓阮，这是我的护照。|Tôi họ Nguyễn, đây là hộ chiếu của tôi.
+N 我叫医生，这是我的药。|Câu này nói về bác sĩ và thuốc.
+N 您贵姓？|Người ta vừa hỏi mình, giờ lại hỏi ngược lại.
+T 您住两个晚上，对吗？|Anh chị ở hai đêm đúng không?
+Y Xác nhận và hỏi mấy giờ ăn sáng|对。早饭几点开始？|Đúng. Mấy giờ bắt đầu bữa sáng?
+N 对。早饭多少个？|Hỏi giờ thì dùng 几点.
+N 不对，我住两年。|Ở khách sạn hai năm thì lâu quá.
+T 七点到十点。您的房间在八楼。|Bảy giờ đến mười giờ. Phòng ở tầng tám.
+Y Hỏi có mạng Wi-Fi không|房间里有无线网吗？|Trong phòng có Wi-Fi không?
+N 房间里有几个人？|Câu này hỏi trong phòng có mấy người.
+N 我不喜欢上网。|Câu này là tôi không thích lên mạng.
+T 有，密码在桌子上。|Có, mật khẩu ở trên bàn.
+Y Cảm ơn và nhờ gọi taxi sáng mai|谢谢！明天早上可以帮我叫出租车吗？|Cảm ơn! Sáng mai gọi giúp tôi taxi được không?
+N 谢谢！你会开出租车吗？|Câu này hỏi lễ tân có biết lái taxi không.
+N 我帮你叫出租车吧。|Thành ra mình gọi giúp lễ tân.
+X 预订|yù dìng|dự đính|đặt trước
+X 阮|ruǎn|Nguyễn|họ Nguyễn
+X 护照|hù zhào|hộ chiếu|hộ chiếu
+X 楼|lóu|lâu|tầng, toà nhà
+X 无线网|wú xiàn wǎng|vô tuyến võng|Wi-Fi
+X 密码|mì mǎ|mật mã|mật khẩu
+X 帮|bāng|bang|giúp
+# n5|Ở phòng khám|看病|34|Bạn thấy không khoẻ và đi khám.|Bác sĩ,m
+T 你好，你哪里不舒服？|Chào bạn, bạn khó chịu ở đâu?
+Y Nói đau đầu, rất mệt|我头疼，也很累。|Tôi đau đầu, cũng rất mệt.
+N 我的头很大。|Câu này là đầu tôi rất to.
+N 我很舒服。|舒服 là dễ chịu, vậy thì đâu cần khám.
+T 什么时候开始的？|Bắt đầu từ lúc nào?
+Y Từ tối hôm qua|从昨天晚上开始。|Bắt đầu từ tối qua.
+N 明天晚上。|Ngày mai thì chưa xảy ra.
+N 两点的火车。|Câu này nói về giờ tàu.
+T 你吃药了吗？|Bạn uống thuốc chưa?
+Y Chưa uống thuốc|还没吃药。|Tôi chưa uống thuốc.
+N 我不吃饭。|Bác sĩ hỏi thuốc, không hỏi cơm.
+N 药很便宜。|Câu này nói thuốc rẻ.
+T 这个药一天吃三次，饭后吃。|Thuốc này một ngày uống ba lần, uống sau ăn.
+Y Nhờ bác sĩ nói chậm lại một lần nữa|对不起，请再说一次，慢一点儿。|Xin lỗi, xin nói lại một lần, chậm một chút.
+N 对不起，请别说了。|别说了 là đừng nói nữa, nghe rất cáu.
+N 请再吃一次。|Câu này là xin ăn lại một lần nữa.
+T 没关系。三次，早上、中午、晚上，饭后吃。|Không sao. Ba lần, sáng, trưa, tối, uống sau ăn.
+Y Nói đã hiểu và cảm ơn bác sĩ|我听懂了，谢谢医生！|Tôi hiểu rồi, cảm ơn bác sĩ!
+N 我听错了，再见！|听错 là nghe nhầm.
+N 我看见了，不客气！|不客气 là câu đáp lại lời cảm ơn.
+# n6|Hẹn bạn đi chơi|约朋友|34|Bạn gọi cho Vương Minh rủ đi xem phim.|Vương Minh,m
+T 喂，你好！|A lô, xin chào!
+Y Tự giới thiệu và hỏi có rảnh không|喂，我是阿兰。你明天有时间吗？|A lô, tôi là Lan. Mai bạn có thời gian không?
+N 喂，你是阿兰吗？|Bạn mới là Lan chứ.
+N 喂，现在几点？|Gọi điện chỉ để hỏi giờ thì hơi lạ.
+T 有啊，什么事？|Có chứ, chuyện gì thế?
+Y Rủ cùng đi xem phim|我们一起去看电影吧！|Mình cùng đi xem phim đi!
+N 我昨天看了电影。|Câu này kể chuyện hôm qua, không phải lời rủ.
+N 你别看电影。|Câu này là cấm bạn xem phim.
+T 好啊！几点见？|Hay đấy! Mấy giờ gặp?
+Y Bảy giờ tối, ở cửa rạp|晚上七点，在电影院门口见。|Bảy giờ tối, gặp ở cửa rạp phim.
+N 晚上七点，在我家睡觉。|Câu này là bảy giờ tối ngủ ở nhà tôi.
+N 七个电影院。|Câu này là bảy cái rạp phim.
+T 七点太早了，我六点半才下班。|Bảy giờ sớm quá, sáu rưỡi tôi mới tan làm.
+Y Đề nghị đổi sang tám giờ|那八点怎么样？|Thế tám giờ thì sao?
+N 那六点怎么样？|Sáu rưỡi bạn ấy mới tan làm, sáu giờ thì càng không kịp.
+N 那我不去了。|Vừa rủ xong mà bỏ thì phũ quá.
+T 可以，八点见！|Được, tám giờ gặp!
+Y Chào, hẹn mai gặp|好，明天见！|Được, mai gặp!
+N 好，昨天见！|昨天 là hôm qua.
+N 好久不见！|Câu này dùng khi lâu rồi mới gặp lại.
+X 才|cái|tài|mới (muộn)
+X 好久|hǎo jiǔ|hảo cửu|rất lâu
+X 约|yuē|ước|hẹn
+# n7|Lạc đường|问路|38|Bạn không tìm thấy ngân hàng.|Người đi đường,f
+Y Chào và hỏi gần đây có ngân hàng không|不好意思，请问附近有银行吗？|Xin lỗi, cho hỏi gần đây có ngân hàng không ạ?
+N 喂！银行在哪儿！|Gọi trống không thế này rất bất lịch sự.
+N 请问，你是银行吗？|Câu này hỏi người ta có phải ngân hàng không.
+T 有，一直往前走，到路口往左走。|Có, đi thẳng, đến ngã tư thì rẽ trái.
+Y Hỏi lại cho chắc: đến ngã tư rẽ trái, đúng không|到路口往左走，对吗？|Đến ngã tư rẽ trái đúng không ạ?
+N 到路口往右走，对吗？|右 là phải. Người ta vừa nói 左.
+N 我不走。|Câu này là tôi không đi.
+T 对，过{guò}了马路就看见了。|Đúng, sang đường là thấy.
+Y Hỏi đi bộ mất bao lâu|走路要多长时间？|Đi bộ mất bao lâu?
+N 走路多少钱？|Đi bộ thì không mất tiền.
+N 你走路吗？|Câu này hỏi người ta có đi bộ không.
+T 五分钟左右，很近。|Khoảng năm phút, gần lắm.
+Y Cảm ơn|太谢谢您了！|Cảm ơn chị nhiều lắm!
+N 没关系！|没关系 là để đáp lại lời xin lỗi.
+N 您太远了！|Câu này nói người ta ở xa quá.
+T 不客气，慢走！|Không có gì, đi cẩn thận nhé!
+X 左右|zuǒ yòu|tả hữu|khoảng
+X 慢走|màn zǒu|mạn tẩu|đi cẩn thận nhé (lời tiễn)
+# n8|Trả lại hàng|退换|45|Đôi giày mua hôm qua bị chật.|Người bán,m
+T 您好，需要帮忙吗？|Chào chị, chị cần giúp gì không ạ?
+Y Nói đôi giày mua hôm qua hơi nhỏ|这双鞋是昨天买的，有点儿小。|Đôi giày này mua hôm qua, hơi nhỏ.
+N 这双鞋昨天很小。|Thành ra hôm qua đôi giày bé, hôm nay thì không.
+N 我昨天买了一双小鞋，很合适。|合适 là vừa rồi, vậy thì đổi làm gì.
+T 您想换一双还是退钱？|Chị muốn đổi đôi khác hay lấy lại tiền?
+Y Muốn đổi đôi to hơn một chút|我想换一双大一点儿的。|Tôi muốn đổi đôi to hơn một chút.
+N 我想换一双小一点儿的。|小 là nhỏ, đổi thế thì còn chật hơn.
+N 我想换钱。|换钱 là đổi ngoại tệ.
+T 好的。这个颜色没有大的了，黑色的行吗？|Vâng. Màu này hết cỡ to, màu đen được không ạ?
+Y Nói cũng được, xin thử|也可以，我试一下。|Cũng được, tôi thử một chút.
+N 也可以，我吃一下。|Giày thì thử (试), không ăn (吃).
+N 我不喜欢你。|Câu này là tôi không thích anh.
+T 怎么样？合适吗？|Thế nào ạ? Có vừa không?
+Y Rất vừa, hỏi giá có bằng đôi cũ không|很合适。跟那双一样贵吗？|Rất vừa. Giá có bằng đôi kia không?
+N 很合适。跟那双一样高吗？|高 là cao, hỏi giá thì dùng 贵.
+N 不合适。再见！|Vừa rồi mà lại bảo không.
+T 一样，不用再付钱。|Bằng nhau, không cần trả thêm.
+Y Cảm ơn, khen phục vụ tốt|谢谢，你们的服务真好！|Cảm ơn, phục vụ của các bạn tốt thật!
+N 谢谢，你们真贵！|Câu này là các anh đắt thật.
+N 欢迎再来！|Đây là câu người bán nói với khách.
+X 需要|xū yào|nhu yếu|cần
+X 退|tuì|thoái|trả lại
+X 行|xíng|hành|được
+X 付钱|fù qián|phó tiền|trả tiền
+X 退换|tuì huàn|thoái hoán|đổi trả
+# n9|Xin nghỉ phép|请假|52|Con bạn ốm, bạn xin quản lý cho nghỉ.|Quản lý,f
+T 请进！有什么事吗？|Mời vào! Có việc gì không?
+Y Chào quản lý, xin nghỉ một ngày mai|经理，我明天想请一天假{jià}。|Chị ơi, mai tôi muốn xin nghỉ một ngày.
+N 经理，明天你请客。|请客 là mời ăn, khác 请假 là xin nghỉ.
+N 我明天不来了！|Báo cộc lốc thế này thì khó được duyệt.
+T 怎么了？身体不舒服吗？|Sao thế? Không khoẻ à?
+Y Con sốt, phải đưa đi viện|我孩子发烧了，我要带他去医院。|Con tôi bị sốt, tôi phải đưa cháu đi viện.
+N 我孩子放学了，我要带他去公园。|Lý do này nghe chưa được cấp bách lắm.
+N 我发现了一个孩子。|Câu này là tôi phát hiện một đứa bé.
+T 真让人担心。明天下午的会议怎么办？|Lo thật đấy. Cuộc họp chiều mai thì sao?
+Y Đồng nghiệp sẽ họp thay, email đã gửi cho người đó|小王替我参加，邮件我已经发给他了。|Tiểu Vương dự thay tôi, email tôi gửi cho cậu ấy rồi.
+N 会议很有意思。|Không trả lời vào câu hỏi.
+N 我不知道，你解决吧。|Đẩy việc cho quản lý thì không ổn.
+T 好，我同意。好好儿照顾孩子。|Được, tôi đồng ý. Chăm cháu cho tốt nhé.
+Y Cảm ơn, hứa ngày kia đi làm lại|谢谢经理，我后天就来上班。|Cảm ơn chị, ngày kia tôi đi làm lại.
+N 谢谢经理，我前天来上班。|前天 là hôm kia, ngày kia là 后天.
+N 谢谢经理，我明年来上班。|Nghỉ hẳn một năm thì lâu quá.
+X 替|tì|thế|thay cho
+X 好好儿|hǎo hāo r|hảo hảo nhi|cho tốt, đàng hoàng
+X 后天|hòu tiān|hậu thiên|ngày kia
+X 前天|qián tiān|tiền thiên|hôm kia
+X 一天|yì tiān|nhất thiên|một ngày
+# n10|Phỏng vấn xin việc|面试|60|Bạn phỏng vấn ở một công ty Trung Quốc.|Giám đốc,m
+T 请先介绍一下自己。|Xin giới thiệu bản thân trước.
+Y Nói tên, đến từ Việt Nam, học tiếng Trung hai năm|您好，我叫阿兰，来自越南，学了两年汉语。|Chào anh, tôi tên Lan, đến từ Việt Nam, học tiếng Trung hai năm.
+N 我叫阿兰，今天很累。|Kể mệt lúc phỏng vấn thì mất điểm.
+N 您好，请介绍一下您自己。|Người ta đang hỏi mình.
+T 你为什么对我们公司感兴趣？|Vì sao bạn quan tâm đến công ty chúng tôi?
+Y Công ty phát triển nhanh, muốn có thêm cơ hội học hỏi|因为贵公司发展得很快，我能学到很多东西。|Vì quý công ty phát triển nhanh, tôi học được nhiều điều.
+N 因为公司离我家很近。|Có thể là thật, nhưng chưa phải lý do hay.
+N 因为贵公司的东西很贵。|贵公司 là quý công ty, còn 很贵 là đắt.
+T 你以前做过什么工作？|Trước đây bạn từng làm việc gì?
+Y Từng làm ở ngân hàng ba năm|我在银行工作过三年，主要做客户服务。|Tôi từng làm ở ngân hàng ba năm, chủ yếu chăm sóc khách hàng.
+N 我去过银行三次。|Câu này là tôi từng đến ngân hàng ba lần.
+N 我以后想休息。|以后 là sau này, câu hỏi là 以前.
+T 如果工作很忙，你怎么办？|Nếu công việc rất bận, bạn làm thế nào?
+Y Làm việc quan trọng trước, cần thì nhờ đồng nghiệp|我会先做重要的事，需要的话，请同事帮忙。|Tôi sẽ làm việc quan trọng trước, nếu cần thì nhờ đồng nghiệp giúp.
+N 我会马上请假。|请假 là xin nghỉ.
+N 忙的话，我就不做了。|Câu này là bận thì tôi không làm nữa.
+T 很好。你有问题想问我吗？|Tốt lắm. Bạn có câu hỏi gì cho tôi không?
+Y Hỏi khi nào có kết quả|请问，什么时候能知道结果？|Xin hỏi, khi nào thì biết kết quả ạ?
+N 没有，再见！|Nên hỏi lại một câu để tỏ ra quan tâm.
+N 你什么时候结婚？|Hỏi chuyện cưới xin của giám đốc là quá riêng tư.
+T 下周我们给你打电话。谢谢你来！|Tuần sau chúng tôi sẽ gọi cho bạn. Cảm ơn bạn đã đến!
+X 贵公司|guì gōng sī|quý công ty|quý công ty
+X 客户|kè hù|khách hộ|khách hàng
+X 结果|jié guǒ|kết quả|kết quả
+X 面试|miàn shì|diện thí|phỏng vấn
+X 学到|xué dào|học đáo|học được
+X 下周|xià zhōu|hạ chu|tuần sau

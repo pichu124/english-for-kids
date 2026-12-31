@@ -1,0 +1,352 @@
+{
+ "id": "59",
+ "level": 3,
+ "title": "用这个方法很简单",
+ "titlePy": "yòng zhè gè fāng fǎ hěn jiǎn dān",
+ "titleVi": "Cách làm và ý kiến",
+ "goal": "Chỉ cách làm, nói dễ khó, cần hay không.",
+ "scene": "Tiểu Mỹ hỏi Lan bí quyết nhớ chữ Hán.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你是怎样记汉字的？对我来说太难了。",
+   "py": "nǐ shì zěn yàng jì hàn zì de duì wǒ lái shuō tài nán le",
+   "vi": "Bạn nhớ chữ Hán bằng cách nào? Với tớ khó quá."
+  },
+  {
+   "who": "B",
+   "zh": "其实很容易，我用一个简单的方法。",
+   "py": "qí shí hěn róng yì wǒ yòng yí gè jiǎn dān de fāng fǎ",
+   "vi": "Thật ra dễ mà, tớ dùng một cách đơn giản."
+  },
+  {
+   "who": "A",
+   "zh": "真的？快告诉我！",
+   "py": "zhēn de kuài gào su wǒ",
+   "vi": "Thật à? Mau nói tớ nghe!"
+  },
+  {
+   "who": "B",
+   "zh": "先懂得每个部分的意思，再写三遍，当然还要常复习。",
+   "py": "xiān dǒng de měi gè bù fen de yì si zài xiě sān biàn dāng rán hái yào cháng fù xí",
+   "vi": "Hiểu nghĩa từng phần trước, rồi viết ba lượt, đương nhiên còn phải ôn thường xuyên."
+  },
+  {
+   "who": "A",
+   "zh": "看来复习最重要。用手机练方便吗？",
+   "py": "kàn lái fù xí zuì zhòng yào yòng shǒu jī liàn fāng biàn ma",
+   "vi": "Xem ra ôn tập là quan trọng nhất. Luyện bằng điện thoại có tiện không?"
+  },
+  {
+   "who": "B",
+   "zh": "很方便，坐车的时候也能学。",
+   "py": "hěn fāng biàn zuò chē de shí hou yě néng xué",
+   "vi": "Tiện lắm, lúc đi xe cũng học được."
+  }
+ ],
+ "words": [
+  {
+   "zh": "方法",
+   "py": "fāng fǎ",
+   "hv": "phương pháp",
+   "vi": "phương pháp, cách",
+   "ex": {
+    "zh": "这个方法很好。",
+    "py": "zhè gè fāng fǎ hěn hǎo",
+    "vi": "Phương pháp này rất hay."
+   }
+  },
+  {
+   "zh": "简单",
+   "py": "jiǎn dān",
+   "hv": "giản đơn",
+   "vi": "đơn giản",
+   "ex": {
+    "zh": "这个问题很简单。",
+    "py": "zhè gè wèn tí hěn jiǎn dān",
+    "vi": "Câu hỏi này rất đơn giản."
+   }
+  },
+  {
+   "zh": "容易",
+   "py": "róng yì",
+   "hv": "dung dị",
+   "vi": "dễ",
+   "ex": {
+    "zh": "汉语不容易。",
+    "py": "hàn yǔ bù róng yì",
+    "vi": "Tiếng Trung không dễ."
+   }
+  },
+  {
+   "zh": "方便",
+   "py": "fāng biàn",
+   "hv": "phương tiện",
+   "vi": "thuận tiện",
+   "ex": {
+    "zh": "坐地铁很方便。",
+    "py": "zuò dì tiě hěn fāng biàn",
+    "vi": "Đi tàu điện ngầm rất tiện."
+   },
+   "note": "Bẫy: không phải \"phương tiện đi lại\" mà là tiện lợi."
+  },
+  {
+   "zh": "重要",
+   "py": "zhòng yào",
+   "hv": "trọng yếu",
+   "vi": "quan trọng",
+   "ex": {
+    "zh": "健康最重要。",
+    "py": "jiàn kāng zuì zhòng yào",
+    "vi": "Sức khoẻ quan trọng nhất."
+   }
+  },
+  {
+   "zh": "当然",
+   "py": "dāng rán",
+   "hv": "đương nhiên",
+   "vi": "tất nhiên",
+   "ex": {
+    "zh": "当然可以！",
+    "py": "dāng rán kě yǐ",
+    "vi": "Tất nhiên là được!"
+   }
+  },
+  {
+   "zh": "看来",
+   "py": "kàn lái",
+   "hv": "khán lai",
+   "vi": "xem ra",
+   "ex": {
+    "zh": "看来他不来了。",
+    "py": "kàn lái tā bù lái le",
+    "vi": "Xem ra anh ấy không đến nữa."
+   }
+  },
+  {
+   "zh": "懂得",
+   "py": "dǒng de",
+   "hv": "đổng đắc",
+   "vi": "hiểu, biết",
+   "ex": {
+    "zh": "他懂得照顾别人。",
+    "py": "tā dǒng de zhào gu bié ren",
+    "vi": "Anh ấy biết chăm sóc người khác."
+   }
+  },
+  {
+   "zh": "怎样",
+   "py": "zěn yàng",
+   "hv": "chẩm dạng",
+   "vi": "thế nào, cách nào",
+   "ex": {
+    "zh": "这个字怎样写？",
+    "py": "zhè gè zì zěn yàng xiě",
+    "vi": "Chữ này viết thế nào?"
+   }
+  },
+  {
+   "zh": "加",
+   "py": "jiā",
+   "hv": "gia",
+   "vi": "thêm, cộng",
+   "ex": {
+    "zh": "咖啡里加点儿牛奶。",
+    "py": "kā fēi lǐ jiā diǎn r niú nǎi",
+    "vi": "Thêm chút sữa vào cà phê."
+   }
+  },
+  {
+   "zh": "中",
+   "py": "zhōng",
+   "hv": "trung",
+   "vi": "trong, giữa",
+   "ex": {
+    "zh": "他在学习中遇到了问题。",
+    "py": "tā zài xué xí zhōng yù dào le wèn tí",
+    "vi": "Trong học tập anh ấy gặp vấn đề."
+   }
+  },
+  {
+   "zh": "声",
+   "py": "shēng",
+   "hv": "thanh",
+   "vi": "tiếng, thanh điệu",
+   "ex": {
+    "zh": "请大声说。",
+    "py": "qǐng dà shēng shuō",
+    "vi": "Xin nói to lên."
+   }
+  },
+  {
+   "zh": "室",
+   "py": "shì",
+   "hv": "thất",
+   "vi": "phòng",
+   "ex": {
+    "zh": "教室里没有人。",
+    "py": "jiào shì lǐ méi yǒu rén",
+    "vi": "Trong lớp không có ai."
+   }
+  },
+  {
+   "zh": "园",
+   "py": "yuán",
+   "hv": "viên",
+   "vi": "vườn, khu",
+   "ex": {
+    "zh": "孩子在动物园玩。",
+    "py": "hái zi zài dòng wù yuán wán",
+    "vi": "Bọn trẻ chơi trong sở thú."
+   }
+  },
+  {
+   "zh": "子",
+   "py": "zǐ",
+   "hv": "tử",
+   "vi": "con; hậu tố của danh từ",
+   "ex": {
+    "zh": "“子”是孩子的意思。",
+    "py": "zǐ shì hái zi de yì si",
+    "vi": "\"Tử\" có nghĩa là con."
+   },
+   "note": "Đứng cuối từ thì đọc nhẹ zi: 桌子, 房子, 裙子."
+  }
+ ],
+ "extra": [
+  {
+   "zh": "部分",
+   "py": "bù fen",
+   "hv": "bộ phận",
+   "vi": "phần"
+  },
+  {
+   "zh": "来说",
+   "py": "lái shuō",
+   "hv": "lai thuyết",
+   "vi": "(对…来说) đối với… mà nói"
+  },
+  {
+   "zh": "汉字",
+   "py": "hàn zì",
+   "hv": "Hán tự",
+   "vi": "chữ Hán"
+  },
+  {
+   "zh": "教室",
+   "py": "jiào shì",
+   "hv": "giáo thất",
+   "vi": "lớp học"
+  }
+ ],
+ "grammar": {
+  "title": "对…来说 và chữ ghép từ quen",
+  "body": [
+   "**对 + ai + 来说** = đối với ai mà nói: **对**越南人**来说**，汉语不太难.",
+   "Biết một chữ là đoán được cả nhóm: 室 = phòng (教**室**, 办公**室**), 园 = khu, vườn (公**园**, 动物**园**, 校**园**), 员 = người (服务**员**, 运动**员**)."
+  ],
+  "examples": [
+   {
+    "zh": "对我来说，写字最难。",
+    "py": "duì wǒ lái shuō xiě zì zuì nán",
+    "vi": "Với tôi, viết chữ là khó nhất."
+   },
+   {
+    "zh": "对孩子来说，这个太贵了。",
+    "py": "duì hái zi lái shuō zhè gè tài guì le",
+    "vi": "Với trẻ con, cái này đắt quá."
+   },
+   {
+    "zh": "看来我们要走路了。",
+    "py": "kàn lái wǒ men yào zǒu lù le",
+    "vi": "Xem ra mình phải đi bộ rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___我来说，写字最难。",
+    "options": [
+     "对",
+     "把",
+     "向"
+    ],
+    "answer": "对",
+    "vi": "Với tôi, viết chữ là khó nhất."
+   },
+   {
+    "q": "\"Phòng\" trong 办公室 là chữ nào?",
+    "options": [
+     "室",
+     "园",
+     "员"
+    ],
+    "answer": "室",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "个",
+    "方法",
+    "很",
+    "简单"
+   ],
+   "end": "。",
+   "vi": "Cách này rất đơn giản."
+  },
+  {
+   "parts": [
+    "坐",
+    "地铁",
+    "很",
+    "方便"
+   ],
+   "end": "。",
+   "vi": "Đi tàu điện ngầm rất tiện."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你是怎样记汉字的？对我来说太难了。",
+   "py": "nǐ shì zěn yàng jì hàn zì de duì wǒ lái shuō tài nán le",
+   "vi": "Bạn nhớ chữ Hán bằng cách nào? Với tớ khó quá."
+  },
+  {
+   "zh": "其实很容易，我用一个简单的方法。",
+   "py": "qí shí hěn róng yì wǒ yòng yí gè jiǎn dān de fāng fǎ",
+   "vi": "Thật ra dễ mà, tớ dùng một cách đơn giản."
+  },
+  {
+   "zh": "看来复习最重要。用手机练方便吗？",
+   "py": "kàn lái fù xí zuì zhòng yào yòng shǒu jī liàn fāng biàn ma",
+   "vi": "Xem ra ôn tập là quan trọng nhất. Luyện bằng điện thoại có tiện không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "方",
+   "hint": "Bốn nét, chấm trên cùng viết trước."
+  },
+  {
+   "zh": "加",
+   "hint": "力 cạnh 口: dùng sức và lời."
+  },
+  {
+   "zh": "重",
+   "hint": "Chín nét, nét sổ xuyên giữa. Đọc zhòng là nặng, chóng là lặp lại."
+  }
+ ]
+}

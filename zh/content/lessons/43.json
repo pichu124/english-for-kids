@@ -1,0 +1,390 @@
+{
+ "id": "43",
+ "level": 3,
+ "title": "这双鞋大小合适吗？",
+ "titlePy": "zhè shuāng xié dà xiǎo hé shì ma",
+ "titleVi": "Thử quần áo, giày dép",
+ "goal": "Thử đồ, đổi cỡ, so giống và khác.",
+ "scene": "Lan thử đồ ở cửa hàng.",
+ "cast": {
+  "A": {
+   "name": "Người bán",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这双鞋大小合适吗？",
+   "py": "zhè shuāng xié dà xiǎo hé shì ma",
+   "vi": "Đôi giày này cỡ vừa không ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "有点儿小，我可以换大一点儿的吗？",
+   "py": "yǒu diǎn r xiǎo wǒ kě yǐ huàn dà yì diǎn r de ma",
+   "vi": "Hơi chật, tôi đổi đôi to hơn được không?"
+  },
+  {
+   "who": "A",
+   "zh": "可以。您再试一下这条裙子，蓝色的。",
+   "py": "kě yǐ nín zài shì yí xià zhè tiáo qún zi lán sè de",
+   "vi": "Được ạ. Chị thử thêm cái váy này, màu xanh."
+  },
+  {
+   "who": "B",
+   "zh": "这条跟那条黄色的一样长吗？",
+   "py": "zhè tiáo gēn nà tiáo huáng sè de yí yàng cháng ma",
+   "vi": "Cái này có dài bằng cái màu vàng kia không?"
+  },
+  {
+   "who": "A",
+   "zh": "一样长。您穿上像二十岁！",
+   "py": "yí yàng cháng nín chuān shàng xiàng èr shí suì",
+   "vi": "Dài bằng nhau ạ. Chị mặc vào trông như hai mươi tuổi!"
+  },
+  {
+   "who": "B",
+   "zh": "哈哈，那我买了。那件衬衫好像也不难看。",
+   "py": "hā hā nà wǒ mǎi le nà jiàn chèn shān hǎo xiàng yě bù nán kàn",
+   "vi": "Ha ha, vậy tôi mua. Cái áo sơ mi kia hình như cũng không xấu."
+  }
+ ],
+ "words": [
+  {
+   "zh": "鞋",
+   "py": "xié",
+   "hv": "hài",
+   "vi": "giày, dép",
+   "ex": {
+    "zh": "请在门口换鞋。",
+    "py": "qǐng zài mén kǒu huàn xié",
+    "vi": "Xin thay giày ở cửa."
+   }
+  },
+  {
+   "zh": "双",
+   "py": "shuāng",
+   "hv": "song",
+   "vi": "đôi",
+   "ex": {
+    "zh": "一双新鞋",
+    "py": "yì shuāng xīn xié",
+    "vi": "một đôi giày mới"
+   }
+  },
+  {
+   "zh": "衬衫",
+   "py": "chèn shān",
+   "hv": "sấn sam",
+   "vi": "áo sơ mi",
+   "ex": {
+    "zh": "他穿着白衬衫。",
+    "py": "tā chuān zhe bái chèn shān",
+    "vi": "Anh ấy mặc áo sơ mi trắng."
+   }
+  },
+  {
+   "zh": "裙子",
+   "py": "qún zi",
+   "hv": "quần tử",
+   "vi": "váy",
+   "ex": {
+    "zh": "这条裙子真漂亮。",
+    "py": "zhè tiáo qún zi zhēn piào liang",
+    "vi": "Cái váy này đẹp thật."
+   },
+   "note": "Bẫy: 裙子 là váy. Quần là 裤子."
+  },
+  {
+   "zh": "短裤",
+   "py": "duǎn kù",
+   "hv": "đoản khố",
+   "vi": "quần đùi, quần soóc",
+   "ex": {
+    "zh": "夏天我穿短裤。",
+    "py": "xià tiān wǒ chuān duǎn kù",
+    "vi": "Mùa hè tôi mặc quần soóc."
+   }
+  },
+  {
+   "zh": "大衣",
+   "py": "dà yī",
+   "hv": "đại y",
+   "vi": "áo khoác dài",
+   "ex": {
+    "zh": "冬天要穿大衣。",
+    "py": "dōng tiān yào chuān dà yī",
+    "vi": "Mùa đông phải mặc áo khoác."
+   }
+  },
+  {
+   "zh": "上衣",
+   "py": "shàng yī",
+   "hv": "thượng y",
+   "vi": "áo",
+   "ex": {
+    "zh": "这件上衣是新的。",
+    "py": "zhè jiàn shàng yī shì xīn de",
+    "vi": "Cái áo này mới."
+   }
+  },
+  {
+   "zh": "短",
+   "py": "duǎn",
+   "hv": "đoản",
+   "vi": "ngắn",
+   "ex": {
+    "zh": "她的头发很短。",
+    "py": "tā de tóu fa hěn duǎn",
+    "vi": "Tóc cô ấy rất ngắn."
+   }
+  },
+  {
+   "zh": "蓝",
+   "py": "lán",
+   "hv": "lam",
+   "vi": "màu xanh dương",
+   "ex": {
+    "zh": "今天的天真蓝！",
+    "py": "jīn tiān de tiān zhēn lán",
+    "vi": "Trời hôm nay xanh thật!"
+   }
+  },
+  {
+   "zh": "黄色",
+   "py": "huáng sè",
+   "hv": "hoàng sắc",
+   "vi": "màu vàng",
+   "ex": {
+    "zh": "我不喜欢黄色。",
+    "py": "wǒ bù xǐ huan huáng sè",
+    "vi": "Tôi không thích màu vàng."
+   }
+  },
+  {
+   "zh": "大小",
+   "py": "dà xiǎo",
+   "hv": "đại tiểu",
+   "vi": "cỡ, kích thước",
+   "ex": {
+    "zh": "大小正好。",
+    "py": "dà xiǎo zhèng hǎo",
+    "vi": "Cỡ vừa khít."
+   }
+  },
+  {
+   "zh": "合适",
+   "py": "hé shì",
+   "hv": "hợp thích",
+   "vi": "vừa, phù hợp",
+   "ex": {
+    "zh": "这件衣服很合适。",
+    "py": "zhè jiàn yī fu hěn hé shì",
+    "vi": "Bộ này rất vừa."
+   }
+  },
+  {
+   "zh": "试",
+   "py": "shì",
+   "hv": "thí",
+   "vi": "thử",
+   "ex": {
+    "zh": "我可以试一下吗？",
+    "py": "wǒ kě yǐ shì yí xià ma",
+    "vi": "Tôi thử một chút được không?"
+   }
+  },
+  {
+   "zh": "换",
+   "py": "huàn",
+   "hv": "hoán",
+   "vi": "đổi, thay",
+   "ex": {
+    "zh": "我想换钱。",
+    "py": "wǒ xiǎng huàn qián",
+    "vi": "Tôi muốn đổi tiền."
+   }
+  },
+  {
+   "zh": "一样",
+   "py": "yí yàng",
+   "hv": "nhất dạng",
+   "vi": "giống nhau, bằng nhau",
+   "ex": {
+    "zh": "我们的手机一样。",
+    "py": "wǒ men de shǒu jī yí yàng",
+    "vi": "Điện thoại của chúng tôi giống nhau."
+   }
+  },
+  {
+   "zh": "像",
+   "py": "xiàng",
+   "hv": "tượng",
+   "vi": "giống, trông như",
+   "ex": {
+    "zh": "你很像你妈妈。",
+    "py": "nǐ hěn xiàng nǐ mā ma",
+    "vi": "Bạn rất giống mẹ."
+   }
+  },
+  {
+   "zh": "好像",
+   "py": "hǎo xiàng",
+   "hv": "hảo tượng",
+   "vi": "hình như, giống như",
+   "ex": {
+    "zh": "好像要下雨了。",
+    "py": "hǎo xiàng yào xià yǔ le",
+    "vi": "Hình như sắp mưa."
+   }
+  },
+  {
+   "zh": "难看",
+   "py": "nán kàn",
+   "hv": "nan khán",
+   "vi": "xấu, khó coi",
+   "ex": {
+    "zh": "这个颜色太难看了。",
+    "py": "zhè gè yán sè tài nán kàn le",
+    "vi": "Màu này xấu quá."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "蓝色",
+   "py": "lán sè",
+   "hv": "lam sắc",
+   "vi": "màu xanh dương"
+  },
+  {
+   "zh": "白",
+   "py": "bái",
+   "hv": "bạch",
+   "vi": "trắng"
+  },
+  {
+   "zh": "正好",
+   "py": "zhèng hǎo",
+   "hv": "chính hảo",
+   "vi": "vừa khéo"
+  },
+  {
+   "zh": "哈哈",
+   "py": "hā hā",
+   "vi": "ha ha"
+  },
+  {
+   "zh": "差",
+   "py": "chà",
+   "hv": "sai",
+   "vi": "kém; thiếu"
+  }
+ ],
+ "grammar": {
+  "title": "Giống nhau và khác nhau: A 跟 B 一样",
+  "body": [
+   "**A 跟 B 一样** = giống nhau. Thêm tính từ: 我跟他**一样高** = tôi cao bằng anh ấy.",
+   "Phủ định: 不一样. Còn \"không cao bằng\" thì nói **A 没有 B 高**."
+  ],
+  "examples": [
+   {
+    "zh": "这件跟那件一样贵。",
+    "py": "zhè jiàn gēn nà jiàn yí yàng guì",
+    "vi": "Cái này đắt bằng cái kia."
+   },
+   {
+    "zh": "我没有哥哥高。",
+    "py": "wǒ méi yǒu gē ge gāo",
+    "vi": "Tôi không cao bằng anh trai."
+   },
+   {
+    "zh": "南方和北方的菜不一样。",
+    "py": "nán fāng hé běi fāng de cài bù yí yàng",
+    "vi": "Món miền Nam và miền Bắc khác nhau."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我跟他___高。",
+    "options": [
+     "一样",
+     "好像",
+     "差"
+    ],
+    "answer": "一样",
+    "vi": "Tôi cao bằng anh ấy."
+   },
+   {
+    "q": "我___他高。",
+    "options": [
+     "没有",
+     "不是",
+     "别"
+    ],
+    "answer": "没有",
+    "vi": "Tôi không cao bằng anh ấy."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "跟",
+    "他",
+    "一样",
+    "高"
+   ],
+   "end": "。",
+   "vi": "Tôi cao bằng anh ấy."
+  },
+  {
+   "parts": [
+    "我",
+    "可以",
+    "试",
+    "一下",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Tôi thử một chút được không?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这双鞋大小合适吗？",
+   "py": "zhè shuāng xié dà xiǎo hé shì ma",
+   "vi": "Đôi giày này cỡ vừa không ạ?"
+  },
+  {
+   "zh": "有点儿小，我可以换大一点儿的吗？",
+   "py": "yǒu diǎn r xiǎo wǒ kě yǐ huàn dà yì diǎn r de ma",
+   "vi": "Hơi chật, tôi đổi đôi to hơn được không?"
+  },
+  {
+   "zh": "这条跟那条黄色的一样长吗？",
+   "py": "zhè tiáo gēn nà tiáo huáng sè de yí yàng cháng ma",
+   "vi": "Cái này có dài bằng cái màu vàng kia không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "合",
+   "hint": "Sáu nét: cái nắp đậy vừa miệng 口."
+  },
+  {
+   "zh": "试",
+   "hint": "Bộ lời nói 讠 bên trái."
+  },
+  {
+   "zh": "换",
+   "hint": "Bộ tay 扌: dùng tay đổi."
+  }
+ ]
+}

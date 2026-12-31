@@ -2,8 +2,9 @@
 // @ts-expect-error node types are not part of the app's setup
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpoken, plainPy, search, sounds, toneOf, toneSets, withTone, wordOf, words } from '../zh/src/content';
+import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpoken, plainPy, readings, search, situations, sounds, toneOf, toneSets, withTone, wordOf, words } from '../zh/src/content';
 import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
+import { candidates, codeOf } from '../zh/src/typing';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
 import { addDays, get, known, reset, sanitize } from '../zh/src/store';
 // @ts-expect-error a plain script without types
@@ -56,6 +57,20 @@ describe('content', () => {
     const missing = (wanted() as { key: string }[]).filter((w) => !existsSync(`zh/public/audio/${fileFor(w.key)}`) || lines[w.key] !== address(w.key));
     expect(missing.map((w) => w.key)).toEqual([]);
     expect(readdirSync('zh/public/audio').filter((f: string) => f.endsWith('.mp3')).length).toBe(Object.keys(lines).length);
+  });
+});
+
+describe('beside the lessons', () => {
+  it('has readings and role plays with clear answers, each after a real lesson', () => {
+    for (const x of [...readings, ...situations]) expect(lessons.some((l) => l.id === String(x.after)), x.id).toBe(true);
+    for (const r of readings) for (const q of r.quiz) expect(new Set(q.options).size, q.q).toBe(3);
+    for (const s of situations) for (const t of s.turns) if (!t.they) { expect(t.no!.length).toBe(2); expect(new Set([t.say!.zh, ...t.no!.map((n) => n.zh)]).size).toBe(3); expect(t.no!.every((n) => n.why)).toBe(true); }
+  });
+  it('types every word: no tones, v for ü, first letters too', () => {
+    expect([codeOf('nǚ ér'), codeOf('nǐ hǎo'), codeOf('yì diǎn r')]).toEqual(['nver', 'nihao', 'yidianr']);
+    for (const w of words) expect(candidates(codeOf(w.py), words).map((x) => x.zh), w.zh).toContain(w.zh);
+    expect(candidates('zg', words).map((w) => w.zh)).toContain('中国');
+    expect([candidates('', words), candidates('zzz', words)]).toEqual([[], []]);
   });
 });
 

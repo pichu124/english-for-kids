@@ -43,6 +43,8 @@ export function wanted() {
     l.order.forEach((o) => add(o.parts.join('') + o.end));
     l.dialogue.forEach((d) => { add(d.zh); if (l.cast[d.who].v === 'm') add(d.zh, 'm'); });
   }
+  for (const r of json('zh/content/more/doc.json')) r.lines.forEach((x) => add(x.zh, r.v));
+  for (const s of json('zh/content/more/noi.json')) for (const t of s.turns) add((t.they ?? t.say).zh, t.they ? s.v : 'f');
   return [...out.values()];
 }
 export const fileFor = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12) + '.mp3';

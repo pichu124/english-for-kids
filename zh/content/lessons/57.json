@@ -1,0 +1,391 @@
+{
+ "id": "57",
+ "level": 3,
+ "title": "这两种有什么不同？",
+ "titlePy": "zhè liǎng zhǒng yǒu shén me bù tóng",
+ "titleVi": "So sánh và chọn lựa",
+ "goal": "Chọn đồ, nêu loại, ví dụ, ý kiến chung.",
+ "scene": "Lan chọn máy tính ở cửa hàng.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người bán",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这两种电脑有什么不同？",
+   "py": "zhè liǎng zhǒng diàn nǎo yǒu shén me bù tóng",
+   "vi": "Hai loại máy tính này khác gì nhau?"
+  },
+  {
+   "who": "B",
+   "zh": "这种比较便宜，那种更快。",
+   "py": "zhè zhǒng bǐ jiào pián yi nà zhǒng gèng kuài",
+   "vi": "Loại này khá rẻ, loại kia nhanh hơn."
+  },
+  {
+   "who": "A",
+   "zh": "一般人选择哪种？",
+   "py": "yì bān rén xuǎn zé nǎ zhǒng",
+   "vi": "Thường thì người ta chọn loại nào?"
+  },
+  {
+   "who": "B",
+   "zh": "根据需要选吧。比如，上网的话这种就行。",
+   "py": "gēn jù xū yào xuǎn ba bǐ rú shàng wǎng de huà zhè zhǒng jiù xíng",
+   "vi": "Chọn theo nhu cầu thôi. Ví dụ để lên mạng thì loại này là được."
+  },
+  {
+   "who": "A",
+   "zh": "我主要用它工作，有没有别的颜色？",
+   "py": "wǒ zhǔ yào yòng tā gōng zuò yǒu méi yǒu bié de yán sè",
+   "vi": "Tôi chủ yếu dùng để làm việc, có màu khác không?"
+  },
+  {
+   "who": "B",
+   "zh": "其他颜色大概下周到。您最好早点儿来。",
+   "py": "qí tā yán sè dà gài xià zhōu dào nín zuì hǎo zǎo diǎn r lái",
+   "vi": "Các màu khác khoảng tuần sau về. Chị tốt nhất là đến sớm."
+  }
+ ],
+ "words": [
+  {
+   "zh": "比较",
+   "py": "bǐ jiào",
+   "hv": "tỷ giảo",
+   "vi": "khá, tương đối; so sánh",
+   "ex": {
+    "zh": "今天比较冷。",
+    "py": "jīn tiān bǐ jiào lěng",
+    "vi": "Hôm nay khá lạnh."
+   }
+  },
+  {
+   "zh": "不同",
+   "py": "bù tóng",
+   "hv": "bất đồng",
+   "vi": "khác nhau",
+   "ex": {
+    "zh": "每个人都不同。",
+    "py": "měi gè rén dōu bù tóng",
+    "vi": "Mỗi người mỗi khác."
+   }
+  },
+  {
+   "zh": "种",
+   "py": "zhǒng",
+   "hv": "chủng",
+   "vi": "loại",
+   "ex": {
+    "zh": "这种茶很好喝。",
+    "py": "zhè zhǒng chá hěn hǎo hē",
+    "vi": "Loại trà này rất ngon."
+   }
+  },
+  {
+   "zh": "选",
+   "py": "xuǎn",
+   "hv": "tuyển",
+   "vi": "chọn",
+   "ex": {
+    "zh": "你选哪个？",
+    "py": "nǐ xuǎn nǎ gè",
+    "vi": "Bạn chọn cái nào?"
+   }
+  },
+  {
+   "zh": "选择",
+   "py": "xuǎn zé",
+   "hv": "tuyển trạch",
+   "vi": "lựa chọn",
+   "ex": {
+    "zh": "这是你的选择。",
+    "py": "zhè shì nǐ de xuǎn zé",
+    "vi": "Đây là lựa chọn của bạn."
+   }
+  },
+  {
+   "zh": "别的",
+   "py": "bié de",
+   "hv": "biệt đích",
+   "vi": "cái khác",
+   "ex": {
+    "zh": "还要别的吗？",
+    "py": "hái yào bié de ma",
+    "vi": "Còn cần gì khác không?"
+   }
+  },
+  {
+   "zh": "其他",
+   "py": "qí tā",
+   "hv": "kỳ tha",
+   "vi": "khác, còn lại",
+   "ex": {
+    "zh": "其他人在哪儿？",
+    "py": "qí tā rén zài nǎ r",
+    "vi": "Những người khác ở đâu?"
+   }
+  },
+  {
+   "zh": "一般",
+   "py": "yì bān",
+   "hv": "nhất ban",
+   "vi": "bình thường, nói chung",
+   "ex": {
+    "zh": "我一般六点下班。",
+    "py": "wǒ yì bān liù diǎn xià bān",
+    "vi": "Tôi thường tan làm lúc sáu giờ."
+   }
+  },
+  {
+   "zh": "常见",
+   "py": "cháng jiàn",
+   "hv": "thường kiến",
+   "vi": "thường gặp, phổ biến",
+   "ex": {
+    "zh": "这种鱼很常见。",
+    "py": "zhè zhǒng yú hěn cháng jiàn",
+    "vi": "Loại cá này rất phổ biến."
+   }
+  },
+  {
+   "zh": "常用",
+   "py": "cháng yòng",
+   "hv": "thường dụng",
+   "vi": "thường dùng",
+   "ex": {
+    "zh": "这是一个常用词。",
+    "py": "zhè shì yí gè cháng yòng cí",
+    "vi": "Đây là một từ thường dùng."
+   }
+  },
+  {
+   "zh": "主要",
+   "py": "zhǔ yào",
+   "hv": "chủ yếu",
+   "vi": "chủ yếu, chính",
+   "ex": {
+    "zh": "主要的问题是钱。",
+    "py": "zhǔ yào de wèn tí shì qián",
+    "vi": "Vấn đề chính là tiền."
+   }
+  },
+  {
+   "zh": "比如",
+   "py": "bǐ rú",
+   "hv": "tỷ như",
+   "vi": "ví dụ",
+   "ex": {
+    "zh": "我喜欢水果，比如西瓜。",
+    "py": "wǒ xǐ huan shuǐ guǒ bǐ rú xī guā",
+    "vi": "Tôi thích hoa quả, ví dụ dưa hấu."
+   }
+  },
+  {
+   "zh": "根据",
+   "py": "gēn jù",
+   "hv": "căn cứ",
+   "vi": "dựa theo",
+   "ex": {
+    "zh": "根据天气选衣服。",
+    "py": "gēn jù tiān qì xuǎn yī fu",
+    "vi": "Chọn quần áo theo thời tiết."
+   }
+  },
+  {
+   "zh": "大概",
+   "py": "dà gài",
+   "hv": "đại khái",
+   "vi": "khoảng, có lẽ",
+   "ex": {
+    "zh": "大概要两个小时。",
+    "py": "dà gài yào liǎng gè xiǎo shí",
+    "vi": "Khoảng mất hai tiếng."
+   }
+  },
+  {
+   "zh": "最好",
+   "py": "zuì hǎo",
+   "hv": "tối hảo",
+   "vi": "tốt nhất là",
+   "ex": {
+    "zh": "你最好问问老师。",
+    "py": "nǐ zuì hǎo wèn wen lǎo shī",
+    "vi": "Tốt nhất bạn nên hỏi thầy."
+   }
+  },
+  {
+   "zh": "需要",
+   "py": "xū yào",
+   "hv": "nhu yếu",
+   "vi": "cần",
+   "ex": {
+    "zh": "我需要你的帮助。",
+    "py": "wǒ xū yào nǐ de bāng zhù",
+    "vi": "Tôi cần bạn giúp."
+   }
+  },
+  {
+   "zh": "挺",
+   "py": "tǐng",
+   "hv": "đĩnh",
+   "vi": "khá, rất (khẩu ngữ)",
+   "ex": {
+    "zh": "这个菜挺好吃的。",
+    "py": "zhè gè cài tǐng hǎo chī de",
+    "vi": "Món này khá ngon đấy."
+   }
+  },
+  {
+   "zh": "以上",
+   "py": "yǐ shàng",
+   "hv": "dĩ thượng",
+   "vi": "trở lên, trên",
+   "ex": {
+    "zh": "六十岁以上的老人不用买票。",
+    "py": "liù shí suì yǐ shàng de lǎo rén bú yòng mǎi piào",
+    "vi": "Người già từ sáu mươi tuổi trở lên không cần mua vé."
+   }
+  },
+  {
+   "zh": "以下",
+   "py": "yǐ xià",
+   "hv": "dĩ hạ",
+   "vi": "trở xuống, dưới",
+   "ex": {
+    "zh": "今天零度以下。",
+    "py": "jīn tiān líng dù yǐ xià",
+    "vi": "Hôm nay dưới không độ."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "度",
+   "py": "dù",
+   "hv": "độ",
+   "vi": "độ"
+  },
+  {
+   "zh": "下周",
+   "py": "xià zhōu",
+   "hv": "hạ chu",
+   "vi": "tuần sau"
+  },
+  {
+   "zh": "零",
+   "py": "líng",
+   "hv": "linh",
+   "vi": "số không"
+  }
+ ],
+ "grammar": {
+  "title": "比较, 挺…的 và 最好",
+  "body": [
+   "Mức độ tăng dần: 有点儿 (hơi, chê) → **比较** (khá) → **挺…的** (khá, thân mật) → 很 → 非常 → …极了.",
+   "**最好 + động từ** = tốt nhất là nên: 你**最好**早点儿来. Đứng trước động từ, không phải \"ngon nhất\"."
+  ],
+  "examples": [
+   {
+    "zh": "这本书挺有意思的。",
+    "py": "zhè běn shū tǐng yǒu yì si de",
+    "vi": "Quyển sách này khá thú vị."
+   },
+   {
+    "zh": "你最好带伞。",
+    "py": "nǐ zuì hǎo dài sǎn",
+    "vi": "Tốt nhất bạn mang ô đi."
+   },
+   {
+    "zh": "这两个词的意思不同。",
+    "py": "zhè liǎng gè cí de yì si bù tóng",
+    "vi": "Nghĩa hai từ này khác nhau."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "外面在下雨，你___带伞。",
+    "options": [
+     "最好",
+     "比较",
+     "一般"
+    ],
+    "answer": "最好",
+    "vi": "Ngoài trời đang mưa, tốt nhất bạn mang ô."
+   },
+   {
+    "q": "这个菜挺好吃___。",
+    "options": [
+     "的",
+     "得",
+     "了吗"
+    ],
+    "answer": "的",
+    "vi": "Món này khá ngon đấy."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "最好",
+    "早点儿",
+    "来"
+   ],
+   "end": "。",
+   "vi": "Tốt nhất bạn đến sớm.",
+   "alt": [
+    "最好你早点儿来"
+   ]
+  },
+  {
+   "parts": [
+    "这",
+    "种",
+    "茶",
+    "比较",
+    "便宜"
+   ],
+   "end": "。",
+   "vi": "Loại trà này khá rẻ."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这两种电脑有什么不同？",
+   "py": "zhè liǎng zhǒng diàn nǎo yǒu shén me bù tóng",
+   "vi": "Hai loại máy tính này khác gì nhau?"
+  },
+  {
+   "zh": "一般人选择哪种？",
+   "py": "yì bān rén xuǎn zé nǎ zhǒng",
+   "vi": "Thường thì người ta chọn loại nào?"
+  },
+  {
+   "zh": "我主要用它工作，有没有别的颜色？",
+   "py": "wǒ zhǔ yào yòng tā gōng zuò yǒu méi yǒu bié de yán sè",
+   "vi": "Tôi chủ yếu dùng để làm việc, có màu khác không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "同",
+   "hint": "Sáu nét, khung ngoài viết trước."
+  },
+  {
+   "zh": "主",
+   "hint": "Năm nét: chữ 王 thêm chấm."
+  },
+  {
+   "zh": "选",
+   "hint": "Chín nét, bộ 辶 viết sau cùng."
+  }
+ ]
+}

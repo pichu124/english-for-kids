@@ -87,6 +87,59 @@ const one = async (l) => {
   await p.context().close();
 };
 await Promise.all([1, 2, 3].map(async () => { for (let l; (l = queue.shift()); ) await one(l); }));
+
+// readings, role plays (first a wrong pick, then the right one) and typing
+const more = (n) => JSON.parse(readFileSync(`zh/content/more/${n}.json`, 'utf8')).filter((_, i) => i % parts === part - 1);
+const doneOf = (p) => p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')).done);
+const wide = (p) => p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+{
+  const p = await open({ viewport: { width: 320, height: 568 } });
+  for (const r of more('doc')) {
+    await go(p, `#/doc/${r.id}`);
+    await p.locator('.peek').first().click();
+    if (!(await p.locator('.reading .show .vi').first().isVisible()) || (await wide(p)) > 0) throw new Error(`đọc ${r.id}: không hiện nghĩa hoặc tràn ngang`);
+    await p.click('text=Trả lời câu hỏi');
+    await answer(p, 'h1:has-text("Hiểu đúng")', true);
+    ok((await p.locator('h1').innerText()) === `Hiểu đúng ${r.quiz.length - 1}/${r.quiz.length} câu` && (await doneOf(p))[r.id] === 1, `đọc ${r.id}: làm hết câu hỏi`);
+  }
+  for (const s of more('noi')) {
+    await go(p, `#/noi/${s.id}`);
+    await p.click('text=Bắt đầu');
+    const mine = s.turns.filter((t) => t.say).length;
+    for (let i = 0; i < mine; i++) {
+      await p.locator('.desk .opt').first().waitFor();
+      if (!i) { await p.locator('.opt:not([data-ok])').first().click(); if (!(await p.locator('.desk .labmsg').innerText())) throw new Error('không giải thích'); }
+      await p.locator('.opt[data-ok]').click();
+      if (!i) { await p.click('.mic'); await p.locator('text=Máy nghe đủ cả câu.').waitFor(); }
+      if ((await wide(p)) > 0) throw new Error(`tình huống ${s.id}: tràn ngang`);
+      await p.locator('.desk .foot .btn').click();
+    }
+    await p.locator(`text=Chọn hợp ngay lần đầu ${mine - 1}/${mine} câu.`).waitFor();
+    ok((await p.locator('.dialogue .line').count()) === s.turns.length && (await doneOf(p))[s.id] === 1, `tình huống ${s.id}: đi hết ${s.turns.length} lượt`);
+  }
+  const played = await p.evaluate(() => window.__played);
+  ok(played.length > 3 && played.every((u) => /mp3\?v=/.test(u)) && !p.errors.length, `đọc và tình huống: đều có bản thu, không lỗi ${p.errors}`);
+  if (part === 1) {
+    await go(p, '#/go');
+    const all = Object.fromEntries(lessons.filter((l) => +l.id <= 2).flatMap((l) => l.words.map((w) => [w.vi, w])));
+    const code = (s) => s.normalize('NFD').replace(/u\u0308/g, 'v').replace(/[\u0300-\u036f ]/g, '');
+    for (let i = 0; i < 10; i++) {
+      const w = all[await p.locator('.prompt .mean').innerText()];
+      if (i % 2) await p.keyboard.type(code(w.py)); else for (const c of code(w.py)) await p.click(`[data-k="${c}"]`);
+      if (!i) { await p.keyboard.press('Backspace'); await p.keyboard.type(code(w.py).slice(-1)); }
+      await p.click(`.cand[data-zh="${w.zh}"]`);
+      await p.locator('.foot .main').click();
+    }
+    await p.locator('text=Gõ được ngay 10/10 từ').waitFor();
+    ok((await doneOf(p)).go === 1 && !p.errors.length, 'gõ pinyin: phím trên màn hình và bàn phím thật, 10 từ');
+    await go(p, '');
+    await p.click('text=Luyện thêm');
+    await p.click('text=Tình huống >> nth=0');
+    await p.locator('h1:has-text("Tình huống")').waitFor();
+    ok((await p.locator('.list .item').count()) === 10, 'trang đầu: vào được danh sách tình huống');
+  }
+  await p.context().close();
+}
 if (part > 1) { await browser.close(); console.log('ALL OK'); process.exit(); }
 
 // speaking: partial, refused; word order: a wrong try, a second accepted order

@@ -1,0 +1,428 @@
+{
+ "id": "48",
+ "level": 3,
+ "title": "作业做完了吗？",
+ "titlePy": "zuò yè zuò wán le ma",
+ "titleVi": "Bài tập và tự học",
+ "goal": "Nói về bài vở, ghi chép, hỏi bài.",
+ "scene": "Lan và Vương Minh làm bài tập cùng nhau.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天的作业做完了吗？",
+   "py": "jīn tiān de zuò yè zuò wán le ma",
+   "vi": "Bài tập hôm nay làm xong chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "还没有。这段课文我读了三遍，还是不懂。",
+   "py": "hái méi yǒu zhè duàn kè wén wǒ dú le sān biàn hái shi bù dǒng",
+   "vi": "Chưa. Đoạn bài khoá này tôi đọc ba lượt mà vẫn chưa hiểu."
+  },
+  {
+   "who": "A",
+   "zh": "哪一句？我看看你的课本，第几页？",
+   "py": "nǎ yí jù wǒ kàn kan nǐ de kè běn dì jǐ yè",
+   "vi": "Câu nào? Để tôi xem sách của bạn, trang mấy?"
+  },
+  {
+   "who": "B",
+   "zh": "第二十页，这个句子里的词我查了词典。",
+   "py": "dì èr shí yè zhè gè jù zi lǐ de cí wǒ chá le cí diǎn",
+   "vi": "Trang hai mươi, từ trong câu này tôi tra từ điển rồi."
+  },
+  {
+   "who": "A",
+   "zh": "你先复习笔记，再做练习。",
+   "py": "nǐ xiān fù xí bǐ jì zài zuò liàn xí",
+   "vi": "Bạn ôn vở ghi trước rồi hẵng làm bài luyện."
+  },
+  {
+   "who": "B",
+   "zh": "好，明天老师要我们回答问题，还要练对话。",
+   "py": "hǎo míng tiān lǎo shī yào wǒ men huí dá wèn tí hái yào liàn duì huà",
+   "vi": "Được, mai thầy bắt trả lời câu hỏi, còn phải luyện hội thoại."
+  }
+ ],
+ "words": [
+  {
+   "zh": "作业",
+   "py": "zuò yè",
+   "hv": "tác nghiệp",
+   "vi": "bài tập về nhà",
+   "ex": {
+    "zh": "今天没有作业。",
+    "py": "jīn tiān méi yǒu zuò yè",
+    "vi": "Hôm nay không có bài tập."
+   }
+  },
+  {
+   "zh": "练习",
+   "py": "liàn xí",
+   "hv": "luyện tập",
+   "vi": "luyện tập; bài luyện",
+   "ex": {
+    "zh": "我每天练习写字。",
+    "py": "wǒ měi tiān liàn xí xiě zì",
+    "vi": "Mỗi ngày tôi luyện viết chữ."
+   }
+  },
+  {
+   "zh": "练",
+   "py": "liàn",
+   "hv": "luyện",
+   "vi": "luyện",
+   "ex": {
+    "zh": "多练就会了。",
+    "py": "duō liàn jiù huì le",
+    "vi": "Luyện nhiều là biết."
+   }
+  },
+  {
+   "zh": "复习",
+   "py": "fù xí",
+   "hv": "phục tập",
+   "vi": "ôn tập",
+   "ex": {
+    "zh": "考试以前要复习。",
+    "py": "kǎo shì yǐ qián yào fù xí",
+    "vi": "Trước khi thi phải ôn."
+   }
+  },
+  {
+   "zh": "课本",
+   "py": "kè běn",
+   "hv": "khoá bản",
+   "vi": "sách giáo khoa",
+   "ex": {
+    "zh": "请打开课本。",
+    "py": "qǐng dǎ kāi kè běn",
+    "vi": "Hãy mở sách ra."
+   }
+  },
+  {
+   "zh": "课文",
+   "py": "kè wén",
+   "hv": "khoá văn",
+   "vi": "bài khoá",
+   "ex": {
+    "zh": "请读课文。",
+    "py": "qǐng dú kè wén",
+    "vi": "Hãy đọc bài khoá."
+   }
+  },
+  {
+   "zh": "句子",
+   "py": "jù zi",
+   "hv": "cú tử",
+   "vi": "câu",
+   "ex": {
+    "zh": "这个句子很长。",
+    "py": "zhè gè jù zi hěn cháng",
+    "vi": "Câu này rất dài."
+   }
+  },
+  {
+   "zh": "句",
+   "py": "jù",
+   "hv": "cú",
+   "vi": "câu (lượng từ)",
+   "ex": {
+    "zh": "我说几句话。",
+    "py": "wǒ shuō jǐ jù huà",
+    "vi": "Tôi nói mấy câu."
+   }
+  },
+  {
+   "zh": "段",
+   "py": "duàn",
+   "hv": "đoạn",
+   "vi": "đoạn",
+   "ex": {
+    "zh": "这一段很难。",
+    "py": "zhè yí duàn hěn nán",
+    "vi": "Đoạn này rất khó."
+   }
+  },
+  {
+   "zh": "页",
+   "py": "yè",
+   "hv": "hiệt",
+   "vi": "trang",
+   "ex": {
+    "zh": "请看第五页。",
+    "py": "qǐng kàn dì wǔ yè",
+    "vi": "Hãy xem trang năm."
+   }
+  },
+  {
+   "zh": "笔记",
+   "py": "bǐ jì",
+   "hv": "bút ký",
+   "vi": "ghi chép",
+   "ex": {
+    "zh": "他上课写笔记。",
+    "py": "tā shàng kè xiě bǐ jì",
+    "vi": "Trên lớp anh ấy ghi chép."
+   }
+  },
+  {
+   "zh": "笔记本",
+   "py": "bǐ jì běn",
+   "hv": "bút ký bản",
+   "vi": "sổ ghi; máy tính xách tay",
+   "ex": {
+    "zh": "我的笔记本很新。",
+    "py": "wǒ de bǐ jì běn hěn xīn",
+    "vi": "Sổ của tôi còn mới."
+   }
+  },
+  {
+   "zh": "铅笔",
+   "py": "qiān bǐ",
+   "hv": "duyên bút",
+   "vi": "bút chì",
+   "ex": {
+    "zh": "请用铅笔写。",
+    "py": "qǐng yòng qiān bǐ xiě",
+    "vi": "Hãy viết bằng bút chì."
+   }
+  },
+  {
+   "zh": "黑板",
+   "py": "hēi bǎn",
+   "hv": "hắc bản",
+   "vi": "bảng đen",
+   "ex": {
+    "zh": "请看黑板。",
+    "py": "qǐng kàn hēi bǎn",
+    "vi": "Hãy nhìn lên bảng."
+   }
+  },
+  {
+   "zh": "回答",
+   "py": "huí dá",
+   "hv": "hồi đáp",
+   "vi": "trả lời",
+   "ex": {
+    "zh": "谁能回答？",
+    "py": "shéi néng huí dá",
+    "vi": "Ai trả lời được?"
+   }
+  },
+  {
+   "zh": "词典",
+   "py": "cí diǎn",
+   "hv": "từ điển",
+   "vi": "từ điển (từ)",
+   "ex": {
+    "zh": "我查一下词典。",
+    "py": "wǒ chá yí xià cí diǎn",
+    "vi": "Để tôi tra từ điển."
+   }
+  },
+  {
+   "zh": "字典",
+   "py": "zì diǎn",
+   "hv": "tự điển",
+   "vi": "tự điển (chữ)",
+   "ex": {
+    "zh": "这本字典很有用。",
+    "py": "zhè běn zì diǎn hěn yǒu yòng",
+    "vi": "Quyển tự điển này rất hữu ích."
+   }
+  },
+  {
+   "zh": "对话",
+   "py": "duì huà",
+   "hv": "đối thoại",
+   "vi": "hội thoại",
+   "ex": {
+    "zh": "我们练对话吧。",
+    "py": "wǒ men liàn duì huà ba",
+    "vi": "Mình luyện hội thoại đi."
+   }
+  },
+  {
+   "zh": "遍",
+   "py": "biàn",
+   "hv": "biến",
+   "vi": "lượt (từ đầu đến cuối)",
+   "ex": {
+    "zh": "请再说一遍。",
+    "py": "qǐng zài shuō yí biàn",
+    "vi": "Xin nói lại một lượt nữa."
+   },
+   "note": "次 là số lần, 遍 là một lượt trọn từ đầu đến cuối."
+  },
+  {
+   "zh": "查",
+   "py": "chá",
+   "hv": "tra",
+   "vi": "tra, kiểm tra",
+   "ex": {
+    "zh": "你查一下地图。",
+    "py": "nǐ chá yí xià dì tú",
+    "vi": "Bạn tra bản đồ đi."
+   }
+  },
+  {
+   "zh": "难",
+   "py": "nán",
+   "hv": "nan",
+   "vi": "khó",
+   "ex": {
+    "zh": "这道题不难。",
+    "py": "zhè dào tí bù nán",
+    "vi": "Câu này không khó."
+   }
+  },
+  {
+   "zh": "有用",
+   "py": "yǒu yòng",
+   "hv": "hữu dụng",
+   "vi": "có ích",
+   "ex": {
+    "zh": "这个词很有用。",
+    "py": "zhè gè cí hěn yǒu yòng",
+    "vi": "Từ này rất có ích."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "话",
+   "py": "huà",
+   "hv": "thoại",
+   "vi": "lời nói"
+  },
+  {
+   "zh": "先",
+   "py": "xiān",
+   "hv": "tiên",
+   "vi": "trước, trước tiên"
+  },
+  {
+   "zh": "道",
+   "py": "dào",
+   "hv": "đạo",
+   "vi": "(lượng từ của câu hỏi)"
+  }
+ ],
+ "grammar": {
+  "title": "Số lần: động từ + 遍 / 次",
+  "body": [
+   "**Động từ + 了 + số + 遍/次 + tân ngữ**: 我读了三**遍**课文 = tôi đọc bài khoá ba lượt.",
+   "**先…再…** = trước… rồi mới…: **先**复习，**再**做练习."
+  ],
+  "examples": [
+   {
+    "zh": "请再听一遍。",
+    "py": "qǐng zài tīng yí biàn",
+    "vi": "Xin nghe lại một lượt nữa."
+   },
+   {
+    "zh": "这本书我看了两遍。",
+    "py": "zhè běn shū wǒ kàn le liǎng biàn",
+    "vi": "Quyển này tôi đọc hai lượt rồi."
+   },
+   {
+    "zh": "先洗手，再吃饭。",
+    "py": "xiān xǐ shǒu zài chī fàn",
+    "vi": "Rửa tay trước rồi mới ăn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "请再说一___。",
+    "options": [
+     "遍",
+     "页",
+     "句子"
+    ],
+    "answer": "遍",
+    "vi": "Xin nói lại một lượt nữa."
+   },
+   {
+    "q": "先做作业，___看电视。",
+    "options": [
+     "再",
+     "还",
+     "更"
+    ],
+    "answer": "再",
+    "vi": "Làm bài tập trước rồi mới xem tivi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "请",
+    "再",
+    "说",
+    "一",
+    "遍"
+   ],
+   "end": "。",
+   "vi": "Xin nói lại một lượt nữa."
+  },
+  {
+   "parts": [
+    "作业",
+    "我",
+    "已经",
+    "做",
+    "完",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Bài tập tôi làm xong rồi.",
+   "alt": [
+    "我已经做完作业了",
+    "我作业已经做完了"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天的作业做完了吗？",
+   "py": "jīn tiān de zuò yè zuò wán le ma",
+   "vi": "Bài tập hôm nay làm xong chưa?"
+  },
+  {
+   "zh": "还没有。这段课文我读了三遍，还是不懂。",
+   "py": "hái méi yǒu zhè duàn kè wén wǒ dú le sān biàn hái shi bù dǒng",
+   "vi": "Chưa. Đoạn bài khoá này tôi đọc ba lượt mà vẫn chưa hiểu."
+  },
+  {
+   "zh": "你先复习笔记，再做练习。",
+   "py": "nǐ xiān fù xí bǐ jì zài zuò liàn xí",
+   "vi": "Bạn ôn vở ghi trước rồi hẵng làm bài luyện."
+  }
+ ],
+ "write": [
+  {
+   "zh": "句",
+   "hint": "勹 ôm lấy chữ 口."
+  },
+  {
+   "zh": "页",
+   "hint": "Sáu nét, dưới là 人."
+  },
+  {
+   "zh": "回",
+   "hint": "Hai khung lồng nhau: quay về."
+  }
+ ]
+}

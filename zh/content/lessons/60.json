@@ -1,0 +1,278 @@
+{
+ "id": "60",
+ "level": 3,
+ "title": "我把一年的事都告诉你",
+ "titlePy": "wǒ bǎ yì nián de shì dōu gào su nǐ",
+ "titleVi": "Ôn: kể một câu chuyện dài",
+ "goal": "Gom 把, 被, 才, 就, 越来越 vào một câu chuyện.",
+ "scene": "Lan gọi video cho thầy Trương sau một năm học.",
+ "cast": {
+  "A": {
+   "name": "Thầy Trương",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "好久不见！你的汉语越来越好，进步真大！",
+   "py": "hǎo jiǔ bú jiàn nǐ de hàn yǔ yuè lái yuè hǎo jìn bù zhēn dà",
+   "vi": "Lâu quá không gặp! Tiếng Trung của em càng ngày càng tốt, tiến bộ thật nhiều!"
+  },
+  {
+   "who": "B",
+   "zh": "谢谢老师！刚来的时候我什么都听不懂。",
+   "py": "xiè xie lǎo shī gāng lái de shí hou wǒ shén me dōu tīng bù dǒng",
+   "vi": "Cảm ơn thầy! Lúc mới sang em chẳng nghe hiểu gì."
+  },
+  {
+   "who": "A",
+   "zh": "后来是怎么解决的？",
+   "py": "hòu lái shì zěn me jiě jué de",
+   "vi": "Sau đó giải quyết thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "我每天跟邻居聊天儿，还把生词写在纸上。",
+   "py": "wǒ měi tiān gēn lín jū liáo tiān r hái bǎ shēng cí xiě zài zhǐ shàng",
+   "vi": "Ngày nào em cũng nói chuyện với hàng xóm, còn viết từ mới ra giấy."
+  },
+  {
+   "who": "A",
+   "zh": "除了学习以外，你还做了什么？",
+   "py": "chú le xué xí yǐ wài nǐ hái zuò le shén me",
+   "vi": "Ngoài học ra em còn làm gì?"
+  },
+  {
+   "who": "B",
+   "zh": "去了很多地方。虽然相机被我丢了，但是照片和视频还在手机里！",
+   "py": "qù le hěn duō dì fang suī rán xiàng jī bèi wǒ diū le dàn shì zhào piàn hé shì pín hái zài shǒu jī lǐ",
+   "vi": "Đi nhiều nơi lắm ạ. Tuy em làm mất máy ảnh nhưng ảnh và video vẫn còn trong điện thoại!"
+  },
+  {
+   "who": "A",
+   "zh": "真不错！加油，明年考四级！",
+   "py": "zhēn bú cuò jiā yóu míng nián kǎo sì jí",
+   "vi": "Giỏi lắm! Cố lên, sang năm thi cấp bốn!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "越来越",
+   "py": "yuè lái yuè",
+   "hv": "việt lai việt",
+   "vi": "càng ngày càng",
+   "ex": {
+    "zh": "东西越来越贵了。",
+    "py": "dōng xi yuè lái yuè guì le",
+    "vi": "Đồ đạc càng ngày càng đắt."
+   }
+  },
+  {
+   "zh": "进步",
+   "py": "jìn bù",
+   "hv": "tiến bộ",
+   "vi": "tiến bộ",
+   "ex": {
+    "zh": "你进步得真快！",
+    "py": "nǐ jìn bù de zhēn kuài",
+    "vi": "Bạn tiến bộ nhanh thật!"
+   }
+  },
+  {
+   "zh": "生词",
+   "py": "shēng cí",
+   "hv": "sinh từ",
+   "vi": "từ mới",
+   "ex": {
+    "zh": "这一课有二十个生词。",
+    "py": "zhè yí kè yǒu èr shí gè shēng cí",
+    "vi": "Bài này có hai mươi từ mới."
+   }
+  },
+  {
+   "zh": "视频",
+   "py": "shì pín",
+   "hv": "thị tần",
+   "vi": "video",
+   "ex": {
+    "zh": "我给你发了一个视频。",
+    "py": "wǒ gěi nǐ fā le yí gè shì pín",
+    "vi": "Tôi gửi cho bạn một video."
+   }
+  },
+  {
+   "zh": "加油",
+   "py": "jiā yóu",
+   "hv": "gia du",
+   "vi": "cố lên",
+   "ex": {
+    "zh": "加油！你能行！",
+    "py": "jiā yóu nǐ néng xíng",
+    "vi": "Cố lên! Bạn làm được!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "级",
+   "py": "jí",
+   "hv": "cấp",
+   "vi": "cấp, bậc"
+  },
+  {
+   "zh": "课",
+   "py": "kè",
+   "hv": "khoá",
+   "vi": "bài học, tiết học"
+  },
+  {
+   "zh": "不错",
+   "py": "bú cuò",
+   "hv": "bất thác",
+   "vi": "không tệ, khá lắm"
+  }
+ ],
+ "grammar": {
+  "title": "Ôn các kiểu câu lớn của HSK 3",
+  "body": [
+   "**把**: làm gì với vật. **被**: bị làm gì. 他**把**相机丢了 ↔ 相机**被**他丢了.",
+   "**才** muộn, **就** sớm. **又** đã lặp lại, **再** sẽ lặp lại.",
+   "**什么都/也 + 不/没** = chẳng… gì: 我什么都没买. **越来越** = càng ngày càng."
+  ],
+  "examples": [
+   {
+    "zh": "我什么都没买。",
+    "py": "wǒ shén me dōu méi mǎi",
+    "vi": "Tôi chẳng mua gì cả."
+   },
+   {
+    "zh": "他把照片发给老师了。",
+    "py": "tā bǎ zhào piàn fā gěi lǎo shī le",
+    "vi": "Anh ấy gửi ảnh cho thầy rồi."
+   },
+   {
+    "zh": "我们越来越了解中国。",
+    "py": "wǒ men yuè lái yuè liǎo jiě zhōng guó",
+    "vi": "Chúng tôi càng ngày càng hiểu Trung Quốc."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "相机___我丢了。",
+    "options": [
+     "被",
+     "把",
+     "对"
+    ],
+    "answer": "被",
+    "vi": "Máy ảnh bị tôi làm mất."
+   },
+   {
+    "q": "天气___冷了。",
+    "options": [
+     "越来越",
+     "最好",
+     "一般"
+    ],
+    "answer": "越来越",
+    "vi": "Trời càng ngày càng lạnh."
+   },
+   {
+    "q": "他六点___起床了，真早。",
+    "options": [
+     "就",
+     "才",
+     "又想"
+    ],
+    "answer": "就",
+    "vi": "Sáu giờ anh ấy đã dậy rồi, sớm thật."
+   },
+   {
+    "q": "我什么___没买。",
+    "options": [
+     "都",
+     "还",
+     "就"
+    ],
+    "answer": "都",
+    "vi": "Tôi chẳng mua gì cả."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "的",
+    "汉语",
+    "越来越",
+    "好",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Tiếng Trung của bạn càng ngày càng tốt."
+  },
+  {
+   "parts": [
+    "我",
+    "把",
+    "生词",
+    "写",
+    "在",
+    "纸",
+    "上"
+   ],
+   "end": "。",
+   "vi": "Tôi viết từ mới ra giấy."
+  },
+  {
+   "parts": [
+    "除了",
+    "学习",
+    "以外，",
+    "你",
+    "还",
+    "做",
+    "什么"
+   ],
+   "end": "？",
+   "vi": "Ngoài học ra bạn còn làm gì?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "好久不见！你的汉语越来越好，进步真大！",
+   "py": "hǎo jiǔ bú jiàn nǐ de hàn yǔ yuè lái yuè hǎo jìn bù zhēn dà",
+   "vi": "Lâu quá không gặp! Tiếng Trung của em càng ngày càng tốt, tiến bộ thật nhiều!"
+  },
+  {
+   "zh": "谢谢老师！刚来的时候我什么都听不懂。",
+   "py": "xiè xie lǎo shī gāng lái de shí hou wǒ shén me dōu tīng bù dǒng",
+   "vi": "Cảm ơn thầy! Lúc mới sang em chẳng nghe hiểu gì."
+  },
+  {
+   "zh": "去了很多地方。虽然相机被我丢了，但是照片和视频还在手机里！",
+   "py": "qù le hěn duō dì fang suī rán xiàng jī bèi wǒ diū le dàn shì zhào piàn hé shì pín hái zài shǒu jī lǐ",
+   "vi": "Đi nhiều nơi lắm ạ. Tuy em làm mất máy ảnh nhưng ảnh và video vẫn còn trong điện thoại!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "纸",
+   "hint": "Bộ tơ 纟 và 氏: giấy ngày xưa làm từ sợi."
+  },
+  {
+   "zh": "听",
+   "hint": "口 và 斤."
+  },
+  {
+   "zh": "里",
+   "hint": "Bảy nét, nét ngang dưới cùng viết cuối."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 import HanziWriter from 'hanzi-writer';
 import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/shared/listen-core';
-import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
+import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { due, finish, get, grade, learn, save } from './store';
 import { btn, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, quiz, type Question } from './ui';
@@ -158,6 +158,39 @@ const practiceStep = (l: Lesson): Step => ({
   },
 });
 
+/** The microphone for one line: underlines in `text` the characters the browser heard. */
+export function speaker(s: { zh: string }, text: HTMLElement, full?: () => void): { mic: HTMLButtonElement; msg: HTMLElement } {
+  const chars = [...text.querySelectorAll('.ch')];
+  const msg = h('p', { class: 'labmsg', 'aria-live': 'polite' }, recognitionSupported() ? 'Nghe mẫu, rồi bấm nói.' : 'Trình duyệt này chưa nhận dạng được tiếng Trung. Bạn cứ nghe và nói theo nhé.');
+  let live = false;
+  const mic = h('button', { class: 'mic', type: 'button', 'data-say': s.zh, 'aria-label': `Nói: ${s.zh}` }, h('span', {}, 'Bấm rồi nói'));
+  mic.addEventListener('click', async () => {
+    if (live) return cancelListening();
+    live = true;
+    hush();
+    chars.forEach((c) => c.classList.remove('ok'));
+    mic.classList.add('live');
+    mic.firstElementChild!.textContent = 'Đang nghe…';
+    msg.textContent = 'Bạn nói đi.';
+    const paint = (alts: string[]) => { const b = bestMatch(s.zh, alts); chars.forEach((c, k) => c.classList.toggle('ok', b.ok[k])); return b; };
+    const out = await recognizeOnce({ lang: 'zh-CN', timeoutMs: 9000, onTranscript: (a) => a.length > 0 && paint(a).ok.every(Boolean) });
+    live = false;
+    if (!mic.isConnected) return;
+    mic.classList.remove('live');
+    mic.firstElementChild!.textContent = 'Nói lại';
+    const why: Record<string, string> = {
+      nothing: 'Chưa nghe thấy gì. Đợi hiện "Đang nghe" rồi hãy nói.', denied: 'Micro đang bị chặn. Bấm biểu tượng ổ khoá cạnh địa chỉ trang, chọn cho phép micro.',
+      nomic: 'Không tìm thấy micro.', offline: 'Nhận dạng giọng nói cần có mạng.', unsupported: 'Trình duyệt này chưa nhận dạng được tiếng Trung. Bạn cứ nghe và nói theo nhé.',
+    };
+    if (out.status !== 'heard') { msg.textContent = why[out.status] ?? 'Dịch vụ nhận dạng đang trục trặc. Bạn thử lại, hoặc sang câu tiếp.'; return; }
+    const b = paint(out.alternatives);
+    const n = b.ok.filter(Boolean).length;
+    msg.replaceChildren(n === b.ok.length ? 'Máy nghe đủ cả câu.' : n ? 'Chữ có gạch chân là chữ máy nghe được. ' : 'Máy nghe ra khác hẳn. ', n === b.ok.length ? '' : h('span', {}, 'Máy nghe: ', han(b.heard)));
+    if (n === b.ok.length) full?.();
+  });
+  return { mic, msg };
+}
+
 const speakStep = (l: Lesson): Step => ({
   name: 'Nói',
   run: (host, next, part) => {
@@ -167,35 +200,8 @@ const speakStep = (l: Lesson): Step => ({
       const last = i + 1 >= l.speak.length;
       const go = () => { cancelListening(); if (last) next(); else show(i + 1); };
       const text = hanzi(s.zh, s.py, 'big');
-      const chars = [...text.querySelectorAll('.ch')];
-      const msg = h('p', { class: 'labmsg', 'aria-live': 'polite' }, recognitionSupported() ? 'Nghe mẫu, rồi bấm nói.' : 'Trình duyệt này chưa nhận dạng được tiếng Trung. Bạn cứ nghe và nói theo nhé.');
       const foot = h('div', { class: 'foot two' }, btn(last ? 'Xong phần nói' : 'Câu tiếp', go, 'ghost'));
-      let live = false;
-      const mic = h('button', { class: 'mic', type: 'button', 'data-say': s.zh, 'aria-label': `Nói: ${s.zh}` }, h('span', {}, 'Bấm rồi nói'));
-      mic.addEventListener('click', async () => {
-        if (live) return cancelListening();
-        live = true;
-        hush();
-        chars.forEach((c) => c.classList.remove('ok'));
-        mic.classList.add('live');
-        mic.firstElementChild!.textContent = 'Đang nghe…';
-        msg.textContent = 'Bạn nói đi.';
-        const paint = (alts: string[]) => { const b = bestMatch(s.zh, alts); chars.forEach((c, k) => c.classList.toggle('ok', b.ok[k])); return b; };
-        const out = await recognizeOnce({ lang: 'zh-CN', timeoutMs: 9000, onTranscript: (a) => a.length > 0 && paint(a).ok.every(Boolean) });
-        live = false;
-        if (!mic.isConnected) return;
-        mic.classList.remove('live');
-        mic.firstElementChild!.textContent = 'Nói lại';
-        const why: Record<string, string> = {
-          nothing: 'Chưa nghe thấy gì. Đợi hiện "Đang nghe" rồi hãy nói.', denied: 'Micro đang bị chặn. Bấm biểu tượng ổ khoá cạnh địa chỉ trang, chọn cho phép micro.',
-          nomic: 'Không tìm thấy micro.', offline: 'Nhận dạng giọng nói cần có mạng.', unsupported: 'Trình duyệt này chưa nhận dạng được tiếng Trung. Bạn cứ nghe và nói theo nhé.',
-        };
-        if (out.status !== 'heard') { msg.textContent = why[out.status] ?? 'Dịch vụ nhận dạng đang trục trặc. Bạn thử lại, hoặc sang câu tiếp.'; return; }
-        const b = paint(out.alternatives);
-        const n = b.ok.filter(Boolean).length;
-        msg.replaceChildren(n === b.ok.length ? 'Máy nghe đủ cả câu.' : n ? 'Chữ có gạch chân là chữ máy nghe được. ' : 'Máy nghe ra khác hẳn. ', n === b.ok.length ? '' : h('span', {}, 'Máy nghe: ', han(b.heard)));
-        if (n === b.ok.length) foot.firstElementChild!.className = 'btn main';
-      });
+      const { mic, msg } = speaker(s, text, () => { foot.firstElementChild!.className = 'btn main'; });
       host.replaceChildren(head('Nói theo', `Câu ${i + 1}/${l.speak.length}`), h('div', { class: 'speak' }, text, h('p', { class: 'vi' }, s.vi), listenBtns(s.zh), recognitionSupported() ? mic : null, msg),
         h('p', { class: 'small' }, 'Phần này chỉ kiểm tra âm, không chấm thanh điệu. Muốn soi thanh điệu, vào mục Phát âm.'), foot);
       void say(s.zh);
@@ -250,7 +256,9 @@ const summaryStep = (l: Lesson): Step => ({
     learn(l.words.map((w) => w.zh));
     finish(`bai-${l.id}`);
     const nx = lessons[lessons.indexOf(l) + 1];
+    const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ href: `#/doc/${r.id}`, t: `Đọc: ${r.titleVi}` })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/noi/${s.id}`, t: `Tình huống: ${s.titleVi}` }))];
     host.replaceChildren(head(`Xong bài ${l.id}`, l.goal), h('p', {}, `${l.words.length} từ của bài này đã vào sổ. Ngày mai quay lại ôn vài phút là nhớ lâu.`),
+      more.length ? h('div', { class: 'also' }, h('p', {}, 'Bạn vừa đủ từ cho:'), more.map((m) => h('a', { class: 'btn', href: m.href }, m.t))) : '',
       h('ul', { class: 'wordlist' }, l.words.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi), iconBtn('play', `Nghe ${w.zh}`, () => void say(w.zh))))),
       h('div', { class: 'foot two' }, h('a', { class: 'btn ghost', href: '#/' }, 'Về trang đầu'), nx ? h('a', { class: 'btn main', href: `#/bai/${nx.id}` }, `Bài ${nx.id}: ${nx.titleVi}`) : null));
   },

@@ -1,0 +1,389 @@
+{
+ "id": "37",
+ "level": 3,
+ "title": "你最喜欢哪个季节？",
+ "titlePy": "nǐ zuì xǐ huan nǎ gè jì jié",
+ "titleVi": "Bốn mùa",
+ "goal": "Nói về mùa, gió, nắng và thời tiết thay đổi.",
+ "scene": "Tiểu Mỹ hỏi Lan về thời tiết ở Việt Nam.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "越南有四季吗？",
+   "py": "yuè nán yǒu sì jì ma",
+   "vi": "Việt Nam có bốn mùa không?"
+  },
+  {
+   "who": "B",
+   "zh": "河内有春天、夏天、秋天和冬天。",
+   "py": "hé nèi yǒu chūn tiān xià tiān qiū tiān hé dōng tiān",
+   "vi": "Hà Nội có xuân, hạ, thu, đông."
+  },
+  {
+   "who": "A",
+   "zh": "你最喜欢哪个季节？",
+   "py": "nǐ zuì xǐ huan nǎ gè jì jié",
+   "vi": "Bạn thích mùa nào nhất?"
+  },
+  {
+   "who": "B",
+   "zh": "秋天。不冷也不热，特别凉快。",
+   "py": "qiū tiān bù lěng yě bú rè tè bié liáng kuai",
+   "vi": "Mùa thu. Không lạnh không nóng, đặc biệt mát mẻ."
+  },
+  {
+   "who": "A",
+   "zh": "北京的夏天很热，冬天常刮风，天气变化很大。",
+   "py": "běi jīng de xià tiān hěn rè dōng tiān cháng guā fēng tiān qì biàn huà hěn dà",
+   "vi": "Mùa hè Bắc Kinh rất nóng, mùa đông hay nổi gió, thời tiết thay đổi nhiều."
+  },
+  {
+   "who": "B",
+   "zh": "河内的夏天更热，出门要带伞，太阳太大了。",
+   "py": "hé nèi de xià tiān gèng rè chū mén yào dài sǎn tài yang tài dà le",
+   "vi": "Mùa hè Hà Nội còn nóng hơn, ra đường phải mang ô, nắng to lắm."
+  }
+ ],
+ "words": [
+  {
+   "zh": "季节",
+   "py": "jì jié",
+   "hv": "quý tiết",
+   "vi": "mùa",
+   "ex": {
+    "zh": "现在是什么季节？",
+    "py": "xiàn zài shì shén me jì jié",
+    "vi": "Bây giờ là mùa gì?"
+   }
+  },
+  {
+   "zh": "季",
+   "py": "jì",
+   "hv": "quý",
+   "vi": "mùa, quý",
+   "ex": {
+    "zh": "雨季来了。",
+    "py": "yǔ jì lái le",
+    "vi": "Mùa mưa đến rồi."
+   }
+  },
+  {
+   "zh": "四季",
+   "py": "sì jì",
+   "hv": "tứ quý",
+   "vi": "bốn mùa",
+   "ex": {
+    "zh": "这里四季都很暖和。",
+    "py": "zhè lǐ sì jì dōu hěn nuǎn huo",
+    "vi": "Ở đây bốn mùa đều ấm áp."
+   }
+  },
+  {
+   "zh": "春天",
+   "py": "chūn tiān",
+   "hv": "xuân thiên",
+   "vi": "mùa xuân",
+   "ex": {
+    "zh": "春天花都开了。",
+    "py": "chūn tiān huā dōu kāi le",
+    "vi": "Mùa xuân hoa nở hết."
+   }
+  },
+  {
+   "zh": "夏天",
+   "py": "xià tiān",
+   "hv": "hạ thiên",
+   "vi": "mùa hè",
+   "ex": {
+    "zh": "夏天太热了。",
+    "py": "xià tiān tài rè le",
+    "vi": "Mùa hè nóng quá."
+   }
+  },
+  {
+   "zh": "秋天",
+   "py": "qiū tiān",
+   "hv": "thu thiên",
+   "vi": "mùa thu",
+   "ex": {
+    "zh": "秋天很凉快。",
+    "py": "qiū tiān hěn liáng kuai",
+    "vi": "Mùa thu rất mát."
+   }
+  },
+  {
+   "zh": "冬天",
+   "py": "dōng tiān",
+   "hv": "đông thiên",
+   "vi": "mùa đông",
+   "ex": {
+    "zh": "冬天我不想起床。",
+    "py": "dōng tiān wǒ bù xiǎng qǐ chuáng",
+    "vi": "Mùa đông tôi không muốn dậy."
+   }
+  },
+  {
+   "zh": "刮",
+   "py": "guā",
+   "hv": "quát",
+   "vi": "thổi (gió); cạo",
+   "ex": {
+    "zh": "外面刮大风了。",
+    "py": "wài miàn guā dà fēng le",
+    "vi": "Bên ngoài nổi gió to rồi."
+   }
+  },
+  {
+   "zh": "风",
+   "py": "fēng",
+   "hv": "phong",
+   "vi": "gió",
+   "ex": {
+    "zh": "今天没有风。",
+    "py": "jīn tiān méi yǒu fēng",
+    "vi": "Hôm nay không có gió."
+   }
+  },
+  {
+   "zh": "太阳",
+   "py": "tài yang",
+   "hv": "thái dương",
+   "vi": "mặt trời",
+   "ex": {
+    "zh": "太阳出来了。",
+    "py": "tài yang chū lái le",
+    "vi": "Mặt trời lên rồi."
+   }
+  },
+  {
+   "zh": "月亮",
+   "py": "yuè liang",
+   "hv": "nguyệt lượng",
+   "vi": "mặt trăng",
+   "ex": {
+    "zh": "今天晚上的月亮真大！",
+    "py": "jīn tiān wǎn shang de yuè liang zhēn dà",
+    "vi": "Trăng tối nay to thật!"
+   }
+  },
+  {
+   "zh": "凉快",
+   "py": "liáng kuai",
+   "hv": "lương khoái",
+   "vi": "mát mẻ",
+   "ex": {
+    "zh": "晚上很凉快。",
+    "py": "wǎn shang hěn liáng kuai",
+    "vi": "Buổi tối rất mát."
+   }
+  },
+  {
+   "zh": "伞",
+   "py": "sǎn",
+   "hv": "tán",
+   "vi": "cái ô",
+   "ex": {
+    "zh": "你带伞了吗？",
+    "py": "nǐ dài sǎn le ma",
+    "vi": "Bạn mang ô chưa?"
+   }
+  },
+  {
+   "zh": "雨衣",
+   "py": "yǔ yī",
+   "hv": "vũ y",
+   "vi": "áo mưa",
+   "ex": {
+    "zh": "下雨了，快穿雨衣。",
+    "py": "xià yǔ le kuài chuān yǔ yī",
+    "vi": "Mưa rồi, mặc áo mưa mau."
+   }
+  },
+  {
+   "zh": "带",
+   "py": "dài",
+   "hv": "đái",
+   "vi": "mang theo; dẫn",
+   "ex": {
+    "zh": "我带你去吧。",
+    "py": "wǒ dài nǐ qù ba",
+    "vi": "Để tôi dẫn bạn đi."
+   }
+  },
+  {
+   "zh": "变",
+   "py": "biàn",
+   "hv": "biến",
+   "vi": "thay đổi, trở nên",
+   "ex": {
+    "zh": "天气变冷了。",
+    "py": "tiān qì biàn lěng le",
+    "vi": "Trời trở lạnh rồi."
+   }
+  },
+  {
+   "zh": "变化",
+   "py": "biàn huà",
+   "hv": "biến hoá",
+   "vi": "sự thay đổi",
+   "ex": {
+    "zh": "这里的变化很大。",
+    "py": "zhè lǐ de biàn huà hěn dà",
+    "vi": "Ở đây thay đổi rất nhiều."
+   }
+  },
+  {
+   "zh": "特别",
+   "py": "tè bié",
+   "hv": "đặc biệt",
+   "vi": "đặc biệt; rất",
+   "ex": {
+    "zh": "这个菜特别好吃。",
+    "py": "zhè gè cài tè bié hǎo chī",
+    "vi": "Món này ngon đặc biệt."
+   }
+  },
+  {
+   "zh": "更",
+   "py": "gèng",
+   "hv": "cánh",
+   "vi": "càng, còn… hơn",
+   "ex": {
+    "zh": "他比我更高。",
+    "py": "tā bǐ wǒ gèng gāo",
+    "vi": "Anh ấy còn cao hơn tôi."
+   }
+  },
+  {
+   "zh": "常",
+   "py": "cháng",
+   "hv": "thường",
+   "vi": "thường, hay",
+   "ex": {
+    "zh": "我常去那儿。",
+    "py": "wǒ cháng qù nà r",
+    "vi": "Tôi hay đến đó."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "暖和",
+   "py": "nuǎn huo",
+   "hv": "noãn hoà",
+   "vi": "ấm áp"
+  }
+ ],
+ "grammar": {
+  "title": "更 và 变 + 了",
+  "body": [
+   "**更 + tính từ** = còn… hơn nữa: 今天冷，明天**更**冷. Dùng khi cả hai đều có tính chất đó.",
+   "**变 + tính từ + 了**: đã trở nên khác trước. 天气**变冷了**."
+  ],
+  "examples": [
+   {
+    "zh": "昨天很热，今天更热。",
+    "py": "zuó tiān hěn rè jīn tiān gèng rè",
+    "vi": "Hôm qua nóng, hôm nay còn nóng hơn."
+   },
+   {
+    "zh": "你变漂亮了！",
+    "py": "nǐ biàn piào liang le",
+    "vi": "Bạn xinh ra đấy!"
+   },
+   {
+    "zh": "秋天到了，天气变凉快了。",
+    "py": "qiū tiān dào le tiān qì biàn liáng kuai le",
+    "vi": "Thu đến rồi, trời trở nên mát mẻ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "昨天很冷，今天___冷。",
+    "options": [
+     "更",
+     "最",
+     "太"
+    ],
+    "answer": "更",
+    "vi": "Hôm qua lạnh, hôm nay còn lạnh hơn."
+   },
+   {
+    "q": "天气___冷了。",
+    "options": [
+     "变",
+     "刮",
+     "带"
+    ],
+    "answer": "变",
+    "vi": "Trời trở lạnh rồi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "最",
+    "喜欢",
+    "哪",
+    "个",
+    "季节"
+   ],
+   "end": "？",
+   "vi": "Bạn thích mùa nào nhất?"
+  },
+  {
+   "parts": [
+    "冬天",
+    "常",
+    "刮",
+    "大",
+    "风"
+   ],
+   "end": "。",
+   "vi": "Mùa đông hay có gió to."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你最喜欢哪个季节？",
+   "py": "nǐ zuì xǐ huan nǎ gè jì jié",
+   "vi": "Bạn thích mùa nào nhất?"
+  },
+  {
+   "zh": "秋天。不冷也不热，特别凉快。",
+   "py": "qiū tiān bù lěng yě bú rè tè bié liáng kuai",
+   "vi": "Mùa thu. Không lạnh không nóng, đặc biệt mát mẻ."
+  },
+  {
+   "zh": "河内的夏天更热，出门要带伞，太阳太大了。",
+   "py": "hé nèi de xià tiān gèng rè chū mén yào dài sǎn tài yang tài dà le",
+   "vi": "Mùa hè Hà Nội còn nóng hơn, ra đường phải mang ô, nắng to lắm."
+  }
+ ],
+ "write": [
+  {
+   "zh": "冬",
+   "hint": "Năm nét, hai chấm dưới như băng giá."
+  },
+  {
+   "zh": "风",
+   "hint": "Bốn nét, khung ngoài viết trước."
+  },
+  {
+   "zh": "太",
+   "hint": "大 thêm một chấm: quá to."
+  }
+ ]
+}

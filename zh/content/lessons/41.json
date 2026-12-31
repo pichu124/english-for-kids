@@ -1,0 +1,431 @@
+{
+ "id": "41",
+ "level": 3,
+ "title": "服务员，菜单！",
+ "titlePy": "fú wù yuán cài dān",
+ "titleVi": "Nhà hàng: gọi món và mời khách",
+ "goal": "Gọi món đầy đủ, nói no đói, mời khách.",
+ "scene": "Vương Minh mời Lan ăn tối.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天我请客，你先看看菜单。",
+   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kàn cài dān",
+   "vi": "Hôm nay tôi mời, bạn xem thực đơn trước đi."
+  },
+  {
+   "who": "B",
+   "zh": "太客气了！我很饿，什么都想吃。",
+   "py": "tài kè qi le wǒ hěn è shén me dōu xiǎng chī",
+   "vi": "Khách sáo quá! Tôi đói lắm, cái gì cũng muốn ăn."
+  },
+  {
+   "who": "A",
+   "zh": "你喝饮料还是啤酒？",
+   "py": "nǐ hē yǐn liào hái shi pí jiǔ",
+   "vi": "Bạn uống nước ngọt hay bia?"
+  },
+  {
+   "who": "B",
+   "zh": "我不喝酒，要一瓶矿泉水吧。",
+   "py": "wǒ bù hē jiǔ yào yì píng kuàng quán shuǐ ba",
+   "vi": "Tôi không uống rượu bia, cho một chai nước khoáng nhé."
+  },
+  {
+   "who": "A",
+   "zh": "尝尝这个菜，有点儿甜。",
+   "py": "cháng chang zhè gè cài yǒu diǎn r tián",
+   "vi": "Nếm thử món này đi, hơi ngọt đấy."
+  },
+  {
+   "who": "B",
+   "zh": "好吃！我吃饱了，这碗饭吃不完了。",
+   "py": "hǎo chī wǒ chī bǎo le zhè wǎn fàn chī bù wán le",
+   "vi": "Ngon! Tôi no rồi, bát cơm này ăn không hết được."
+  }
+ ],
+ "words": [
+  {
+   "zh": "菜单",
+   "py": "cài dān",
+   "hv": "thái đơn",
+   "vi": "thực đơn",
+   "ex": {
+    "zh": "请给我菜单。",
+    "py": "qǐng gěi wǒ cài dān",
+    "vi": "Cho tôi xin thực đơn."
+   }
+  },
+  {
+   "zh": "请客",
+   "py": "qǐng kè",
+   "hv": "thỉnh khách",
+   "vi": "mời khách, bao",
+   "ex": {
+    "zh": "今天谁请客？",
+    "py": "jīn tiān shéi qǐng kè",
+    "vi": "Hôm nay ai khao đây?"
+   }
+  },
+  {
+   "zh": "客人",
+   "py": "kè rén",
+   "hv": "khách nhân",
+   "vi": "khách",
+   "ex": {
+    "zh": "家里来客人了。",
+    "py": "jiā lǐ lái kè rén le",
+    "vi": "Nhà có khách đến."
+   }
+  },
+  {
+   "zh": "做客",
+   "py": "zuò kè",
+   "hv": "tố khách",
+   "vi": "đến chơi nhà, làm khách",
+   "ex": {
+    "zh": "欢迎来我家做客。",
+    "py": "huān yíng lái wǒ jiā zuò kè",
+    "vi": "Mời đến nhà tôi chơi."
+   }
+  },
+  {
+   "zh": "饿",
+   "py": "è",
+   "hv": "ngạ",
+   "vi": "đói",
+   "ex": {
+    "zh": "你饿不饿？",
+    "py": "nǐ è bú è",
+    "vi": "Bạn có đói không?"
+   }
+  },
+  {
+   "zh": "渴",
+   "py": "kě",
+   "hv": "khát",
+   "vi": "khát",
+   "ex": {
+    "zh": "我渴了，想喝水。",
+    "py": "wǒ kě le xiǎng hē shuǐ",
+    "vi": "Tôi khát, muốn uống nước."
+   }
+  },
+  {
+   "zh": "饱",
+   "py": "bǎo",
+   "hv": "bão",
+   "vi": "no",
+   "ex": {
+    "zh": "我吃饱了。",
+    "py": "wǒ chī bǎo le",
+    "vi": "Tôi ăn no rồi."
+   }
+  },
+  {
+   "zh": "尝",
+   "py": "cháng",
+   "hv": "thường",
+   "vi": "nếm",
+   "ex": {
+    "zh": "你尝一下。",
+    "py": "nǐ cháng yí xià",
+    "vi": "Bạn nếm thử một chút."
+   }
+  },
+  {
+   "zh": "碗",
+   "py": "wǎn",
+   "hv": "oản",
+   "vi": "bát",
+   "ex": {
+    "zh": "我吃了两碗饭。",
+    "py": "wǒ chī le liǎng wǎn fàn",
+    "vi": "Tôi ăn hai bát cơm."
+   }
+  },
+  {
+   "zh": "筷子",
+   "py": "kuài zi",
+   "hv": "khoái tử",
+   "vi": "đũa",
+   "ex": {
+    "zh": "你会用筷子吗？",
+    "py": "nǐ huì yòng kuài zi ma",
+    "vi": "Bạn biết dùng đũa không?"
+   }
+  },
+  {
+   "zh": "勺子",
+   "py": "sháo zi",
+   "hv": "thược tử",
+   "vi": "cái thìa",
+   "ex": {
+    "zh": "请给我一个勺子。",
+    "py": "qǐng gěi wǒ yí gè sháo zi",
+    "vi": "Cho tôi xin một cái thìa."
+   }
+  },
+  {
+   "zh": "盘子",
+   "py": "pán zi",
+   "hv": "bàn tử",
+   "vi": "cái đĩa",
+   "ex": {
+    "zh": "盘子里有水果。",
+    "py": "pán zi lǐ yǒu shuǐ guǒ",
+    "vi": "Trong đĩa có hoa quả."
+   }
+  },
+  {
+   "zh": "瓶子",
+   "py": "píng zi",
+   "hv": "bình tử",
+   "vi": "cái chai, lọ",
+   "ex": {
+    "zh": "瓶子里没有水了。",
+    "py": "píng zi lǐ méi yǒu shuǐ le",
+    "vi": "Trong chai hết nước rồi."
+   }
+  },
+  {
+   "zh": "啤酒",
+   "py": "pí jiǔ",
+   "hv": "ty tửu",
+   "vi": "bia",
+   "ex": {
+    "zh": "他喝了三瓶啤酒。",
+    "py": "tā hē le sān píng pí jiǔ",
+    "vi": "Anh ấy uống ba chai bia."
+   }
+  },
+  {
+   "zh": "酒",
+   "py": "jiǔ",
+   "hv": "tửu",
+   "vi": "rượu",
+   "ex": {
+    "zh": "开车不能喝酒。",
+    "py": "kāi chē bù néng hē jiǔ",
+    "vi": "Lái xe không được uống rượu."
+   }
+  },
+  {
+   "zh": "饮料",
+   "py": "yǐn liào",
+   "hv": "ẩm liệu",
+   "vi": "đồ uống",
+   "ex": {
+    "zh": "你要什么饮料？",
+    "py": "nǐ yào shén me yǐn liào",
+    "vi": "Bạn dùng đồ uống gì?"
+   }
+  },
+  {
+   "zh": "矿泉水",
+   "py": "kuàng quán shuǐ",
+   "hv": "khoáng tuyền thuỷ",
+   "vi": "nước khoáng",
+   "ex": {
+    "zh": "来一瓶矿泉水。",
+    "py": "lái yì píng kuàng quán shuǐ",
+    "vi": "Cho một chai nước khoáng."
+   }
+  },
+  {
+   "zh": "甜",
+   "py": "tián",
+   "hv": "điềm",
+   "vi": "ngọt",
+   "ex": {
+    "zh": "这个西瓜很甜。",
+    "py": "zhè gè xī guā hěn tián",
+    "vi": "Quả dưa hấu này rất ngọt."
+   }
+  },
+  {
+   "zh": "糖",
+   "py": "táng",
+   "hv": "đường",
+   "vi": "đường; kẹo",
+   "ex": {
+    "zh": "咖啡里不要放糖。",
+    "py": "kā fēi lǐ bú yào fàng táng",
+    "vi": "Đừng cho đường vào cà phê."
+   }
+  },
+  {
+   "zh": "服务",
+   "py": "fú wù",
+   "hv": "phục vụ",
+   "vi": "phục vụ",
+   "ex": {
+    "zh": "这里的服务很好。",
+    "py": "zhè lǐ de fú wù hěn hǎo",
+    "vi": "Phục vụ ở đây rất tốt."
+   }
+  },
+  {
+   "zh": "欢迎",
+   "py": "huān yíng",
+   "hv": "hoan nghênh",
+   "vi": "chào mừng, hoan nghênh",
+   "ex": {
+    "zh": "欢迎你来越南！",
+    "py": "huān yíng nǐ lái yuè nán",
+    "vi": "Chào mừng bạn đến Việt Nam!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "服务员",
+   "py": "fú wù yuán",
+   "hv": "phục vụ viên",
+   "vi": "nhân viên phục vụ"
+  },
+  {
+   "zh": "瓶",
+   "py": "píng",
+   "hv": "bình",
+   "vi": "chai (lượng từ)"
+  },
+  {
+   "zh": "客气",
+   "py": "kè qi",
+   "hv": "khách khí",
+   "vi": "khách sáo"
+  },
+  {
+   "zh": "用",
+   "py": "yòng",
+   "hv": "dụng",
+   "vi": "dùng"
+  },
+  {
+   "zh": "西瓜",
+   "py": "xī guā",
+   "hv": "tây qua",
+   "vi": "dưa hấu"
+  },
+  {
+   "zh": "双",
+   "py": "shuāng",
+   "hv": "song",
+   "vi": "đôi"
+  }
+ ],
+ "grammar": {
+  "title": "Làm nổi hay không nổi: 吃得完, 吃不完",
+  "body": [
+   "Chen **得** hoặc **不** vào giữa động từ và kết quả: 吃**得**完 = ăn hết được, 吃**不**完 = ăn không hết nổi, 听**不**懂 = nghe không hiểu.",
+   "**什么都 + động từ** = cái gì cũng: 我什么都想吃. Phủ định: 我什么都不想吃."
+  ],
+  "examples": [
+   {
+    "zh": "这么多菜，我们吃不完。",
+    "py": "zhè me duō cài wǒ men chī bù wán",
+    "vi": "Nhiều món thế này, mình ăn không hết."
+   },
+   {
+    "zh": "你看得见吗？",
+    "py": "nǐ kàn de jiàn ma",
+    "vi": "Bạn nhìn thấy không?"
+   },
+   {
+    "zh": "他什么都不喝。",
+    "py": "tā shén me dōu bù hē",
+    "vi": "Anh ấy không uống gì cả."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "菜太多了，我吃___完。",
+    "options": [
+     "不",
+     "没",
+     "别"
+    ],
+    "answer": "不",
+    "vi": "Nhiều món quá, tôi ăn không hết."
+   },
+   {
+    "q": "我很饿，什么___想吃。",
+    "options": [
+     "都",
+     "还",
+     "就"
+    ],
+    "answer": "都",
+    "vi": "Tôi đói, cái gì cũng muốn ăn."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "欢迎",
+    "你",
+    "来",
+    "我",
+    "家",
+    "做客"
+   ],
+   "end": "。",
+   "vi": "Mời bạn đến nhà tôi chơi."
+  },
+  {
+   "parts": [
+    "请",
+    "给",
+    "我",
+    "一",
+    "双",
+    "筷子"
+   ],
+   "end": "。",
+   "vi": "Cho tôi xin một đôi đũa."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天我请客，你先看看菜单。",
+   "py": "jīn tiān wǒ qǐng kè nǐ xiān kàn kàn cài dān",
+   "vi": "Hôm nay tôi mời, bạn xem thực đơn trước đi."
+  },
+  {
+   "zh": "你喝饮料还是啤酒？",
+   "py": "nǐ hē yǐn liào hái shi pí jiǔ",
+   "vi": "Bạn uống nước ngọt hay bia?"
+  },
+  {
+   "zh": "好吃！我吃饱了，这碗饭吃不完了。",
+   "py": "hǎo chī wǒ chī bǎo le zhè wǎn fàn chī bù wán le",
+   "vi": "Ngon! Tôi no rồi, bát cơm này ăn không hết được."
+  }
+ ],
+ "write": [
+  {
+   "zh": "酒",
+   "hint": "Bộ nước 氵 và 酉, cái vò rượu."
+  },
+  {
+   "zh": "单",
+   "hint": "Tám nét, hai chấm viết trước."
+  },
+  {
+   "zh": "饱",
+   "hint": "Bộ thức ăn 饣 bên trái."
+  }
+ ]
+}

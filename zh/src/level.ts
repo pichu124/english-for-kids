@@ -5,7 +5,7 @@ import { wordQuestion } from './lesson';
 import { known } from './store';
 import { btn, han, icon, others, quiz, type Question } from './ui';
 
-export const GROUPS = [[1, 5], [6, 9], [10, 13], [14, 17], [18, 21], [22, 25], [26, 29], [30, 34]].map(([a, b]) => lessons.filter((l) => +l.id >= a && +l.id <= b));
+export const GROUPS = [[1, 5], [6, 9], [10, 13], [14, 17], [18, 21], [22, 25], [26, 29], [30, 34], [35, 40], [41, 46], [47, 53], [54, 60]].map(([a, b]) => lessons.filter((l) => +l.id >= a && +l.id <= b));
 /** Known = at least 3 of 4 right. */
 export const NEED = 3;
 const unsure = { value: '?', label: () => 'Tôi không biết' };
@@ -26,9 +26,9 @@ export function levelScreen(app: HTMLElement): void {
     bar.style.setProperty('--p', '1');
     const before = GROUPS.slice(0, passed).flat(), next = lessons[before.length];
     const go = () => { location.hash = next ? `#/bai/${next.id}` : '#/'; };
-    const title = !passed ? 'Bắt đầu từ bài 1' : next ? `Bạn vào được bài ${next.id}` : 'Bạn đã vững HSK 1 và HSK 2';
+    const title = !passed ? 'Bắt đầu từ bài 1' : next ? `Bạn vào được bài ${next.id}` : 'Bạn đã vững HSK 1 đến HSK 3';
     const mark = btn(next ? `Đánh dấu bài 1 đến ${before.length} là đã biết` : 'Đánh dấu tất cả là đã biết', () => { known(before.map((l) => l.id), before.flatMap((l) => l.words.map((w) => w.zh))); go(); }, 'main');
-    host.replaceChildren(h('header', { class: 'steph' }, h('h1', {}, title), h('p', {}, !passed ? 'Nếu chưa quen thanh điệu, học phần Phát âm trước sẽ nhanh hơn.' : next ? `${next.titleVi}. ${next.goal}` : 'App mới có đến HSK 2. Bạn có thể ôn từ hoặc nghe lại hội thoại.')),
+    host.replaceChildren(h('header', { class: 'steph' }, h('h1', {}, title), h('p', {}, !passed ? 'Nếu chưa quen thanh điệu, học phần Phát âm trước sẽ nhanh hơn.' : next ? `${next.titleVi}. ${next.goal}` : 'App mới có đến HSK 3. Bạn có thể ôn từ hoặc nghe lại hội thoại.')),
       passed ? h('div', { class: 'prose' }, h('p', {}, 'Nếu đánh dấu, từ của các bài đó vào sổ ôn và quay lại rải rác trong những tuần tới, để tìm ra từ nào bạn đã quên. Bài nào cũng vẫn mở học lại được.'), h('p', { class: 'small' }, 'Bài kiểm tra ngắn, chỉ đủ để chọn chỗ bắt đầu, không phải điểm HSK.')) : '',
       h('div', { class: 'foot' }, ...(passed ? [mark, btn(next ? `Vào bài ${next.id}, không đánh dấu` : 'Về trang đầu', go, 'ghost')] : [btn('Vào bài 1', go, 'main')])));
   };
@@ -36,5 +36,5 @@ export function levelScreen(app: HTMLElement): void {
     if (g >= GROUPS.length) return result(g);
     quiz(host, groupQuestions(GROUPS[g]), (r) => { scrollTo(0, 0); if (r.right >= NEED) run(g + 1); else result(g); }, (p) => bar.style.setProperty('--p', String((g + p) / GROUPS.length)), true);
   };
-  host.replaceChildren(h('header', { class: 'steph' }, h('h1', {}, 'Bạn đang ở đâu?'), h('p', {}, 'Từ 4 đến 32 câu, từ dễ đến khó. Gặp phần chưa biết là dừng, thường mất 2 đến 5 phút.')), h('p', {}, 'Không chắc thì chọn "Tôi không biết", đoán mò sẽ xếp bạn vào bài quá khó.'), h('div', { class: 'foot' }, btn('Bắt đầu', () => run(0), 'main')));
+  host.replaceChildren(h('header', { class: 'steph' }, h('h1', {}, 'Bạn đang ở đâu?'), h('p', {}, `Từ 4 đến ${GROUPS.length * 4} câu, từ dễ đến khó. Gặp phần chưa biết là dừng, thường mất 2 đến 7 phút.`)), h('p', {}, 'Không chắc thì chọn "Tôi không biết", đoán mò sẽ xếp bạn vào bài quá khó.'), h('div', { class: 'foot' }, btn('Bắt đầu', () => run(0), 'main')));
 }

@@ -1,0 +1,405 @@
+{
+ "id": "47",
+ "level": 3,
+ "title": "好久不见！",
+ "titlePy": "hǎo jiǔ bú jiàn",
+ "titleVi": "Gặp lại và chuyện gia đình",
+ "goal": "Kể chuyện gặp gỡ, kết hôn, trước đây và sau này.",
+ "scene": "Lan gặp lại một người bạn cũ.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Bạn cũ",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "好久不见！听说你结婚了？",
+   "py": "hǎo jiǔ bú jiàn tīng shuō nǐ jié hūn le",
+   "vi": "Lâu quá không gặp! Nghe nói bạn kết hôn rồi?"
+  },
+  {
+   "who": "B",
+   "zh": "对，不久以前。我爱人是我以前的同学。",
+   "py": "duì bù jiǔ yǐ qián wǒ ài ren shì wǒ yǐ qián de tóng xué",
+   "vi": "Ừ, mới đây thôi. Vợ tôi là bạn học cũ."
+  },
+  {
+   "who": "A",
+   "zh": "你们是怎么遇到的？",
+   "py": "nǐ men shì zěn me yù dào de",
+   "vi": "Hai người gặp nhau thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "我们在车站遇见了，后来常常见面。",
+   "py": "wǒ men zài chē zhàn yù jiàn le hòu lái cháng cháng jiàn miàn",
+   "vi": "Chúng tôi tình cờ gặp ở bến xe, sau đó thường gặp nhau."
+  },
+  {
+   "who": "A",
+   "zh": "真好！以后有什么打算？",
+   "py": "zhēn hǎo yǐ hòu yǒu shén me dǎ suàn",
+   "vi": "Tốt quá! Sau này dự định thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "我们决定回老家生活，还想养一只狗。",
+   "py": "wǒ men jué dìng huí lǎo jiā shēng huó hái xiǎng yǎng yì zhī gǒu",
+   "vi": "Chúng tôi quyết định về quê sống, còn muốn nuôi một con chó."
+  }
+ ],
+ "words": [
+  {
+   "zh": "结婚",
+   "py": "jié hūn",
+   "hv": "kết hôn",
+   "vi": "kết hôn",
+   "ex": {
+    "zh": "他们明年结婚。",
+    "py": "tā men míng nián jié hūn",
+    "vi": "Sang năm họ kết hôn."
+   },
+   "note": "Nói 跟他结婚, không nói 结婚他."
+  },
+  {
+   "zh": "夫妻",
+   "py": "fū qī",
+   "hv": "phu thê",
+   "vi": "vợ chồng",
+   "ex": {
+    "zh": "他们是夫妻。",
+    "py": "tā men shì fū qī",
+    "vi": "Họ là vợ chồng."
+   }
+  },
+  {
+   "zh": "爱人",
+   "py": "ài ren",
+   "hv": "ái nhân",
+   "vi": "vợ, chồng",
+   "ex": {
+    "zh": "这是我爱人。",
+    "py": "zhè shì wǒ ài ren",
+    "vi": "Đây là vợ (chồng) tôi."
+   },
+   "note": "Bẫy: không phải người tình, mà là vợ hoặc chồng."
+  },
+  {
+   "zh": "姐妹",
+   "py": "jiě mèi",
+   "hv": "thư muội",
+   "vi": "chị em gái",
+   "ex": {
+    "zh": "她们是姐妹。",
+    "py": "tā men shì jiě mèi",
+    "vi": "Họ là chị em gái."
+   }
+  },
+  {
+   "zh": "关系",
+   "py": "guān xi",
+   "hv": "quan hệ",
+   "vi": "quan hệ",
+   "ex": {
+    "zh": "我们的关系很好。",
+    "py": "wǒ men de guān xi hěn hǎo",
+    "vi": "Quan hệ của chúng tôi rất tốt."
+   }
+  },
+  {
+   "zh": "见面",
+   "py": "jiàn miàn",
+   "hv": "kiến diện",
+   "vi": "gặp mặt",
+   "ex": {
+    "zh": "我们几点见面？",
+    "py": "wǒ men jǐ diǎn jiàn miàn",
+    "vi": "Mấy giờ mình gặp nhau?"
+   }
+  },
+  {
+   "zh": "遇到",
+   "py": "yù dào",
+   "hv": "ngộ đáo",
+   "vi": "gặp phải, tình cờ gặp",
+   "ex": {
+    "zh": "我遇到了一个问题。",
+    "py": "wǒ yù dào le yí gè wèn tí",
+    "vi": "Tôi gặp phải một vấn đề."
+   }
+  },
+  {
+   "zh": "遇见",
+   "py": "yù jiàn",
+   "hv": "ngộ kiến",
+   "vi": "tình cờ gặp",
+   "ex": {
+    "zh": "我在路上遇见了老师。",
+    "py": "wǒ zài lù shang yù jiàn le lǎo shī",
+    "vi": "Tôi gặp thầy trên đường."
+   }
+  },
+  {
+   "zh": "好久",
+   "py": "hǎo jiǔ",
+   "hv": "hảo cửu",
+   "vi": "rất lâu",
+   "ex": {
+    "zh": "我等了好久。",
+    "py": "wǒ děng le hǎo jiǔ",
+    "vi": "Tôi đợi rất lâu."
+   }
+  },
+  {
+   "zh": "久",
+   "py": "jiǔ",
+   "hv": "cửu",
+   "vi": "lâu",
+   "ex": {
+    "zh": "你来多久了？",
+    "py": "nǐ lái duō jiǔ le",
+    "vi": "Bạn đến bao lâu rồi?"
+   }
+  },
+  {
+   "zh": "不久",
+   "py": "bù jiǔ",
+   "hv": "bất cửu",
+   "vi": "không lâu",
+   "ex": {
+    "zh": "他不久就回来。",
+    "py": "tā bù jiǔ jiù huí lái",
+    "vi": "Không lâu nữa anh ấy về."
+   }
+  },
+  {
+   "zh": "以前",
+   "py": "yǐ qián",
+   "hv": "dĩ tiền",
+   "vi": "trước đây; trước khi",
+   "ex": {
+    "zh": "以前我住在河内。",
+    "py": "yǐ qián wǒ zhù zài hé nèi",
+    "vi": "Trước đây tôi sống ở Hà Nội."
+   }
+  },
+  {
+   "zh": "以后",
+   "py": "yǐ hòu",
+   "hv": "dĩ hậu",
+   "vi": "sau này; sau khi",
+   "ex": {
+    "zh": "下课以后我们去吃饭。",
+    "py": "xià kè yǐ hòu wǒ men qù chī fàn",
+    "vi": "Tan học xong mình đi ăn."
+   }
+  },
+  {
+   "zh": "后来",
+   "py": "hòu lái",
+   "hv": "hậu lai",
+   "vi": "sau đó (chuyện đã qua)",
+   "ex": {
+    "zh": "后来他去了中国。",
+    "py": "hòu lái tā qù le zhōng guó",
+    "vi": "Sau đó anh ấy sang Trung Quốc."
+   },
+   "note": "后来 chỉ dùng cho quá khứ, tương lai thì dùng 以后."
+  },
+  {
+   "zh": "生活",
+   "py": "shēng huó",
+   "hv": "sinh hoạt",
+   "vi": "cuộc sống; sống",
+   "ex": {
+    "zh": "我喜欢这里的生活。",
+    "py": "wǒ xǐ huan zhè lǐ de shēng huó",
+    "vi": "Tôi thích cuộc sống ở đây."
+   }
+  },
+  {
+   "zh": "决定",
+   "py": "jué dìng",
+   "hv": "quyết định",
+   "vi": "quyết định",
+   "ex": {
+    "zh": "我决定学汉语。",
+    "py": "wǒ jué dìng xué hàn yǔ",
+    "vi": "Tôi quyết định học tiếng Trung."
+   }
+  },
+  {
+   "zh": "打算",
+   "py": "dǎ suàn",
+   "hv": "đả toán",
+   "vi": "dự định",
+   "ex": {
+    "zh": "你周末打算做什么？",
+    "py": "nǐ zhōu mò dǎ suàn zuò shén me",
+    "vi": "Cuối tuần bạn định làm gì?"
+   }
+  },
+  {
+   "zh": "养",
+   "py": "yǎng",
+   "hv": "dưỡng",
+   "vi": "nuôi",
+   "ex": {
+    "zh": "他家养了两只猫。",
+    "py": "tā jiā yǎng le liǎng zhī māo",
+    "vi": "Nhà anh ấy nuôi hai con mèo."
+   }
+  },
+  {
+   "zh": "听说",
+   "py": "tīng shuō",
+   "hv": "thính thuyết",
+   "vi": "nghe nói",
+   "ex": {
+    "zh": "听说他病了。",
+    "py": "tīng shuō tā bìng le",
+    "vi": "Nghe nói anh ấy ốm."
+   }
+  },
+  {
+   "zh": "常常",
+   "py": "cháng cháng",
+   "hv": "thường thường",
+   "vi": "thường xuyên",
+   "ex": {
+    "zh": "我常常想家。",
+    "py": "wǒ cháng cháng xiǎng jiā",
+    "vi": "Tôi thường nhớ nhà."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "老家",
+   "py": "lǎo jiā",
+   "hv": "lão gia",
+   "vi": "quê"
+  },
+  {
+   "zh": "成",
+   "py": "chéng",
+   "hv": "thành",
+   "vi": "trở thành"
+  },
+  {
+   "zh": "当",
+   "py": "dāng",
+   "hv": "đương",
+   "vi": "làm (nghề)"
+  }
+ ],
+ "grammar": {
+  "title": "以前, 以后, 后来",
+  "body": [
+   "**…以前 / …以后** đứng **sau** mốc thời gian, ngược tiếng Việt: 吃饭**以前** = trước khi ăn, 下课**以后** = sau khi tan học.",
+   "Kể chuyện đã xảy ra rồi thì \"sau đó\" là **后来**."
+  ],
+  "examples": [
+   {
+    "zh": "睡觉以前别看手机。",
+    "py": "shuì jiào yǐ qián bié kàn shǒu jī",
+    "vi": "Trước khi ngủ đừng xem điện thoại."
+   },
+   {
+    "zh": "结婚以后他们搬家了。",
+    "py": "jié hūn yǐ hòu tā men bān jiā le",
+    "vi": "Sau khi kết hôn họ chuyển nhà."
+   },
+   {
+    "zh": "后来我们成了好朋友。",
+    "py": "hòu lái wǒ men chéng le hǎo péng you",
+    "vi": "Sau đó chúng tôi thành bạn thân."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "吃饭___要洗手。",
+    "options": [
+     "以前",
+     "以后",
+     "后来"
+    ],
+    "answer": "以前",
+    "vi": "Trước khi ăn phải rửa tay."
+   },
+   {
+    "q": "___我想当老师。",
+    "options": [
+     "以后",
+     "后来",
+     "以前"
+    ],
+    "answer": "以后",
+    "vi": "Sau này tôi muốn làm giáo viên."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "睡觉",
+    "以前",
+    "别",
+    "看",
+    "手机"
+   ],
+   "end": "。",
+   "vi": "Trước khi ngủ đừng xem điện thoại."
+  },
+  {
+   "parts": [
+    "我们",
+    "几",
+    "点",
+    "见面"
+   ],
+   "end": "？",
+   "vi": "Mấy giờ mình gặp nhau?",
+   "alt": [
+    "几点我们见面"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "好久不见！听说你结婚了？",
+   "py": "hǎo jiǔ bú jiàn tīng shuō nǐ jié hūn le",
+   "vi": "Lâu quá không gặp! Nghe nói bạn kết hôn rồi?"
+  },
+  {
+   "zh": "我们在车站遇见了，后来常常见面。",
+   "py": "wǒ men zài chē zhàn yù jiàn le hòu lái cháng cháng jiàn miàn",
+   "vi": "Chúng tôi tình cờ gặp ở bến xe, sau đó thường gặp nhau."
+  },
+  {
+   "zh": "真好！以后有什么打算？",
+   "py": "zhēn hǎo yǐ hòu yǒu shén me dǎ suàn",
+   "vi": "Tốt quá! Sau này dự định thế nào?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "久",
+   "hint": "Ba nét."
+  },
+  {
+   "zh": "以",
+   "hint": "Bốn nét, bên phải là 人."
+  },
+  {
+   "zh": "见",
+   "hint": "Bốn nét: con mắt trên đôi chân."
+  }
+ ]
+}

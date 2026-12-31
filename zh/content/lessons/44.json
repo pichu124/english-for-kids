@@ -1,0 +1,443 @@
+{
+ "id": "44",
+ "level": 3,
+ "title": "那个高个子的男生是谁？",
+ "titlePy": "nà gè gāo gè zi de nán shēng shì shéi",
+ "titleVi": "Tả ngoại hình",
+ "goal": "Tả mặt mũi, dáng người, tuổi tác.",
+ "scene": "Hai bạn xem ảnh tốt nghiệp của lớp.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "那个头发短短的男生是谁？",
+   "py": "nà gè tóu fa duǎn duǎn de nán shēng shì shéi",
+   "vi": "Bạn nam tóc ngắn ngắn kia là ai?"
+  },
+  {
+   "who": "B",
+   "zh": "是小王，他很聪明，就是有点儿瘦。",
+   "py": "shì xiǎo wáng tā hěn cōng ming jiù shì yǒu diǎn r shòu",
+   "vi": "Là Tiểu Vương, cậu ấy rất thông minh, chỉ hơi gầy."
+  },
+  {
+   "who": "A",
+   "zh": "旁边那位阿姨是老师吗？真年轻！",
+   "py": "páng biān nà wèi ā yí shì lǎo shī ma zhēn nián qīng",
+   "vi": "Cô bên cạnh là giáo viên à? Trẻ thật!"
+  },
+  {
+   "who": "B",
+   "zh": "对，她身高一米七，腿很长。",
+   "py": "duì tā shēn gāo yì mǐ qī tuǐ hěn cháng",
+   "vi": "Ừ, cô ấy cao một mét bảy, chân rất dài."
+  },
+  {
+   "who": "A",
+   "zh": "这个胖胖的叔叔呢？",
+   "py": "zhè gè pàng pàng de shū shu ne",
+   "vi": "Còn chú mũm mĩm này?"
+  },
+  {
+   "who": "B",
+   "zh": "他是校长，对学生特别好，老人小孩儿都喜欢他。",
+   "py": "tā shì xiào zhǎng duì xué sheng tè bié hǎo lǎo rén xiǎo hái r dōu xǐ huan tā",
+   "vi": "Chú ấy là hiệu trưởng, rất tốt với học sinh, già trẻ đều quý."
+  }
+ ],
+ "words": [
+  {
+   "zh": "男生",
+   "py": "nán shēng",
+   "hv": "nam sinh",
+   "vi": "bạn nam, con trai",
+   "ex": {
+    "zh": "我们班有十个男生。",
+    "py": "wǒ men bān yǒu shí gè nán shēng",
+    "vi": "Lớp tôi có mười bạn nam."
+   }
+  },
+  {
+   "zh": "女生",
+   "py": "nǚ shēng",
+   "hv": "nữ sinh",
+   "vi": "bạn nữ, con gái",
+   "ex": {
+    "zh": "那个女生会跳舞。",
+    "py": "nà gè nǚ shēng huì tiào wǔ",
+    "vi": "Bạn nữ kia biết nhảy."
+   }
+  },
+  {
+   "zh": "男人",
+   "py": "nán rén",
+   "hv": "nam nhân",
+   "vi": "đàn ông",
+   "ex": {
+    "zh": "门外有一个男人。",
+    "py": "mén wài yǒu yí gè nán rén",
+    "vi": "Ngoài cửa có một người đàn ông."
+   }
+  },
+  {
+   "zh": "女人",
+   "py": "nǚ rén",
+   "hv": "nữ nhân",
+   "vi": "phụ nữ",
+   "ex": {
+    "zh": "那个女人很漂亮。",
+    "py": "nà gè nǚ rén hěn piào liang",
+    "vi": "Người phụ nữ kia rất đẹp."
+   }
+  },
+  {
+   "zh": "老人",
+   "py": "lǎo rén",
+   "hv": "lão nhân",
+   "vi": "người già",
+   "ex": {
+    "zh": "请给老人让座。",
+    "py": "qǐng gěi lǎo rén ràng zuò",
+    "vi": "Hãy nhường ghế cho người già."
+   }
+  },
+  {
+   "zh": "大人",
+   "py": "dà ren",
+   "hv": "đại nhân",
+   "vi": "người lớn",
+   "ex": {
+    "zh": "大人和孩子都可以玩。",
+    "py": "dà ren hé hái zi dōu kě yǐ wán",
+    "vi": "Người lớn trẻ con đều chơi được."
+   },
+   "note": "Bẫy: không phải \"đại nhân\" phim cổ trang, chỉ là người lớn."
+  },
+  {
+   "zh": "阿姨",
+   "py": "ā yí",
+   "hv": "a di",
+   "vi": "cô, dì; cô giúp việc",
+   "ex": {
+    "zh": "阿姨，您好！",
+    "py": "ā yí nín hǎo",
+    "vi": "Cháu chào cô ạ!"
+   }
+  },
+  {
+   "zh": "叔叔",
+   "py": "shū shu",
+   "hv": "thúc thúc",
+   "vi": "chú",
+   "ex": {
+    "zh": "叔叔在银行工作。",
+    "py": "shū shu zài yín háng gōng zuò",
+    "vi": "Chú làm ở ngân hàng."
+   }
+  },
+  {
+   "zh": "老",
+   "py": "lǎo",
+   "hv": "lão",
+   "vi": "già; cũ, lâu năm",
+   "ex": {
+    "zh": "爷爷老了。",
+    "py": "yé ye lǎo le",
+    "vi": "Ông già rồi."
+   }
+  },
+  {
+   "zh": "年轻",
+   "py": "nián qīng",
+   "hv": "niên khinh",
+   "vi": "trẻ",
+   "ex": {
+    "zh": "你看起来很年轻。",
+    "py": "nǐ kàn qǐ lái hěn nián qīng",
+    "vi": "Trông bạn rất trẻ."
+   }
+  },
+  {
+   "zh": "矮",
+   "py": "ǎi",
+   "hv": "nuỵ",
+   "vi": "thấp, lùn",
+   "ex": {
+    "zh": "他比我矮。",
+    "py": "tā bǐ wǒ ǎi",
+    "vi": "Anh ấy thấp hơn tôi."
+   }
+  },
+  {
+   "zh": "胖",
+   "py": "pàng",
+   "hv": "bạng",
+   "vi": "béo",
+   "ex": {
+    "zh": "我最近胖了。",
+    "py": "wǒ zuì jìn pàng le",
+    "vi": "Dạo này tôi béo lên."
+   }
+  },
+  {
+   "zh": "瘦",
+   "py": "shòu",
+   "hv": "sấu",
+   "vi": "gầy",
+   "ex": {
+    "zh": "你怎么瘦了？",
+    "py": "nǐ zěn me shòu le",
+    "vi": "Sao bạn gầy đi thế?"
+   }
+  },
+  {
+   "zh": "身高",
+   "py": "shēn gāo",
+   "hv": "thân cao",
+   "vi": "chiều cao",
+   "ex": {
+    "zh": "你身高多少？",
+    "py": "nǐ shēn gāo duō shao",
+    "vi": "Bạn cao bao nhiêu?"
+   }
+  },
+  {
+   "zh": "米",
+   "py": "mǐ",
+   "hv": "mễ",
+   "vi": "mét; gạo",
+   "ex": {
+    "zh": "他一米八。",
+    "py": "tā yì mǐ bā",
+    "vi": "Anh ấy cao một mét tám."
+   }
+  },
+  {
+   "zh": "脸",
+   "py": "liǎn",
+   "hv": "kiểm",
+   "vi": "mặt",
+   "ex": {
+    "zh": "你的脸很红。",
+    "py": "nǐ de liǎn hěn hóng",
+    "vi": "Mặt bạn đỏ lắm."
+   }
+  },
+  {
+   "zh": "耳朵",
+   "py": "ěr duo",
+   "hv": "nhĩ đoá",
+   "vi": "tai",
+   "ex": {
+    "zh": "他的耳朵很大。",
+    "py": "tā de ěr duo hěn dà",
+    "vi": "Tai anh ấy rất to."
+   }
+  },
+  {
+   "zh": "嘴",
+   "py": "zuǐ",
+   "hv": "chuỷ",
+   "vi": "miệng",
+   "ex": {
+    "zh": "别说了，快闭嘴！",
+    "py": "bié shuō le kuài bì zuǐ",
+    "vi": "Đừng nói nữa, im miệng đi!"
+   }
+  },
+  {
+   "zh": "腿",
+   "py": "tuǐ",
+   "hv": "thoái",
+   "vi": "chân (đùi và cẳng)",
+   "ex": {
+    "zh": "我的腿很疼。",
+    "py": "wǒ de tuǐ hěn téng",
+    "vi": "Chân tôi rất đau."
+   }
+  },
+  {
+   "zh": "脚",
+   "py": "jiǎo",
+   "hv": "cước",
+   "vi": "bàn chân",
+   "ex": {
+    "zh": "他的脚很大。",
+    "py": "tā de jiǎo hěn dà",
+    "vi": "Bàn chân anh ấy rất to."
+   }
+  },
+  {
+   "zh": "头发",
+   "py": "tóu fa",
+   "hv": "đầu phát",
+   "vi": "tóc",
+   "ex": {
+    "zh": "你的头发真长！",
+    "py": "nǐ de tóu fa zhēn cháng",
+    "vi": "Tóc bạn dài thật!"
+   }
+  },
+  {
+   "zh": "聪明",
+   "py": "cōng ming",
+   "hv": "thông minh",
+   "vi": "thông minh",
+   "ex": {
+    "zh": "这个孩子真聪明。",
+    "py": "zhè gè hái zi zhēn cōng ming",
+    "vi": "Đứa bé này thông minh thật."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "校长",
+   "py": "xiào zhǎng",
+   "hv": "hiệu trưởng",
+   "vi": "hiệu trưởng"
+  },
+  {
+   "zh": "最近",
+   "py": "zuì jìn",
+   "hv": "tối cận",
+   "vi": "gần đây, dạo này"
+  },
+  {
+   "zh": "让座",
+   "py": "ràng zuò",
+   "hv": "nhượng toạ",
+   "vi": "nhường ghế"
+  },
+  {
+   "zh": "红",
+   "py": "hóng",
+   "hv": "hồng",
+   "vi": "đỏ"
+  },
+  {
+   "zh": "闭",
+   "py": "bì",
+   "hv": "bế",
+   "vi": "ngậm, nhắm"
+  },
+  {
+   "zh": "看起来",
+   "py": "kàn qǐ lái",
+   "hv": "khán khởi lai",
+   "vi": "trông có vẻ"
+  }
+ ],
+ "grammar": {
+  "title": "Tính từ lặp lại và cụm tả đứng trước 的",
+  "body": [
+   "Lặp tính từ để tả sinh động: 短**短的**头发, 胖**胖的**叔叔. Đã lặp thì không thêm 很.",
+   "Cụm tả dài đến đâu cũng đứng **trước** 的 và danh từ: **头发短短的**男生 = bạn nam tóc ngắn ngắn. Ngược với tiếng Việt."
+  ],
+  "examples": [
+   {
+    "zh": "她有一双大大的眼睛。",
+    "py": "tā yǒu yì shuāng dà dà de yǎn jing",
+    "vi": "Cô ấy có đôi mắt to tròn."
+   },
+   {
+    "zh": "穿红衣服的女生是我妹妹。",
+    "py": "chuān hóng yī fu de nǚ shēng shì wǒ mèi mei",
+    "vi": "Bạn nữ mặc áo đỏ là em gái tôi."
+   },
+   {
+    "zh": "坐在中间的人是谁？",
+    "py": "zuò zài zhōng jiān de rén shì shéi",
+    "vi": "Người ngồi giữa là ai?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "穿白衬衫___男生是谁？",
+    "options": [
+     "的",
+     "得",
+     "地"
+    ],
+    "answer": "的",
+    "vi": "Bạn nam mặc sơ mi trắng là ai?"
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "她的眼睛大大的",
+     "她的眼睛很大大的",
+     "她的眼睛大大很"
+    ],
+    "answer": "她的眼睛大大的",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "穿",
+    "红",
+    "衣服",
+    "的",
+    "女生",
+    "是",
+    "谁"
+   ],
+   "end": "？",
+   "vi": "Bạn nữ mặc áo đỏ là ai?"
+  },
+  {
+   "parts": [
+    "他",
+    "比",
+    "我",
+    "矮",
+    "一点儿"
+   ],
+   "end": "。",
+   "vi": "Anh ấy thấp hơn tôi một chút."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "那个头发短短的男生是谁？",
+   "py": "nà gè tóu fa duǎn duǎn de nán shēng shì shéi",
+   "vi": "Bạn nam tóc ngắn ngắn kia là ai?"
+  },
+  {
+   "zh": "旁边那位阿姨是老师吗？真年轻！",
+   "py": "páng biān nà wèi ā yí shì lǎo shī ma zhēn nián qīng",
+   "vi": "Cô bên cạnh là giáo viên à? Trẻ thật!"
+  },
+  {
+   "zh": "这个胖胖的叔叔呢？",
+   "py": "zhè gè pàng pàng de shū shu ne",
+   "vi": "Còn chú mũm mĩm này?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "老",
+   "hint": "Sáu nét, người già chống gậy."
+  },
+  {
+   "zh": "胖",
+   "hint": "Bộ 月 (thịt) và 半."
+  },
+  {
+   "zh": "耳",
+   "hint": "Sáu nét, hình cái tai."
+  }
+ ]
+}

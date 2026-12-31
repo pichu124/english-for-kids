@@ -1,0 +1,413 @@
+{
+ "id": "46",
+ "level": 3,
+ "title": "别生气，其实我很难过",
+ "titlePy": "bié shēng qì qí shí wǒ hěn nán guò",
+ "titleVi": "Cảm xúc",
+ "goal": "Nói vui buồn, giận, hiểu lầm và làm lành.",
+ "scene": "Lan và Tiểu Mỹ giận nhau rồi làm lành.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么突然哭了？心里难过吗？",
+   "py": "nǐ zěn me tū rán kū le xīn lǐ nán guò ma",
+   "vi": "Sao tự nhiên bạn khóc? Trong lòng buồn à?"
+  },
+  {
+   "who": "B",
+   "zh": "我以为你生气了，不愿意跟我说话。",
+   "py": "wǒ yǐ wéi nǐ shēng qì le bú yuàn yì gēn wǒ shuō huà",
+   "vi": "Tớ tưởng bạn giận, không muốn nói chuyện với tớ."
+  },
+  {
+   "who": "A",
+   "zh": "没有啊！其实昨天我很着急，因为丢了手机。",
+   "py": "méi yǒu a qí shí zuó tiān wǒ hěn zháo jí yīn wèi diū le shǒu jī",
+   "vi": "Đâu có! Thật ra hôm qua tớ sốt ruột vì mất điện thoại."
+  },
+  {
+   "who": "B",
+   "zh": "真的吗？我相信你。",
+   "py": "zhēn de ma wǒ xiāng xìn nǐ",
+   "vi": "Thật à? Tớ tin bạn."
+  },
+  {
+   "who": "A",
+   "zh": "明白了就好，别哭了，开心一点儿！",
+   "py": "míng bai le jiù hǎo bié kū le kāi xīn yì diǎn r",
+   "vi": "Hiểu ra là tốt rồi, đừng khóc nữa, vui lên nào!"
+  },
+  {
+   "who": "B",
+   "zh": "好，你总是这么热情，有你真好！",
+   "py": "hǎo nǐ zǒng shì zhè me rè qíng yǒu nǐ zhēn hǎo",
+   "vi": "Ừ, bạn lúc nào cũng nhiệt tình, có bạn thật tốt!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "生气",
+   "py": "shēng qì",
+   "hv": "sinh khí",
+   "vi": "tức giận",
+   "ex": {
+    "zh": "别生气了！",
+    "py": "bié shēng qì le",
+    "vi": "Đừng giận nữa!"
+   },
+   "note": "Bẫy: không phải \"sinh khí, sức sống\", mà là nổi giận."
+  },
+  {
+   "zh": "难过",
+   "py": "nán guò",
+   "hv": "nan quá",
+   "vi": "buồn",
+   "ex": {
+    "zh": "听到这件事，我很难过。",
+    "py": "tīng dào zhè jiàn shì wǒ hěn nán guò",
+    "vi": "Nghe chuyện này tôi rất buồn."
+   }
+  },
+  {
+   "zh": "哭",
+   "py": "kū",
+   "hv": "khốc",
+   "vi": "khóc",
+   "ex": {
+    "zh": "孩子哭了。",
+    "py": "hái zi kū le",
+    "vi": "Đứa bé khóc rồi."
+   }
+  },
+  {
+   "zh": "开心",
+   "py": "kāi xīn",
+   "hv": "khai tâm",
+   "vi": "vui vẻ",
+   "ex": {
+    "zh": "我们玩得很开心。",
+    "py": "wǒ men wán de hěn kāi xīn",
+    "vi": "Chúng tôi chơi rất vui."
+   }
+  },
+  {
+   "zh": "着急",
+   "py": "zháo jí",
+   "hv": "trước cấp",
+   "vi": "sốt ruột, lo cuống",
+   "ex": {
+    "zh": "别着急，慢慢说。",
+    "py": "bié zháo jí màn màn shuō",
+    "vi": "Đừng cuống, nói từ từ."
+   }
+  },
+  {
+   "zh": "急",
+   "py": "jí",
+   "hv": "cấp",
+   "vi": "gấp, vội",
+   "ex": {
+    "zh": "我有急事，先走了。",
+    "py": "wǒ yǒu jí shì xiān zǒu le",
+    "vi": "Tôi có việc gấp, đi trước nhé."
+   }
+  },
+  {
+   "zh": "热情",
+   "py": "rè qíng",
+   "hv": "nhiệt tình",
+   "vi": "nhiệt tình, niềm nở",
+   "ex": {
+    "zh": "越南人很热情。",
+    "py": "yuè nán rén hěn rè qíng",
+    "vi": "Người Việt Nam rất niềm nở."
+   }
+  },
+  {
+   "zh": "满意",
+   "py": "mǎn yì",
+   "hv": "mãn ý",
+   "vi": "hài lòng",
+   "ex": {
+    "zh": "经理对我很满意。",
+    "py": "jīng lǐ duì wǒ hěn mǎn yì",
+    "vi": "Quản lý rất hài lòng về tôi."
+   }
+  },
+  {
+   "zh": "奇怪",
+   "py": "qí guài",
+   "hv": "kỳ quái",
+   "vi": "lạ, kỳ lạ",
+   "ex": {
+    "zh": "这个声音真奇怪。",
+    "py": "zhè gè shēng yīn zhēn qí guài",
+    "vi": "Âm thanh này lạ thật."
+   }
+  },
+  {
+   "zh": "突然",
+   "py": "tū rán",
+   "hv": "đột nhiên",
+   "vi": "đột nhiên",
+   "ex": {
+    "zh": "他突然不见了。",
+    "py": "tā tū rán bú jiàn le",
+    "vi": "Anh ấy đột nhiên biến mất."
+   }
+  },
+  {
+   "zh": "感到",
+   "py": "gǎn dào",
+   "hv": "cảm đáo",
+   "vi": "cảm thấy",
+   "ex": {
+    "zh": "我感到很累。",
+    "py": "wǒ gǎn dào hěn lèi",
+    "vi": "Tôi cảm thấy rất mệt."
+   }
+  },
+  {
+   "zh": "心里",
+   "py": "xīn lǐ",
+   "hv": "tâm lý",
+   "vi": "trong lòng",
+   "ex": {
+    "zh": "他心里很高兴。",
+    "py": "tā xīn lǐ hěn gāo xìng",
+    "vi": "Trong lòng anh ấy rất vui."
+   }
+  },
+  {
+   "zh": "认为",
+   "py": "rèn wéi",
+   "hv": "nhận vi",
+   "vi": "cho rằng",
+   "ex": {
+    "zh": "我认为你是对的。",
+    "py": "wǒ rèn wéi nǐ shì duì de",
+    "vi": "Tôi cho rằng bạn đúng."
+   }
+  },
+  {
+   "zh": "以为",
+   "py": "yǐ wéi",
+   "hv": "dĩ vi",
+   "vi": "tưởng là (hoá ra không phải)",
+   "ex": {
+    "zh": "我以为今天是周日。",
+    "py": "wǒ yǐ wéi jīn tiān shì zhōu rì",
+    "vi": "Tôi tưởng hôm nay là chủ nhật."
+   },
+   "note": "认为 là ý kiến thật, 以为 là tưởng nhầm."
+  },
+  {
+   "zh": "其实",
+   "py": "qí shí",
+   "hv": "kỳ thực",
+   "vi": "thật ra",
+   "ex": {
+    "zh": "其实我不会游泳。",
+    "py": "qí shí wǒ bú huì yóu yǒng",
+    "vi": "Thật ra tôi không biết bơi."
+   }
+  },
+  {
+   "zh": "明白",
+   "py": "míng bai",
+   "hv": "minh bạch",
+   "vi": "hiểu rõ",
+   "ex": {
+    "zh": "我明白你的意思。",
+    "py": "wǒ míng bai nǐ de yì si",
+    "vi": "Tôi hiểu ý bạn."
+   }
+  },
+  {
+   "zh": "相信",
+   "py": "xiāng xìn",
+   "hv": "tương tín",
+   "vi": "tin, tin tưởng",
+   "ex": {
+    "zh": "请相信我。",
+    "py": "qǐng xiāng xìn wǒ",
+    "vi": "Hãy tin tôi."
+   }
+  },
+  {
+   "zh": "愿意",
+   "py": "yuàn yì",
+   "hv": "nguyện ý",
+   "vi": "bằng lòng, muốn",
+   "ex": {
+    "zh": "你愿意帮我吗？",
+    "py": "nǐ yuàn yì bāng wǒ ma",
+    "vi": "Bạn có sẵn lòng giúp tôi không?"
+   }
+  },
+  {
+   "zh": "丢",
+   "py": "diū",
+   "hv": "đâu",
+   "vi": "mất, vứt",
+   "ex": {
+    "zh": "我的钱丢了。",
+    "py": "wǒ de qián diū le",
+    "vi": "Tôi mất tiền rồi."
+   }
+  },
+  {
+   "zh": "总是",
+   "py": "zǒng shì",
+   "hv": "tổng thị",
+   "vi": "lúc nào cũng",
+   "ex": {
+    "zh": "他总是迟到。",
+    "py": "tā zǒng shì chí dào",
+    "vi": "Anh ấy lúc nào cũng đến muộn."
+   }
+  },
+  {
+   "zh": "总",
+   "py": "zǒng",
+   "hv": "tổng",
+   "vi": "luôn, toàn",
+   "ex": {
+    "zh": "你怎么总不说话？",
+    "py": "nǐ zěn me zǒng bù shuō huà",
+    "vi": "Sao bạn toàn im lặng thế?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "迟到",
+   "py": "chí dào",
+   "hv": "trì đáo",
+   "vi": "đến muộn"
+  },
+  {
+   "zh": "经理",
+   "py": "jīng lǐ",
+   "hv": "kinh lý",
+   "vi": "quản lý, giám đốc"
+  },
+  {
+   "zh": "办法",
+   "py": "bàn fǎ",
+   "hv": "biện pháp",
+   "vi": "cách, biện pháp"
+  }
+ ],
+ "grammar": {
+  "title": "以为 và 认为, 对…很 + tính từ",
+  "body": [
+   "**以为** = tưởng, nhưng sai sự thật. **认为** = cho rằng, nêu ý kiến nghiêm túc.",
+   "**对 + người + tính từ/cảm xúc**: 我**对**他很满意 = tôi hài lòng về anh ấy, 他**对**我很热情 = anh ấy niềm nở với tôi."
+  ],
+  "examples": [
+   {
+    "zh": "我以为你不来了。",
+    "py": "wǒ yǐ wéi nǐ bù lái le",
+    "vi": "Tôi tưởng bạn không đến nữa."
+   },
+   {
+    "zh": "我认为这个办法很好。",
+    "py": "wǒ rèn wéi zhè gè bàn fǎ hěn hǎo",
+    "vi": "Tôi cho rằng cách này rất tốt."
+   },
+   {
+    "zh": "她对客人非常热情。",
+    "py": "tā duì kè rén fēi cháng rè qíng",
+    "vi": "Cô ấy rất niềm nở với khách."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___他是中国人，其实他是越南人。",
+    "options": [
+     "以为",
+     "认为",
+     "相信"
+    ],
+    "answer": "以为",
+    "vi": "Tôi tưởng anh ấy là người Trung Quốc, thật ra là người Việt."
+   },
+   {
+    "q": "她___我很热情。",
+    "options": [
+     "对",
+     "把",
+     "给"
+    ],
+    "answer": "对",
+    "vi": "Cô ấy rất niềm nở với tôi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "以为",
+    "你",
+    "生气",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Tôi tưởng bạn giận rồi."
+  },
+  {
+   "parts": [
+    "他",
+    "对",
+    "客人",
+    "很",
+    "热情"
+   ],
+   "end": "。",
+   "vi": "Anh ấy rất niềm nở với khách."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你怎么突然哭了？心里难过吗？",
+   "py": "nǐ zěn me tū rán kū le xīn lǐ nán guò ma",
+   "vi": "Sao tự nhiên bạn khóc? Trong lòng buồn à?"
+  },
+  {
+   "zh": "我以为你生气了，不愿意跟我说话。",
+   "py": "wǒ yǐ wéi nǐ shēng qì le bú yuàn yì gēn wǒ shuō huà",
+   "vi": "Tớ tưởng bạn giận, không muốn nói chuyện với tớ."
+  },
+  {
+   "zh": "明白了就好，别哭了，开心一点儿！",
+   "py": "míng bai le jiù hǎo bié kū le kāi xīn yì diǎn r",
+   "vi": "Hiểu ra là tốt rồi, đừng khóc nữa, vui lên nào!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "哭",
+   "hint": "Hai chữ 口 và 犬, dưới là một chấm."
+  },
+  {
+   "zh": "明",
+   "hint": "日 và 月 cạnh nhau: sáng."
+  },
+  {
+   "zh": "急",
+   "hint": "Bộ tim 心 ở dưới: lòng nóng như lửa."
+  }
+ ]
+}

@@ -1,0 +1,1134 @@
+# 35|我把箱子放在哪儿？|Chuyển nhà|Nói về nhà mới, hàng xóm, và để đồ vào đâu.|Vương Minh giúp Lan chuyển nhà.|Vương Minh,m|Lan,f
+D A|这个小区真安静，附近环境也好。|Khu này yên tĩnh thật, môi trường xung quanh cũng tốt.
+D B|是啊，我一直想搬家，旧房子太小了。|Ừ, tôi muốn chuyển nhà từ lâu rồi, nhà cũ bé quá.
+D A|这些箱子很重，我把它们放在哪儿？|Mấy cái thùng này nặng lắm, tôi để ở đâu?
+D B|放在屋子里吧。我们坐电梯上去，我住六层。|Để trong phòng đi. Mình đi thang máy lên, tôi ở tầng sáu.
+D A|你认识邻居了吗？|Bạn làm quen với hàng xóm chưa?
+D B|认识了，他们帮我把桌子搬上去了。|Quen rồi, họ giúp tôi khiêng cái bàn lên đấy.
+W 搬|bān|ban|khiêng, chuyển|帮我搬一下桌子。|Giúp tôi khiêng cái bàn một chút.
+W 搬家|bān jiā|ban gia|chuyển nhà|他们上个月搬家了。|Tháng trước họ chuyển nhà rồi.
+W 房子|fáng zi|phòng tử|ngôi nhà, căn nhà|他买了一个大房子。|Anh ấy mua một căn nhà to.|房子 là cả căn nhà, 房间 là một phòng.
+W 屋子|wū zi|ốc tử|phòng, trong nhà|屋子里没有人。|Trong phòng không có ai.
+W 小区|xiǎo qū|tiểu khu|khu dân cư, khu chung cư|我们小区很大。|Khu nhà tôi rất rộng.
+W 邻居|lín jū|lân cư|hàng xóm|我的邻居是医生。|Hàng xóm của tôi là bác sĩ.
+W 附近|fù jìn|phụ cận|gần đây, xung quanh|附近有超市吗？|Gần đây có siêu thị không?
+W 环境|huán jìng|hoàn cảnh|môi trường|这儿的环境很好。|Môi trường ở đây rất tốt.|Bẫy: không phải "hoàn cảnh" sống khó khăn hay sung sướng, mà là môi trường xung quanh.
+W 安静|ān jìng|an tĩnh|yên tĩnh|请安静！|Xin giữ yên lặng!
+W 楼梯|lóu tī|lâu thê|cầu thang|我们走楼梯吧。|Mình đi cầu thang bộ đi.
+W 电梯|diàn tī|điện thê|thang máy|电梯坏了。|Thang máy hỏng rồi.
+W 层|céng|tầng|tầng|我家在五层。|Nhà tôi ở tầng năm.
+W 旧|jiù|cựu|cũ|这本书很旧。|Quyển sách này rất cũ.|旧 dùng cho đồ vật, người già thì nói 老.
+W 花园|huā yuán|hoa viên|vườn hoa|小区里有一个花园。|Trong khu có một vườn hoa.
+W 箱子|xiāng zi|tương tử|thùng, va li|这个箱子是谁的？|Cái va li này của ai?
+W 放|fàng|phóng|đặt, để|书放在桌子上。|Sách để trên bàn.
+W 把|bǎ|bả|(đưa đồ vật lên trước động từ)|把门打开。|Mở cửa ra.
+W 一直|yì zhí|nhất trực|suốt, luôn; đi thẳng|一直往前走。|Cứ đi thẳng.
+X 重|zhòng|trọng|nặng
+G Câu chữ 把
+B **Ai + 把 + vật + động từ + kết quả**: làm gì với món đồ khiến nó đổi chỗ, đổi trạng thái. 我把书放在桌子上 = tôi để sách lên bàn.
+B Sau động từ phải có phần kết quả: 放**在哪儿**, 打**开**, 搬**上来**. Không nói cụt 我把书放.
+E 请把门打开。|Làm ơn mở cửa ra.
+E 他把箱子放在车上了。|Anh ấy để va li lên xe rồi.
+E 我把手机忘在家里了。|Tôi để quên điện thoại ở nhà.
+Q 我___书放在桌子上。|Tôi để sách lên bàn.|把,比,跟
+Q Câu nào đúng?||他把门打开了,他把打开门了,他门把打开了|plain
+O 他 把 箱子 放 在 车 上。|Anh ấy để va li lên xe.
+O 我 家 附近 有 超市。|Gần nhà tôi có siêu thị.
+S 1,4,6
+H 安|Mái nhà 宀, bên dưới là 女: nhà có người, yên ổn.
+H 把|Bộ tay 扌 bên trái: dùng tay cầm.
+H 放|方 và 攵.
+# 36|快来帮我打扫！|Dọn nhà|Nói việc nhà, đồ điện và nhờ người khác làm.|Vợ chồng anh Lý dọn nhà ngày nghỉ.|Vợ,f|Anh Lý,m
+D A|屋子太脏了，快来帮我打扫！|Nhà bẩn quá, mau ra dọn giúp em!
+D B|好，我扫地，你洗衣服。|Được, anh quét nhà, em giặt quần áo.
+D A|洗衣机里还有衣服，你先把它们拿出来。|Trong máy giặt còn quần áo, anh lấy ra trước đi.
+D B|卫生间我也刷干净了。|Nhà vệ sinh anh cũng cọ sạch rồi.
+D A|真好！热死了，把空调打开吧。|Tốt quá! Nóng chết đi được, bật điều hoà lên đi.
+D B|没有电了！你看，冰箱和灯都不亮了。|Mất điện rồi! Em xem, tủ lạnh với đèn đều tắt hết.
+W 打扫|dǎ sǎo|đả tảo|dọn dẹp, quét dọn|周末我打扫房间。|Cuối tuần tôi dọn phòng.
+W 扫|sǎo|tảo|quét|你扫地了吗？|Bạn quét nhà chưa?
+W 干净|gān jìng|can tịnh|sạch sẽ|他的房间很干净。|Phòng anh ấy rất sạch.
+W 脏|zāng|tảng|bẩn|你的手很脏。|Tay bạn bẩn lắm.
+W 刷|shuā|loát|cọ, chải; quẹt (thẻ)|早上我先刷牙。|Buổi sáng tôi đánh răng trước.
+W 牙|yá|nha|răng|我牙疼。|Tôi đau răng.
+W 牙刷|yá shuā|nha loát|bàn chải đánh răng|我要买新牙刷。|Tôi cần mua bàn chải mới.
+W 洗澡|xǐ zǎo|tẩy táo|tắm|他在洗澡。|Anh ấy đang tắm.
+W 洗衣机|xǐ yī jī|tẩy y cơ|máy giặt|洗衣机坏了。|Máy giặt hỏng rồi.
+W 冰箱|bīng xiāng|băng tương|tủ lạnh|冰箱里有牛奶。|Trong tủ lạnh có sữa.
+W 冰|bīng|băng|đá, băng|我不喝冰水。|Tôi không uống nước đá.
+W 空调|kōng tiáo|không điều|điều hoà|房间里有空调吗？|Trong phòng có điều hoà không?
+W 沙发|shā fā|sa phát|ghế sô pha|猫在沙发上睡觉。|Con mèo ngủ trên sô pha.
+W 灯|dēng|đăng|đèn|房间里的灯很亮。|Đèn trong phòng rất sáng.
+W 电|diàn|điện|điện; pin|我的手机没电了。|Điện thoại tôi hết pin rồi.
+W 关|guān|quan|đóng, tắt|请把门关上。|Làm ơn đóng cửa lại.
+W 开机|kāi jī|khai cơ|bật máy|手机不能开机了。|Điện thoại không bật lên được nữa.
+W 关机|guān jī|quan cơ|tắt máy|看电影时请关机。|Khi xem phim xin tắt điện thoại.
+W 卫生间|wèi shēng jiān|vệ sinh gian|nhà vệ sinh|卫生间在左边。|Nhà vệ sinh ở bên trái.
+X 死|sǐ|tử|chết; (nhấn mạnh) …chết đi được
+X 周末|zhōu mò|chu mạt|cuối tuần
+X 亮|liàng|lượng|sáng
+G Động từ + kết quả: 干净, 开, 上, 出来
+B Từ đứng sau động từ cho biết làm **xong ra sao**: 洗**干净** = giặt sạch, 打**开** = bật, mở ra, 关**上** = đóng lại.
+B Chưa đạt kết quả thì dùng 没: 衣服**没**洗干净 = quần áo giặt chưa sạch.
+E 我把手洗干净了。|Tôi rửa tay sạch rồi.
+E 请把空调关上。|Làm ơn tắt điều hoà.
+E 房间还没打扫干净。|Phòng vẫn chưa dọn sạch.
+Q 请把灯打___。|Làm ơn bật đèn lên.|开,上来,干净
+Q 衣服洗___了。|Quần áo giặt sạch rồi.|干净,开,脏
+O 请 把 空调 打开。|Làm ơn bật điều hoà.
+O 他 把 房间 打扫 干净 了。|Anh ấy dọn phòng sạch rồi.
+S 1,2,5
+H 干|Ba nét: hai ngang, một sổ.
+H 关|Sáu nét, hai chấm viết trước.
+H 冰|Bộ băng 冫 cạnh chữ 水: nước đóng băng.
+# 37|你最喜欢哪个季节？|Bốn mùa|Nói về mùa, gió, nắng và thời tiết thay đổi.|Tiểu Mỹ hỏi Lan về thời tiết ở Việt Nam.|Tiểu Mỹ,f|Lan,f
+D A|越南有四季吗？|Việt Nam có bốn mùa không?
+D B|河内有春天、夏天、秋天和冬天。|Hà Nội có xuân, hạ, thu, đông.
+D A|你最喜欢哪个季节？|Bạn thích mùa nào nhất?
+D B|秋天。不冷也不热，特别凉快。|Mùa thu. Không lạnh không nóng, đặc biệt mát mẻ.
+D A|北京的夏天很热，冬天常刮风，天气变化很大。|Mùa hè Bắc Kinh rất nóng, mùa đông hay nổi gió, thời tiết thay đổi nhiều.
+D B|河内的夏天更热，出门要带伞，太阳太大了。|Mùa hè Hà Nội còn nóng hơn, ra đường phải mang ô, nắng to lắm.
+W 季节|jì jié|quý tiết|mùa|现在是什么季节？|Bây giờ là mùa gì?
+W 季|jì|quý|mùa, quý|雨季来了。|Mùa mưa đến rồi.
+W 四季|sì jì|tứ quý|bốn mùa|这里四季都很暖和。|Ở đây bốn mùa đều ấm áp.
+W 春天|chūn tiān|xuân thiên|mùa xuân|春天花都开了。|Mùa xuân hoa nở hết.
+W 夏天|xià tiān|hạ thiên|mùa hè|夏天太热了。|Mùa hè nóng quá.
+W 秋天|qiū tiān|thu thiên|mùa thu|秋天很凉快。|Mùa thu rất mát.
+W 冬天|dōng tiān|đông thiên|mùa đông|冬天我不想起床。|Mùa đông tôi không muốn dậy.
+W 刮|guā|quát|thổi (gió); cạo|外面刮大风了。|Bên ngoài nổi gió to rồi.
+W 风|fēng|phong|gió|今天没有风。|Hôm nay không có gió.
+W 太阳|tài yang|thái dương|mặt trời|太阳出来了。|Mặt trời lên rồi.
+W 月亮|yuè liang|nguyệt lượng|mặt trăng|今天晚上的月亮真大！|Trăng tối nay to thật!
+W 凉快|liáng kuai|lương khoái|mát mẻ|晚上很凉快。|Buổi tối rất mát.
+W 伞|sǎn|tán|cái ô|你带伞了吗？|Bạn mang ô chưa?
+W 雨衣|yǔ yī|vũ y|áo mưa|下雨了，快穿雨衣。|Mưa rồi, mặc áo mưa mau.
+W 带|dài|đái|mang theo; dẫn|我带你去吧。|Để tôi dẫn bạn đi.
+W 变|biàn|biến|thay đổi, trở nên|天气变冷了。|Trời trở lạnh rồi.
+W 变化|biàn huà|biến hoá|sự thay đổi|这里的变化很大。|Ở đây thay đổi rất nhiều.
+W 特别|tè bié|đặc biệt|đặc biệt; rất|这个菜特别好吃。|Món này ngon đặc biệt.
+W 更|gèng|cánh|càng, còn… hơn|他比我更高。|Anh ấy còn cao hơn tôi.
+W 常|cháng|thường|thường, hay|我常去那儿。|Tôi hay đến đó.
+X 暖和|nuǎn huo|noãn hoà|ấm áp
+G 更 và 变 + 了
+B **更 + tính từ** = còn… hơn nữa: 今天冷，明天**更**冷. Dùng khi cả hai đều có tính chất đó.
+B **变 + tính từ + 了**: đã trở nên khác trước. 天气**变冷了**.
+E 昨天很热，今天更热。|Hôm qua nóng, hôm nay còn nóng hơn.
+E 你变漂亮了！|Bạn xinh ra đấy!
+E 秋天到了，天气变凉快了。|Thu đến rồi, trời trở nên mát mẻ.
+Q 昨天很冷，今天___冷。|Hôm qua lạnh, hôm nay còn lạnh hơn.|更,最,太
+Q 天气___冷了。|Trời trở lạnh rồi.|变,刮,带
+O 你 最 喜欢 哪 个 季节？|Bạn thích mùa nào nhất?
+O 冬天 常 刮 大 风。|Mùa đông hay có gió to.
+S 3,4,6
+H 冬|Năm nét, hai chấm dưới như băng giá.
+H 风|Bốn nét, khung ngoài viết trước.
+H 太|大 thêm một chấm: quá to.
+# 38|往东走还是往西走？|Phương hướng trong thành phố|Dùng đông tây nam bắc, bản đồ và ngã tư.|Lan xem bản đồ với một người dân.|Lan,f|Người dân,m
+D A|请问，这个路口往东走还是往西走？|Xin hỏi, ngã tư này đi về phía đông hay phía tây ạ?
+D B|你要去哪儿？我看看{kan}地图。|Chị muốn đi đâu? Để tôi xem bản đồ.
+D A|我要去北京饭店，在城市的中间。|Tôi muốn đến khách sạn Bắc Kinh, ở giữa thành phố.
+D B|方向错了，要往南走，过{guò}两条街。|Sai hướng rồi, phải đi về phía nam, qua hai con phố.
+D A|过马路以后就到了吗？|Sang đường là đến ạ?
+D B|对，就在路边，银行的东边。|Đúng, ngay bên đường, phía đông ngân hàng.
+W 东|dōng|đông|đông|往东走。|Đi về phía đông.
+W 西|xī|tây|tây|车站在西边。|Bến xe ở phía tây.
+W 南|nán|nam|nam|一直往南走。|Đi thẳng về phía nam.
+W 北|běi|bắc|bắc|学校在公园北边。|Trường ở phía bắc công viên.
+W 东北|dōng běi|đông bắc|đông bắc|东北的冬天很冷。|Mùa đông vùng Đông Bắc rất lạnh.|Người Trung nói theo thứ tự đông, tây trước: 东北, 西南, giống tiếng Việt.
+W 东南|dōng nán|đông nam|đông nam|公园在学校的东南边。|Công viên ở phía đông nam của trường.
+W 西北|xī běi|tây bắc|tây bắc|他的家在西北。|Nhà anh ấy ở vùng Tây Bắc.
+W 西南|xī nán|tây nam|tây nam|车往西南开。|Xe chạy về hướng tây nam.
+W 北方|běi fāng|bắc phương|miền Bắc|北方人喜欢吃面。|Người miền Bắc thích ăn mì.
+W 南方|nán fāng|nam phương|miền Nam|南方人喜欢吃米饭。|Người miền Nam thích ăn cơm.
+W 东方|dōng fāng|đông phương|phương Đông|太阳从东方出来。|Mặt trời mọc từ phương Đông.
+W 西方|xī fāng|tây phương|phương Tây|西方人也喜欢喝茶。|Người phương Tây cũng thích uống trà.
+W 中间|zhōng jiān|trung gian|ở giữa|他坐在中间。|Anh ấy ngồi giữa.
+W 城市|chéng shì|thành thị|thành phố|这个城市很漂亮。|Thành phố này rất đẹp.
+W 市|shì|thị|thành phố (đơn vị)|河内市很大。|Thành phố Hà Nội rất rộng.
+W 街|jiē|nhai|phố|这条街很安静。|Con phố này rất yên tĩnh.
+W 路口|lù kǒu|lộ khẩu|ngã ba, ngã tư|到路口往右走。|Đến ngã tư thì rẽ phải.
+W 路边|lù biān|lộ biên|bên đường|路边有很多车。|Bên đường có rất nhiều xe.
+W 马路|mǎ lù|mã lộ|đường phố lớn|过马路要小心。|Sang đường phải cẩn thận.
+W 地图|dì tú|địa đồ|bản đồ|手机上有地图。|Trên điện thoại có bản đồ.
+W 方向|fāng xiàng|phương hướng|hướng, phương hướng|我们走错方向了。|Mình đi sai hướng rồi.
+X 公园|gōng yuán|công viên|công viên
+X 银行|yín háng|ngân hàng|ngân hàng
+X 以后|yǐ hòu|dĩ hậu|sau khi; sau này
+X 小心|xiǎo xīn|tiểu tâm|cẩn thận
+X 东边|dōng bian|đông biên|phía đông
+X 西边|xī bian|tây biên|phía tây
+X 北边|běi bian|bắc biên|phía bắc
+G Vị trí tương đối: A 在 B 的 + hướng
+B **A 在 B 的 + hướng + 边**: 学校在公园的北边 = trường ở phía bắc công viên. Bỏ 的 cũng được.
+B Chỉ hướng đi vẫn là **往 + hướng + 走**: 往东走, 往南开.
+E 银行在学校的东边。|Ngân hàng ở phía đông trường học.
+E 过{guò}了路口往北走。|Qua ngã tư thì đi về phía bắc.
+E 我家在城市的西边。|Nhà tôi ở phía tây thành phố.
+Q 太阳从___方出来。|Mặt trời mọc từ phương Đông.|东,西,北
+Q ___南走，过两条街。|Đi về phía nam, qua hai con phố.|往,在,离
+O 学校 在 公园 的 北边。|Trường ở phía bắc công viên.
+O 我们 走 错 方向 了。|Mình đi sai hướng rồi.|方向我们走错了
+S 1,4,5
+H 东|Năm nét, nét móc giữa viết thứ ba.
+H 西|Sáu nét, trông như cái tổ có nắp.
+H 北|Hai người quay lưng vào nhau.
+# 39|大熊猫真可爱！|Đi sở thú, công viên|Nói về con vật, cây cỏ, núi sông.|Anh Lý đưa con gái đi sở thú.|Con gái,f|Anh Lý,m
+D A|爸爸，动物园里有大熊猫吗？|Bố ơi, trong sở thú có gấu trúc không?
+D B|有，你看，它在树上呢！|Có, con nhìn kìa, nó ở trên cây đấy!
+D A|真可爱！它会爬树啊？|Đáng yêu quá! Nó biết trèo cây à?
+D B|会。那边草地上还有马、牛和羊。|Biết. Bên kia trên bãi cỏ còn có ngựa, bò và dê.
+D A|我怕马，它们太高了。|Con sợ ngựa, chúng cao quá.
+D B|别害怕，爸爸在这儿。看完动物我们去河边玩。|Đừng sợ, có bố đây. Xem thú xong mình ra bờ sông chơi.
+W 动物|dòng wù|động vật|động vật|你喜欢什么动物？|Bạn thích con vật gì?
+W 动物园|dòng wù yuán|động vật viên|sở thú|孩子想去动物园。|Con muốn đi sở thú.
+W 大熊猫|dà xióng māo|đại hùng miêu|gấu trúc|大熊猫是黑色和白色的。|Gấu trúc có màu đen trắng.
+W 可爱|kě ài|khả ái|đáng yêu|你的孩子真可爱！|Con bạn đáng yêu thật!
+W 马|mǎ|mã|con ngựa|他会骑马。|Anh ấy biết cưỡi ngựa.
+W 牛|niú|ngưu|con bò, trâu|牛在吃草。|Con bò đang ăn cỏ.
+W 羊|yáng|dương|con dê, cừu|山上有很多羊。|Trên núi có rất nhiều dê.
+W 鸡|jī|kê|con gà; thịt gà|我不吃鸡肉。|Tôi không ăn thịt gà.
+W 草|cǎo|thảo|cỏ|这里的草很高。|Cỏ ở đây rất cao.
+W 草地|cǎo dì|thảo địa|bãi cỏ|孩子在草地上跑。|Bọn trẻ chạy trên bãi cỏ.
+W 树|shù|thụ|cây|门口有一棵大树。|Trước cửa có một cây to.
+W 公园|gōng yuán|công viên|công viên|我常去公园跑步。|Tôi hay ra công viên chạy bộ.
+W 山|shān|sơn|núi|我们去爬山吧。|Mình đi leo núi đi.
+W 河|hé|hà|sông|这条河很长。|Con sông này rất dài.
+W 海|hǎi|hải|biển|我想去看海。|Tôi muốn đi ngắm biển.
+W 爬|pá|bà|leo, trèo, bò|小猫爬到树上去了。|Con mèo con trèo lên cây rồi.
+W 怕|pà|phạ|sợ|我不怕冷。|Tôi không sợ lạnh.
+W 害怕|hài pà|hại phạ|sợ hãi|她很害怕狗。|Cô ấy rất sợ chó.
+W 不用|bú yòng|bất dụng|không cần|不用怕。|Không cần sợ.
+X 棵|kē|khoả|(lượng từ của cây)
+X 骑|qí|kỵ|cưỡi, đi (xe đạp)
+X 河边|hé biān|hà biên|bờ sông
+G Có cái gì ở đâu: nơi chốn + động từ + 着 / 有
+B Tả cảnh: **nơi chốn đứng đầu câu**: 树上**有**一只猫, 草地上**坐着**很多人.
+B Lượng từ con vật: 一**只**猫, 一**只**羊, 一**头**牛, 一**匹**马. Chưa nhớ thì dùng 只 cho phần lớn con vật.
+E 草地上坐着很多人。|Trên bãi cỏ có rất nhiều người ngồi.
+E 山上有很多树。|Trên núi có rất nhiều cây.
+E 公园里有一条小河。|Trong công viên có một con sông nhỏ.
+Q 草地上坐___很多人。|Trên bãi cỏ có nhiều người ngồi.|着,得,过来
+Q 别___，它很可爱。|Đừng sợ, nó đáng yêu lắm.|怕,爬,跑
+O 山 上 有 很 多 羊。|Trên núi có rất nhiều dê.
+O 我们 去 公园 玩 吧。|Mình đi công viên chơi đi.
+S 1,3,6
+X 匹|pǐ|thất|(lượng từ của ngựa)
+H 马|Ba nét: đầu ngựa, rồi thân và đuôi.
+H 羊|Sáu nét, hai chấm trên là hai sừng.
+H 山|Ba nét: ngọn giữa cao nhất viết trước.
+# 40|飞机几点起飞？|Ra sân bay|Làm thủ tục, hành lý, chụp ảnh khi đi xa.|Lan chuẩn bị ra sân bay, Vương Minh tiễn.|Vương Minh,m|Lan,f
+D A|飞机几点起飞？|Mấy giờ máy bay cất cánh?
+D B|十点。我们八点出发吧。|Mười giờ. Mình xuất phát lúc tám giờ nhé.
+D A|护照和行李都带好了吗？|Hộ chiếu với hành lý mang đủ chưa?
+D B|带好了。宾馆的地点我也发给你了。|Đủ rồi. Địa điểm khách sạn tôi cũng gửi cho bạn rồi.
+D A|到了多照相，把照片发给我看看{kan}。|Đến nơi chụp nhiều ảnh vào, gửi ảnh cho tôi xem.
+D B|好！司机到了，那辆白色的汽车就是。|Được! Tài xế đến rồi, chiếc ô tô trắng kia đấy.
+W 护照|hù zhào|hộ chiếu|hộ chiếu|请给我看您的护照。|Xin cho tôi xem hộ chiếu của ông.
+W 行李|xíng li|hành lý|hành lý|我的行李不见了。|Hành lý của tôi mất rồi.
+W 起飞|qǐ fēi|khởi phi|cất cánh|飞机已经起飞了。|Máy bay cất cánh rồi.
+W 出发|chū fā|xuất phát|xuất phát|我们明天几点出发？|Mai mình xuất phát lúc mấy giờ?
+W 司机|sī jī|tư cơ|tài xế|他爸爸是司机。|Bố anh ấy là tài xế.
+W 高铁|gāo tiě|cao thiết|tàu cao tốc|坐高铁很快。|Đi tàu cao tốc rất nhanh.
+W 汽车|qì chē|khí xa|ô tô|路上汽车很多。|Trên đường rất nhiều ô tô.
+W 辆|liàng|lượng|chiếc (xe)|一辆新车|một chiếc xe mới
+W 船|chuán|thuyền|thuyền, tàu thuỷ|我们坐船去。|Mình đi bằng thuyền.
+W 宾馆|bīn guǎn|tân quán|khách sạn|宾馆离海很近。|Khách sạn rất gần biển.
+W 游客|yóu kè|du khách|khách du lịch|这里的游客很多。|Khách du lịch ở đây rất đông.
+W 地点|dì diǎn|địa điểm|địa điểm|见面的地点在哪儿？|Địa điểm gặp ở đâu?
+W 地方|dì fang|địa phương|nơi, chỗ|你是什么地方人？|Bạn là người vùng nào?|Khác tiếng Việt: chỉ là "chỗ, nơi", không phải "chính quyền địa phương".
+W 照|zhào|chiếu|chụp (ảnh); soi|给我们照一张吧。|Chụp cho chúng tôi một tấm nhé.
+W 照相|zhào xiàng|chiếu tướng|chụp ảnh|这里不能照相。|Ở đây không được chụp ảnh.|Bẫy: không liên quan đến chơi cờ!
+W 照片|zhào piàn|chiếu phiến|tấm ảnh|这是我家的照片。|Đây là ảnh gia đình tôi.
+W 相机|xiàng jī|tướng cơ|máy ảnh|我忘带相机了。|Tôi quên mang máy ảnh rồi.
+W 拍照|pāi zhào|phách chiếu|chụp ảnh|游客都在拍照。|Du khách đều đang chụp ảnh.
+W 离开|lí kāi|ly khai|rời khỏi|我明天离开北京。|Mai tôi rời Bắc Kinh.|Bẫy: không phải "ly khai", chỉ là rời đi.
+W 不见|bú jiàn|bất kiến|không thấy, mất|我的伞不见了。|Ô của tôi mất rồi.
+X 发|fā|phát|gửi, phát
+X 见面|jiàn miàn|kiến diện|gặp mặt
+G 好, 到, 走 sau động từ
+B Động từ + **好** = xong xuôi: 带**好**了 = mang đủ rồi. Động từ + **到** = đạt được, tới nơi: 找**到**了, 走**到**学校.
+B **发给 + người** = gửi cho ai; vật thường đưa lên trước bằng 把: **把**照片**发给**我.
+E 我找到护照了。|Tôi tìm thấy hộ chiếu rồi.
+E 请把地点发给我。|Gửi địa điểm cho tôi nhé.
+E 我们走到车站吧。|Mình đi bộ tới bến xe đi.
+Q 我找___我的手机了！|Tôi tìm thấy điện thoại rồi!|到,好看,开
+Q 一___汽车|một chiếc ô tô|辆,条,张
+O 请 把 照片 发 给 我。|Gửi ảnh cho tôi nhé.
+O 飞机 几 点 起飞？|Mấy giờ máy bay cất cánh?|几点飞机起飞
+S 1,2,3
+H 行|Sáu nét, bộ 彳 bên trái là bước chân.
+H 发|Năm nét, chấm góc phải viết cuối.
+H 船|Bộ thuyền 舟 bên trái.
+# 41|服务员，菜单！|Nhà hàng: gọi món và mời khách|Gọi món đầy đủ, nói no đói, mời khách.|Vương Minh mời Lan ăn tối.|Vương Minh,m|Lan,f
+D A|今天我请客，你先看看菜单。|Hôm nay tôi mời, bạn xem thực đơn trước đi.
+D B|太客气了！我很饿，什么都想吃。|Khách sáo quá! Tôi đói lắm, cái gì cũng muốn ăn.
+D A|你喝饮料还是啤酒？|Bạn uống nước ngọt hay bia?
+D B|我不喝酒，要一瓶矿泉水吧。|Tôi không uống rượu bia, cho một chai nước khoáng nhé.
+D A|尝尝{chang}这个菜，有点儿甜。|Nếm thử món này đi, hơi ngọt đấy.
+D B|好吃！我吃饱了，这碗饭吃不完了。|Ngon! Tôi no rồi, bát cơm này ăn không hết được.
+W 菜单|cài dān|thái đơn|thực đơn|请给我菜单。|Cho tôi xin thực đơn.
+W 请客|qǐng kè|thỉnh khách|mời khách, bao|今天谁请客？|Hôm nay ai khao đây?
+W 客人|kè rén|khách nhân|khách|家里来客人了。|Nhà có khách đến.
+W 做客|zuò kè|tố khách|đến chơi nhà, làm khách|欢迎来我家做客。|Mời đến nhà tôi chơi.
+W 饿|è|ngạ|đói|你饿不饿？|Bạn có đói không?
+W 渴|kě|khát|khát|我渴了，想喝水。|Tôi khát, muốn uống nước.
+W 饱|bǎo|bão|no|我吃饱了。|Tôi ăn no rồi.
+W 尝|cháng|thường|nếm|你尝一下。|Bạn nếm thử một chút.
+W 碗|wǎn|oản|bát|我吃了两碗饭。|Tôi ăn hai bát cơm.
+W 筷子|kuài zi|khoái tử|đũa|你会用筷子吗？|Bạn biết dùng đũa không?
+W 勺子|sháo zi|thược tử|cái thìa|请给我一个勺子。|Cho tôi xin một cái thìa.
+W 盘子|pán zi|bàn tử|cái đĩa|盘子里有水果。|Trong đĩa có hoa quả.
+W 瓶子|píng zi|bình tử|cái chai, lọ|瓶子里没有水了。|Trong chai hết nước rồi.
+W 啤酒|pí jiǔ|ty tửu|bia|他喝了三瓶啤酒。|Anh ấy uống ba chai bia.
+W 酒|jiǔ|tửu|rượu|开车不能喝酒。|Lái xe không được uống rượu.
+W 饮料|yǐn liào|ẩm liệu|đồ uống|你要什么饮料？|Bạn dùng đồ uống gì?
+W 矿泉水|kuàng quán shuǐ|khoáng tuyền thuỷ|nước khoáng|来一瓶矿泉水。|Cho một chai nước khoáng.
+W 甜|tián|điềm|ngọt|这个西瓜很甜。|Quả dưa hấu này rất ngọt.
+W 糖|táng|đường|đường; kẹo|咖啡里不要放糖。|Đừng cho đường vào cà phê.
+W 服务|fú wù|phục vụ|phục vụ|这里的服务很好。|Phục vụ ở đây rất tốt.
+W 欢迎|huān yíng|hoan nghênh|chào mừng, hoan nghênh|欢迎你来越南！|Chào mừng bạn đến Việt Nam!
+X 服务员|fú wù yuán|phục vụ viên|nhân viên phục vụ
+X 瓶|píng|bình|chai (lượng từ)
+X 客气|kè qi|khách khí|khách sáo
+X 用|yòng|dụng|dùng
+X 西瓜|xī guā|tây qua|dưa hấu
+G Làm nổi hay không nổi: 吃得完, 吃不完
+B Chen **得** hoặc **不** vào giữa động từ và kết quả: 吃**得**完 = ăn hết được, 吃**不**完 = ăn không hết nổi, 听**不**懂 = nghe không hiểu.
+B **什么都 + động từ** = cái gì cũng: 我什么都想吃. Phủ định: 我什么都不想吃.
+E 这么多菜，我们吃不完。|Nhiều món thế này, mình ăn không hết.
+E 你看得见吗？|Bạn nhìn thấy không?
+E 他什么都不喝。|Anh ấy không uống gì cả.
+Q 菜太多了，我吃___完。|Nhiều món quá, tôi ăn không hết.|不,没,别
+Q 我很饿，什么___想吃。|Tôi đói, cái gì cũng muốn ăn.|都,还,就
+O 欢迎 你 来 我 家 做客。|Mời bạn đến nhà tôi chơi.
+O 请 给 我 一 双 筷子。|Cho tôi xin một đôi đũa.
+S 1,3,6
+X 双|shuāng|song|đôi
+H 酒|Bộ nước 氵 và 酉, cái vò rượu.
+H 单|Tám nét, hai chấm viết trước.
+H 饱|Bộ thức ăn 饣 bên trái.
+# 42|苹果多少钱一斤？|Đi chợ và ngân hàng|Mua theo cân, trả bằng thẻ, mua quà.|Lan mua đồ mừng sinh nhật bạn.|Lan,f|Người bán,m
+D A|苹果多少钱一斤？|Táo bao nhiêu tiền nửa cân ạ?
+D B|六块五毛一斤，很新鲜。|Sáu tệ rưỡi nửa cân, tươi lắm.
+D A|我要两公斤，再来一个西瓜。|Tôi lấy hai cân, thêm một quả dưa hấu.
+D B|一共差不多五十块。您用什么卡？|Tổng cộng khoảng năm mươi tệ. Chị dùng thẻ gì?
+D A|信用卡可以吗？不可以的话，我去银行。|Thẻ tín dụng được không? Nếu không được thì tôi ra ngân hàng.
+D B|可以刷卡。那边还有蛋糕，做礼物很好。|Quẹt thẻ được. Bên kia còn có bánh ngọt, làm quà rất hợp.
+W 斤|jīn|cân|nửa cân (500 g)|我买三斤香蕉。|Tôi mua ba cân ta chuối.|Bẫy lớn khi đi chợ: 一斤 chỉ là 500 g. Một cân của mình là 一公斤 hoặc 两斤.
+W 公斤|gōng jīn|công cân|ki-lô-gam|我六十公斤。|Tôi nặng sáu mươi cân.
+W 毛|máo|mao|hào (một phần mười tệ); lông|三块五毛|ba tệ năm hào
+W 角|jiǎo|giác|hào (văn viết); góc|一元等于十角。|Một tệ bằng mười hào.
+W 新鲜|xīn xiān|tân tiên|tươi|这条鱼很新鲜。|Con cá này rất tươi.
+W 西瓜|xī guā|tây qua|dưa hấu|夏天吃西瓜很舒服。|Mùa hè ăn dưa hấu rất đã.
+W 香蕉|xiāng jiāo|hương tiêu|chuối|香蕉很甜。|Chuối rất ngọt.
+W 蛋糕|dàn gāo|đản cao|bánh ga-tô|妈妈做了一个蛋糕。|Mẹ làm một cái bánh ga-tô.
+W 方便面|fāng biàn miàn|phương tiện miến|mì ăn liền|晚上我吃方便面。|Buổi tối tôi ăn mì gói.
+W 外卖|wài mài|ngoại mại|đồ ăn giao tận nơi|今天我们叫外卖吧。|Hôm nay mình gọi đồ ăn đi.
+W 礼物|lǐ wù|lễ vật|món quà|这是给你的礼物。|Đây là quà cho bạn.
+W 纸|zhǐ|chỉ|giấy|请给我一张纸。|Cho tôi xin một tờ giấy.
+W 张|zhāng|trương|tờ, tấm, cái (vật phẳng)|两张电影票|hai tấm vé xem phim
+W 一共|yí gòng|nhất cộng|tổng cộng|一共三十个人。|Tổng cộng ba mươi người.
+W 差不多|chà bu duō|sai bất đa|gần như, xấp xỉ|我们差不多高。|Chúng tôi cao gần bằng nhau.
+W 银行|yín háng|ngân hàng|ngân hàng|银行几点开门？|Ngân hàng mấy giờ mở cửa?
+W 卡|kǎ|ca|thẻ|我的卡丢了。|Tôi mất thẻ rồi.
+W 银行卡|yín háng kǎ|ngân hàng ca|thẻ ngân hàng|我忘带银行卡了。|Tôi quên mang thẻ ngân hàng rồi.
+W 信用卡|xìn yòng kǎ|tín dụng ca|thẻ tín dụng|这里能刷信用卡吗？|Ở đây quẹt thẻ tín dụng được không?
+W 用|yòng|dụng|dùng|我用手机买票。|Tôi dùng điện thoại mua vé.
+W 的话|de huà|đích thoại|nếu… thì|下雨的话，我不去。|Nếu mưa thì tôi không đi.
+X 等于|děng yú|đẳng vu|bằng
+X 丢|diū|đâu|mất, vứt
+G Giá theo đơn vị, và …的话
+B Hỏi giá: **多少钱 + 一 + đơn vị**: 多少钱一斤, 多少钱一张. Trả lời: 六块**一斤**.
+B **…的话** đặt cuối vế điều kiện = nếu: 便宜**的话**，我买两个.
+E 这种纸多少钱一张？|Loại giấy này bao nhiêu một tờ?
+E 你有时间的话，来我家玩吧。|Nếu có thời gian thì đến nhà tôi chơi.
+E 牛奶五块钱一瓶。|Sữa năm tệ một chai.
+Q 苹果多少钱一___？|Táo bao nhiêu nửa cân?|斤,张,辆
+Q Một ki-lô là mấy 斤?||两斤,一斤,十斤|plain
+O 苹果 多少 钱 一 斤？|Táo bao nhiêu nửa cân?|多少钱一斤苹果|苹果一斤多少钱|一斤苹果多少钱
+O 下雨 的话 我 不 去。|Nếu mưa thì tôi không đi.
+S 1,3,5
+X 种|zhǒng|chủng|loại
+H 斤|Bốn nét: hình cái rìu.
+H 用|Năm nét, nét sổ giữa viết cuối.
+H 毛|Bốn nét, nét móc dài viết cuối.
+# 43|这双鞋大小合适吗？|Thử quần áo, giày dép|Thử đồ, đổi cỡ, so giống và khác.|Lan thử đồ ở cửa hàng.|Người bán,f|Lan,f
+D A|这双鞋大小合适吗？|Đôi giày này cỡ vừa không ạ?
+D B|有点儿小，我可以换大一点儿的吗？|Hơi chật, tôi đổi đôi to hơn được không?
+D A|可以。您再试一下这条裙子，蓝色的。|Được ạ. Chị thử thêm cái váy này, màu xanh.
+D B|这条跟那条黄色的一样长吗？|Cái này có dài bằng cái màu vàng kia không?
+D A|一样长。您穿上像二十岁！|Dài bằng nhau ạ. Chị mặc vào trông như hai mươi tuổi!
+D B|哈哈，那我买了。那件衬衫好像也不难看。|Ha ha, vậy tôi mua. Cái áo sơ mi kia hình như cũng không xấu.
+W 鞋|xié|hài|giày, dép|请在门口换鞋。|Xin thay giày ở cửa.
+W 双|shuāng|song|đôi|一双新鞋|một đôi giày mới
+W 衬衫|chèn shān|sấn sam|áo sơ mi|他穿着白衬衫。|Anh ấy mặc áo sơ mi trắng.
+W 裙子|qún zi|quần tử|váy|这条裙子真漂亮。|Cái váy này đẹp thật.|Bẫy: 裙子 là váy. Quần là 裤子.
+W 短裤|duǎn kù|đoản khố|quần đùi, quần soóc|夏天我穿短裤。|Mùa hè tôi mặc quần soóc.
+W 大衣|dà yī|đại y|áo khoác dài|冬天要穿大衣。|Mùa đông phải mặc áo khoác.
+W 上衣|shàng yī|thượng y|áo|这件上衣是新的。|Cái áo này mới.
+W 短|duǎn|đoản|ngắn|她的头发很短。|Tóc cô ấy rất ngắn.
+W 蓝|lán|lam|màu xanh dương|今天的天真蓝！|Trời hôm nay xanh thật!
+W 黄色|huáng sè|hoàng sắc|màu vàng|我不喜欢黄色。|Tôi không thích màu vàng.
+W 大小|dà xiǎo|đại tiểu|cỡ, kích thước|大小正好。|Cỡ vừa khít.
+W 合适|hé shì|hợp thích|vừa, phù hợp|这件衣服很合适。|Bộ này rất vừa.
+W 试|shì|thí|thử|我可以试一下吗？|Tôi thử một chút được không?
+W 换|huàn|hoán|đổi, thay|我想换钱。|Tôi muốn đổi tiền.
+W 一样|yí yàng|nhất dạng|giống nhau, bằng nhau|我们的手机一样。|Điện thoại của chúng tôi giống nhau.
+W 像|xiàng|tượng|giống, trông như|你很像你妈妈。|Bạn rất giống mẹ.
+W 好像|hǎo xiàng|hảo tượng|hình như, giống như|好像要下雨了。|Hình như sắp mưa.
+W 难看|nán kàn|nan khán|xấu, khó coi|这个颜色太难看了。|Màu này xấu quá.
+X 蓝色|lán sè|lam sắc|màu xanh dương
+X 白|bái|bạch|trắng
+X 正好|zhèng hǎo|chính hảo|vừa khéo
+X 哈哈|hā hā||ha ha
+G Giống nhau và khác nhau: A 跟 B 一样
+B **A 跟 B 一样** = giống nhau. Thêm tính từ: 我跟他**一样高** = tôi cao bằng anh ấy.
+B Phủ định: 不一样. Còn "không cao bằng" thì nói **A 没有 B 高**.
+E 这件跟那件一样贵。|Cái này đắt bằng cái kia.
+E 我没有哥哥高。|Tôi không cao bằng anh trai.
+E 南方和北方的菜不一样。|Món miền Nam và miền Bắc khác nhau.
+Q 我跟他___高。|Tôi cao bằng anh ấy.|一样,好像,差
+Q 我___他高。|Tôi không cao bằng anh ấy.|没有,不是,别
+O 我 跟 他 一样 高。|Tôi cao bằng anh ấy.
+O 我 可以 试 一下 吗？|Tôi thử một chút được không?
+S 1,2,4
+X 差|chà|sai|kém; thiếu
+H 合|Sáu nét: cái nắp đậy vừa miệng 口.
+H 试|Bộ lời nói 讠 bên trái.
+H 换|Bộ tay 扌: dùng tay đổi.
+# 44|那个高个子的男生是谁？|Tả ngoại hình|Tả mặt mũi, dáng người, tuổi tác.|Hai bạn xem ảnh tốt nghiệp của lớp.|Tiểu Mỹ,f|Lan,f
+D A|那个头发短短的男生是谁？|Bạn nam tóc ngắn ngắn kia là ai?
+D B|是小王，他很聪明，就是有点儿瘦。|Là Tiểu Vương, cậu ấy rất thông minh, chỉ hơi gầy.
+D A|旁边那位阿姨是老师吗？真年轻！|Cô bên cạnh là giáo viên à? Trẻ thật!
+D B|对，她身高一米七，腿很长。|Ừ, cô ấy cao một mét bảy, chân rất dài.
+D A|这个胖胖的叔叔呢？|Còn chú mũm mĩm này?
+D B|他是校长，对学生特别好，老人小孩儿都喜欢他。|Chú ấy là hiệu trưởng, rất tốt với học sinh, già trẻ đều quý.
+W 男生|nán shēng|nam sinh|bạn nam, con trai|我们班有十个男生。|Lớp tôi có mười bạn nam.
+W 女生|nǚ shēng|nữ sinh|bạn nữ, con gái|那个女生会跳舞。|Bạn nữ kia biết nhảy.
+W 男人|nán rén|nam nhân|đàn ông|门外有一个男人。|Ngoài cửa có một người đàn ông.
+W 女人|nǚ rén|nữ nhân|phụ nữ|那个女人很漂亮。|Người phụ nữ kia rất đẹp.
+W 老人|lǎo rén|lão nhân|người già|请给老人让座。|Hãy nhường ghế cho người già.
+W 大人|dà ren|đại nhân|người lớn|大人和孩子都可以玩。|Người lớn trẻ con đều chơi được.|Bẫy: không phải "đại nhân" phim cổ trang, chỉ là người lớn.
+W 阿姨|ā yí|a di|cô, dì; cô giúp việc|阿姨，您好！|Cháu chào cô ạ!
+W 叔叔|shū shu|thúc thúc|chú|叔叔在银行工作。|Chú làm ở ngân hàng.
+W 老|lǎo|lão|già; cũ, lâu năm|爷爷老了。|Ông già rồi.
+W 年轻|nián qīng|niên khinh|trẻ|你看起来很年轻。|Trông bạn rất trẻ.
+W 矮|ǎi|nuỵ|thấp, lùn|他比我矮。|Anh ấy thấp hơn tôi.
+W 胖|pàng|bạng|béo|我最近胖了。|Dạo này tôi béo lên.
+W 瘦|shòu|sấu|gầy|你怎么瘦了？|Sao bạn gầy đi thế?
+W 身高|shēn gāo|thân cao|chiều cao|你身高多少？|Bạn cao bao nhiêu?
+W 米|mǐ|mễ|mét; gạo|他一米八。|Anh ấy cao một mét tám.
+W 脸|liǎn|kiểm|mặt|你的脸很红。|Mặt bạn đỏ lắm.
+W 耳朵|ěr duo|nhĩ đoá|tai|他的耳朵很大。|Tai anh ấy rất to.
+W 嘴|zuǐ|chuỷ|miệng|别说了，快闭嘴！|Đừng nói nữa, im miệng đi!
+W 腿|tuǐ|thoái|chân (đùi và cẳng)|我的腿很疼。|Chân tôi rất đau.
+W 脚|jiǎo|cước|bàn chân|他的脚很大。|Bàn chân anh ấy rất to.
+W 头发|tóu fa|đầu phát|tóc|你的头发真长！|Tóc bạn dài thật!
+W 聪明|cōng ming|thông minh|thông minh|这个孩子真聪明。|Đứa bé này thông minh thật.
+X 校长|xiào zhǎng|hiệu trưởng|hiệu trưởng
+X 最近|zuì jìn|tối cận|gần đây, dạo này
+X 让座|ràng zuò|nhượng toạ|nhường ghế
+X 红|hóng|hồng|đỏ
+X 闭|bì|bế|ngậm, nhắm
+X 看起来|kàn qǐ lái|khán khởi lai|trông có vẻ
+G Tính từ lặp lại và cụm tả đứng trước 的
+B Lặp tính từ để tả sinh động: 短**短的**头发, 胖**胖的**叔叔. Đã lặp thì không thêm 很.
+B Cụm tả dài đến đâu cũng đứng **trước** 的 và danh từ: **头发短短的**男生 = bạn nam tóc ngắn ngắn. Ngược với tiếng Việt.
+E 她有一双大大的眼睛。|Cô ấy có đôi mắt to tròn.
+E 穿红衣服的女生是我妹妹。|Bạn nữ mặc áo đỏ là em gái tôi.
+E 坐在中间的人是谁？|Người ngồi giữa là ai?
+Q 穿白衬衫___男生是谁？|Bạn nam mặc sơ mi trắng là ai?|的,得,地
+Q Câu nào đúng?||她的眼睛大大的,她的眼睛很大大的,她的眼睛大大很|plain
+O 穿 红 衣服 的 女生 是 谁？|Bạn nữ mặc áo đỏ là ai?
+O 他 比 我 矮 一点儿。|Anh ấy thấp hơn tôi một chút.
+S 1,3,5
+H 老|Sáu nét, người già chống gậy.
+H 胖|Bộ 月 (thịt) và 半.
+H 耳|Sáu nét, hình cái tai.
+# 45|你应该去医院检查|Sức khoẻ và lời khuyên|Khuyên nhủ, quan tâm người ốm, thói quen tốt.|Lan gọi điện hỏi thăm Vương Minh.|Lan,f|Vương Minh,m
+D A|你声音怎么了？感冒了吗？|Giọng bạn sao thế? Bị cảm à?
+D B|嗯，昨天晚上开始发烧。|Ừ, bắt đầu sốt từ tối qua.
+D A|你应该去医院检查一下，我很担心。|Bạn nên đi viện khám xem, tôi lo lắm.
+D B|放心吧，医生说不用住院，多休息就行。|Yên tâm, bác sĩ bảo không cần nằm viện, nghỉ nhiều là được.
+D A|你要注意身体，每天锻炼，别睡得太晚。|Bạn phải chú ý sức khoẻ, ngày nào cũng tập, đừng ngủ muộn quá.
+D B|谢谢你的关心，我必须改变这个习惯。|Cảm ơn bạn quan tâm, tôi phải thay đổi thói quen này.
+W 感冒|gǎn mào|cảm mạo|bị cảm|我感冒了。|Tôi bị cảm rồi.
+W 发烧|fā shāo|phát thiêu|sốt|孩子发烧了。|Con bị sốt.
+W 检查|jiǎn chá|kiểm tra|kiểm tra, khám|老师检查作业。|Thầy kiểm tra bài tập.
+W 住院|zhù yuàn|trú viện|nằm viện|他住院三天了。|Anh ấy nằm viện ba ngày rồi.
+W 出院|chū yuàn|xuất viện|xuất viện|奶奶明天出院。|Mai bà xuất viện.
+W 病人|bìng rén|bệnh nhân|bệnh nhân|医院里病人很多。|Trong viện rất đông bệnh nhân.
+W 健康|jiàn kāng|kiện khang|khoẻ mạnh|祝您身体健康！|Chúc ông mạnh khoẻ!
+W 照顾|zhào gu|chiếu cố|chăm sóc|妈妈在照顾孩子。|Mẹ đang chăm con.
+W 关心|guān xīn|quan tâm|quan tâm|他很关心我。|Anh ấy rất quan tâm tôi.
+W 担心|dān xīn|đảm tâm|lo lắng|别担心，没事。|Đừng lo, không sao đâu.
+W 放心|fàng xīn|phóng tâm|yên tâm|你放心吧！|Bạn yên tâm đi!
+W 锻炼|duàn liàn|đoàn luyện|tập luyện|爷爷每天锻炼身体。|Ngày nào ông cũng tập thể dục.
+W 习惯|xí guàn|tập quán|thói quen; quen|我已经习惯了。|Tôi quen rồi.
+W 注意|zhù yì|chú ý|chú ý|请注意安全。|Hãy chú ý an toàn.
+W 小心|xiǎo xīn|tiểu tâm|cẩn thận|小心！有车！|Cẩn thận! Có xe!|Bẫy: không phải "tiểu tâm, hẹp hòi" mà là cẩn thận.
+W 应该|yīng gāi|ưng cai|nên, đáng lẽ|你应该多喝水。|Bạn nên uống nhiều nước.
+W 该|gāi|cai|nên, đến lúc phải|太晚了，我该走了。|Muộn rồi, tôi phải đi thôi.
+W 必须|bì xū|tất tu|bắt buộc phải|明天你必须来。|Mai bạn nhất định phải đến.
+W 声音|shēng yīn|thanh âm|âm thanh, giọng|你的声音很好听。|Giọng bạn rất hay.
+W 安全|ān quán|an toàn|an toàn|这里很安全。|Ở đây rất an toàn.
+X 嗯|èn||ừ
+X 行|xíng|hành|được
+X 改变|gǎi biàn|cải biến|thay đổi
+X 作业|zuò yè|tác nghiệp|bài tập
+G Khuyên và bắt buộc: 应该, 该…了, 必须
+B **应该** = nên (lời khuyên). **必须** = bắt buộc phải. Cả hai đứng trước động từ.
+B **该 + động từ + 了** = đến lúc phải: 该走了, 该睡觉了.
+E 你不应该喝酒。|Bạn không nên uống rượu.
+E 十点了，该睡觉了。|Mười giờ rồi, đến lúc ngủ rồi.
+E 开车的时候必须小心。|Khi lái xe phải cẩn thận.
+Q 你感冒了，___多休息。|Bạn bị cảm rồi, nên nghỉ nhiều.|应该,好像,已经
+Q 太晚了，我___走了。|Muộn rồi, tôi phải đi thôi.|该,别,才
+O 你 应该 多 喝 水。|Bạn nên uống nhiều nước.
+O 妈妈 在 照顾 病人。|Mẹ đang chăm sóc bệnh nhân.
+S 1,3,5
+X 才|cái|tài|mới (muộn, ít)
+H 心|Bốn nét: trái tim, ba chấm và nét móc.
+H 必|Năm nét: chữ 心 thêm một phẩy.
+H 全|Sáu nét, trên là 人, dưới là 王.
+# 46|别生气，其实我很难过|Cảm xúc|Nói vui buồn, giận, hiểu lầm và làm lành.|Lan và Tiểu Mỹ giận nhau rồi làm lành.|Lan,f|Tiểu Mỹ,f
+D A|你怎么突然哭了？心里难过吗？|Sao tự nhiên bạn khóc? Trong lòng buồn à?
+D B|我以为你生气了，不愿意跟我说话。|Tớ tưởng bạn giận, không muốn nói chuyện với tớ.
+D A|没有啊！其实昨天我很着急，因为丢了手机。|Đâu có! Thật ra hôm qua tớ sốt ruột vì mất điện thoại.
+D B|真的吗？我相信你。|Thật à? Tớ tin bạn.
+D A|明白了就好，别哭了，开心一点儿！|Hiểu ra là tốt rồi, đừng khóc nữa, vui lên nào!
+D B|好，你总是这么热情，有你真好！|Ừ, bạn lúc nào cũng nhiệt tình, có bạn thật tốt!
+W 生气|shēng qì|sinh khí|tức giận|别生气了！|Đừng giận nữa!|Bẫy: không phải "sinh khí, sức sống", mà là nổi giận.
+W 难过|nán guò|nan quá|buồn|听到这件事，我很难过。|Nghe chuyện này tôi rất buồn.
+W 哭|kū|khốc|khóc|孩子哭了。|Đứa bé khóc rồi.
+W 开心|kāi xīn|khai tâm|vui vẻ|我们玩得很开心。|Chúng tôi chơi rất vui.
+W 着急|zháo jí|trước cấp|sốt ruột, lo cuống|别着急，慢慢说。|Đừng cuống, nói từ từ.
+W 急|jí|cấp|gấp, vội|我有急事，先走了。|Tôi có việc gấp, đi trước nhé.
+W 热情|rè qíng|nhiệt tình|nhiệt tình, niềm nở|越南人很热情。|Người Việt Nam rất niềm nở.
+W 满意|mǎn yì|mãn ý|hài lòng|经理对我很满意。|Quản lý rất hài lòng về tôi.
+W 奇怪|qí guài|kỳ quái|lạ, kỳ lạ|这个声音真奇怪。|Âm thanh này lạ thật.
+W 突然|tū rán|đột nhiên|đột nhiên|他突然不见了。|Anh ấy đột nhiên biến mất.
+W 感到|gǎn dào|cảm đáo|cảm thấy|我感到很累。|Tôi cảm thấy rất mệt.
+W 心里|xīn lǐ|tâm lý|trong lòng|他心里很高兴。|Trong lòng anh ấy rất vui.
+W 认为|rèn wéi|nhận vi|cho rằng|我认为你是对的。|Tôi cho rằng bạn đúng.
+W 以为|yǐ wéi|dĩ vi|tưởng là (hoá ra không phải)|我以为今天是周日。|Tôi tưởng hôm nay là chủ nhật.|认为 là ý kiến thật, 以为 là tưởng nhầm.
+W 其实|qí shí|kỳ thực|thật ra|其实我不会游泳。|Thật ra tôi không biết bơi.
+W 明白|míng bai|minh bạch|hiểu rõ|我明白你的意思。|Tôi hiểu ý bạn.
+W 相信|xiāng xìn|tương tín|tin, tin tưởng|请相信我。|Hãy tin tôi.
+W 愿意|yuàn yì|nguyện ý|bằng lòng, muốn|你愿意帮我吗？|Bạn có sẵn lòng giúp tôi không?
+W 丢|diū|đâu|mất, vứt|我的钱丢了。|Tôi mất tiền rồi.
+W 总是|zǒng shì|tổng thị|lúc nào cũng|他总是迟到。|Anh ấy lúc nào cũng đến muộn.
+W 总|zǒng|tổng|luôn, toàn|你怎么总不说话？|Sao bạn toàn im lặng thế?
+X 迟到|chí dào|trì đáo|đến muộn
+X 经理|jīng lǐ|kinh lý|quản lý, giám đốc
+G 以为 và 认为, 对…很 + tính từ
+B **以为** = tưởng, nhưng sai sự thật. **认为** = cho rằng, nêu ý kiến nghiêm túc.
+B **对 + người + tính từ/cảm xúc**: 我**对**他很满意 = tôi hài lòng về anh ấy, 他**对**我很热情 = anh ấy niềm nở với tôi.
+E 我以为你不来了。|Tôi tưởng bạn không đến nữa.
+E 我认为这个办法很好。|Tôi cho rằng cách này rất tốt.
+E 她对客人非常热情。|Cô ấy rất niềm nở với khách.
+Q 我___他是中国人，其实他是越南人。|Tôi tưởng anh ấy là người Trung Quốc, thật ra là người Việt.|以为,认为,相信
+Q 她___我很热情。|Cô ấy rất niềm nở với tôi.|对,把,给
+O 我 以为 你 生气 了。|Tôi tưởng bạn giận rồi.
+O 他 对 客人 很 热情。|Anh ấy rất niềm nở với khách.
+S 1,2,5
+X 办法|bàn fǎ|biện pháp|cách, biện pháp
+H 哭|Hai chữ 口 và 犬, dưới là một chấm.
+H 明|日 và 月 cạnh nhau: sáng.
+H 急|Bộ tim 心 ở dưới: lòng nóng như lửa.
+# 47|好久不见！|Gặp lại và chuyện gia đình|Kể chuyện gặp gỡ, kết hôn, trước đây và sau này.|Lan gặp lại một người bạn cũ.|Lan,f|Bạn cũ,m
+D A|好久不见！听说你结婚了？|Lâu quá không gặp! Nghe nói bạn kết hôn rồi?
+D B|对，不久以前。我爱人是我以前的同学。|Ừ, mới đây thôi. Vợ tôi là bạn học cũ.
+D A|你们是怎么遇到的？|Hai người gặp nhau thế nào?
+D B|我们在车站遇见了，后来常常见面。|Chúng tôi tình cờ gặp ở bến xe, sau đó thường gặp nhau.
+D A|真好！以后有什么打算？|Tốt quá! Sau này dự định thế nào?
+D B|我们决定回老家生活，还想养一只狗。|Chúng tôi quyết định về quê sống, còn muốn nuôi một con chó.
+W 结婚|jié hūn|kết hôn|kết hôn|他们明年结婚。|Sang năm họ kết hôn.|Nói 跟他结婚, không nói 结婚他.
+W 夫妻|fū qī|phu thê|vợ chồng|他们是夫妻。|Họ là vợ chồng.
+W 爱人|ài ren|ái nhân|vợ, chồng|这是我爱人。|Đây là vợ (chồng) tôi.|Bẫy: không phải người tình, mà là vợ hoặc chồng.
+W 姐妹|jiě mèi|thư muội|chị em gái|她们是姐妹。|Họ là chị em gái.
+W 关系|guān xi|quan hệ|quan hệ|我们的关系很好。|Quan hệ của chúng tôi rất tốt.
+W 见面|jiàn miàn|kiến diện|gặp mặt|我们几点见面？|Mấy giờ mình gặp nhau?
+W 遇到|yù dào|ngộ đáo|gặp phải, tình cờ gặp|我遇到了一个问题。|Tôi gặp phải một vấn đề.
+W 遇见|yù jiàn|ngộ kiến|tình cờ gặp|我在路上遇见了老师。|Tôi gặp thầy trên đường.
+W 好久|hǎo jiǔ|hảo cửu|rất lâu|我等了好久。|Tôi đợi rất lâu.
+W 久|jiǔ|cửu|lâu|你来多久了？|Bạn đến bao lâu rồi?
+W 不久|bù jiǔ|bất cửu|không lâu|他不久就回来。|Không lâu nữa anh ấy về.
+W 以前|yǐ qián|dĩ tiền|trước đây; trước khi|以前我住在河内。|Trước đây tôi sống ở Hà Nội.
+W 以后|yǐ hòu|dĩ hậu|sau này; sau khi|下课以后我们去吃饭。|Tan học xong mình đi ăn.
+W 后来|hòu lái|hậu lai|sau đó (chuyện đã qua)|后来他去了中国。|Sau đó anh ấy sang Trung Quốc.|后来 chỉ dùng cho quá khứ, tương lai thì dùng 以后.
+W 生活|shēng huó|sinh hoạt|cuộc sống; sống|我喜欢这里的生活。|Tôi thích cuộc sống ở đây.
+W 决定|jué dìng|quyết định|quyết định|我决定学汉语。|Tôi quyết định học tiếng Trung.
+W 打算|dǎ suàn|đả toán|dự định|你周末打算做什么？|Cuối tuần bạn định làm gì?
+W 养|yǎng|dưỡng|nuôi|他家养了两只猫。|Nhà anh ấy nuôi hai con mèo.
+W 听说|tīng shuō|thính thuyết|nghe nói|听说他病了。|Nghe nói anh ấy ốm.
+W 常常|cháng cháng|thường thường|thường xuyên|我常常想家。|Tôi thường nhớ nhà.
+X 老家|lǎo jiā|lão gia|quê
+G 以前, 以后, 后来
+B **…以前 / …以后** đứng **sau** mốc thời gian, ngược tiếng Việt: 吃饭**以前** = trước khi ăn, 下课**以后** = sau khi tan học.
+B Kể chuyện đã xảy ra rồi thì "sau đó" là **后来**.
+E 睡觉以前别看手机。|Trước khi ngủ đừng xem điện thoại.
+E 结婚以后他们搬家了。|Sau khi kết hôn họ chuyển nhà.
+E 后来我们成了好朋友。|Sau đó chúng tôi thành bạn thân.
+Q 吃饭___要洗手。|Trước khi ăn phải rửa tay.|以前,以后,后来
+Q ___我想当老师。|Sau này tôi muốn làm giáo viên.|以后,后来,以前
+O 睡觉 以前 别 看 手机。|Trước khi ngủ đừng xem điện thoại.
+O 我们 几 点 见面？|Mấy giờ mình gặp nhau?|几点我们见面
+S 1,4,5
+X 成|chéng|thành|trở thành
+X 当|dāng|đương|làm (nghề)
+H 久|Ba nét.
+H 以|Bốn nét, bên phải là 人.
+H 见|Bốn nét: con mắt trên đôi chân.
+# 48|作业做完了吗？|Bài tập và tự học|Nói về bài vở, ghi chép, hỏi bài.|Lan và Vương Minh làm bài tập cùng nhau.|Vương Minh,m|Lan,f
+D A|今天的作业做完了吗？|Bài tập hôm nay làm xong chưa?
+D B|还没有。这段课文我读了三遍，还是不懂。|Chưa. Đoạn bài khoá này tôi đọc ba lượt mà vẫn chưa hiểu.
+D A|哪一句？我看看{kan}你的课本，第几页？|Câu nào? Để tôi xem sách của bạn, trang mấy?
+D B|第二十页，这个句子里的词我查了词典。|Trang hai mươi, từ trong câu này tôi tra từ điển rồi.
+D A|你先复习笔记，再做练习。|Bạn ôn vở ghi trước rồi hẵng làm bài luyện.
+D B|好，明天老师要我们回答问题，还要练对话。|Được, mai thầy bắt trả lời câu hỏi, còn phải luyện hội thoại.
+W 作业|zuò yè|tác nghiệp|bài tập về nhà|今天没有作业。|Hôm nay không có bài tập.
+W 练习|liàn xí|luyện tập|luyện tập; bài luyện|我每天练习写字。|Mỗi ngày tôi luyện viết chữ.
+W 练|liàn|luyện|luyện|多练就会了。|Luyện nhiều là biết.
+W 复习|fù xí|phục tập|ôn tập|考试以前要复习。|Trước khi thi phải ôn.
+W 课本|kè běn|khoá bản|sách giáo khoa|请打开课本。|Hãy mở sách ra.
+W 课文|kè wén|khoá văn|bài khoá|请读课文。|Hãy đọc bài khoá.
+W 句子|jù zi|cú tử|câu|这个句子很长。|Câu này rất dài.
+W 句|jù|cú|câu (lượng từ)|我说几句话。|Tôi nói mấy câu.
+W 段|duàn|đoạn|đoạn|这一段很难。|Đoạn này rất khó.
+W 页|yè|hiệt|trang|请看第五页。|Hãy xem trang năm.
+W 笔记|bǐ jì|bút ký|ghi chép|他上课写笔记。|Trên lớp anh ấy ghi chép.
+W 笔记本|bǐ jì běn|bút ký bản|sổ ghi; máy tính xách tay|我的笔记本很新。|Sổ của tôi còn mới.
+W 铅笔|qiān bǐ|duyên bút|bút chì|请用铅笔写。|Hãy viết bằng bút chì.
+W 黑板|hēi bǎn|hắc bản|bảng đen|请看黑板。|Hãy nhìn lên bảng.
+W 回答|huí dá|hồi đáp|trả lời|谁能回答？|Ai trả lời được?
+W 词典|cí diǎn|từ điển|từ điển (từ)|我查一下词典。|Để tôi tra từ điển.
+W 字典|zì diǎn|tự điển|tự điển (chữ)|这本字典很有用。|Quyển tự điển này rất hữu ích.
+W 对话|duì huà|đối thoại|hội thoại|我们练对话吧。|Mình luyện hội thoại đi.
+W 遍|biàn|biến|lượt (từ đầu đến cuối)|请再说一遍。|Xin nói lại một lượt nữa.|次 là số lần, 遍 là một lượt trọn từ đầu đến cuối.
+W 查|chá|tra|tra, kiểm tra|你查一下地图。|Bạn tra bản đồ đi.
+W 难|nán|nan|khó|这道题不难。|Câu này không khó.
+W 有用|yǒu yòng|hữu dụng|có ích|这个词很有用。|Từ này rất có ích.
+G Số lần: động từ + 遍 / 次
+B **Động từ + 了 + số + 遍/次 + tân ngữ**: 我读了三**遍**课文 = tôi đọc bài khoá ba lượt.
+B **先…再…** = trước… rồi mới…: **先**复习，**再**做练习.
+E 请再听一遍。|Xin nghe lại một lượt nữa.
+E 这本书我看了两遍。|Quyển này tôi đọc hai lượt rồi.
+E 先洗手，再吃饭。|Rửa tay trước rồi mới ăn.
+Q 请再说一___。|Xin nói lại một lượt nữa.|遍,页,句子
+Q 先做作业，___看电视。|Làm bài tập trước rồi mới xem tivi.|再,还,更
+O 请 再 说 一 遍。|Xin nói lại một lượt nữa.
+O 作业 我 已经 做 完 了。|Bài tập tôi làm xong rồi.|我已经做完作业了|我作业已经做完了
+S 1,2,5
+X 话|huà|thoại|lời nói
+X 先|xiān|tiên|trước, trước tiên
+X 道|dào|đạo|(lượng từ của câu hỏi)
+H 句|勹 ôm lấy chữ 口.
+H 页|Sáu nét, dưới là 人.
+H 回|Hai khung lồng nhau: quay về.
+# 49|他的成绩提高了|Chuyện trường lớp|Nói về lớp, môn học, điểm số, xin nghỉ.|Anh Lý hỏi cô giáo về con trai.|Anh Lý,m|Cô giáo,f
+D A|老师，我儿子这个学期怎么样？|Cô ơi, học kỳ này con trai tôi thế nào ạ?
+D B|他很努力，数学成绩提高了很多。|Cháu rất chăm, điểm toán tiến bộ nhiều.
+D A|他的体育还是很差吗？|Môn thể dục của cháu vẫn kém ạ?
+D B|好一点儿了。不过他上个星期迟到了两次。|Khá hơn một chút rồi. Nhưng tuần trước cháu đi muộn hai lần.
+D A|对不起，我会要求他早点儿起床。|Xin lỗi cô, tôi sẽ yêu cầu cháu dậy sớm hơn.
+D B|没关系，他上课很认真，我很满意。|Không sao, trên lớp cháu rất nghiêm túc, tôi rất hài lòng.
+W 年级|nián jí|niên cấp|khối lớp|我女儿上三年级。|Con gái tôi học lớp ba.
+W 班级|bān jí|ban cấp|lớp học|我们班级有三十个人。|Lớp chúng tôi có ba mươi người.
+W 初中|chū zhōng|sơ trung|cấp hai|他在上初中。|Em ấy đang học cấp hai.
+W 学期|xué qī|học kỳ|học kỳ|这个学期很忙。|Học kỳ này rất bận.
+W 校园|xiào yuán|hiệu viên|khuôn viên trường|校园里有很多树。|Trong trường có rất nhiều cây.
+W 校长|xiào zhǎng|hiệu trưởng|hiệu trưởng|校长来了。|Hiệu trưởng đến rồi.
+W 数学|shù xué|số học|môn toán|数学很有意思。|Môn toán rất thú vị.
+W 体育|tǐ yù|thể dục|thể dục thể thao|今天有体育课。|Hôm nay có giờ thể dục.
+W 成绩|chéng jì|thành tích|kết quả, điểm số|你的成绩真好！|Điểm của bạn tốt thật!
+W 水平|shuǐ píng|thuỷ bình|trình độ|他的汉语水平很高。|Trình độ tiếng Trung của anh ấy rất cao.
+W 提高|tí gāo|đề cao|nâng cao, tiến bộ|我想提高汉语水平。|Tôi muốn nâng cao trình độ tiếng Trung.|Bẫy: không phải "đề cao, coi trọng" mà là nâng lên.
+W 努力|nǔ lì|nỗ lực|chăm chỉ, cố gắng|她学习很努力。|Cô ấy học rất chăm.
+W 认真|rèn zhēn|nhận chân|nghiêm túc, chăm chú|请认真听。|Hãy nghe chăm chú.
+W 差|chà|sai|kém; thiếu|我的字写得很差。|Chữ tôi viết rất xấu.
+W 迟到|chí dào|trì đáo|đến muộn|别迟到！|Đừng đến muộn!
+W 请假|qǐng jià|thỉnh giá|xin nghỉ|我明天想请假。|Mai tôi muốn xin nghỉ.
+W 放学|fàng xué|phóng học|tan học|孩子四点放学。|Bốn giờ bọn trẻ tan học.
+W 放假|fàng jià|phóng giá|được nghỉ (lễ, hè)|学校放假了。|Trường nghỉ rồi.
+W 要求|yāo qiú|yêu cầu|yêu cầu|老师的要求很高。|Yêu cầu của thầy rất cao.
+W 难题|nán tí|nan đề|bài khó, vấn đề khó|这是一个难题。|Đây là một vấn đề khó.
+W 认得|rèn de|nhận đắc|nhận ra, biết|你认得这个字吗？|Bạn nhận ra chữ này không?
+X 不过|bú guò|bất quá|nhưng, có điều
+G Bổ ngữ mức độ và so sánh "hơn nhiều"
+B **Tính từ/động từ + 了 + 很多 / 一点儿**: tăng, giảm bao nhiêu. 成绩提高了**很多** = điểm tiến bộ nhiều.
+B **早点儿 / 快点儿 + động từ** = sớm lên, nhanh lên một chút: 早点儿起床.
+E 他的汉语提高了很多。|Tiếng Trung của anh ấy tiến bộ nhiều.
+E 今天比昨天冷一点儿。|Hôm nay lạnh hơn hôm qua một chút.
+E 你早点儿睡吧。|Bạn ngủ sớm đi.
+Q 我的水平提高了很___。|Trình độ của tôi tiến bộ nhiều.|多,高,大
+Q Đến lớp khi đã vào học gọi là gì?||迟到,放学,请假|plain
+O 他 的 成绩 提高 了 很 多。|Điểm của cậu ấy tiến bộ nhiều.
+O 我 明天 想 请假。|Mai tôi muốn xin nghỉ.|明天我想请假
+S 1,2,6
+H 长|Bốn nét. Đọc cháng là dài, zhǎng là người đứng đầu.
+H 力|Hai nét: cánh tay gồng lên.
+H 平|Năm nét, nét sổ viết cuối.
+# 50|会议几点结束？|Ở văn phòng|Họp hành, email, giải quyết công việc.|Lan bàn việc với đồng nghiệp.|Đồng nghiệp,m|Lan,f
+D A|经理的邮件你收到了吗？|Bạn nhận được email của quản lý chưa?
+D B|收到了。下午两点开会，对吗？|Nhận được rồi. Hai giờ chiều họp đúng không?
+D A|对，可是名单还没完成，怎么办？|Đúng, nhưng danh sách chưa xong, làm thế nào bây giờ?
+D B|别急，我马上帮你解决。|Đừng cuống, tôi giúp bạn giải quyết ngay.
+D A|太好了！会议几点结束？|Tốt quá! Mấy giờ họp xong?
+D B|四点。经理同意我们五点下班。|Bốn giờ. Quản lý đồng ý cho mình tan làm lúc năm giờ.
+W 办公室|bàn gōng shì|biện công thất|văn phòng|他在办公室等你。|Anh ấy đợi bạn ở văn phòng.
+W 同事|tóng shì|đồng sự|đồng nghiệp|我的同事都很热情。|Đồng nghiệp của tôi đều nhiệt tình.
+W 经理|jīng lǐ|kinh lý|giám đốc, quản lý|他是我们的经理。|Anh ấy là quản lý của chúng tôi.
+W 会议|huì yì|hội nghị|cuộc họp|会议三点开始。|Ba giờ cuộc họp bắt đầu.
+W 开会|kāi huì|khai hội|họp|他们在开会。|Họ đang họp.
+W 工作日|gōng zuò rì|công tác nhật|ngày làm việc|今天不是工作日。|Hôm nay không phải ngày làm việc.
+W 邮件|yóu jiàn|bưu kiện|email, thư|我给你发了邮件。|Tôi gửi email cho bạn rồi.
+W 邮箱|yóu xiāng|bưu tương|hòm thư, địa chỉ email|你的邮箱是什么？|Email của bạn là gì?
+W 发|fā|phát|gửi, phát|请发给我。|Gửi cho tôi nhé.
+W 收|shōu|thu|nhận, thu|请收下我的礼物。|Xin nhận món quà của tôi.
+W 收到|shōu dào|thu đáo|nhận được|我收到你的信了。|Tôi nhận được thư của bạn rồi.
+W 号码|hào mǎ|hiệu mã|số (điện thoại)|你的手机号码是多少？|Số điện thoại của bạn là bao nhiêu?
+W 名单|míng dān|danh đơn|danh sách tên|名单上没有我。|Trong danh sách không có tôi.
+W 完成|wán chéng|hoàn thành|hoàn thành|工作都完成了。|Công việc xong hết rồi.
+W 结束|jié shù|kết thúc|kết thúc|电影结束了。|Phim hết rồi.
+W 解决|jiě jué|giải quyết|giải quyết|问题解决了。|Vấn đề đã giải quyết.
+W 办|bàn|biện|làm, lo liệu|这件事不好办。|Việc này khó làm.
+W 办法|bàn fǎ|biện pháp|cách|我没有办法。|Tôi không có cách nào.
+W 怎么办|zěn me bàn|chẩm ma biện|làm thế nào bây giờ|没有票，怎么办？|Không có vé, làm thế nào đây?
+W 同意|tóng yì|đồng ý|đồng ý|妈妈不同意。|Mẹ không đồng ý.
+W 马上|mǎ shàng|mã thượng|ngay lập tức|我马上来。|Tôi đến ngay.
+W 可是|kě shì|khả thị|nhưng|我想去，可是没有时间。|Tôi muốn đi nhưng không có thời gian.
+X 信|xìn|tín|thư; tin
+G Kết quả 到, 完 và 马上
+B **收到** = nhận được, **做完** = làm xong. Phủ định dùng 没 và bỏ 了: **没**收到, **没**做完.
+B **马上 + 就 + động từ + 了** = sắp, ngay bây giờ: 我马上**就**到**了**.
+E 我没收到你的邮件。|Tôi không nhận được email của bạn.
+E 会议马上就开始了。|Cuộc họp sắp bắt đầu rồi.
+E 这个问题怎么解决？|Vấn đề này giải quyết thế nào?
+Q 我还___收到邮件。|Tôi vẫn chưa nhận được email.|没,不,别
+Q 等一下，我___就来。|Đợi chút, tôi đến ngay.|马上,一直,总是
+O 会议 几 点 结束？|Mấy giờ họp xong?|几点会议结束
+O 我 没 收到 你 的 邮件。|Tôi không nhận được email của bạn.
+S 1,3,5
+H 办|Bốn nét: 力 với hai chấm hai bên.
+H 名|夕 trên 口.
+H 收|Sáu nét, bên phải là 攵.
+# 51|我对运动很感兴趣|Thể thao và sở thích|Nói sở thích, thi đấu, đi xe đạp.|Vương Minh rủ Lan tham gia hội thao.|Vương Minh,m|Lan,f
+D A|你对什么运动感兴趣？|Bạn thích môn thể thao nào?
+D B|羽毛球。我打了三年了，越打越喜欢。|Cầu lông. Tôi chơi ba năm rồi, càng chơi càng thích.
+D A|下个月有运动会，你参加比赛吧！|Tháng sau có hội thao, bạn tham gia thi đấu đi!
+D B|我不行，别的运动员都比我厉害。|Tôi không được đâu, các vận động viên khác đều giỏi hơn tôi.
+D A|没关系，坚持练习就能得分。|Không sao, kiên trì luyện là ghi điểm được.
+D B|那好，明天我们骑自行车去体育馆练球。|Vậy được, mai mình đạp xe đến nhà thi đấu tập bóng.
+W 兴趣|xìng qù|hứng thú|hứng thú, sở thích|我的兴趣是画画。|Sở thích của tôi là vẽ tranh.
+W 感兴趣|gǎn xìng qù|cảm hứng thú|thích, quan tâm|我对音乐感兴趣。|Tôi thích âm nhạc.
+W 比赛|bǐ sài|tỷ tái|thi đấu, trận đấu|今天有足球比赛。|Hôm nay có trận bóng đá.
+W 参加|cān jiā|tham gia|tham gia|你参加晚会吗？|Bạn có dự tiệc tối không?
+W 运动会|yùn dòng huì|vận động hội|hội thao|学校每年有运动会。|Năm nào trường cũng có hội thao.
+W 运动员|yùn dòng yuán|vận động viên|vận động viên|他是有名的运动员。|Anh ấy là vận động viên nổi tiếng.
+W 员|yuán|viên|người làm nghề, thành viên|她是服务员。|Cô ấy là nhân viên phục vụ.
+W 球场|qiú chǎng|cầu trường|sân bóng|球场上有很多人。|Trên sân bóng có rất nhiều người.
+W 体育馆|tǐ yù guǎn|thể dục quán|nhà thi đấu|体育馆在图书馆旁边。|Nhà thi đấu ở cạnh thư viện.
+W 网球|wǎng qiú|võng cầu|quần vợt|我不会打网球。|Tôi không biết chơi quần vợt.
+W 羽毛球|yǔ máo qiú|vũ mao cầu|cầu lông|周末我们打羽毛球。|Cuối tuần chúng tôi chơi cầu lông.
+W 骑|qí|kỵ|cưỡi, đi (xe đạp, xe máy)|他骑马骑得很好。|Anh ấy cưỡi ngựa rất giỏi.
+W 自行车|zì xíng chē|tự hành xa|xe đạp|我骑自行车上班。|Tôi đi xe đạp đi làm.
+W 跳|tiào|khiêu|nhảy|他跳得真高！|Anh ấy nhảy cao thật!
+W 得分|dé fēn|đắc phân|ghi điểm|我们又得分了！|Mình lại ghi điểm rồi!
+W 得到|dé dào|đắc đáo|đạt được, nhận được|他得到了一个机会。|Anh ấy có được một cơ hội.
+W 坚持|jiān chí|kiên trì|kiên trì|学汉语要坚持。|Học tiếng Trung phải kiên trì.
+W 越|yuè|việt|càng|雨越下越大。|Mưa càng lúc càng to.
+W 不行|bù xíng|bất hành|không được|这样做不行。|Làm thế này không được.
+X 厉害|lì hai|lệ hại|giỏi, ghê gớm
+X 画画|huà huà|hoạ hoạ|vẽ tranh
+X 机会|jī huì|cơ hội|cơ hội
+X 音乐|yīn yuè|âm nhạc|âm nhạc
+X 晚会|wǎn huì|vãn hội|tiệc tối
+X 图书馆|tú shū guǎn|đồ thư quán|thư viện
+X 又|yòu|hựu|lại (đã xảy ra)
+G 对…感兴趣 và 越…越…
+B **对 + điều gì + 感兴趣** = thích, quan tâm. Phủ định: 对…**不**感兴趣.
+B **越 + động từ + 越 + tính từ** = càng… càng…: **越**学**越**难. Nói chung chung thì **越来越 + tính từ**: 越来越好.
+E 我对历史不感兴趣。|Tôi không quan tâm lịch sử.
+E 汉语越学越有意思。|Tiếng Trung càng học càng thú vị.
+E 天气越来越冷了。|Trời càng ngày càng lạnh.
+Q 我___音乐很感兴趣。|Tôi rất thích âm nhạc.|对,把,跟
+Q 雨___下越大。|Mưa càng lúc càng to.|越,更,又
+O 我 对 音乐 感 兴趣。|Tôi thích âm nhạc.
+O 汉语 越 学 越 有 意思。|Tiếng Trung càng học càng thú vị.
+S 1,2,3
+X 历史|lì shǐ|lịch sử|lịch sử
+H 员|Bảy nét: 口 trên 贝.
+H 自|Sáu nét: chữ 目 thêm một phẩy.
+H 球|王 và 求.
+# 52|我喜欢听老人讲故事|Tin tức, âm nhạc, văn hoá|Nói về mạng, chương trình, truyện và lịch sử.|Tiểu Mỹ và Lan nói chuyện giải trí buổi tối.|Tiểu Mỹ,f|Lan,f
+D A|你晚上喜欢看新闻还是玩游戏？|Buổi tối bạn thích xem thời sự hay chơi trò chơi?
+D B|我常用耳机听音乐，有时候跟朋友聊天儿。|Tôi hay đeo tai nghe nghe nhạc, đôi khi nói chuyện với bạn.
+D A|昨天有一个关于中国文化的节目，特别好看。|Hôm qua có chương trình về văn hoá Trung Quốc, hay lắm.
+D B|是那个画家讲历史故事的节目吗？|Có phải chương trình hoạ sĩ kể chuyện lịch sử không?
+D A|对！他很有名，网上很多人关注他。|Đúng! Ông ấy nổi tiếng lắm, trên mạng nhiều người theo dõi.
+D B|我也要看。表演京剧的那个节目呢？|Tôi cũng phải xem. Còn chương trình diễn kinh kịch thì sao?
+W 新闻|xīn wén|tân văn|tin tức, thời sự|爸爸每天看新闻。|Ngày nào bố cũng xem thời sự.
+W 报纸|bào zhǐ|báo chỉ|báo giấy|爷爷在看报纸。|Ông đang đọc báo.
+W 网站|wǎng zhàn|võng trạm|trang web|这个网站很有用。|Trang web này rất hữu ích.
+W 游戏|yóu xì|du hý|trò chơi|孩子们在玩游戏。|Bọn trẻ đang chơi trò chơi.
+W 音乐|yīn yuè|âm nhạc|âm nhạc|我喜欢听音乐。|Tôi thích nghe nhạc.
+W 耳机|ěr jī|nhĩ cơ|tai nghe|我的耳机坏了。|Tai nghe của tôi hỏng rồi.
+W 节目|jié mù|tiết mục|chương trình, tiết mục|这个节目几点开始？|Chương trình này mấy giờ bắt đầu?
+W 表演|biǎo yǎn|biểu diễn|biểu diễn|她表演得真好。|Cô ấy diễn hay thật.
+W 故事|gù shi|cố sự|câu chuyện|妈妈给孩子讲故事。|Mẹ kể chuyện cho con.
+W 讲|jiǎng|giảng|kể, giảng, nói|请讲慢一点儿。|Xin nói chậm một chút.
+W 历史|lì shǐ|lịch sử|lịch sử|河内的历史很长。|Lịch sử Hà Nội rất lâu đời.
+W 文化|wén huà|văn hoá|văn hoá|我想学中国文化。|Tôi muốn học văn hoá Trung Quốc.
+W 画家|huà jiā|hoạ gia|hoạ sĩ|他是一位老画家。|Ông ấy là một hoạ sĩ lâu năm.
+W 名人|míng rén|danh nhân|người nổi tiếng|很多名人来过这儿。|Nhiều người nổi tiếng từng đến đây.
+W 有名|yǒu míng|hữu danh|nổi tiếng|这个饭店很有名。|Nhà hàng này rất nổi tiếng.
+W 关注|guān zhù|quan chú|theo dõi, quan tâm|请关注我们的网站。|Hãy theo dõi trang web của chúng tôi.
+W 关于|guān yú|quan vu|về, liên quan đến|这是关于动物的书。|Đây là sách về động vật.
+W 有关|yǒu guān|hữu quan|có liên quan|这跟你有关。|Việc này có liên quan đến bạn.
+W 聊|liáo|liêu|tán gẫu|我们聊了很久。|Chúng tôi trò chuyện rất lâu.
+W 聊天儿|liáo tiān r|liêu thiên nhi|nói chuyện phiếm|他们在聊天儿。|Họ đang nói chuyện phiếm.
+W 信|xìn|tín|thư; tin|这封信是谁写的？|Lá thư này ai viết?
+W 封|fēng|phong|lá (thư); niêm phong|我写了一封信。|Tôi viết một lá thư.
+W 难听|nán tīng|nan thính|khó nghe, chói tai|这个音乐真难听。|Nhạc này chói tai thật.
+X 京剧|jīng jù|kinh kịch|kinh kịch
+X 们|men|môn|(số nhiều, dùng cho người)
+G 关于 và 给 + người + động từ
+B **关于 + chủ đề + 的 + danh từ** = … về…: 关于历史**的**故事 = chuyện về lịch sử.
+B **给 + người + 讲 / 打 / 写**: 给孩子讲故事 = kể chuyện cho con. Người nhận đứng **trước** động từ.
+E 我买了一本关于历史的书。|Tôi mua một quyển sách về lịch sử.
+E 奶奶常给我讲故事。|Bà hay kể chuyện cho tôi.
+E 他给我写了一封信。|Anh ấy viết cho tôi một lá thư.
+Q 这是一本___中国文化的书。|Đây là một quyển sách về văn hoá Trung Quốc.|关于,对于,因为
+Q 妈妈___我讲故事。|Mẹ kể chuyện cho tôi.|给,把,被
+O 奶奶 常 给 我 讲 故事。|Bà hay kể chuyện cho tôi.
+O 我 喜欢 听 音乐。|Tôi thích nghe nhạc.
+S 1,2,5
+X 对于|duì yú|đối vu|đối với
+X 被|bèi|bị|bị, được
+H 画|Tám nét, khung 凵 viết sau cùng.
+H 乐|Năm nét. Đọc yuè là nhạc, lè là vui.
+H 化|Bốn nét: một người 亻 biến hoá.
+# 53|咱们一块儿过新年|Lễ tết và ngày nghỉ|Nói ngày lễ, hẹn đi chơi, nói hôm kia, ngày kia.|Lan mời Tiểu Mỹ ăn Tết.|Lan,f|Tiểu Mỹ,f
+D A|后天就放假了，你打算去哪儿？|Ngày kia nghỉ rồi, bạn định đi đâu?
+D B|这个假期我不想出门，休假就是要休息。|Kỳ nghỉ này tôi không muốn ra ngoài, nghỉ phép là để nghỉ.
+D A|来我家吧，咱们一块儿过{guò}新年！|Đến nhà tôi đi, mình cùng nhau đón năm mới!
+D B|好啊！越南人怎么过节？|Hay quá! Người Việt ăn Tết thế nào?
+D A|家家都有花，大家一起吃饭，一起看晚会。|Nhà nào cũng có hoa, mọi người cùng ăn cơm, cùng xem chương trình đón năm mới.
+D B|真有意思！每个国家的节日都不一样。|Thú vị thật! Ngày lễ mỗi nước mỗi khác.
+W 节日|jié rì|tiết nhật|ngày lễ|春节是最重要的节日。|Tết là ngày lễ quan trọng nhất.
+W 节|jié|tiết|ngày lễ; tiết học|今天是什么节？|Hôm nay là ngày lễ gì?
+W 过节|guò jié|quá tiết|ăn Tết, đón lễ|他回家过节。|Anh ấy về nhà ăn Tết.
+W 新年|xīn nián|tân niên|năm mới|新年快乐！|Chúc mừng năm mới!
+W 晚会|wǎn huì|vãn hội|dạ hội, liên hoan tối|今天晚上有晚会。|Tối nay có liên hoan.
+W 假期|jià qī|giá kỳ|kỳ nghỉ|假期太短了。|Kỳ nghỉ ngắn quá.
+W 休假|xiū jià|hưu giá|nghỉ phép|经理休假了。|Quản lý nghỉ phép rồi.
+W 周末|zhōu mò|chu mạt|cuối tuần|周末你做什么？|Cuối tuần bạn làm gì?
+W 后天|hòu tiān|hậu thiên|ngày kia|后天我去上海。|Ngày kia tôi đi Thượng Hải.
+W 前天|qián tiān|tiền thiên|hôm kia|他前天来的。|Anh ấy đến từ hôm kia.
+W 前年|qián nián|tiền niên|năm kia|我是前年结婚的。|Năm kia tôi kết hôn.
+W 后年|hòu nián|hậu niên|năm sau nữa|他后年上大学。|Hai năm nữa em ấy vào đại học.
+W 国家|guó jiā|quốc gia|đất nước|你去过几个国家？|Bạn đi mấy nước rồi?
+W 世界|shì jiè|thế giới|thế giới|世界真大。|Thế giới rộng thật.
+W 咱们|zán men|cha môn|chúng ta (gồm cả người nghe)|咱们走吧。|Chúng ta đi thôi.|咱们 luôn gồm cả người nghe, 我们 thì có thể không.
+W 一块儿|yí kuài r|nhất khối nhi|cùng nhau|咱们一块儿吃饭吧。|Mình cùng ăn cơm đi.
+W 开花|kāi huā|khai hoa|nở hoa|树开花了。|Cây nở hoa rồi.
+W 好多|hǎo duō|hảo đa|rất nhiều|好多人来了。|Rất nhiều người đến.
+X 春节|chūn jié|xuân tiết|Tết Nguyên đán
+X 重要|zhòng yào|trọng yếu|quan trọng
+G Hôm kia, ngày kia và 家家, 人人
+B Mốc ngày: **前天** hôm kia, 昨天, 今天, 明天, **后天** ngày kia. Mốc năm: **前年**, 去年, 今年, 明年, **后年**.
+B Lặp danh từ = ai cũng, nhà nào cũng, đi với 都: **家家都**, **人人都**, **天天都**.
+E 他天天都锻炼。|Ngày nào anh ấy cũng tập luyện.
+E 人人都喜欢过节。|Ai cũng thích ngày lễ.
+E 我前天给他打电话了。|Hôm kia tôi gọi cho anh ấy rồi.
+Q 今天是周一，后天是___。|Hôm nay thứ hai, ngày kia là thứ tư.|周三,周二,周日
+Q 家家___有花。|Nhà nào cũng có hoa.|都,还,就
+O 咱们 一块儿 过 新年 吧。|Mình cùng đón năm mới đi.
+O 每 个 国家 的 节日 都 不 一样。|Ngày lễ mỗi nước mỗi khác.
+S 1,3,6
+H 后|Sáu nét.
+H 节|Năm nét, bộ cỏ 艹 ở trên.
+H 前|Chín nét, hai chấm viết trước.
+# 54|你怎么才来？|Vừa mới, mãi mới, rồi sau đó|Kể thứ tự việc trước việc sau, muộn và sớm.|Lan đến muộn, Vương Minh đã đợi lâu.|Vương Minh,m|Lan,f
+D A|你怎么才来？我等了你半天！|Sao giờ bạn mới đến? Tôi đợi bạn mãi!
+D B|对不起，我刚下班，路上车又坏了。|Xin lỗi, tôi vừa tan làm, trên đường xe lại hỏng.
+D A|刚才我给你打电话，你没接。|Vừa nãy tôi gọi cho bạn, bạn không nghe máy.
+D B|手机没电了。最后我是走过来的。|Điện thoại hết pin. Cuối cùng tôi đi bộ đến.
+D A|累极了吧？先喝点儿水，然后再点菜。|Mệt lử rồi chứ? Uống chút nước trước, rồi hãy gọi món.
+D B|好，终于可以坐下来了！|Được, cuối cùng cũng được ngồi xuống!
+W 刚|gāng|cương|vừa mới|他刚走。|Anh ấy vừa đi.
+W 刚刚|gāng gāng|cương cương|vừa mới|我刚刚到家。|Tôi vừa về đến nhà.
+W 刚才|gāng cái|cương tài|vừa nãy|刚才谁来了？|Vừa nãy ai đến thế?|刚才 là danh từ chỉ thời gian, đứng đầu câu được. 刚 chỉ đứng trước động từ.
+W 才|cái|tài|mãi mới; chỉ mới|他十点才起床。|Mười giờ anh ấy mới dậy.
+W 又|yòu|hựu|lại (đã xảy ra)|你又迟到了！|Bạn lại đến muộn rồi!
+W 先|xiān|tiên|trước|你先走吧。|Bạn đi trước đi.
+W 然后|rán hòu|nhiên hậu|sau đó, rồi|先洗手，然后吃饭。|Rửa tay trước, rồi ăn cơm.
+W 最后|zuì hòu|tối hậu|cuối cùng|他最后一个到。|Anh ấy đến cuối cùng.
+W 终于|zhōng yú|chung vu|cuối cùng cũng|雨终于停了！|Cuối cùng mưa cũng tạnh!
+W 直到|zhí dào|trực đáo|mãi cho đến|他直到十二点才睡。|Mãi mười hai giờ anh ấy mới ngủ.
+W 经过|jīng guò|kinh qua|đi qua, trải qua|我每天经过公园。|Ngày nào tôi cũng đi qua công viên.
+W 最近|zuì jìn|tối cận|gần đây, dạo này|你最近怎么样？|Dạo này bạn thế nào?
+W 平时|píng shí|bình thời|ngày thường|我平时七点起床。|Bình thường tôi dậy lúc bảy giờ.
+W 半天|bàn tiān|bán thiên|nửa ngày; mãi lâu|我找了半天。|Tôi tìm mãi.
+W 刻|kè|khắc|mười lăm phút|现在三点一刻。|Bây giờ là ba giờ mười lăm.
+W 晚点|wǎn diǎn|vãn điểm|trễ giờ (tàu, máy bay)|飞机晚点了。|Máy bay trễ giờ rồi.
+W 几乎|jī hū|cơ hồ|gần như|我几乎忘了。|Tôi suýt quên.
+W 极|jí|cực|cực kỳ|好极了！|Tuyệt vời!
+W 接|jiē|tiếp|đón; nghe (máy)|我去机场接你。|Tôi ra sân bay đón bạn.
+W 起|qǐ|khởi|dậy, lên|他每天起得很早。|Ngày nào anh ấy cũng dậy rất sớm.
+X 停|tíng|đình|dừng, tạnh
+G 才 và 就, 又 và 再
+B **就** = sớm, nhanh hơn mình nghĩ; **才** = muộn, chậm hơn: 他六点**就**起床了 ↔ 他十点**才**起床. Câu có 才 không cần 了.
+B Đều là "lại": **又** cho việc **đã** xảy ra, **再** cho việc **sẽ** làm.
+E 我昨天十二点才睡。|Hôm qua mười hai giờ tôi mới ngủ.
+E 他又来了。|Anh ấy lại đến rồi.
+E 明天再说吧。|Để mai nói tiếp.
+Q 他十点___起床，太晚了。|Mười giờ anh ấy mới dậy, muộn quá.|才,就,再
+Q 你___迟到了！|Bạn lại đến muộn rồi!|又,再,还
+O 他 十 点 才 起床。|Mười giờ anh ấy mới dậy.
+O 先 洗 手， 然后 吃 饭。|Rửa tay trước, rồi ăn cơm.
+S 1,2,5
+H 才|Ba nét.
+H 又|Hai nét.
+H 先|Sáu nét, phần dưới là 儿.
+# 55|只要努力，就能学好|Nếu, chỉ cần, ngoài ra|Nối hai vế câu cho ý trọn vẹn hơn.|Lan khuyên Tiểu Mỹ học tiếng Việt.|Tiểu Mỹ,f|Lan,f
+D A|如果我想学越南语，应该怎么开始？|Nếu tớ muốn học tiếng Việt thì nên bắt đầu thế nào?
+D B|只要每天练习，就一定能学好。|Chỉ cần ngày nào cũng luyện là nhất định học được.
+D A|可我只有晚上才有时间。|Nhưng tớ chỉ buổi tối mới có thời gian.
+D B|晚上也行。你可以一边做饭一边听。|Buổi tối cũng được. Bạn có thể vừa nấu cơm vừa nghe.
+D A|除了听以外，还要做什么？|Ngoài nghe ra còn phải làm gì?
+D B|多说！我不但可以教你，而且可以天天跟你聊。|Nói nhiều vào! Tớ không những dạy bạn được mà còn nói chuyện với bạn mỗi ngày.
+W 如果|rú guǒ|như quả|nếu|如果下雨，我就不去。|Nếu mưa thì tôi không đi.
+W 只要|zhǐ yào|chỉ yếu|chỉ cần|只要你来，我就高兴。|Chỉ cần bạn đến là tôi vui.
+W 只有|zhǐ yǒu|chỉ hữu|chỉ có|只有他知道。|Chỉ có anh ấy biết.
+W 只能|zhǐ néng|chỉ năng|chỉ có thể, đành|没有车，只能走路。|Không có xe, đành đi bộ.
+W 只是|zhǐ shì|chỉ thị|chỉ là|我只是有点儿累。|Tôi chỉ hơi mệt thôi.
+W 不但|bú dàn|bất đãn|không những|他不但会说，还会写。|Anh ấy không những biết nói mà còn biết viết.
+W 而且|ér qiě|nhi thả|mà còn, hơn nữa|这家店便宜，而且好吃。|Quán này rẻ, hơn nữa còn ngon.
+W 除了|chú le|trừ liễu|ngoài… ra|除了他，大家都来了。|Trừ anh ấy ra, mọi người đều đến.
+W 以外|yǐ wài|dĩ ngoại|ngoài ra|除了汉语以外，他还会英语。|Ngoài tiếng Trung ra, anh ấy còn biết tiếng Anh.
+W 为了|wèi le|vị liễu|để, vì|为了健康，他每天跑步。|Vì sức khoẻ, ngày nào anh ấy cũng chạy bộ.
+W 一边|yì biān|nhất biên|vừa… (vừa…)|他一边走一边看手机。|Anh ấy vừa đi vừa xem điện thoại.
+W 或者|huò zhě|hoặc giả|hoặc|明天或者后天都行。|Mai hoặc ngày kia đều được.|Câu hỏi lựa chọn dùng 还是, câu kể dùng 或者.
+W 或|huò|hoặc|hoặc (văn viết)|喝茶或咖啡都可以。|Uống trà hoặc cà phê đều được.
+W 一定|yí dìng|nhất định|nhất định|我一定来。|Tôi nhất định đến.
+W 行|xíng|hành|được, ổn|明天去，行吗？|Mai đi, được không?
+W 可|kě|khả|nhưng; được|我想去，可太远了。|Tôi muốn đi nhưng xa quá.
+X 越南语|yuè nán yǔ|Việt Nam ngữ|tiếng Việt
+X 英语|yīng yǔ|Anh ngữ|tiếng Anh
+X 走路|zǒu lù|tẩu lộ|đi bộ
+G Các cặp nối câu
+B Điều kiện: **如果…就…** nếu… thì…; **只要…就…** chỉ cần… là…; **只有…才…** chỉ có… mới….
+B Bổ sung: **不但…而且…** không những… mà còn…; **除了…以外，还/都…** ngoài… ra, còn/đều….
+B Cùng lúc: **一边…一边…** vừa… vừa….
+E 如果你忙，我就明天来。|Nếu bạn bận thì mai tôi đến.
+E 只有多说，才能学好。|Chỉ có nói nhiều mới học giỏi được.
+E 她不但漂亮，而且聪明。|Cô ấy không những xinh mà còn thông minh.
+Q 只要努力，___能学好。|Chỉ cần cố gắng là học được.|就,才,还
+Q 只有多练，___能学好。|Chỉ có luyện nhiều mới học giỏi.|才,就,再
+Q 你喝茶___咖啡？|Bạn uống trà hay cà phê?|还是,或者,而且
+O 他 一边 吃 饭 一边 看 电视。|Anh ấy vừa ăn cơm vừa xem tivi.|他一边看电视一边吃饭
+O 除了 他， 大家 都 来 了。|Trừ anh ấy ra, mọi người đều đến.
+S 2,4,5
+H 如|女 và 口.
+H 或|Tám nét, chấm viết cuối.
+H 而|Sáu nét, như bộ râu rủ xuống.
+# 56|我的钱包被人拿走了|Chuyện không may|Kể điều bị xảy ra với mình, nhờ giúp đỡ.|Lan mất ví, kể với Vương Minh.|Vương Minh,m|Lan,f
+D A|你怎么了？发生什么事了？|Bạn sao thế? Xảy ra chuyện gì vậy?
+D B|我的钱包被人拿走了！|Ví của tôi bị người ta lấy mất rồi!
+D A|什么时候发现的？|Bạn phát hiện lúc nào?
+D B|刚才买东西的时候。我不记得放在哪儿了。|Vừa nãy lúc mua đồ. Tôi không nhớ để ở đâu nữa.
+D A|别急，先给银行打电话。要不要我借你一点儿钱？|Đừng cuống, gọi cho ngân hàng trước. Có cần tôi cho vay ít tiền không?
+D B|谢谢你！我是不是忘在你车上了？|Cảm ơn bạn! Hay là tôi để quên trên xe bạn nhỉ?
+W 被|bèi|bị|bị, được|我的伞被他拿走了。|Ô của tôi bị anh ấy cầm đi mất.
+W 发生|fā shēng|phát sinh|xảy ra|昨天发生了一件大事。|Hôm qua xảy ra một chuyện lớn.
+W 发现|fā xiàn|phát hiện|phát hiện|我发现他不在。|Tôi phát hiện anh ấy không có ở đó.
+W 记|jì|ký|ghi, nhớ|我把号码记下来了。|Tôi ghi số lại rồi.
+W 忘记|wàng jì|vong ký|quên|别忘记带护照。|Đừng quên mang hộ chiếu.
+W 借|jiè|tá|mượn, cho mượn|我可以借你的笔吗？|Tôi mượn bút của bạn được không?|借给 là cho ai mượn, 跟…借 là mượn của ai.
+W 分开|fēn kāi|phân khai|tách ra, chia tay|他们分开了。|Họ chia tay rồi.
+W 变成|biàn chéng|biến thành|biến thành|水变成了冰。|Nước biến thành băng.
+W 受|shòu|thụ|chịu, nhận|我受不了了。|Tôi chịu hết nổi rồi.
+W 受到|shòu dào|thụ đáo|nhận, chịu|他受到大家的欢迎。|Anh ấy được mọi người yêu mến.
+W 影响|yǐng xiǎng|ảnh hưởng|ảnh hưởng|别影响他学习。|Đừng ảnh hưởng anh ấy học.
+W 帮助|bāng zhù|bang trợ|giúp đỡ|谢谢你的帮助。|Cảm ơn sự giúp đỡ của bạn.
+W 清楚|qīng chu|thanh sở|rõ ràng|我听不清楚。|Tôi nghe không rõ.
+W 干|gàn|cán|làm (khẩu ngữ)|你在干什么？|Bạn đang làm gì đấy?|干 đọc gān là khô (干净), đọc gàn là làm.
+W 别人|bié ren|biệt nhân|người khác|别告诉别人。|Đừng nói với người khác.
+X 钱包|qián bāo|tiền bao|ví tiền
+X 记得|jì de|ký đắc|nhớ
+X 不了|bù liǎo|bất liễu|không nổi
+G Câu bị động 被
+B **Vật/người chịu + 被 + (ai) + động từ + kết quả**: 我的手机**被**他拿走了 = điện thoại tôi bị anh ấy lấy đi. Không biết ai thì nói 被人 hoặc bỏ hẳn: 被拿走了.
+B 被 và 把 là hai mặt của một việc: 他**把**手机拿走了 ↔ 手机**被**他拿走了.
+E 蛋糕被弟弟吃完了。|Bánh bị em trai ăn hết rồi.
+E 他被老师叫走了。|Anh ấy bị thầy gọi đi rồi.
+E 门被风刮开了。|Cửa bị gió thổi bật ra.
+Q 蛋糕___弟弟吃完了。|Bánh bị em trai ăn hết rồi.|被,把,跟
+Q 弟弟___蛋糕吃完了。|Em trai ăn hết bánh rồi.|把,被,对
+O 我 的 钱包 被 人 拿走 了。|Ví của tôi bị người ta lấy mất.
+O 谢谢 你 的 帮助。|Cảm ơn sự giúp đỡ của bạn.
+S 1,2,3
+H 清|Bộ nước 氵 và 青.
+H 记|Bộ lời nói 讠 và 己.
+H 借|Bộ người 亻 và 昔.
+# 57|这两种有什么不同？|So sánh và chọn lựa|Chọn đồ, nêu loại, ví dụ, ý kiến chung.|Lan chọn máy tính ở cửa hàng.|Lan,f|Người bán,m
+D A|这两种电脑有什么不同？|Hai loại máy tính này khác gì nhau?
+D B|这种比较便宜，那种更快。|Loại này khá rẻ, loại kia nhanh hơn.
+D A|一般人选择哪种？|Thường thì người ta chọn loại nào?
+D B|根据需要选吧。比如，上网的话这种就行。|Chọn theo nhu cầu thôi. Ví dụ để lên mạng thì loại này là được.
+D A|我主要用它工作，有没有别的颜色？|Tôi chủ yếu dùng để làm việc, có màu khác không?
+D B|其他颜色大概下周到。您最好早点儿来。|Các màu khác khoảng tuần sau về. Chị tốt nhất là đến sớm.
+W 比较|bǐ jiào|tỷ giảo|khá, tương đối; so sánh|今天比较冷。|Hôm nay khá lạnh.
+W 不同|bù tóng|bất đồng|khác nhau|每个人都不同。|Mỗi người mỗi khác.
+W 种|zhǒng|chủng|loại|这种茶很好喝。|Loại trà này rất ngon.
+W 选|xuǎn|tuyển|chọn|你选哪个？|Bạn chọn cái nào?
+W 选择|xuǎn zé|tuyển trạch|lựa chọn|这是你的选择。|Đây là lựa chọn của bạn.
+W 别的|bié de|biệt đích|cái khác|还要别的吗？|Còn cần gì khác không?
+W 其他|qí tā|kỳ tha|khác, còn lại|其他人在哪儿？|Những người khác ở đâu?
+W 一般|yì bān|nhất ban|bình thường, nói chung|我一般六点下班。|Tôi thường tan làm lúc sáu giờ.
+W 常见|cháng jiàn|thường kiến|thường gặp, phổ biến|这种鱼很常见。|Loại cá này rất phổ biến.
+W 常用|cháng yòng|thường dụng|thường dùng|这是一个常用词。|Đây là một từ thường dùng.
+W 主要|zhǔ yào|chủ yếu|chủ yếu, chính|主要的问题是钱。|Vấn đề chính là tiền.
+W 比如|bǐ rú|tỷ như|ví dụ|我喜欢水果，比如西瓜。|Tôi thích hoa quả, ví dụ dưa hấu.
+W 根据|gēn jù|căn cứ|dựa theo|根据天气选衣服。|Chọn quần áo theo thời tiết.
+W 大概|dà gài|đại khái|khoảng, có lẽ|大概要两个小时。|Khoảng mất hai tiếng.
+W 最好|zuì hǎo|tối hảo|tốt nhất là|你最好问问{wen}老师。|Tốt nhất bạn nên hỏi thầy.
+W 需要|xū yào|nhu yếu|cần|我需要你的帮助。|Tôi cần bạn giúp.
+W 挺|tǐng|đĩnh|khá, rất (khẩu ngữ)|这个菜挺好吃的。|Món này khá ngon đấy.
+W 以上|yǐ shàng|dĩ thượng|trở lên, trên|六十岁以上的老人不用买票。|Người già từ sáu mươi tuổi trở lên không cần mua vé.
+W 以下|yǐ xià|dĩ hạ|trở xuống, dưới|今天零度以下。|Hôm nay dưới không độ.
+X 度|dù|độ|độ
+X 下周|xià zhōu|hạ chu|tuần sau
+X 零|líng|linh|số không
+G 比较, 挺…的 và 最好
+B Mức độ tăng dần: 有点儿 (hơi, chê) → **比较** (khá) → **挺…的** (khá, thân mật) → 很 → 非常 → …极了.
+B **最好 + động từ** = tốt nhất là nên: 你**最好**早点儿来. Đứng trước động từ, không phải "ngon nhất".
+E 这本书挺有意思的。|Quyển sách này khá thú vị.
+E 你最好带伞。|Tốt nhất bạn mang ô đi.
+E 这两个词的意思不同。|Nghĩa hai từ này khác nhau.
+Q 外面在下雨，你___带伞。|Ngoài trời đang mưa, tốt nhất bạn mang ô.|最好,比较,一般
+Q 这个菜挺好吃___。|Món này khá ngon đấy.|的,得,了吗
+O 你 最好 早点儿 来。|Tốt nhất bạn đến sớm.|最好你早点儿来
+O 这 种 茶 比较 便宜。|Loại trà này khá rẻ.
+S 1,3,5
+H 同|Sáu nét, khung ngoài viết trước.
+H 主|Năm nét: chữ 王 thêm chấm.
+H 选|Chín nét, bộ 辶 viết sau cùng.
+# 58|我来自越南|Du học và nơi xa|Kể mình từ đâu đến, học gì, hiểu biết thêm.|Lan phát biểu làm quen ở lớp mới.|Thầy Trương,m|Lan,f
+D A|请介绍一下自己，你来自哪个国家？|Em giới thiệu bản thân đi, em đến từ nước nào?
+D B|我来自越南，出生在河内。|Em đến từ Việt Nam, sinh ra ở Hà Nội.
+D A|你为什么选择来中国留学？|Vì sao em chọn sang Trung Quốc du học?
+D B|因为我喜爱中国文化，想多了解这个国家。|Vì em yêu văn hoá Trung Quốc, muốn hiểu thêm về đất nước này.
+D A|这是个好机会。你身边有越南朋友吗？|Đây là cơ hội tốt. Bên cạnh em có bạn người Việt không?
+D B|有，图书馆里到处都是留学生！|Có ạ, trong thư viện đâu đâu cũng là du học sinh!
+W 来自|lái zì|lai tự|đến từ|他来自南方。|Anh ấy đến từ miền Nam.
+W 出生|chū shēng|xuất sinh|sinh ra|我出生在河内。|Tôi sinh ra ở Hà Nội.
+W 留学|liú xué|lưu học|du học|她想去中国留学。|Cô ấy muốn sang Trung Quốc du học.
+W 留学生|liú xué shēng|lưu học sinh|du học sinh|我们班有五个留学生。|Lớp tôi có năm du học sinh.
+W 外地|wài dì|ngoại địa|nơi khác, tỉnh khác|他在外地工作。|Anh ấy làm việc ở tỉnh khác.
+W 外语|wài yǔ|ngoại ngữ|ngoại ngữ|你会几种外语？|Bạn biết mấy ngoại ngữ?
+W 语言|yǔ yán|ngữ ngôn|ngôn ngữ|学语言要多说。|Học ngôn ngữ phải nói nhiều.
+W 图书馆|tú shū guǎn|đồ thư quán|thư viện|图书馆很安静。|Thư viện rất yên tĩnh.
+W 了解|liǎo jiě|liễu giải|hiểu rõ, tìm hiểu|我不太了解他。|Tôi không hiểu anh ấy lắm.
+W 喜爱|xǐ ài|hỷ ái|yêu thích|孩子们喜爱小动物。|Bọn trẻ yêu thích con vật nhỏ.
+W 机会|jī huì|cơ hội|cơ hội|这个机会很难得。|Cơ hội này rất hiếm có.
+W 身边|shēn biān|thân biên|bên cạnh mình|他身边有很多朋友。|Quanh anh ấy có rất nhiều bạn.
+W 到处|dào chù|đáo xứ|khắp nơi|这里到处都是花。|Ở đây đâu đâu cũng là hoa.
+W 发展|fā zhǎn|phát triển|phát triển|城市发展得很快。|Thành phố phát triển rất nhanh.
+W 面前|miàn qián|diện tiền|trước mặt|他站在我面前。|Anh ấy đứng trước mặt tôi.
+W 向|xiàng|hướng|về phía, hướng tới|我向老师问好。|Tôi chào hỏi thầy.
+W 为|wèi|vị|vì, cho|我为你高兴。|Tôi mừng cho bạn.
+X 自己|zì jǐ|tự kỷ|bản thân, tự mình
+X 难得|nán dé|nan đắc|hiếm có
+X 问好|wèn hǎo|vấn hảo|hỏi thăm, chào hỏi
+X 站|zhàn|trạm|đứng; bến
+G 来自, 出生在, 到处都
+B **来自 + nơi** = đến từ; **出生在 + nơi/năm** = sinh ở, sinh năm. Nơi chốn đứng **sau** động từ.
+B **到处都是 + danh từ** = khắp nơi toàn là: 到处**都**是人.
+E 我们来自不同的国家。|Chúng tôi đến từ những nước khác nhau.
+E 她出生在一九九八年。|Cô ấy sinh năm 1998.
+E 节日里到处都是人。|Ngày lễ đâu đâu cũng là người.
+Q 我来___越南。|Tôi đến từ Việt Nam.|自,到,从
+Q 公园里___都是人。|Trong công viên đâu đâu cũng là người.|到处,一直,只有
+O 我 来自 越南。|Tôi đến từ Việt Nam.
+O 她 想 去 中国 留学。|Cô ấy muốn sang Trung Quốc du học.
+S 2,3,4
+H 言|Bảy nét, dưới là 口.
+H 留|Mười nét, dưới là 田.
+H 向|Sáu nét, 口 nằm trong khung.
+# 59|用这个方法很简单|Cách làm và ý kiến|Chỉ cách làm, nói dễ khó, cần hay không.|Tiểu Mỹ hỏi Lan bí quyết nhớ chữ Hán.|Tiểu Mỹ,f|Lan,f
+D A|你是怎样记汉字的？对我来说太难了。|Bạn nhớ chữ Hán bằng cách nào? Với tớ khó quá.
+D B|其实很容易，我用一个简单的方法。|Thật ra dễ mà, tớ dùng một cách đơn giản.
+D A|真的？快告诉我！|Thật à? Mau nói tớ nghe!
+D B|先懂得每个部分的意思，再写三遍，当然还要常复习。|Hiểu nghĩa từng phần trước, rồi viết ba lượt, đương nhiên còn phải ôn thường xuyên.
+D A|看来复习最重要。用手机练方便吗？|Xem ra ôn tập là quan trọng nhất. Luyện bằng điện thoại có tiện không?
+D B|很方便，坐车的时候也能学。|Tiện lắm, lúc đi xe cũng học được.
+W 方法|fāng fǎ|phương pháp|phương pháp, cách|这个方法很好。|Phương pháp này rất hay.
+W 简单|jiǎn dān|giản đơn|đơn giản|这个问题很简单。|Câu hỏi này rất đơn giản.
+W 容易|róng yì|dung dị|dễ|汉语不容易。|Tiếng Trung không dễ.
+W 方便|fāng biàn|phương tiện|thuận tiện|坐地铁很方便。|Đi tàu điện ngầm rất tiện.|Bẫy: không phải "phương tiện đi lại" mà là tiện lợi.
+W 重要|zhòng yào|trọng yếu|quan trọng|健康最重要。|Sức khoẻ quan trọng nhất.
+W 当然|dāng rán|đương nhiên|tất nhiên|当然可以！|Tất nhiên là được!
+W 看来|kàn lái|khán lai|xem ra|看来他不来了。|Xem ra anh ấy không đến nữa.
+W 懂得|dǒng de|đổng đắc|hiểu, biết|他懂得照顾别人。|Anh ấy biết chăm sóc người khác.
+W 怎样|zěn yàng|chẩm dạng|thế nào, cách nào|这个字怎样写？|Chữ này viết thế nào?
+W 加|jiā|gia|thêm, cộng|咖啡里加点儿牛奶。|Thêm chút sữa vào cà phê.
+W 中|zhōng|trung|trong, giữa|他在学习中遇到了问题。|Trong học tập anh ấy gặp vấn đề.
+W 声|shēng|thanh|tiếng, thanh điệu|请大声说。|Xin nói to lên.
+W 室|shì|thất|phòng|教室里没有人。|Trong lớp không có ai.
+W 园|yuán|viên|vườn, khu|孩子在动物园玩。|Bọn trẻ chơi trong sở thú.
+W 子|zǐ|tử|con; hậu tố của danh từ|“子”是孩子的意思。|"Tử" có nghĩa là con.|Đứng cuối từ thì đọc nhẹ zi: 桌子, 房子, 裙子.
+X 部分|bù fen|bộ phận|phần
+X 来说|lái shuō|lai thuyết|(对…来说) đối với… mà nói
+X 汉字|hàn zì|Hán tự|chữ Hán
+X 教室|jiào shì|giáo thất|lớp học
+G 对…来说 và chữ ghép từ quen
+B **对 + ai + 来说** = đối với ai mà nói: **对**越南人**来说**，汉语不太难.
+B Biết một chữ là đoán được cả nhóm: 室 = phòng (教**室**, 办公**室**), 园 = khu, vườn (公**园**, 动物**园**, 校**园**), 员 = người (服务**员**, 运动**员**).
+E 对我来说，写字最难。|Với tôi, viết chữ là khó nhất.
+E 对孩子来说，这个太贵了。|Với trẻ con, cái này đắt quá.
+E 看来我们要走路了。|Xem ra mình phải đi bộ rồi.
+Q ___我来说，写字最难。|Với tôi, viết chữ là khó nhất.|对,把,向
+Q "Phòng" trong 办公室 là chữ nào?||室,园,员|plain
+O 这 个 方法 很 简单。|Cách này rất đơn giản.
+O 坐 地铁 很 方便。|Đi tàu điện ngầm rất tiện.
+S 1,2,5
+H 方|Bốn nét, chấm trên cùng viết trước.
+H 加|力 cạnh 口: dùng sức và lời.
+H 重|Chín nét, nét sổ xuyên giữa. Đọc zhòng là nặng, chóng là lặp lại.
+# 60|我把一年的事都告诉你|Ôn: kể một câu chuyện dài|Gom 把, 被, 才, 就, 越来越 vào một câu chuyện.|Lan gọi video cho thầy Trương sau một năm học.|Thầy Trương,m|Lan,f
+D A|好久不见！你的汉语越来越好，进步真大！|Lâu quá không gặp! Tiếng Trung của em càng ngày càng tốt, tiến bộ thật nhiều!
+D B|谢谢老师！刚来的时候我什么都听不懂。|Cảm ơn thầy! Lúc mới sang em chẳng nghe hiểu gì.
+D A|后来是怎么解决的？|Sau đó giải quyết thế nào?
+D B|我每天跟邻居聊天儿，还把生词写在纸上。|Ngày nào em cũng nói chuyện với hàng xóm, còn viết từ mới ra giấy.
+D A|除了学习以外，你还做了什么？|Ngoài học ra em còn làm gì?
+D B|去了很多地方。虽然相机被我丢了，但是照片和视频还在手机里！|Đi nhiều nơi lắm ạ. Tuy em làm mất máy ảnh nhưng ảnh và video vẫn còn trong điện thoại!
+D A|真不错！加油，明年考四级！|Giỏi lắm! Cố lên, sang năm thi cấp bốn!
+W 越来越|yuè lái yuè|việt lai việt|càng ngày càng|东西越来越贵了。|Đồ đạc càng ngày càng đắt.
+W 进步|jìn bù|tiến bộ|tiến bộ|你进步得真快！|Bạn tiến bộ nhanh thật!
+W 生词|shēng cí|sinh từ|từ mới|这一课有二十个生词。|Bài này có hai mươi từ mới.
+W 视频|shì pín|thị tần|video|我给你发了一个视频。|Tôi gửi cho bạn một video.
+W 加油|jiā yóu|gia du|cố lên|加油！你能行！|Cố lên! Bạn làm được!
+X 级|jí|cấp|cấp, bậc
+X 课|kè|khoá|bài học, tiết học
+X 不错|bú cuò|bất thác|không tệ, khá lắm
+G Ôn các kiểu câu lớn của HSK 3
+B **把**: làm gì với vật. **被**: bị làm gì. 他**把**相机丢了 ↔ 相机**被**他丢了.
+B **才** muộn, **就** sớm. **又** đã lặp lại, **再** sẽ lặp lại.
+B **什么都/也 + 不/没** = chẳng… gì: 我什么都没买. **越来越** = càng ngày càng.
+E 我什么都没买。|Tôi chẳng mua gì cả.
+E 他把照片发给老师了。|Anh ấy gửi ảnh cho thầy rồi.
+E 我们越来越了解中国。|Chúng tôi càng ngày càng hiểu Trung Quốc.
+Q 相机___我丢了。|Máy ảnh bị tôi làm mất.|被,把,对
+Q 天气___冷了。|Trời càng ngày càng lạnh.|越来越,最好,一般
+Q 他六点___起床了，真早。|Sáu giờ anh ấy đã dậy rồi, sớm thật.|就,才,又想
+Q 我什么___没买。|Tôi chẳng mua gì cả.|都,还,就
+O 你 的 汉语 越来越 好 了。|Tiếng Trung của bạn càng ngày càng tốt.
+O 我 把 生词 写 在 纸 上。|Tôi viết từ mới ra giấy.
+O 除了 学习 以外， 你 还 做 什么？|Ngoài học ra bạn còn làm gì?
+S 1,2,6
+H 纸|Bộ tơ 纟 và 氏: giấy ngày xưa làm từ sợi.
+H 听|口 và 斤.
+H 里|Bảy nét, nét ngang dưới cùng viết cuối.

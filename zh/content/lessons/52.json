@@ -1,0 +1,439 @@
+{
+ "id": "52",
+ "level": 3,
+ "title": "我喜欢听老人讲故事",
+ "titlePy": "wǒ xǐ huan tīng lǎo rén jiǎng gù shi",
+ "titleVi": "Tin tức, âm nhạc, văn hoá",
+ "goal": "Nói về mạng, chương trình, truyện và lịch sử.",
+ "scene": "Tiểu Mỹ và Lan nói chuyện giải trí buổi tối.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你晚上喜欢看新闻还是玩游戏？",
+   "py": "nǐ wǎn shang xǐ huan kàn xīn wén hái shi wán yóu xì",
+   "vi": "Buổi tối bạn thích xem thời sự hay chơi trò chơi?"
+  },
+  {
+   "who": "B",
+   "zh": "我常用耳机听音乐，有时候跟朋友聊天儿。",
+   "py": "wǒ cháng yòng ěr jī tīng yīn yuè yǒu shí hou gēn péng you liáo tiān r",
+   "vi": "Tôi hay đeo tai nghe nghe nhạc, đôi khi nói chuyện với bạn."
+  },
+  {
+   "who": "A",
+   "zh": "昨天有一个关于中国文化的节目，特别好看。",
+   "py": "zuó tiān yǒu yí gè guān yú zhōng guó wén huà de jié mù tè bié hǎo kàn",
+   "vi": "Hôm qua có chương trình về văn hoá Trung Quốc, hay lắm."
+  },
+  {
+   "who": "B",
+   "zh": "是那个画家讲历史故事的节目吗？",
+   "py": "shì nà gè huà jiā jiǎng lì shǐ gù shi de jié mù ma",
+   "vi": "Có phải chương trình hoạ sĩ kể chuyện lịch sử không?"
+  },
+  {
+   "who": "A",
+   "zh": "对！他很有名，网上很多人关注他。",
+   "py": "duì tā hěn yǒu míng wǎng shàng hěn duō rén guān zhù tā",
+   "vi": "Đúng! Ông ấy nổi tiếng lắm, trên mạng nhiều người theo dõi."
+  },
+  {
+   "who": "B",
+   "zh": "我也要看。表演京剧的那个节目呢？",
+   "py": "wǒ yě yào kàn biǎo yǎn jīng jù de nà gè jié mù ne",
+   "vi": "Tôi cũng phải xem. Còn chương trình diễn kinh kịch thì sao?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "新闻",
+   "py": "xīn wén",
+   "hv": "tân văn",
+   "vi": "tin tức, thời sự",
+   "ex": {
+    "zh": "爸爸每天看新闻。",
+    "py": "bà ba měi tiān kàn xīn wén",
+    "vi": "Ngày nào bố cũng xem thời sự."
+   }
+  },
+  {
+   "zh": "报纸",
+   "py": "bào zhǐ",
+   "hv": "báo chỉ",
+   "vi": "báo giấy",
+   "ex": {
+    "zh": "爷爷在看报纸。",
+    "py": "yé ye zài kàn bào zhǐ",
+    "vi": "Ông đang đọc báo."
+   }
+  },
+  {
+   "zh": "网站",
+   "py": "wǎng zhàn",
+   "hv": "võng trạm",
+   "vi": "trang web",
+   "ex": {
+    "zh": "这个网站很有用。",
+    "py": "zhè gè wǎng zhàn hěn yǒu yòng",
+    "vi": "Trang web này rất hữu ích."
+   }
+  },
+  {
+   "zh": "游戏",
+   "py": "yóu xì",
+   "hv": "du hý",
+   "vi": "trò chơi",
+   "ex": {
+    "zh": "孩子们在玩游戏。",
+    "py": "hái zi men zài wán yóu xì",
+    "vi": "Bọn trẻ đang chơi trò chơi."
+   }
+  },
+  {
+   "zh": "音乐",
+   "py": "yīn yuè",
+   "hv": "âm nhạc",
+   "vi": "âm nhạc",
+   "ex": {
+    "zh": "我喜欢听音乐。",
+    "py": "wǒ xǐ huan tīng yīn yuè",
+    "vi": "Tôi thích nghe nhạc."
+   }
+  },
+  {
+   "zh": "耳机",
+   "py": "ěr jī",
+   "hv": "nhĩ cơ",
+   "vi": "tai nghe",
+   "ex": {
+    "zh": "我的耳机坏了。",
+    "py": "wǒ de ěr jī huài le",
+    "vi": "Tai nghe của tôi hỏng rồi."
+   }
+  },
+  {
+   "zh": "节目",
+   "py": "jié mù",
+   "hv": "tiết mục",
+   "vi": "chương trình, tiết mục",
+   "ex": {
+    "zh": "这个节目几点开始？",
+    "py": "zhè gè jié mù jǐ diǎn kāi shǐ",
+    "vi": "Chương trình này mấy giờ bắt đầu?"
+   }
+  },
+  {
+   "zh": "表演",
+   "py": "biǎo yǎn",
+   "hv": "biểu diễn",
+   "vi": "biểu diễn",
+   "ex": {
+    "zh": "她表演得真好。",
+    "py": "tā biǎo yǎn de zhēn hǎo",
+    "vi": "Cô ấy diễn hay thật."
+   }
+  },
+  {
+   "zh": "故事",
+   "py": "gù shi",
+   "hv": "cố sự",
+   "vi": "câu chuyện",
+   "ex": {
+    "zh": "妈妈给孩子讲故事。",
+    "py": "mā ma gěi hái zi jiǎng gù shi",
+    "vi": "Mẹ kể chuyện cho con."
+   }
+  },
+  {
+   "zh": "讲",
+   "py": "jiǎng",
+   "hv": "giảng",
+   "vi": "kể, giảng, nói",
+   "ex": {
+    "zh": "请讲慢一点儿。",
+    "py": "qǐng jiǎng màn yì diǎn r",
+    "vi": "Xin nói chậm một chút."
+   }
+  },
+  {
+   "zh": "历史",
+   "py": "lì shǐ",
+   "hv": "lịch sử",
+   "vi": "lịch sử",
+   "ex": {
+    "zh": "河内的历史很长。",
+    "py": "hé nèi de lì shǐ hěn cháng",
+    "vi": "Lịch sử Hà Nội rất lâu đời."
+   }
+  },
+  {
+   "zh": "文化",
+   "py": "wén huà",
+   "hv": "văn hoá",
+   "vi": "văn hoá",
+   "ex": {
+    "zh": "我想学中国文化。",
+    "py": "wǒ xiǎng xué zhōng guó wén huà",
+    "vi": "Tôi muốn học văn hoá Trung Quốc."
+   }
+  },
+  {
+   "zh": "画家",
+   "py": "huà jiā",
+   "hv": "hoạ gia",
+   "vi": "hoạ sĩ",
+   "ex": {
+    "zh": "他是一位老画家。",
+    "py": "tā shì yí wèi lǎo huà jiā",
+    "vi": "Ông ấy là một hoạ sĩ lâu năm."
+   }
+  },
+  {
+   "zh": "名人",
+   "py": "míng rén",
+   "hv": "danh nhân",
+   "vi": "người nổi tiếng",
+   "ex": {
+    "zh": "很多名人来过这儿。",
+    "py": "hěn duō míng rén lái guo zhè r",
+    "vi": "Nhiều người nổi tiếng từng đến đây."
+   }
+  },
+  {
+   "zh": "有名",
+   "py": "yǒu míng",
+   "hv": "hữu danh",
+   "vi": "nổi tiếng",
+   "ex": {
+    "zh": "这个饭店很有名。",
+    "py": "zhè gè fàn diàn hěn yǒu míng",
+    "vi": "Nhà hàng này rất nổi tiếng."
+   }
+  },
+  {
+   "zh": "关注",
+   "py": "guān zhù",
+   "hv": "quan chú",
+   "vi": "theo dõi, quan tâm",
+   "ex": {
+    "zh": "请关注我们的网站。",
+    "py": "qǐng guān zhù wǒ men de wǎng zhàn",
+    "vi": "Hãy theo dõi trang web của chúng tôi."
+   }
+  },
+  {
+   "zh": "关于",
+   "py": "guān yú",
+   "hv": "quan vu",
+   "vi": "về, liên quan đến",
+   "ex": {
+    "zh": "这是关于动物的书。",
+    "py": "zhè shì guān yú dòng wù de shū",
+    "vi": "Đây là sách về động vật."
+   }
+  },
+  {
+   "zh": "有关",
+   "py": "yǒu guān",
+   "hv": "hữu quan",
+   "vi": "có liên quan",
+   "ex": {
+    "zh": "这跟你有关。",
+    "py": "zhè gēn nǐ yǒu guān",
+    "vi": "Việc này có liên quan đến bạn."
+   }
+  },
+  {
+   "zh": "聊",
+   "py": "liáo",
+   "hv": "liêu",
+   "vi": "tán gẫu",
+   "ex": {
+    "zh": "我们聊了很久。",
+    "py": "wǒ men liáo le hěn jiǔ",
+    "vi": "Chúng tôi trò chuyện rất lâu."
+   }
+  },
+  {
+   "zh": "聊天儿",
+   "py": "liáo tiān r",
+   "hv": "liêu thiên nhi",
+   "vi": "nói chuyện phiếm",
+   "ex": {
+    "zh": "他们在聊天儿。",
+    "py": "tā men zài liáo tiān r",
+    "vi": "Họ đang nói chuyện phiếm."
+   }
+  },
+  {
+   "zh": "信",
+   "py": "xìn",
+   "hv": "tín",
+   "vi": "thư; tin",
+   "ex": {
+    "zh": "这封信是谁写的？",
+    "py": "zhè fēng xìn shì shéi xiě de",
+    "vi": "Lá thư này ai viết?"
+   }
+  },
+  {
+   "zh": "封",
+   "py": "fēng",
+   "hv": "phong",
+   "vi": "lá (thư); niêm phong",
+   "ex": {
+    "zh": "我写了一封信。",
+    "py": "wǒ xiě le yì fēng xìn",
+    "vi": "Tôi viết một lá thư."
+   }
+  },
+  {
+   "zh": "难听",
+   "py": "nán tīng",
+   "hv": "nan thính",
+   "vi": "khó nghe, chói tai",
+   "ex": {
+    "zh": "这个音乐真难听。",
+    "py": "zhè gè yīn yuè zhēn nán tīng",
+    "vi": "Nhạc này chói tai thật."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "京剧",
+   "py": "jīng jù",
+   "hv": "kinh kịch",
+   "vi": "kinh kịch"
+  },
+  {
+   "zh": "们",
+   "py": "men",
+   "hv": "môn",
+   "vi": "(số nhiều, dùng cho người)"
+  },
+  {
+   "zh": "对于",
+   "py": "duì yú",
+   "hv": "đối vu",
+   "vi": "đối với"
+  },
+  {
+   "zh": "被",
+   "py": "bèi",
+   "hv": "bị",
+   "vi": "bị, được"
+  }
+ ],
+ "grammar": {
+  "title": "关于 và 给 + người + động từ",
+  "body": [
+   "**关于 + chủ đề + 的 + danh từ** = … về…: 关于历史**的**故事 = chuyện về lịch sử.",
+   "**给 + người + 讲 / 打 / 写**: 给孩子讲故事 = kể chuyện cho con. Người nhận đứng **trước** động từ."
+  ],
+  "examples": [
+   {
+    "zh": "我买了一本关于历史的书。",
+    "py": "wǒ mǎi le yì běn guān yú lì shǐ de shū",
+    "vi": "Tôi mua một quyển sách về lịch sử."
+   },
+   {
+    "zh": "奶奶常给我讲故事。",
+    "py": "nǎi nai cháng gěi wǒ jiǎng gù shi",
+    "vi": "Bà hay kể chuyện cho tôi."
+   },
+   {
+    "zh": "他给我写了一封信。",
+    "py": "tā gěi wǒ xiě le yì fēng xìn",
+    "vi": "Anh ấy viết cho tôi một lá thư."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这是一本___中国文化的书。",
+    "options": [
+     "关于",
+     "对于",
+     "因为"
+    ],
+    "answer": "关于",
+    "vi": "Đây là một quyển sách về văn hoá Trung Quốc."
+   },
+   {
+    "q": "妈妈___我讲故事。",
+    "options": [
+     "给",
+     "把",
+     "被"
+    ],
+    "answer": "给",
+    "vi": "Mẹ kể chuyện cho tôi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "奶奶",
+    "常",
+    "给",
+    "我",
+    "讲",
+    "故事"
+   ],
+   "end": "。",
+   "vi": "Bà hay kể chuyện cho tôi."
+  },
+  {
+   "parts": [
+    "我",
+    "喜欢",
+    "听",
+    "音乐"
+   ],
+   "end": "。",
+   "vi": "Tôi thích nghe nhạc."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你晚上喜欢看新闻还是玩游戏？",
+   "py": "nǐ wǎn shang xǐ huan kàn xīn wén hái shi wán yóu xì",
+   "vi": "Buổi tối bạn thích xem thời sự hay chơi trò chơi?"
+  },
+  {
+   "zh": "我常用耳机听音乐，有时候跟朋友聊天儿。",
+   "py": "wǒ cháng yòng ěr jī tīng yīn yuè yǒu shí hou gēn péng you liáo tiān r",
+   "vi": "Tôi hay đeo tai nghe nghe nhạc, đôi khi nói chuyện với bạn."
+  },
+  {
+   "zh": "对！他很有名，网上很多人关注他。",
+   "py": "duì tā hěn yǒu míng wǎng shàng hěn duō rén guān zhù tā",
+   "vi": "Đúng! Ông ấy nổi tiếng lắm, trên mạng nhiều người theo dõi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "画",
+   "hint": "Tám nét, khung 凵 viết sau cùng."
+  },
+  {
+   "zh": "乐",
+   "hint": "Năm nét. Đọc yuè là nhạc, lè là vui."
+  },
+  {
+   "zh": "化",
+   "hint": "Bốn nét: một người 亻 biến hoá."
+  }
+ ]
+}

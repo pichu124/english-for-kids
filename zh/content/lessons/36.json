@@ -1,0 +1,389 @@
+{
+ "id": "36",
+ "level": 3,
+ "title": "快来帮我打扫！",
+ "titlePy": "kuài lái bāng wǒ dǎ sǎo",
+ "titleVi": "Dọn nhà",
+ "goal": "Nói việc nhà, đồ điện và nhờ người khác làm.",
+ "scene": "Vợ chồng anh Lý dọn nhà ngày nghỉ.",
+ "cast": {
+  "A": {
+   "name": "Vợ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "屋子太脏了，快来帮我打扫！",
+   "py": "wū zi tài zāng le kuài lái bāng wǒ dǎ sǎo",
+   "vi": "Nhà bẩn quá, mau ra dọn giúp em!"
+  },
+  {
+   "who": "B",
+   "zh": "好，我扫地，你洗衣服。",
+   "py": "hǎo wǒ sǎo dì nǐ xǐ yī fu",
+   "vi": "Được, anh quét nhà, em giặt quần áo."
+  },
+  {
+   "who": "A",
+   "zh": "洗衣机里还有衣服，你先把它们拿出来。",
+   "py": "xǐ yī jī lǐ hái yǒu yī fu nǐ xiān bǎ tā men ná chū lái",
+   "vi": "Trong máy giặt còn quần áo, anh lấy ra trước đi."
+  },
+  {
+   "who": "B",
+   "zh": "卫生间我也刷干净了。",
+   "py": "wèi shēng jiān wǒ yě shuā gān jìng le",
+   "vi": "Nhà vệ sinh anh cũng cọ sạch rồi."
+  },
+  {
+   "who": "A",
+   "zh": "真好！热死了，把空调打开吧。",
+   "py": "zhēn hǎo rè sǐ le bǎ kōng tiáo dǎ kāi ba",
+   "vi": "Tốt quá! Nóng chết đi được, bật điều hoà lên đi."
+  },
+  {
+   "who": "B",
+   "zh": "没有电了！你看，冰箱和灯都不亮了。",
+   "py": "méi yǒu diàn le nǐ kàn bīng xiāng hé dēng dōu bú liàng le",
+   "vi": "Mất điện rồi! Em xem, tủ lạnh với đèn đều tắt hết."
+  }
+ ],
+ "words": [
+  {
+   "zh": "打扫",
+   "py": "dǎ sǎo",
+   "hv": "đả tảo",
+   "vi": "dọn dẹp, quét dọn",
+   "ex": {
+    "zh": "周末我打扫房间。",
+    "py": "zhōu mò wǒ dǎ sǎo fáng jiān",
+    "vi": "Cuối tuần tôi dọn phòng."
+   }
+  },
+  {
+   "zh": "扫",
+   "py": "sǎo",
+   "hv": "tảo",
+   "vi": "quét",
+   "ex": {
+    "zh": "你扫地了吗？",
+    "py": "nǐ sǎo dì le ma",
+    "vi": "Bạn quét nhà chưa?"
+   }
+  },
+  {
+   "zh": "干净",
+   "py": "gān jìng",
+   "hv": "can tịnh",
+   "vi": "sạch sẽ",
+   "ex": {
+    "zh": "他的房间很干净。",
+    "py": "tā de fáng jiān hěn gān jìng",
+    "vi": "Phòng anh ấy rất sạch."
+   }
+  },
+  {
+   "zh": "脏",
+   "py": "zāng",
+   "hv": "tảng",
+   "vi": "bẩn",
+   "ex": {
+    "zh": "你的手很脏。",
+    "py": "nǐ de shǒu hěn zāng",
+    "vi": "Tay bạn bẩn lắm."
+   }
+  },
+  {
+   "zh": "刷",
+   "py": "shuā",
+   "hv": "loát",
+   "vi": "cọ, chải; quẹt (thẻ)",
+   "ex": {
+    "zh": "早上我先刷牙。",
+    "py": "zǎo shang wǒ xiān shuā yá",
+    "vi": "Buổi sáng tôi đánh răng trước."
+   }
+  },
+  {
+   "zh": "牙",
+   "py": "yá",
+   "hv": "nha",
+   "vi": "răng",
+   "ex": {
+    "zh": "我牙疼。",
+    "py": "wǒ yá téng",
+    "vi": "Tôi đau răng."
+   }
+  },
+  {
+   "zh": "牙刷",
+   "py": "yá shuā",
+   "hv": "nha loát",
+   "vi": "bàn chải đánh răng",
+   "ex": {
+    "zh": "我要买新牙刷。",
+    "py": "wǒ yào mǎi xīn yá shuā",
+    "vi": "Tôi cần mua bàn chải mới."
+   }
+  },
+  {
+   "zh": "洗澡",
+   "py": "xǐ zǎo",
+   "hv": "tẩy táo",
+   "vi": "tắm",
+   "ex": {
+    "zh": "他在洗澡。",
+    "py": "tā zài xǐ zǎo",
+    "vi": "Anh ấy đang tắm."
+   }
+  },
+  {
+   "zh": "洗衣机",
+   "py": "xǐ yī jī",
+   "hv": "tẩy y cơ",
+   "vi": "máy giặt",
+   "ex": {
+    "zh": "洗衣机坏了。",
+    "py": "xǐ yī jī huài le",
+    "vi": "Máy giặt hỏng rồi."
+   }
+  },
+  {
+   "zh": "冰箱",
+   "py": "bīng xiāng",
+   "hv": "băng tương",
+   "vi": "tủ lạnh",
+   "ex": {
+    "zh": "冰箱里有牛奶。",
+    "py": "bīng xiāng lǐ yǒu niú nǎi",
+    "vi": "Trong tủ lạnh có sữa."
+   }
+  },
+  {
+   "zh": "冰",
+   "py": "bīng",
+   "hv": "băng",
+   "vi": "đá, băng",
+   "ex": {
+    "zh": "我不喝冰水。",
+    "py": "wǒ bù hē bīng shuǐ",
+    "vi": "Tôi không uống nước đá."
+   }
+  },
+  {
+   "zh": "空调",
+   "py": "kōng tiáo",
+   "hv": "không điều",
+   "vi": "điều hoà",
+   "ex": {
+    "zh": "房间里有空调吗？",
+    "py": "fáng jiān lǐ yǒu kōng tiáo ma",
+    "vi": "Trong phòng có điều hoà không?"
+   }
+  },
+  {
+   "zh": "沙发",
+   "py": "shā fā",
+   "hv": "sa phát",
+   "vi": "ghế sô pha",
+   "ex": {
+    "zh": "猫在沙发上睡觉。",
+    "py": "māo zài shā fā shàng shuì jiào",
+    "vi": "Con mèo ngủ trên sô pha."
+   }
+  },
+  {
+   "zh": "灯",
+   "py": "dēng",
+   "hv": "đăng",
+   "vi": "đèn",
+   "ex": {
+    "zh": "房间里的灯很亮。",
+    "py": "fáng jiān lǐ de dēng hěn liàng",
+    "vi": "Đèn trong phòng rất sáng."
+   }
+  },
+  {
+   "zh": "电",
+   "py": "diàn",
+   "hv": "điện",
+   "vi": "điện; pin",
+   "ex": {
+    "zh": "我的手机没电了。",
+    "py": "wǒ de shǒu jī méi diàn le",
+    "vi": "Điện thoại tôi hết pin rồi."
+   }
+  },
+  {
+   "zh": "关",
+   "py": "guān",
+   "hv": "quan",
+   "vi": "đóng, tắt",
+   "ex": {
+    "zh": "请把门关上。",
+    "py": "qǐng bǎ mén guān shàng",
+    "vi": "Làm ơn đóng cửa lại."
+   }
+  },
+  {
+   "zh": "开机",
+   "py": "kāi jī",
+   "hv": "khai cơ",
+   "vi": "bật máy",
+   "ex": {
+    "zh": "手机不能开机了。",
+    "py": "shǒu jī bù néng kāi jī le",
+    "vi": "Điện thoại không bật lên được nữa."
+   }
+  },
+  {
+   "zh": "关机",
+   "py": "guān jī",
+   "hv": "quan cơ",
+   "vi": "tắt máy",
+   "ex": {
+    "zh": "看电影时请关机。",
+    "py": "kàn diàn yǐng shí qǐng guān jī",
+    "vi": "Khi xem phim xin tắt điện thoại."
+   }
+  },
+  {
+   "zh": "卫生间",
+   "py": "wèi shēng jiān",
+   "hv": "vệ sinh gian",
+   "vi": "nhà vệ sinh",
+   "ex": {
+    "zh": "卫生间在左边。",
+    "py": "wèi shēng jiān zài zuǒ bian",
+    "vi": "Nhà vệ sinh ở bên trái."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "死",
+   "py": "sǐ",
+   "hv": "tử",
+   "vi": "chết; (nhấn mạnh) …chết đi được"
+  },
+  {
+   "zh": "周末",
+   "py": "zhōu mò",
+   "hv": "chu mạt",
+   "vi": "cuối tuần"
+  },
+  {
+   "zh": "亮",
+   "py": "liàng",
+   "hv": "lượng",
+   "vi": "sáng"
+  }
+ ],
+ "grammar": {
+  "title": "Động từ + kết quả: 干净, 开, 上, 出来",
+  "body": [
+   "Từ đứng sau động từ cho biết làm **xong ra sao**: 洗**干净** = giặt sạch, 打**开** = bật, mở ra, 关**上** = đóng lại.",
+   "Chưa đạt kết quả thì dùng 没: 衣服**没**洗干净 = quần áo giặt chưa sạch."
+  ],
+  "examples": [
+   {
+    "zh": "我把手洗干净了。",
+    "py": "wǒ bǎ shǒu xǐ gān jìng le",
+    "vi": "Tôi rửa tay sạch rồi."
+   },
+   {
+    "zh": "请把空调关上。",
+    "py": "qǐng bǎ kōng tiáo guān shàng",
+    "vi": "Làm ơn tắt điều hoà."
+   },
+   {
+    "zh": "房间还没打扫干净。",
+    "py": "fáng jiān hái méi dǎ sǎo gān jìng",
+    "vi": "Phòng vẫn chưa dọn sạch."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "请把灯打___。",
+    "options": [
+     "开",
+     "上来",
+     "干净"
+    ],
+    "answer": "开",
+    "vi": "Làm ơn bật đèn lên."
+   },
+   {
+    "q": "衣服洗___了。",
+    "options": [
+     "干净",
+     "开",
+     "脏"
+    ],
+    "answer": "干净",
+    "vi": "Quần áo giặt sạch rồi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "请",
+    "把",
+    "空调",
+    "打开"
+   ],
+   "end": "。",
+   "vi": "Làm ơn bật điều hoà."
+  },
+  {
+   "parts": [
+    "他",
+    "把",
+    "房间",
+    "打扫",
+    "干净",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Anh ấy dọn phòng sạch rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "屋子太脏了，快来帮我打扫！",
+   "py": "wū zi tài zāng le kuài lái bāng wǒ dǎ sǎo",
+   "vi": "Nhà bẩn quá, mau ra dọn giúp em!"
+  },
+  {
+   "zh": "好，我扫地，你洗衣服。",
+   "py": "hǎo wǒ sǎo dì nǐ xǐ yī fu",
+   "vi": "Được, anh quét nhà, em giặt quần áo."
+  },
+  {
+   "zh": "真好！热死了，把空调打开吧。",
+   "py": "zhēn hǎo rè sǐ le bǎ kōng tiáo dǎ kāi ba",
+   "vi": "Tốt quá! Nóng chết đi được, bật điều hoà lên đi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "干",
+   "hint": "Ba nét: hai ngang, một sổ."
+  },
+  {
+   "zh": "关",
+   "hint": "Sáu nét, hai chấm viết trước."
+  },
+  {
+   "zh": "冰",
+   "hint": "Bộ băng 冫 cạnh chữ 水: nước đóng băng."
+  }
+ ]
+}

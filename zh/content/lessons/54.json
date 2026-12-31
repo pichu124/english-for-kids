@@ -1,0 +1,390 @@
+{
+ "id": "54",
+ "level": 3,
+ "title": "你怎么才来？",
+ "titlePy": "nǐ zěn me cái lái",
+ "titleVi": "Vừa mới, mãi mới, rồi sau đó",
+ "goal": "Kể thứ tự việc trước việc sau, muộn và sớm.",
+ "scene": "Lan đến muộn, Vương Minh đã đợi lâu.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么才来？我等了你半天！",
+   "py": "nǐ zěn me cái lái wǒ děng le nǐ bàn tiān",
+   "vi": "Sao giờ bạn mới đến? Tôi đợi bạn mãi!"
+  },
+  {
+   "who": "B",
+   "zh": "对不起，我刚下班，路上车又坏了。",
+   "py": "duì bu qǐ wǒ gāng xià bān lù shang chē yòu huài le",
+   "vi": "Xin lỗi, tôi vừa tan làm, trên đường xe lại hỏng."
+  },
+  {
+   "who": "A",
+   "zh": "刚才我给你打电话，你没接。",
+   "py": "gāng cái wǒ gěi nǐ dǎ diàn huà nǐ méi jiē",
+   "vi": "Vừa nãy tôi gọi cho bạn, bạn không nghe máy."
+  },
+  {
+   "who": "B",
+   "zh": "手机没电了。最后我是走过来的。",
+   "py": "shǒu jī méi diàn le zuì hòu wǒ shì zǒu guò lái de",
+   "vi": "Điện thoại hết pin. Cuối cùng tôi đi bộ đến."
+  },
+  {
+   "who": "A",
+   "zh": "累极了吧？先喝点儿水，然后再点菜。",
+   "py": "lèi jí le ba xiān hē diǎn r shuǐ rán hòu zài diǎn cài",
+   "vi": "Mệt lử rồi chứ? Uống chút nước trước, rồi hãy gọi món."
+  },
+  {
+   "who": "B",
+   "zh": "好，终于可以坐下来了！",
+   "py": "hǎo zhōng yú kě yǐ zuò xià lái le",
+   "vi": "Được, cuối cùng cũng được ngồi xuống!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "刚",
+   "py": "gāng",
+   "hv": "cương",
+   "vi": "vừa mới",
+   "ex": {
+    "zh": "他刚走。",
+    "py": "tā gāng zǒu",
+    "vi": "Anh ấy vừa đi."
+   }
+  },
+  {
+   "zh": "刚刚",
+   "py": "gāng gāng",
+   "hv": "cương cương",
+   "vi": "vừa mới",
+   "ex": {
+    "zh": "我刚刚到家。",
+    "py": "wǒ gāng gāng dào jiā",
+    "vi": "Tôi vừa về đến nhà."
+   }
+  },
+  {
+   "zh": "刚才",
+   "py": "gāng cái",
+   "hv": "cương tài",
+   "vi": "vừa nãy",
+   "ex": {
+    "zh": "刚才谁来了？",
+    "py": "gāng cái shéi lái le",
+    "vi": "Vừa nãy ai đến thế?"
+   },
+   "note": "刚才 là danh từ chỉ thời gian, đứng đầu câu được. 刚 chỉ đứng trước động từ."
+  },
+  {
+   "zh": "才",
+   "py": "cái",
+   "hv": "tài",
+   "vi": "mãi mới; chỉ mới",
+   "ex": {
+    "zh": "他十点才起床。",
+    "py": "tā shí diǎn cái qǐ chuáng",
+    "vi": "Mười giờ anh ấy mới dậy."
+   }
+  },
+  {
+   "zh": "又",
+   "py": "yòu",
+   "hv": "hựu",
+   "vi": "lại (đã xảy ra)",
+   "ex": {
+    "zh": "你又迟到了！",
+    "py": "nǐ yòu chí dào le",
+    "vi": "Bạn lại đến muộn rồi!"
+   }
+  },
+  {
+   "zh": "先",
+   "py": "xiān",
+   "hv": "tiên",
+   "vi": "trước",
+   "ex": {
+    "zh": "你先走吧。",
+    "py": "nǐ xiān zǒu ba",
+    "vi": "Bạn đi trước đi."
+   }
+  },
+  {
+   "zh": "然后",
+   "py": "rán hòu",
+   "hv": "nhiên hậu",
+   "vi": "sau đó, rồi",
+   "ex": {
+    "zh": "先洗手，然后吃饭。",
+    "py": "xiān xǐ shǒu rán hòu chī fàn",
+    "vi": "Rửa tay trước, rồi ăn cơm."
+   }
+  },
+  {
+   "zh": "最后",
+   "py": "zuì hòu",
+   "hv": "tối hậu",
+   "vi": "cuối cùng",
+   "ex": {
+    "zh": "他最后一个到。",
+    "py": "tā zuì hòu yí gè dào",
+    "vi": "Anh ấy đến cuối cùng."
+   }
+  },
+  {
+   "zh": "终于",
+   "py": "zhōng yú",
+   "hv": "chung vu",
+   "vi": "cuối cùng cũng",
+   "ex": {
+    "zh": "雨终于停了！",
+    "py": "yǔ zhōng yú tíng le",
+    "vi": "Cuối cùng mưa cũng tạnh!"
+   }
+  },
+  {
+   "zh": "直到",
+   "py": "zhí dào",
+   "hv": "trực đáo",
+   "vi": "mãi cho đến",
+   "ex": {
+    "zh": "他直到十二点才睡。",
+    "py": "tā zhí dào shí èr diǎn cái shuì",
+    "vi": "Mãi mười hai giờ anh ấy mới ngủ."
+   }
+  },
+  {
+   "zh": "经过",
+   "py": "jīng guò",
+   "hv": "kinh qua",
+   "vi": "đi qua, trải qua",
+   "ex": {
+    "zh": "我每天经过公园。",
+    "py": "wǒ měi tiān jīng guò gōng yuán",
+    "vi": "Ngày nào tôi cũng đi qua công viên."
+   }
+  },
+  {
+   "zh": "最近",
+   "py": "zuì jìn",
+   "hv": "tối cận",
+   "vi": "gần đây, dạo này",
+   "ex": {
+    "zh": "你最近怎么样？",
+    "py": "nǐ zuì jìn zěn me yàng",
+    "vi": "Dạo này bạn thế nào?"
+   }
+  },
+  {
+   "zh": "平时",
+   "py": "píng shí",
+   "hv": "bình thời",
+   "vi": "ngày thường",
+   "ex": {
+    "zh": "我平时七点起床。",
+    "py": "wǒ píng shí qī diǎn qǐ chuáng",
+    "vi": "Bình thường tôi dậy lúc bảy giờ."
+   }
+  },
+  {
+   "zh": "半天",
+   "py": "bàn tiān",
+   "hv": "bán thiên",
+   "vi": "nửa ngày; mãi lâu",
+   "ex": {
+    "zh": "我找了半天。",
+    "py": "wǒ zhǎo le bàn tiān",
+    "vi": "Tôi tìm mãi."
+   }
+  },
+  {
+   "zh": "刻",
+   "py": "kè",
+   "hv": "khắc",
+   "vi": "mười lăm phút",
+   "ex": {
+    "zh": "现在三点一刻。",
+    "py": "xiàn zài sān diǎn yí kè",
+    "vi": "Bây giờ là ba giờ mười lăm."
+   }
+  },
+  {
+   "zh": "晚点",
+   "py": "wǎn diǎn",
+   "hv": "vãn điểm",
+   "vi": "trễ giờ (tàu, máy bay)",
+   "ex": {
+    "zh": "飞机晚点了。",
+    "py": "fēi jī wǎn diǎn le",
+    "vi": "Máy bay trễ giờ rồi."
+   }
+  },
+  {
+   "zh": "几乎",
+   "py": "jī hū",
+   "hv": "cơ hồ",
+   "vi": "gần như",
+   "ex": {
+    "zh": "我几乎忘了。",
+    "py": "wǒ jī hū wàng le",
+    "vi": "Tôi suýt quên."
+   }
+  },
+  {
+   "zh": "极",
+   "py": "jí",
+   "hv": "cực",
+   "vi": "cực kỳ",
+   "ex": {
+    "zh": "好极了！",
+    "py": "hǎo jí le",
+    "vi": "Tuyệt vời!"
+   }
+  },
+  {
+   "zh": "接",
+   "py": "jiē",
+   "hv": "tiếp",
+   "vi": "đón; nghe (máy)",
+   "ex": {
+    "zh": "我去机场接你。",
+    "py": "wǒ qù jī chǎng jiē nǐ",
+    "vi": "Tôi ra sân bay đón bạn."
+   }
+  },
+  {
+   "zh": "起",
+   "py": "qǐ",
+   "hv": "khởi",
+   "vi": "dậy, lên",
+   "ex": {
+    "zh": "他每天起得很早。",
+    "py": "tā měi tiān qǐ de hěn zǎo",
+    "vi": "Ngày nào anh ấy cũng dậy rất sớm."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "停",
+   "py": "tíng",
+   "hv": "đình",
+   "vi": "dừng, tạnh"
+  }
+ ],
+ "grammar": {
+  "title": "才 và 就, 又 và 再",
+  "body": [
+   "**就** = sớm, nhanh hơn mình nghĩ; **才** = muộn, chậm hơn: 他六点**就**起床了 ↔ 他十点**才**起床. Câu có 才 không cần 了.",
+   "Đều là \"lại\": **又** cho việc **đã** xảy ra, **再** cho việc **sẽ** làm."
+  ],
+  "examples": [
+   {
+    "zh": "我昨天十二点才睡。",
+    "py": "wǒ zuó tiān shí èr diǎn cái shuì",
+    "vi": "Hôm qua mười hai giờ tôi mới ngủ."
+   },
+   {
+    "zh": "他又来了。",
+    "py": "tā yòu lái le",
+    "vi": "Anh ấy lại đến rồi."
+   },
+   {
+    "zh": "明天再说吧。",
+    "py": "míng tiān zài shuō ba",
+    "vi": "Để mai nói tiếp."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他十点___起床，太晚了。",
+    "options": [
+     "才",
+     "就",
+     "再"
+    ],
+    "answer": "才",
+    "vi": "Mười giờ anh ấy mới dậy, muộn quá."
+   },
+   {
+    "q": "你___迟到了！",
+    "options": [
+     "又",
+     "再",
+     "还"
+    ],
+    "answer": "又",
+    "vi": "Bạn lại đến muộn rồi!"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "十",
+    "点",
+    "才",
+    "起床"
+   ],
+   "end": "。",
+   "vi": "Mười giờ anh ấy mới dậy."
+  },
+  {
+   "parts": [
+    "先",
+    "洗",
+    "手，",
+    "然后",
+    "吃",
+    "饭"
+   ],
+   "end": "。",
+   "vi": "Rửa tay trước, rồi ăn cơm."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你怎么才来？我等了你半天！",
+   "py": "nǐ zěn me cái lái wǒ děng le nǐ bàn tiān",
+   "vi": "Sao giờ bạn mới đến? Tôi đợi bạn mãi!"
+  },
+  {
+   "zh": "对不起，我刚下班，路上车又坏了。",
+   "py": "duì bu qǐ wǒ gāng xià bān lù shang chē yòu huài le",
+   "vi": "Xin lỗi, tôi vừa tan làm, trên đường xe lại hỏng."
+  },
+  {
+   "zh": "累极了吧？先喝点儿水，然后再点菜。",
+   "py": "lèi jí le ba xiān hē diǎn r shuǐ rán hòu zài diǎn cài",
+   "vi": "Mệt lử rồi chứ? Uống chút nước trước, rồi hãy gọi món."
+  }
+ ],
+ "write": [
+  {
+   "zh": "才",
+   "hint": "Ba nét."
+  },
+  {
+   "zh": "又",
+   "hint": "Hai nét."
+  },
+  {
+   "zh": "先",
+   "hint": "Sáu nét, phần dưới là 儿."
+  }
+ ]
+}

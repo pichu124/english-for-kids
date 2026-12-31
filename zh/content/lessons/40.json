@@ -1,0 +1,400 @@
+{
+ "id": "40",
+ "level": 3,
+ "title": "飞机几点起飞？",
+ "titlePy": "fēi jī jǐ diǎn qǐ fēi",
+ "titleVi": "Ra sân bay",
+ "goal": "Làm thủ tục, hành lý, chụp ảnh khi đi xa.",
+ "scene": "Lan chuẩn bị ra sân bay, Vương Minh tiễn.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "飞机几点起飞？",
+   "py": "fēi jī jǐ diǎn qǐ fēi",
+   "vi": "Mấy giờ máy bay cất cánh?"
+  },
+  {
+   "who": "B",
+   "zh": "十点。我们八点出发吧。",
+   "py": "shí diǎn wǒ men bā diǎn chū fā ba",
+   "vi": "Mười giờ. Mình xuất phát lúc tám giờ nhé."
+  },
+  {
+   "who": "A",
+   "zh": "护照和行李都带好了吗？",
+   "py": "hù zhào hé xíng li dōu dài hǎo le ma",
+   "vi": "Hộ chiếu với hành lý mang đủ chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "带好了。宾馆的地点我也发给你了。",
+   "py": "dài hǎo le bīn guǎn de dì diǎn wǒ yě fā gěi nǐ le",
+   "vi": "Đủ rồi. Địa điểm khách sạn tôi cũng gửi cho bạn rồi."
+  },
+  {
+   "who": "A",
+   "zh": "到了多照相，把照片发给我看看。",
+   "py": "dào le duō zhào xiàng bǎ zhào piàn fā gěi wǒ kàn kan",
+   "vi": "Đến nơi chụp nhiều ảnh vào, gửi ảnh cho tôi xem."
+  },
+  {
+   "who": "B",
+   "zh": "好！司机到了，那辆白色的汽车就是。",
+   "py": "hǎo sī jī dào le nà liàng bái sè de qì chē jiù shì",
+   "vi": "Được! Tài xế đến rồi, chiếc ô tô trắng kia đấy."
+  }
+ ],
+ "words": [
+  {
+   "zh": "护照",
+   "py": "hù zhào",
+   "hv": "hộ chiếu",
+   "vi": "hộ chiếu",
+   "ex": {
+    "zh": "请给我看您的护照。",
+    "py": "qǐng gěi wǒ kàn nín de hù zhào",
+    "vi": "Xin cho tôi xem hộ chiếu của ông."
+   }
+  },
+  {
+   "zh": "行李",
+   "py": "xíng li",
+   "hv": "hành lý",
+   "vi": "hành lý",
+   "ex": {
+    "zh": "我的行李不见了。",
+    "py": "wǒ de xíng li bú jiàn le",
+    "vi": "Hành lý của tôi mất rồi."
+   }
+  },
+  {
+   "zh": "起飞",
+   "py": "qǐ fēi",
+   "hv": "khởi phi",
+   "vi": "cất cánh",
+   "ex": {
+    "zh": "飞机已经起飞了。",
+    "py": "fēi jī yǐ jīng qǐ fēi le",
+    "vi": "Máy bay cất cánh rồi."
+   }
+  },
+  {
+   "zh": "出发",
+   "py": "chū fā",
+   "hv": "xuất phát",
+   "vi": "xuất phát",
+   "ex": {
+    "zh": "我们明天几点出发？",
+    "py": "wǒ men míng tiān jǐ diǎn chū fā",
+    "vi": "Mai mình xuất phát lúc mấy giờ?"
+   }
+  },
+  {
+   "zh": "司机",
+   "py": "sī jī",
+   "hv": "tư cơ",
+   "vi": "tài xế",
+   "ex": {
+    "zh": "他爸爸是司机。",
+    "py": "tā bà ba shì sī jī",
+    "vi": "Bố anh ấy là tài xế."
+   }
+  },
+  {
+   "zh": "高铁",
+   "py": "gāo tiě",
+   "hv": "cao thiết",
+   "vi": "tàu cao tốc",
+   "ex": {
+    "zh": "坐高铁很快。",
+    "py": "zuò gāo tiě hěn kuài",
+    "vi": "Đi tàu cao tốc rất nhanh."
+   }
+  },
+  {
+   "zh": "汽车",
+   "py": "qì chē",
+   "hv": "khí xa",
+   "vi": "ô tô",
+   "ex": {
+    "zh": "路上汽车很多。",
+    "py": "lù shang qì chē hěn duō",
+    "vi": "Trên đường rất nhiều ô tô."
+   }
+  },
+  {
+   "zh": "辆",
+   "py": "liàng",
+   "hv": "lượng",
+   "vi": "chiếc (xe)",
+   "ex": {
+    "zh": "一辆新车",
+    "py": "yí liàng xīn chē",
+    "vi": "một chiếc xe mới"
+   }
+  },
+  {
+   "zh": "船",
+   "py": "chuán",
+   "hv": "thuyền",
+   "vi": "thuyền, tàu thuỷ",
+   "ex": {
+    "zh": "我们坐船去。",
+    "py": "wǒ men zuò chuán qù",
+    "vi": "Mình đi bằng thuyền."
+   }
+  },
+  {
+   "zh": "宾馆",
+   "py": "bīn guǎn",
+   "hv": "tân quán",
+   "vi": "khách sạn",
+   "ex": {
+    "zh": "宾馆离海很近。",
+    "py": "bīn guǎn lí hǎi hěn jìn",
+    "vi": "Khách sạn rất gần biển."
+   }
+  },
+  {
+   "zh": "游客",
+   "py": "yóu kè",
+   "hv": "du khách",
+   "vi": "khách du lịch",
+   "ex": {
+    "zh": "这里的游客很多。",
+    "py": "zhè lǐ de yóu kè hěn duō",
+    "vi": "Khách du lịch ở đây rất đông."
+   }
+  },
+  {
+   "zh": "地点",
+   "py": "dì diǎn",
+   "hv": "địa điểm",
+   "vi": "địa điểm",
+   "ex": {
+    "zh": "见面的地点在哪儿？",
+    "py": "jiàn miàn de dì diǎn zài nǎ r",
+    "vi": "Địa điểm gặp ở đâu?"
+   }
+  },
+  {
+   "zh": "地方",
+   "py": "dì fang",
+   "hv": "địa phương",
+   "vi": "nơi, chỗ",
+   "ex": {
+    "zh": "你是什么地方人？",
+    "py": "nǐ shì shén me dì fang rén",
+    "vi": "Bạn là người vùng nào?"
+   },
+   "note": "Khác tiếng Việt: chỉ là \"chỗ, nơi\", không phải \"chính quyền địa phương\"."
+  },
+  {
+   "zh": "照",
+   "py": "zhào",
+   "hv": "chiếu",
+   "vi": "chụp (ảnh); soi",
+   "ex": {
+    "zh": "给我们照一张吧。",
+    "py": "gěi wǒ men zhào yì zhāng ba",
+    "vi": "Chụp cho chúng tôi một tấm nhé."
+   }
+  },
+  {
+   "zh": "照相",
+   "py": "zhào xiàng",
+   "hv": "chiếu tướng",
+   "vi": "chụp ảnh",
+   "ex": {
+    "zh": "这里不能照相。",
+    "py": "zhè lǐ bù néng zhào xiàng",
+    "vi": "Ở đây không được chụp ảnh."
+   },
+   "note": "Bẫy: không liên quan đến chơi cờ!"
+  },
+  {
+   "zh": "照片",
+   "py": "zhào piàn",
+   "hv": "chiếu phiến",
+   "vi": "tấm ảnh",
+   "ex": {
+    "zh": "这是我家的照片。",
+    "py": "zhè shì wǒ jiā de zhào piàn",
+    "vi": "Đây là ảnh gia đình tôi."
+   }
+  },
+  {
+   "zh": "相机",
+   "py": "xiàng jī",
+   "hv": "tướng cơ",
+   "vi": "máy ảnh",
+   "ex": {
+    "zh": "我忘带相机了。",
+    "py": "wǒ wàng dài xiàng jī le",
+    "vi": "Tôi quên mang máy ảnh rồi."
+   }
+  },
+  {
+   "zh": "拍照",
+   "py": "pāi zhào",
+   "hv": "phách chiếu",
+   "vi": "chụp ảnh",
+   "ex": {
+    "zh": "游客都在拍照。",
+    "py": "yóu kè dōu zài pāi zhào",
+    "vi": "Du khách đều đang chụp ảnh."
+   }
+  },
+  {
+   "zh": "离开",
+   "py": "lí kāi",
+   "hv": "ly khai",
+   "vi": "rời khỏi",
+   "ex": {
+    "zh": "我明天离开北京。",
+    "py": "wǒ míng tiān lí kāi běi jīng",
+    "vi": "Mai tôi rời Bắc Kinh."
+   },
+   "note": "Bẫy: không phải \"ly khai\", chỉ là rời đi."
+  },
+  {
+   "zh": "不见",
+   "py": "bú jiàn",
+   "hv": "bất kiến",
+   "vi": "không thấy, mất",
+   "ex": {
+    "zh": "我的伞不见了。",
+    "py": "wǒ de sǎn bú jiàn le",
+    "vi": "Ô của tôi mất rồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "发",
+   "py": "fā",
+   "hv": "phát",
+   "vi": "gửi, phát"
+  },
+  {
+   "zh": "见面",
+   "py": "jiàn miàn",
+   "hv": "kiến diện",
+   "vi": "gặp mặt"
+  }
+ ],
+ "grammar": {
+  "title": "好, 到, 走 sau động từ",
+  "body": [
+   "Động từ + **好** = xong xuôi: 带**好**了 = mang đủ rồi. Động từ + **到** = đạt được, tới nơi: 找**到**了, 走**到**学校.",
+   "**发给 + người** = gửi cho ai; vật thường đưa lên trước bằng 把: **把**照片**发给**我."
+  ],
+  "examples": [
+   {
+    "zh": "我找到护照了。",
+    "py": "wǒ zhǎo dào hù zhào le",
+    "vi": "Tôi tìm thấy hộ chiếu rồi."
+   },
+   {
+    "zh": "请把地点发给我。",
+    "py": "qǐng bǎ dì diǎn fā gěi wǒ",
+    "vi": "Gửi địa điểm cho tôi nhé."
+   },
+   {
+    "zh": "我们走到车站吧。",
+    "py": "wǒ men zǒu dào chē zhàn ba",
+    "vi": "Mình đi bộ tới bến xe đi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我找___我的手机了！",
+    "options": [
+     "到",
+     "好看",
+     "开"
+    ],
+    "answer": "到",
+    "vi": "Tôi tìm thấy điện thoại rồi!"
+   },
+   {
+    "q": "一___汽车",
+    "options": [
+     "辆",
+     "条",
+     "张"
+    ],
+    "answer": "辆",
+    "vi": "một chiếc ô tô"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "请",
+    "把",
+    "照片",
+    "发",
+    "给",
+    "我"
+   ],
+   "end": "。",
+   "vi": "Gửi ảnh cho tôi nhé."
+  },
+  {
+   "parts": [
+    "飞机",
+    "几",
+    "点",
+    "起飞"
+   ],
+   "end": "？",
+   "vi": "Mấy giờ máy bay cất cánh?",
+   "alt": [
+    "几点飞机起飞"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "飞机几点起飞？",
+   "py": "fēi jī jǐ diǎn qǐ fēi",
+   "vi": "Mấy giờ máy bay cất cánh?"
+  },
+  {
+   "zh": "十点。我们八点出发吧。",
+   "py": "shí diǎn wǒ men bā diǎn chū fā ba",
+   "vi": "Mười giờ. Mình xuất phát lúc tám giờ nhé."
+  },
+  {
+   "zh": "护照和行李都带好了吗？",
+   "py": "hù zhào hé xíng li dōu dài hǎo le ma",
+   "vi": "Hộ chiếu với hành lý mang đủ chưa?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "行",
+   "hint": "Sáu nét, bộ 彳 bên trái là bước chân."
+  },
+  {
+   "zh": "发",
+   "hint": "Năm nét, chấm góc phải viết cuối."
+  },
+  {
+   "zh": "船",
+   "hint": "Bộ thuyền 舟 bên trái."
+  }
+ ]
+}

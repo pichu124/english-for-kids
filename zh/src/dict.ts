@@ -32,7 +32,7 @@ export function dictScreen(): HTMLElement {
     const r = search(input.value);
     out.replaceChildren(...(r.words.length
       ? [h('ul', { class: 'wordlist' }, r.words.map(row))]
-      : [h('p', { class: 'none' }, 'Không có trong sổ. App mới có từ của HSK 1 và HSK 2.')]),
+      : [h('p', { class: 'none' }, 'Không có trong sổ. App mới có từ của HSK 1 đến HSK 3.')]),
     ...(r.lines.length ? [h('h2', {}, 'Câu có từ này'), h('ul', { class: 'examples' }, r.lines.map((x) => h('li', {}, hanzi(x.zh, x.py), listenBtns(x.zh), h('p', { class: 'vi' }, x.vi, ' ', h('a', { href: `#/bai/${x.lesson}` }, `Bài ${x.lesson}`)))))] : []));
   });
   const learnt = Object.keys(cards).length;

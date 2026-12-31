@@ -1,0 +1,404 @@
+{
+ "id": "49",
+ "level": 3,
+ "title": "他的成绩提高了",
+ "titlePy": "tā de chéng jì tí gāo le",
+ "titleVi": "Chuyện trường lớp",
+ "goal": "Nói về lớp, môn học, điểm số, xin nghỉ.",
+ "scene": "Anh Lý hỏi cô giáo về con trai.",
+ "cast": {
+  "A": {
+   "name": "Anh Lý",
+   "v": "m"
+  },
+  "B": {
+   "name": "Cô giáo",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "老师，我儿子这个学期怎么样？",
+   "py": "lǎo shī wǒ ér zi zhè gè xué qī zěn me yàng",
+   "vi": "Cô ơi, học kỳ này con trai tôi thế nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "他很努力，数学成绩提高了很多。",
+   "py": "tā hěn nǔ lì shù xué chéng jì tí gāo le hěn duō",
+   "vi": "Cháu rất chăm, điểm toán tiến bộ nhiều."
+  },
+  {
+   "who": "A",
+   "zh": "他的体育还是很差吗？",
+   "py": "tā de tǐ yù hái shi hěn chà ma",
+   "vi": "Môn thể dục của cháu vẫn kém ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "好一点儿了。不过他上个星期迟到了两次。",
+   "py": "hǎo yì diǎn r le bú guò tā shàng gè xīng qī chí dào le liǎng cì",
+   "vi": "Khá hơn một chút rồi. Nhưng tuần trước cháu đi muộn hai lần."
+  },
+  {
+   "who": "A",
+   "zh": "对不起，我会要求他早点儿起床。",
+   "py": "duì bu qǐ wǒ huì yāo qiú tā zǎo diǎn r qǐ chuáng",
+   "vi": "Xin lỗi cô, tôi sẽ yêu cầu cháu dậy sớm hơn."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，他上课很认真，我很满意。",
+   "py": "méi guān xi tā shàng kè hěn rèn zhēn wǒ hěn mǎn yì",
+   "vi": "Không sao, trên lớp cháu rất nghiêm túc, tôi rất hài lòng."
+  }
+ ],
+ "words": [
+  {
+   "zh": "年级",
+   "py": "nián jí",
+   "hv": "niên cấp",
+   "vi": "khối lớp",
+   "ex": {
+    "zh": "我女儿上三年级。",
+    "py": "wǒ nǚ ér shàng sān nián jí",
+    "vi": "Con gái tôi học lớp ba."
+   }
+  },
+  {
+   "zh": "班级",
+   "py": "bān jí",
+   "hv": "ban cấp",
+   "vi": "lớp học",
+   "ex": {
+    "zh": "我们班级有三十个人。",
+    "py": "wǒ men bān jí yǒu sān shí gè rén",
+    "vi": "Lớp chúng tôi có ba mươi người."
+   }
+  },
+  {
+   "zh": "初中",
+   "py": "chū zhōng",
+   "hv": "sơ trung",
+   "vi": "cấp hai",
+   "ex": {
+    "zh": "他在上初中。",
+    "py": "tā zài shàng chū zhōng",
+    "vi": "Em ấy đang học cấp hai."
+   }
+  },
+  {
+   "zh": "学期",
+   "py": "xué qī",
+   "hv": "học kỳ",
+   "vi": "học kỳ",
+   "ex": {
+    "zh": "这个学期很忙。",
+    "py": "zhè gè xué qī hěn máng",
+    "vi": "Học kỳ này rất bận."
+   }
+  },
+  {
+   "zh": "校园",
+   "py": "xiào yuán",
+   "hv": "hiệu viên",
+   "vi": "khuôn viên trường",
+   "ex": {
+    "zh": "校园里有很多树。",
+    "py": "xiào yuán lǐ yǒu hěn duō shù",
+    "vi": "Trong trường có rất nhiều cây."
+   }
+  },
+  {
+   "zh": "校长",
+   "py": "xiào zhǎng",
+   "hv": "hiệu trưởng",
+   "vi": "hiệu trưởng",
+   "ex": {
+    "zh": "校长来了。",
+    "py": "xiào zhǎng lái le",
+    "vi": "Hiệu trưởng đến rồi."
+   }
+  },
+  {
+   "zh": "数学",
+   "py": "shù xué",
+   "hv": "số học",
+   "vi": "môn toán",
+   "ex": {
+    "zh": "数学很有意思。",
+    "py": "shù xué hěn yǒu yì si",
+    "vi": "Môn toán rất thú vị."
+   }
+  },
+  {
+   "zh": "体育",
+   "py": "tǐ yù",
+   "hv": "thể dục",
+   "vi": "thể dục thể thao",
+   "ex": {
+    "zh": "今天有体育课。",
+    "py": "jīn tiān yǒu tǐ yù kè",
+    "vi": "Hôm nay có giờ thể dục."
+   }
+  },
+  {
+   "zh": "成绩",
+   "py": "chéng jì",
+   "hv": "thành tích",
+   "vi": "kết quả, điểm số",
+   "ex": {
+    "zh": "你的成绩真好！",
+    "py": "nǐ de chéng jì zhēn hǎo",
+    "vi": "Điểm của bạn tốt thật!"
+   }
+  },
+  {
+   "zh": "水平",
+   "py": "shuǐ píng",
+   "hv": "thuỷ bình",
+   "vi": "trình độ",
+   "ex": {
+    "zh": "他的汉语水平很高。",
+    "py": "tā de hàn yǔ shuǐ píng hěn gāo",
+    "vi": "Trình độ tiếng Trung của anh ấy rất cao."
+   }
+  },
+  {
+   "zh": "提高",
+   "py": "tí gāo",
+   "hv": "đề cao",
+   "vi": "nâng cao, tiến bộ",
+   "ex": {
+    "zh": "我想提高汉语水平。",
+    "py": "wǒ xiǎng tí gāo hàn yǔ shuǐ píng",
+    "vi": "Tôi muốn nâng cao trình độ tiếng Trung."
+   },
+   "note": "Bẫy: không phải \"đề cao, coi trọng\" mà là nâng lên."
+  },
+  {
+   "zh": "努力",
+   "py": "nǔ lì",
+   "hv": "nỗ lực",
+   "vi": "chăm chỉ, cố gắng",
+   "ex": {
+    "zh": "她学习很努力。",
+    "py": "tā xué xí hěn nǔ lì",
+    "vi": "Cô ấy học rất chăm."
+   }
+  },
+  {
+   "zh": "认真",
+   "py": "rèn zhēn",
+   "hv": "nhận chân",
+   "vi": "nghiêm túc, chăm chú",
+   "ex": {
+    "zh": "请认真听。",
+    "py": "qǐng rèn zhēn tīng",
+    "vi": "Hãy nghe chăm chú."
+   }
+  },
+  {
+   "zh": "差",
+   "py": "chà",
+   "hv": "sai",
+   "vi": "kém; thiếu",
+   "ex": {
+    "zh": "我的字写得很差。",
+    "py": "wǒ de zì xiě de hěn chà",
+    "vi": "Chữ tôi viết rất xấu."
+   }
+  },
+  {
+   "zh": "迟到",
+   "py": "chí dào",
+   "hv": "trì đáo",
+   "vi": "đến muộn",
+   "ex": {
+    "zh": "别迟到！",
+    "py": "bié chí dào",
+    "vi": "Đừng đến muộn!"
+   }
+  },
+  {
+   "zh": "请假",
+   "py": "qǐng jià",
+   "hv": "thỉnh giá",
+   "vi": "xin nghỉ",
+   "ex": {
+    "zh": "我明天想请假。",
+    "py": "wǒ míng tiān xiǎng qǐng jià",
+    "vi": "Mai tôi muốn xin nghỉ."
+   }
+  },
+  {
+   "zh": "放学",
+   "py": "fàng xué",
+   "hv": "phóng học",
+   "vi": "tan học",
+   "ex": {
+    "zh": "孩子四点放学。",
+    "py": "hái zi sì diǎn fàng xué",
+    "vi": "Bốn giờ bọn trẻ tan học."
+   }
+  },
+  {
+   "zh": "放假",
+   "py": "fàng jià",
+   "hv": "phóng giá",
+   "vi": "được nghỉ (lễ, hè)",
+   "ex": {
+    "zh": "学校放假了。",
+    "py": "xué xiào fàng jià le",
+    "vi": "Trường nghỉ rồi."
+   }
+  },
+  {
+   "zh": "要求",
+   "py": "yāo qiú",
+   "hv": "yêu cầu",
+   "vi": "yêu cầu",
+   "ex": {
+    "zh": "老师的要求很高。",
+    "py": "lǎo shī de yāo qiú hěn gāo",
+    "vi": "Yêu cầu của thầy rất cao."
+   }
+  },
+  {
+   "zh": "难题",
+   "py": "nán tí",
+   "hv": "nan đề",
+   "vi": "bài khó, vấn đề khó",
+   "ex": {
+    "zh": "这是一个难题。",
+    "py": "zhè shì yí gè nán tí",
+    "vi": "Đây là một vấn đề khó."
+   }
+  },
+  {
+   "zh": "认得",
+   "py": "rèn de",
+   "hv": "nhận đắc",
+   "vi": "nhận ra, biết",
+   "ex": {
+    "zh": "你认得这个字吗？",
+    "py": "nǐ rèn de zhè gè zì ma",
+    "vi": "Bạn nhận ra chữ này không?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "不过",
+   "py": "bú guò",
+   "hv": "bất quá",
+   "vi": "nhưng, có điều"
+  }
+ ],
+ "grammar": {
+  "title": "Bổ ngữ mức độ và so sánh \"hơn nhiều\"",
+  "body": [
+   "**Tính từ/động từ + 了 + 很多 / 一点儿**: tăng, giảm bao nhiêu. 成绩提高了**很多** = điểm tiến bộ nhiều.",
+   "**早点儿 / 快点儿 + động từ** = sớm lên, nhanh lên một chút: 早点儿起床."
+  ],
+  "examples": [
+   {
+    "zh": "他的汉语提高了很多。",
+    "py": "tā de hàn yǔ tí gāo le hěn duō",
+    "vi": "Tiếng Trung của anh ấy tiến bộ nhiều."
+   },
+   {
+    "zh": "今天比昨天冷一点儿。",
+    "py": "jīn tiān bǐ zuó tiān lěng yì diǎn r",
+    "vi": "Hôm nay lạnh hơn hôm qua một chút."
+   },
+   {
+    "zh": "你早点儿睡吧。",
+    "py": "nǐ zǎo diǎn r shuì ba",
+    "vi": "Bạn ngủ sớm đi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我的水平提高了很___。",
+    "options": [
+     "多",
+     "高",
+     "大"
+    ],
+    "answer": "多",
+    "vi": "Trình độ của tôi tiến bộ nhiều."
+   },
+   {
+    "q": "Đến lớp khi đã vào học gọi là gì?",
+    "options": [
+     "迟到",
+     "放学",
+     "请假"
+    ],
+    "answer": "迟到",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "的",
+    "成绩",
+    "提高",
+    "了",
+    "很",
+    "多"
+   ],
+   "end": "。",
+   "vi": "Điểm của cậu ấy tiến bộ nhiều."
+  },
+  {
+   "parts": [
+    "我",
+    "明天",
+    "想",
+    "请假"
+   ],
+   "end": "。",
+   "vi": "Mai tôi muốn xin nghỉ.",
+   "alt": [
+    "明天我想请假"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "老师，我儿子这个学期怎么样？",
+   "py": "lǎo shī wǒ ér zi zhè gè xué qī zěn me yàng",
+   "vi": "Cô ơi, học kỳ này con trai tôi thế nào ạ?"
+  },
+  {
+   "zh": "他很努力，数学成绩提高了很多。",
+   "py": "tā hěn nǔ lì shù xué chéng jì tí gāo le hěn duō",
+   "vi": "Cháu rất chăm, điểm toán tiến bộ nhiều."
+  },
+  {
+   "zh": "没关系，他上课很认真，我很满意。",
+   "py": "méi guān xi tā shàng kè hěn rèn zhēn wǒ hěn mǎn yì",
+   "vi": "Không sao, trên lớp cháu rất nghiêm túc, tôi rất hài lòng."
+  }
+ ],
+ "write": [
+  {
+   "zh": "长",
+   "hint": "Bốn nét. Đọc cháng là dài, zhǎng là người đứng đầu."
+  },
+  {
+   "zh": "力",
+   "hint": "Hai nét: cánh tay gồng lên."
+  },
+  {
+   "zh": "平",
+   "hint": "Năm nét, nét sổ viết cuối."
+  }
+ ]
+}

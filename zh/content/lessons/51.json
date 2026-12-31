@@ -1,0 +1,420 @@
+{
+ "id": "51",
+ "level": 3,
+ "title": "我对运动很感兴趣",
+ "titlePy": "wǒ duì yùn dòng hěn gǎn xìng qù",
+ "titleVi": "Thể thao và sở thích",
+ "goal": "Nói sở thích, thi đấu, đi xe đạp.",
+ "scene": "Vương Minh rủ Lan tham gia hội thao.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你对什么运动感兴趣？",
+   "py": "nǐ duì shén me yùn dòng gǎn xìng qù",
+   "vi": "Bạn thích môn thể thao nào?"
+  },
+  {
+   "who": "B",
+   "zh": "羽毛球。我打了三年了，越打越喜欢。",
+   "py": "yǔ máo qiú wǒ dǎ le sān nián le yuè dǎ yuè xǐ huan",
+   "vi": "Cầu lông. Tôi chơi ba năm rồi, càng chơi càng thích."
+  },
+  {
+   "who": "A",
+   "zh": "下个月有运动会，你参加比赛吧！",
+   "py": "xià gè yuè yǒu yùn dòng huì nǐ cān jiā bǐ sài ba",
+   "vi": "Tháng sau có hội thao, bạn tham gia thi đấu đi!"
+  },
+  {
+   "who": "B",
+   "zh": "我不行，别的运动员都比我厉害。",
+   "py": "wǒ bù xíng bié de yùn dòng yuán dōu bǐ wǒ lì hai",
+   "vi": "Tôi không được đâu, các vận động viên khác đều giỏi hơn tôi."
+  },
+  {
+   "who": "A",
+   "zh": "没关系，坚持练习就能得分。",
+   "py": "méi guān xi jiān chí liàn xí jiù néng dé fēn",
+   "vi": "Không sao, kiên trì luyện là ghi điểm được."
+  },
+  {
+   "who": "B",
+   "zh": "那好，明天我们骑自行车去体育馆练球。",
+   "py": "nà hǎo míng tiān wǒ men qí zì xíng chē qù tǐ yù guǎn liàn qiú",
+   "vi": "Vậy được, mai mình đạp xe đến nhà thi đấu tập bóng."
+  }
+ ],
+ "words": [
+  {
+   "zh": "兴趣",
+   "py": "xìng qù",
+   "hv": "hứng thú",
+   "vi": "hứng thú, sở thích",
+   "ex": {
+    "zh": "我的兴趣是画画。",
+    "py": "wǒ de xìng qù shì huà huà",
+    "vi": "Sở thích của tôi là vẽ tranh."
+   }
+  },
+  {
+   "zh": "感兴趣",
+   "py": "gǎn xìng qù",
+   "hv": "cảm hứng thú",
+   "vi": "thích, quan tâm",
+   "ex": {
+    "zh": "我对音乐感兴趣。",
+    "py": "wǒ duì yīn yuè gǎn xìng qù",
+    "vi": "Tôi thích âm nhạc."
+   }
+  },
+  {
+   "zh": "比赛",
+   "py": "bǐ sài",
+   "hv": "tỷ tái",
+   "vi": "thi đấu, trận đấu",
+   "ex": {
+    "zh": "今天有足球比赛。",
+    "py": "jīn tiān yǒu zú qiú bǐ sài",
+    "vi": "Hôm nay có trận bóng đá."
+   }
+  },
+  {
+   "zh": "参加",
+   "py": "cān jiā",
+   "hv": "tham gia",
+   "vi": "tham gia",
+   "ex": {
+    "zh": "你参加晚会吗？",
+    "py": "nǐ cān jiā wǎn huì ma",
+    "vi": "Bạn có dự tiệc tối không?"
+   }
+  },
+  {
+   "zh": "运动会",
+   "py": "yùn dòng huì",
+   "hv": "vận động hội",
+   "vi": "hội thao",
+   "ex": {
+    "zh": "学校每年有运动会。",
+    "py": "xué xiào měi nián yǒu yùn dòng huì",
+    "vi": "Năm nào trường cũng có hội thao."
+   }
+  },
+  {
+   "zh": "运动员",
+   "py": "yùn dòng yuán",
+   "hv": "vận động viên",
+   "vi": "vận động viên",
+   "ex": {
+    "zh": "他是有名的运动员。",
+    "py": "tā shì yǒu míng de yùn dòng yuán",
+    "vi": "Anh ấy là vận động viên nổi tiếng."
+   }
+  },
+  {
+   "zh": "员",
+   "py": "yuán",
+   "hv": "viên",
+   "vi": "người làm nghề, thành viên",
+   "ex": {
+    "zh": "她是服务员。",
+    "py": "tā shì fú wù yuán",
+    "vi": "Cô ấy là nhân viên phục vụ."
+   }
+  },
+  {
+   "zh": "球场",
+   "py": "qiú chǎng",
+   "hv": "cầu trường",
+   "vi": "sân bóng",
+   "ex": {
+    "zh": "球场上有很多人。",
+    "py": "qiú chǎng shàng yǒu hěn duō rén",
+    "vi": "Trên sân bóng có rất nhiều người."
+   }
+  },
+  {
+   "zh": "体育馆",
+   "py": "tǐ yù guǎn",
+   "hv": "thể dục quán",
+   "vi": "nhà thi đấu",
+   "ex": {
+    "zh": "体育馆在图书馆旁边。",
+    "py": "tǐ yù guǎn zài tú shū guǎn páng biān",
+    "vi": "Nhà thi đấu ở cạnh thư viện."
+   }
+  },
+  {
+   "zh": "网球",
+   "py": "wǎng qiú",
+   "hv": "võng cầu",
+   "vi": "quần vợt",
+   "ex": {
+    "zh": "我不会打网球。",
+    "py": "wǒ bú huì dǎ wǎng qiú",
+    "vi": "Tôi không biết chơi quần vợt."
+   }
+  },
+  {
+   "zh": "羽毛球",
+   "py": "yǔ máo qiú",
+   "hv": "vũ mao cầu",
+   "vi": "cầu lông",
+   "ex": {
+    "zh": "周末我们打羽毛球。",
+    "py": "zhōu mò wǒ men dǎ yǔ máo qiú",
+    "vi": "Cuối tuần chúng tôi chơi cầu lông."
+   }
+  },
+  {
+   "zh": "骑",
+   "py": "qí",
+   "hv": "kỵ",
+   "vi": "cưỡi, đi (xe đạp, xe máy)",
+   "ex": {
+    "zh": "他骑马骑得很好。",
+    "py": "tā qí mǎ qí de hěn hǎo",
+    "vi": "Anh ấy cưỡi ngựa rất giỏi."
+   }
+  },
+  {
+   "zh": "自行车",
+   "py": "zì xíng chē",
+   "hv": "tự hành xa",
+   "vi": "xe đạp",
+   "ex": {
+    "zh": "我骑自行车上班。",
+    "py": "wǒ qí zì xíng chē shàng bān",
+    "vi": "Tôi đi xe đạp đi làm."
+   }
+  },
+  {
+   "zh": "跳",
+   "py": "tiào",
+   "hv": "khiêu",
+   "vi": "nhảy",
+   "ex": {
+    "zh": "他跳得真高！",
+    "py": "tā tiào de zhēn gāo",
+    "vi": "Anh ấy nhảy cao thật!"
+   }
+  },
+  {
+   "zh": "得分",
+   "py": "dé fēn",
+   "hv": "đắc phân",
+   "vi": "ghi điểm",
+   "ex": {
+    "zh": "我们又得分了！",
+    "py": "wǒ men yòu dé fēn le",
+    "vi": "Mình lại ghi điểm rồi!"
+   }
+  },
+  {
+   "zh": "得到",
+   "py": "dé dào",
+   "hv": "đắc đáo",
+   "vi": "đạt được, nhận được",
+   "ex": {
+    "zh": "他得到了一个机会。",
+    "py": "tā dé dào le yí gè jī huì",
+    "vi": "Anh ấy có được một cơ hội."
+   }
+  },
+  {
+   "zh": "坚持",
+   "py": "jiān chí",
+   "hv": "kiên trì",
+   "vi": "kiên trì",
+   "ex": {
+    "zh": "学汉语要坚持。",
+    "py": "xué hàn yǔ yào jiān chí",
+    "vi": "Học tiếng Trung phải kiên trì."
+   }
+  },
+  {
+   "zh": "越",
+   "py": "yuè",
+   "hv": "việt",
+   "vi": "càng",
+   "ex": {
+    "zh": "雨越下越大。",
+    "py": "yǔ yuè xià yuè dà",
+    "vi": "Mưa càng lúc càng to."
+   }
+  },
+  {
+   "zh": "不行",
+   "py": "bù xíng",
+   "hv": "bất hành",
+   "vi": "không được",
+   "ex": {
+    "zh": "这样做不行。",
+    "py": "zhè yàng zuò bù xíng",
+    "vi": "Làm thế này không được."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "厉害",
+   "py": "lì hai",
+   "hv": "lệ hại",
+   "vi": "giỏi, ghê gớm"
+  },
+  {
+   "zh": "画画",
+   "py": "huà huà",
+   "hv": "hoạ hoạ",
+   "vi": "vẽ tranh"
+  },
+  {
+   "zh": "机会",
+   "py": "jī huì",
+   "hv": "cơ hội",
+   "vi": "cơ hội"
+  },
+  {
+   "zh": "音乐",
+   "py": "yīn yuè",
+   "hv": "âm nhạc",
+   "vi": "âm nhạc"
+  },
+  {
+   "zh": "晚会",
+   "py": "wǎn huì",
+   "hv": "vãn hội",
+   "vi": "tiệc tối"
+  },
+  {
+   "zh": "图书馆",
+   "py": "tú shū guǎn",
+   "hv": "đồ thư quán",
+   "vi": "thư viện"
+  },
+  {
+   "zh": "又",
+   "py": "yòu",
+   "hv": "hựu",
+   "vi": "lại (đã xảy ra)"
+  },
+  {
+   "zh": "历史",
+   "py": "lì shǐ",
+   "hv": "lịch sử",
+   "vi": "lịch sử"
+  }
+ ],
+ "grammar": {
+  "title": "对…感兴趣 và 越…越…",
+  "body": [
+   "**对 + điều gì + 感兴趣** = thích, quan tâm. Phủ định: 对…**不**感兴趣.",
+   "**越 + động từ + 越 + tính từ** = càng… càng…: **越**学**越**难. Nói chung chung thì **越来越 + tính từ**: 越来越好."
+  ],
+  "examples": [
+   {
+    "zh": "我对历史不感兴趣。",
+    "py": "wǒ duì lì shǐ bù gǎn xìng qù",
+    "vi": "Tôi không quan tâm lịch sử."
+   },
+   {
+    "zh": "汉语越学越有意思。",
+    "py": "hàn yǔ yuè xué yuè yǒu yì si",
+    "vi": "Tiếng Trung càng học càng thú vị."
+   },
+   {
+    "zh": "天气越来越冷了。",
+    "py": "tiān qì yuè lái yuè lěng le",
+    "vi": "Trời càng ngày càng lạnh."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___音乐很感兴趣。",
+    "options": [
+     "对",
+     "把",
+     "跟"
+    ],
+    "answer": "对",
+    "vi": "Tôi rất thích âm nhạc."
+   },
+   {
+    "q": "雨___下越大。",
+    "options": [
+     "越",
+     "更",
+     "又"
+    ],
+    "answer": "越",
+    "vi": "Mưa càng lúc càng to."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "对",
+    "音乐",
+    "感",
+    "兴趣"
+   ],
+   "end": "。",
+   "vi": "Tôi thích âm nhạc."
+  },
+  {
+   "parts": [
+    "汉语",
+    "越",
+    "学",
+    "越",
+    "有",
+    "意思"
+   ],
+   "end": "。",
+   "vi": "Tiếng Trung càng học càng thú vị."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你对什么运动感兴趣？",
+   "py": "nǐ duì shén me yùn dòng gǎn xìng qù",
+   "vi": "Bạn thích môn thể thao nào?"
+  },
+  {
+   "zh": "羽毛球。我打了三年了，越打越喜欢。",
+   "py": "yǔ máo qiú wǒ dǎ le sān nián le yuè dǎ yuè xǐ huan",
+   "vi": "Cầu lông. Tôi chơi ba năm rồi, càng chơi càng thích."
+  },
+  {
+   "zh": "下个月有运动会，你参加比赛吧！",
+   "py": "xià gè yuè yǒu yùn dòng huì nǐ cān jiā bǐ sài ba",
+   "vi": "Tháng sau có hội thao, bạn tham gia thi đấu đi!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "员",
+   "hint": "Bảy nét: 口 trên 贝."
+  },
+  {
+   "zh": "自",
+   "hint": "Sáu nét: chữ 目 thêm một phẩy."
+  },
+  {
+   "zh": "球",
+   "hint": "王 và 求."
+  }
+ ]
+}

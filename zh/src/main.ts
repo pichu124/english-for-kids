@@ -1,12 +1,13 @@
 import './style.css';
 import { h } from '../../src/lib/dom';
 import { cancelListening } from '../../src/shared/listen-core';
-import { lessons, levels, sounds, toneOf, type Lesson } from './content';
+import { lessons, levels, readings, situations, sounds, toneOf, type Lesson } from './content';
 import { fetchLines, hush, saved, say } from './audio';
 import { dictScreen } from './dict';
 import { levelScreen } from './level';
 import { dayKey, due, get, grade, reset, save } from './store';
 import { btn, contour, han, icon, iconBtn, quiz } from './ui';
+import { listScreen, readingScreen, situationScreen, typingScreen } from './more';
 import { lessonScreen, reviewQuestions } from './lesson';
 import { soundScreen } from './sounds';
 
@@ -37,6 +38,10 @@ function home(): void {
         start ? h('p', { class: 'already' }, 'Đã học tiếng Trung rồi? ', h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ')) : null,
         h('a', { class: 'find', href: '#/tu' }, icon('search'), 'Tra từ, sổ từ')),
       fold('Phát âm', heard, sounds.length, heard < sounds.length && !s.done['bai-5'], h('ul', { class: 'list' }, sounds.map((x) => row(`#/am/${x.id}`, h('span', { class: 'lead', lang: 'zh-Latn' }, x.icon), x.title, x.sub, !!s.done[`am-${x.id}`])))),
+      fold('Luyện thêm', readings.filter((x) => s.done[x.id]).length + situations.filter((x) => s.done[x.id]).length, readings.length + situations.length, false, h('ul', { class: 'list' },
+        row('#/doc', h('span', { class: 'lead' }, han('读')), 'Đọc truyện ngắn', `${readings.length} bài, từ dễ đến khó`, false),
+        row('#/noi', h('span', { class: 'lead' }, han('说')), 'Tình huống', 'Gọi món, đi taxi, khám bệnh, phỏng vấn', false),
+        row('#/go', h('span', { class: 'lead' }, han('写')), 'Gõ pinyin', 'Tập nhắn tin tiếng Trung trên điện thoại', false))),
       levels.map((v) => fold(`HSK ${v.n}`, v.lessons.filter((l) => s.done[`bai-${l.id}`]).length, v.lessons.length, next ? v.lessons.includes(next) : false, h('ul', { class: 'list lessons' }, v.lessons.map(lesson)))),
       h('p', { class: 'links' }, h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ'), h('a', { href: '#/cai-dat' }, 'Cài đặt và giới thiệu'))));
 }
@@ -76,12 +81,12 @@ function settings(): void {
     h('fieldset', {}, h('legend', {}, 'Tốc độ đọc'), rates.map(([v, t]) => h('label', { class: 'set' }, h('input', { type: 'radio', name: 'rate', checked: Math.abs(s.rate - v) < 0.01, onchange: () => { save((x) => { x.settings.rate = v; }); void say('很高兴认识你。'); } }), t))),
     h('fieldset', {}, h('legend', {}, 'Bài học'), box('pinyin', 'Hiện pinyin trong hội thoại'), box('vi', 'Hiện nghĩa tiếng Việt trong hội thoại'), box('write', 'Có phần viết chữ')),
     h('h2', {}, 'Học khi mất mạng'),
-    h('div', { class: 'prose' }, h('p', {}, 'Mở bài nào thì giọng đọc của bài đó tự lưu về máy. Sắp đi xa thì tải hết một lần (khoảng 20 MB, nên dùng Wi-Fi).'), dl, note),
+    h('div', { class: 'prose' }, h('p', {}, 'Mở bài nào thì giọng đọc của bài đó tự lưu về máy. Sắp đi xa thì tải hết một lần (khoảng 40 MB, nên dùng Wi-Fi).'), dl, note),
     h('h2', {}, 'Riêng tư'),
     h('div', { class: 'prose' }, h('p', {}, 'Tiến độ chỉ lưu trên máy này. App không có quảng cáo, không theo dõi, không cần đăng ký.'),
       h('p', {}, 'Phần Soi giọng tính ngay trên máy, bản thu mất khi bạn rời trang. Phần Nói dùng nhận dạng giọng nói của trình duyệt: trình duyệt có thể gửi âm thanh tới nhà cung cấp của nó (Google hoặc Apple) để nhận dạng, app không giữ lại gì.')),
     h('h2', {}, 'Nguồn'),
-    h('div', { class: 'prose small' }, h('p', {}, 'Danh sách từ bám theo HSK 1 và HSK 2 (chuẩn mới). Âm Hán Việt và ghi chú soạn riêng cho người Việt, đang chờ người giỏi tiếng Trung đọc lại.'),
+    h('div', { class: 'prose small' }, h('p', {}, 'Danh sách từ bám theo HSK 1 đến HSK 3 (chuẩn mới). Âm Hán Việt và ghi chú soạn riêng cho người Việt, đang chờ người giỏi tiếng Trung đọc lại.'),
       h('p', {}, 'Giọng đọc do máy tạo. Chữ Hán: LXGW WenKai (', h('a', { href: './licences/OFL-LXGW-WenKai.txt' }, 'SIL OFL 1.1'), '). Chữ Latin: Source Sans 3 (', h('a', { href: './licences/OFL-Source-Sans-3.txt' }, 'SIL OFL 1.1'), '). Dữ liệu nét chữ: Arphic Technology qua Make Me a Hanzi (', h('a', { href: './strokes/ARPHICPL.TXT' }, 'Arphic Public License'), '). Viết chữ: Hanzi Writer (', h('a', { href: './licences/MIT-Hanzi-Writer.txt' }, 'MIT'), ').')),
     h('div', { class: 'foot' }, wipe)));
 }
@@ -91,8 +96,13 @@ function route(): void {
   cancelListening();
   const [, a, b] = location.hash.split('/');
   const l = a === 'bai' && lessons.find((x) => x.id === b), s = a === 'am' && sounds.find((x) => x.id === b);
+  const r = a === 'doc' && readings.find((x) => x.id === b), t = a === 'noi' && situations.find((x) => x.id === b);
   if (l) lessonScreen(l, app);
   else if (s) soundScreen(s, app);
+  else if (r) readingScreen(r, app);
+  else if (t) situationScreen(t, app);
+  else if (a === 'doc' || a === 'noi') app.replaceChildren(top(a === 'doc' ? 'Đọc' : 'Tình huống'), listScreen(a));
+  else if (a === 'go') typingScreen(app);
   else if (a === 'on') review();
   else if (a === 'tu') app.replaceChildren(top('Tra từ'), dictScreen());
   else if (a === 'trinh-do') levelScreen(app);

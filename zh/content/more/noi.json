@@ -1,0 +1,1677 @@
+[
+ {
+  "id": "n1",
+  "titleVi": "Gọi món ở quán nhỏ",
+  "title": "点菜",
+  "titlePy": "diǎn cài",
+  "after": 13,
+  "scene": "Bạn vào một quán sủi cảo buổi trưa.",
+  "who": "Chủ quán",
+  "v": "f",
+  "turns": [
+   {
+    "they": {
+     "zh": "你好，请坐！你想吃什么？",
+     "py": "nǐ hǎo qǐng zuò nǐ xiǎng chī shén me",
+     "vi": "Xin chào, mời ngồi! Bạn muốn ăn gì?"
+    }
+   },
+   {
+    "want": "Gọi hai mươi cái sủi cảo",
+    "say": {
+     "zh": "我要二十个饺子。",
+     "py": "wǒ yào èr shí gè jiǎo zi",
+     "vi": "Tôi lấy hai mươi cái sủi cảo."
+    },
+    "no": [
+     {
+      "zh": "我二十岁。",
+      "py": "wǒ èr shí suì",
+      "why": "Câu này nói tuổi: tôi hai mươi tuổi."
+     },
+     {
+      "zh": "我不要饺子。",
+      "py": "wǒ bú yào jiǎo zi",
+      "why": "Thế này là không lấy sủi cảo."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好的。喝点儿什么？",
+     "py": "hǎo de hē diǎn r shén me",
+     "vi": "Vâng. Bạn uống gì không?"
+    }
+   },
+   {
+    "want": "Xin một cốc nước",
+    "say": {
+     "zh": "我要一杯水，谢谢。",
+     "py": "wǒ yào yì bēi shuǐ xiè xie",
+     "vi": "Tôi lấy một cốc nước, cảm ơn."
+    },
+    "no": [
+     {
+      "zh": "我不喝水，谢谢。",
+      "py": "wǒ bù hē shuǐ xiè xie",
+      "why": "Câu này là từ chối nước."
+     },
+     {
+      "zh": "你喝什么？",
+      "py": "nǐ hē shén me",
+      "why": "Câu này hỏi lại người ta uống gì."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "饺子来了！好吃吗？",
+     "py": "jiǎo zi lái le hǎo chī ma",
+     "vi": "Sủi cảo đây! Ngon không?"
+    }
+   },
+   {
+    "want": "Khen ngon",
+    "say": {
+     "zh": "真好吃！",
+     "py": "zhēn hǎo chī",
+     "vi": "Ngon thật!"
+    },
+    "no": [
+     {
+      "zh": "真好看！",
+      "py": "zhēn hǎo kàn",
+      "why": "好看 là đẹp mắt, khen món ăn thì nói 好吃."
+     },
+     {
+      "zh": "不好吃。",
+      "py": "bù hǎo chī",
+      "why": "Chê thẳng thế này thì chủ quán buồn đấy."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "谢谢！还要别的吗？",
+     "py": "xiè xie hái yào bié de ma",
+     "vi": "Cảm ơn! Còn cần gì nữa không?"
+    }
+   },
+   {
+    "want": "Nói không cần, hỏi tổng cộng bao nhiêu",
+    "say": {
+     "zh": "不要了。一共多少钱？",
+     "py": "bú yào le yí gòng duō shao qián",
+     "vi": "Thôi ạ. Tổng cộng bao nhiêu tiền?"
+    },
+    "no": [
+     {
+      "zh": "不要了。你几岁？",
+      "py": "bú yào le nǐ jǐ suì",
+      "why": "Hỏi tuổi chủ quán thì lạ lắm."
+     },
+     {
+      "zh": "太贵了！",
+      "py": "tài guì le",
+      "why": "Chưa nghe giá mà đã chê đắt."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "一共二十五块。",
+     "py": "yí gòng èr shí wǔ kuài",
+     "vi": "Tổng cộng hai mươi lăm tệ."
+    }
+   },
+   {
+    "want": "Đưa tiền và chào",
+    "say": {
+     "zh": "给你钱。再见！",
+     "py": "gěi nǐ qián zài jiàn",
+     "vi": "Gửi bạn tiền. Tạm biệt!"
+    },
+    "no": [
+     {
+      "zh": "我没有钱。",
+      "py": "wǒ méi yǒu qián",
+      "why": "Câu này là tôi không có tiền."
+     },
+     {
+      "zh": "不客气。",
+      "py": "bú kè qi",
+      "why": "不客气 là để đáp lại lời cảm ơn."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "杯",
+    "py": "bēi",
+    "hv": "bôi",
+    "vi": "cốc"
+   },
+   {
+    "zh": "别的",
+    "py": "bié de",
+    "hv": "biệt đích",
+    "vi": "cái khác"
+   },
+   {
+    "zh": "给",
+    "py": "gěi",
+    "hv": "cấp",
+    "vi": "đưa, cho"
+   },
+   {
+    "zh": "一共",
+    "py": "yí gòng",
+    "hv": "nhất cộng",
+    "vi": "tổng cộng"
+   }
+  ]
+ },
+ {
+  "id": "n2",
+  "titleVi": "Mua áo và mặc cả",
+  "title": "买衣服",
+  "titlePy": "mǎi yī fu",
+  "after": 17,
+  "scene": "Bạn thích một chiếc áo ở chợ.",
+  "who": "Người bán",
+  "v": "f",
+  "turns": [
+   {
+    "they": {
+     "zh": "您好，喜欢哪件？",
+     "py": "nín hǎo xǐ huan nǎ jiàn",
+     "vi": "Chào chị, chị thích cái nào?"
+    }
+   },
+   {
+    "want": "Hỏi cái áo này bao nhiêu tiền",
+    "say": {
+     "zh": "这件衣服多少钱？",
+     "py": "zhè jiàn yī fu duō shao qián",
+     "vi": "Cái áo này bao nhiêu tiền?"
+    },
+    "no": [
+     {
+      "zh": "这件衣服几点？",
+      "py": "zhè jiàn yī fu jǐ diǎn",
+      "why": "几点 là mấy giờ."
+     },
+     {
+      "zh": "这件衣服是谁的？",
+      "py": "zhè jiàn yī fu shì shéi de",
+      "why": "Câu này hỏi áo của ai."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "两百块，很漂亮！",
+     "py": "liǎng bǎi kuài hěn piào liang",
+     "vi": "Hai trăm tệ, đẹp lắm!"
+    }
+   },
+   {
+    "want": "Chê đắt, xin bớt",
+    "say": {
+     "zh": "太贵了，便宜一点儿吧。",
+     "py": "tài guì le pián yi yì diǎn r ba",
+     "vi": "Đắt quá, bớt chút đi."
+    },
+    "no": [
+     {
+      "zh": "太便宜了，我要两件。",
+      "py": "tài pián yi le wǒ yào liǎng jiàn",
+      "why": "Khen rẻ thì khó mà mặc cả."
+     },
+     {
+      "zh": "我没有衣服。",
+      "py": "wǒ méi yǒu yī fu",
+      "why": "Câu này là tôi không có quần áo."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "那一百八，可以吗？",
+     "py": "nà yì bǎi bā kě yǐ ma",
+     "vi": "Thế một trăm tám, được không?"
+    }
+   },
+   {
+    "want": "Trả giá một trăm năm mươi",
+    "say": {
+     "zh": "一百五，可以吗？",
+     "py": "yì bǎi wǔ kě yǐ ma",
+     "vi": "Một trăm rưỡi được không?"
+    },
+    "no": [
+     {
+      "zh": "一百八，太少了。",
+      "py": "yì bǎi bā tài shǎo le",
+      "why": "少 là ít, nói thế thành chê giá thấp."
+     },
+     {
+      "zh": "一百五十岁？",
+      "py": "yì bǎi wǔ shí suì",
+      "why": "岁 là tuổi, tiền thì dùng 块."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好吧，一百五给您！",
+     "py": "hǎo ba yì bǎi wǔ gěi nín",
+     "vi": "Thôi được, một trăm rưỡi để cho chị!"
+    }
+   },
+   {
+    "want": "Hỏi có cỡ to hơn một chút không",
+    "say": {
+     "zh": "有大一点儿的吗？",
+     "py": "yǒu dà yì diǎn r de ma",
+     "vi": "Có cái to hơn một chút không?"
+    },
+    "no": [
+     {
+      "zh": "你多大？",
+      "py": "nǐ duō dà",
+      "why": "Câu này hỏi tuổi."
+     },
+     {
+      "zh": "我的家很大。",
+      "py": "wǒ de jiā hěn dà",
+      "why": "Câu này nói nhà tôi rất to."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "有，给您。穿一下看看。",
+     "py": "yǒu gěi nín chuān yí xià kàn kan",
+     "vi": "Có, đây ạ. Chị mặc thử xem."
+    }
+   },
+   {
+    "want": "Khen đẹp lắm, nói sẽ mua",
+    "say": {
+     "zh": "很好看，我买了。",
+     "py": "hěn hǎo kàn wǒ mǎi le",
+     "vi": "Đẹp lắm, tôi mua."
+    },
+    "no": [
+     {
+      "zh": "很好听，我买了。",
+      "py": "hěn hǎo tīng wǒ mǎi le",
+      "why": "好听 là nghe hay, áo thì 好看."
+     },
+     {
+      "zh": "很好看，我卖了。",
+      "py": "hěn hǎo kàn wǒ mài le",
+      "why": "卖 là bán. Mua là 买, thanh 3."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "看看",
+    "py": "kàn kan",
+    "hv": "khán khán",
+    "vi": "xem thử"
+   },
+   {
+    "zh": "一下",
+    "py": "yí xià",
+    "hv": "nhất hạ",
+    "vi": "một chút"
+   }
+  ]
+ },
+ {
+  "id": "n3",
+  "titleVi": "Đi taxi",
+  "title": "坐出租车",
+  "titlePy": "zuò chū zū chē",
+  "after": 23,
+  "scene": "Bạn vừa ra khỏi ga và gọi một chiếc taxi.",
+  "who": "Tài xế",
+  "v": "m",
+  "turns": [
+   {
+    "they": {
+     "zh": "您好，去哪儿？",
+     "py": "nín hǎo qù nǎ r",
+     "vi": "Chào chị, đi đâu ạ?"
+    }
+   },
+   {
+    "want": "Nói muốn đến ga tàu",
+    "say": {
+     "zh": "师傅，我去火车站。",
+     "py": "shī fu wǒ qù huǒ chē zhàn",
+     "vi": "Bác tài, tôi đến ga tàu."
+    },
+    "no": [
+     {
+      "zh": "师傅，你去哪儿？",
+      "py": "shī fu nǐ qù nǎ r",
+      "why": "Thành ra hỏi tài xế đi đâu."
+     },
+     {
+      "zh": "我在火车站。",
+      "py": "wǒ zài huǒ chē zhàn",
+      "why": "Câu này là tôi đang ở ga."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好的。您几点的火车？",
+     "py": "hǎo de nín jǐ diǎn de huǒ chē",
+     "vi": "Được. Tàu của chị mấy giờ?"
+    }
+   },
+   {
+    "want": "Tàu ba giờ, xin đi nhanh một chút",
+    "say": {
+     "zh": "三点的，请快一点儿。",
+     "py": "sān diǎn de qǐng kuài yì diǎn r",
+     "vi": "Ba giờ, xin đi nhanh một chút."
+    },
+    "no": [
+     {
+      "zh": "三点的，请慢一点儿。",
+      "py": "sān diǎn de qǐng màn yì diǎn r",
+      "why": "慢 là chậm, coi chừng lỡ tàu."
+     },
+     {
+      "zh": "三个小时。",
+      "py": "sān gè xiǎo shí",
+      "why": "Câu này là ba tiếng, không phải ba giờ."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "没问题。现在路上车不多。",
+     "py": "méi wèn tí xiàn zài lù shang chē bù duō",
+     "vi": "Không vấn đề. Giờ đường ít xe."
+    }
+   },
+   {
+    "want": "Hỏi từ đây đến đó có xa không",
+    "say": {
+     "zh": "从这儿到火车站远吗？",
+     "py": "cóng zhè r dào huǒ chē zhàn yuǎn ma",
+     "vi": "Từ đây đến ga có xa không?"
+    },
+    "no": [
+     {
+      "zh": "火车站大吗？",
+      "py": "huǒ chē zhàn dà ma",
+      "why": "Câu này hỏi ga có to không."
+     },
+     {
+      "zh": "火车票贵吗？",
+      "py": "huǒ chē piào guì ma",
+      "why": "Câu này hỏi vé tàu có đắt không."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "不远，十分钟就到。",
+     "py": "bù yuǎn shí fēn zhōng jiù dào",
+     "vi": "Không xa, mười phút là đến."
+    }
+   },
+   {
+    "want": "Bảo dừng ở phía trước",
+    "say": {
+     "zh": "请在前面停车。",
+     "py": "qǐng zài qián miàn tíng chē",
+     "vi": "Xin dừng xe ở phía trước."
+    },
+    "no": [
+     {
+      "zh": "请在前面开车。",
+      "py": "qǐng zài qián miàn kāi chē",
+      "why": "开车 là lái xe, dừng xe là 停车."
+     },
+     {
+      "zh": "请在后面上车。",
+      "py": "qǐng zài hòu miàn shàng chē",
+      "why": "Câu này là lên xe ở phía sau."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "到了，三十二块。",
+     "py": "dào le sān shí èr kuài",
+     "vi": "Đến rồi, ba mươi hai tệ."
+    }
+   },
+   {
+    "want": "Hỏi trả bằng điện thoại được không",
+    "say": {
+     "zh": "可以用手机付钱吗？",
+     "py": "kě yǐ yòng shǒu jī fù qián ma",
+     "vi": "Trả bằng điện thoại được không?"
+    },
+    "no": [
+     {
+      "zh": "你的手机多少钱？",
+      "py": "nǐ de shǒu jī duō shao qián",
+      "why": "Câu này hỏi điện thoại của tài xế giá bao nhiêu."
+     },
+     {
+      "zh": "我可以打电话吗？",
+      "py": "wǒ kě yǐ dǎ diàn huà ma",
+      "why": "Câu này xin gọi điện thoại."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "师傅",
+    "py": "shī fu",
+    "hv": "sư phụ",
+    "vi": "bác tài, anh thợ"
+   },
+   {
+    "zh": "停车",
+    "py": "tíng chē",
+    "hv": "đình xa",
+    "vi": "dừng xe"
+   },
+   {
+    "zh": "用",
+    "py": "yòng",
+    "hv": "dụng",
+    "vi": "dùng"
+   },
+   {
+    "zh": "付钱",
+    "py": "fù qián",
+    "hv": "phó tiền",
+    "vi": "trả tiền"
+   },
+   {
+    "zh": "从",
+    "py": "cóng",
+    "hv": "tòng",
+    "vi": "từ"
+   }
+  ]
+ },
+ {
+  "id": "n4",
+  "titleVi": "Nhận phòng khách sạn",
+  "title": "在酒店",
+  "titlePy": "zài jiǔ diàn",
+  "after": 28,
+  "scene": "Bạn đến quầy lễ tân lúc tối.",
+  "who": "Lễ tân",
+  "v": "f",
+  "turns": [
+   {
+    "they": {
+     "zh": "晚上好！您有预订吗？",
+     "py": "wǎn shang hǎo nín yǒu yù dìng ma",
+     "vi": "Chào buổi tối! Anh chị có đặt trước không?"
+    }
+   },
+   {
+    "want": "Nói đã đặt một phòng",
+    "say": {
+     "zh": "我预订了一个房间。",
+     "py": "wǒ yù dìng le yí gè fáng jiān",
+     "vi": "Tôi đã đặt một phòng."
+    },
+    "no": [
+     {
+      "zh": "我想买一个房间。",
+      "py": "wǒ xiǎng mǎi yí gè fáng jiān",
+      "why": "买 là mua đứt cả căn phòng đấy."
+     },
+     {
+      "zh": "我没有房间。",
+      "py": "wǒ méi yǒu fáng jiān",
+      "why": "Câu này là tôi không có phòng."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好的，请问您姓什么？",
+     "py": "hǎo de qǐng wèn nín xìng shén me",
+     "vi": "Vâng, xin hỏi anh chị họ gì?"
+    }
+   },
+   {
+    "want": "Nói họ Nguyễn, đưa hộ chiếu",
+    "say": {
+     "zh": "我姓阮，这是我的护照。",
+     "py": "wǒ xìng ruǎn zhè shì wǒ de hù zhào",
+     "vi": "Tôi họ Nguyễn, đây là hộ chiếu của tôi."
+    },
+    "no": [
+     {
+      "zh": "我叫医生，这是我的药。",
+      "py": "wǒ jiào yī shēng zhè shì wǒ de yào",
+      "why": "Câu này nói về bác sĩ và thuốc."
+     },
+     {
+      "zh": "您贵姓？",
+      "py": "nín guì xìng",
+      "why": "Người ta vừa hỏi mình, giờ lại hỏi ngược lại."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "您住两个晚上，对吗？",
+     "py": "nín zhù liǎng gè wǎn shang duì ma",
+     "vi": "Anh chị ở hai đêm đúng không?"
+    }
+   },
+   {
+    "want": "Xác nhận và hỏi mấy giờ ăn sáng",
+    "say": {
+     "zh": "对。早饭几点开始？",
+     "py": "duì zǎo fàn jǐ diǎn kāi shǐ",
+     "vi": "Đúng. Mấy giờ bắt đầu bữa sáng?"
+    },
+    "no": [
+     {
+      "zh": "对。早饭多少个？",
+      "py": "duì zǎo fàn duō shao gè",
+      "why": "Hỏi giờ thì dùng 几点."
+     },
+     {
+      "zh": "不对，我住两年。",
+      "py": "bú duì wǒ zhù liǎng nián",
+      "why": "Ở khách sạn hai năm thì lâu quá."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "七点到十点。您的房间在八楼。",
+     "py": "qī diǎn dào shí diǎn nín de fáng jiān zài bā lóu",
+     "vi": "Bảy giờ đến mười giờ. Phòng ở tầng tám."
+    }
+   },
+   {
+    "want": "Hỏi có mạng Wi-Fi không",
+    "say": {
+     "zh": "房间里有无线网吗？",
+     "py": "fáng jiān lǐ yǒu wú xiàn wǎng ma",
+     "vi": "Trong phòng có Wi-Fi không?"
+    },
+    "no": [
+     {
+      "zh": "房间里有几个人？",
+      "py": "fáng jiān lǐ yǒu jǐ gè rén",
+      "why": "Câu này hỏi trong phòng có mấy người."
+     },
+     {
+      "zh": "我不喜欢上网。",
+      "py": "wǒ bù xǐ huan shàng wǎng",
+      "why": "Câu này là tôi không thích lên mạng."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "有，密码在桌子上。",
+     "py": "yǒu mì mǎ zài zhuō zi shàng",
+     "vi": "Có, mật khẩu ở trên bàn."
+    }
+   },
+   {
+    "want": "Cảm ơn và nhờ gọi taxi sáng mai",
+    "say": {
+     "zh": "谢谢！明天早上可以帮我叫出租车吗？",
+     "py": "xiè xie míng tiān zǎo shang kě yǐ bāng wǒ jiào chū zū chē ma",
+     "vi": "Cảm ơn! Sáng mai gọi giúp tôi taxi được không?"
+    },
+    "no": [
+     {
+      "zh": "谢谢！你会开出租车吗？",
+      "py": "xiè xie nǐ huì kāi chū zū chē ma",
+      "why": "Câu này hỏi lễ tân có biết lái taxi không."
+     },
+     {
+      "zh": "我帮你叫出租车吧。",
+      "py": "wǒ bāng nǐ jiào chū zū chē ba",
+      "why": "Thành ra mình gọi giúp lễ tân."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "预订",
+    "py": "yù dìng",
+    "hv": "dự đính",
+    "vi": "đặt trước"
+   },
+   {
+    "zh": "阮",
+    "py": "ruǎn",
+    "hv": "Nguyễn",
+    "vi": "họ Nguyễn"
+   },
+   {
+    "zh": "护照",
+    "py": "hù zhào",
+    "hv": "hộ chiếu",
+    "vi": "hộ chiếu"
+   },
+   {
+    "zh": "楼",
+    "py": "lóu",
+    "hv": "lâu",
+    "vi": "tầng, toà nhà"
+   },
+   {
+    "zh": "无线网",
+    "py": "wú xiàn wǎng",
+    "hv": "vô tuyến võng",
+    "vi": "Wi-Fi"
+   },
+   {
+    "zh": "密码",
+    "py": "mì mǎ",
+    "hv": "mật mã",
+    "vi": "mật khẩu"
+   },
+   {
+    "zh": "帮",
+    "py": "bāng",
+    "hv": "bang",
+    "vi": "giúp"
+   }
+  ]
+ },
+ {
+  "id": "n5",
+  "titleVi": "Ở phòng khám",
+  "title": "看病",
+  "titlePy": "kàn bìng",
+  "after": 34,
+  "scene": "Bạn thấy không khoẻ và đi khám.",
+  "who": "Bác sĩ",
+  "v": "m",
+  "turns": [
+   {
+    "they": {
+     "zh": "你好，你哪里不舒服？",
+     "py": "nǐ hǎo nǐ nǎ lǐ bù shū fu",
+     "vi": "Chào bạn, bạn khó chịu ở đâu?"
+    }
+   },
+   {
+    "want": "Nói đau đầu, rất mệt",
+    "say": {
+     "zh": "我头疼，也很累。",
+     "py": "wǒ tóu téng yě hěn lèi",
+     "vi": "Tôi đau đầu, cũng rất mệt."
+    },
+    "no": [
+     {
+      "zh": "我的头很大。",
+      "py": "wǒ de tóu hěn dà",
+      "why": "Câu này là đầu tôi rất to."
+     },
+     {
+      "zh": "我很舒服。",
+      "py": "wǒ hěn shū fu",
+      "why": "舒服 là dễ chịu, vậy thì đâu cần khám."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "什么时候开始的？",
+     "py": "shén me shí hou kāi shǐ de",
+     "vi": "Bắt đầu từ lúc nào?"
+    }
+   },
+   {
+    "want": "Từ tối hôm qua",
+    "say": {
+     "zh": "从昨天晚上开始。",
+     "py": "cóng zuó tiān wǎn shang kāi shǐ",
+     "vi": "Bắt đầu từ tối qua."
+    },
+    "no": [
+     {
+      "zh": "明天晚上。",
+      "py": "míng tiān wǎn shang",
+      "why": "Ngày mai thì chưa xảy ra."
+     },
+     {
+      "zh": "两点的火车。",
+      "py": "liǎng diǎn de huǒ chē",
+      "why": "Câu này nói về giờ tàu."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "你吃药了吗？",
+     "py": "nǐ chī yào le ma",
+     "vi": "Bạn uống thuốc chưa?"
+    }
+   },
+   {
+    "want": "Chưa uống thuốc",
+    "say": {
+     "zh": "还没吃药。",
+     "py": "hái méi chī yào",
+     "vi": "Tôi chưa uống thuốc."
+    },
+    "no": [
+     {
+      "zh": "我不吃饭。",
+      "py": "wǒ bù chī fàn",
+      "why": "Bác sĩ hỏi thuốc, không hỏi cơm."
+     },
+     {
+      "zh": "药很便宜。",
+      "py": "yào hěn pián yi",
+      "why": "Câu này nói thuốc rẻ."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "这个药一天吃三次，饭后吃。",
+     "py": "zhè gè yào yì tiān chī sān cì fàn hòu chī",
+     "vi": "Thuốc này một ngày uống ba lần, uống sau ăn."
+    }
+   },
+   {
+    "want": "Nhờ bác sĩ nói chậm lại một lần nữa",
+    "say": {
+     "zh": "对不起，请再说一次，慢一点儿。",
+     "py": "duì bu qǐ qǐng zài shuō yí cì màn yì diǎn r",
+     "vi": "Xin lỗi, xin nói lại một lần, chậm một chút."
+    },
+    "no": [
+     {
+      "zh": "对不起，请别说了。",
+      "py": "duì bu qǐ qǐng bié shuō le",
+      "why": "别说了 là đừng nói nữa, nghe rất cáu."
+     },
+     {
+      "zh": "请再吃一次。",
+      "py": "qǐng zài chī yí cì",
+      "why": "Câu này là xin ăn lại một lần nữa."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "没关系。三次，早上、中午、晚上，饭后吃。",
+     "py": "méi guān xi sān cì zǎo shang zhōng wǔ wǎn shang fàn hòu chī",
+     "vi": "Không sao. Ba lần, sáng, trưa, tối, uống sau ăn."
+    }
+   },
+   {
+    "want": "Nói đã hiểu và cảm ơn bác sĩ",
+    "say": {
+     "zh": "我听懂了，谢谢医生！",
+     "py": "wǒ tīng dǒng le xiè xie yī shēng",
+     "vi": "Tôi hiểu rồi, cảm ơn bác sĩ!"
+    },
+    "no": [
+     {
+      "zh": "我听错了，再见！",
+      "py": "wǒ tīng cuò le zài jiàn",
+      "why": "听错 là nghe nhầm."
+     },
+     {
+      "zh": "我看见了，不客气！",
+      "py": "wǒ kàn jiàn le bú kè qi",
+      "why": "不客气 là câu đáp lại lời cảm ơn."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n6",
+  "titleVi": "Hẹn bạn đi chơi",
+  "title": "约朋友",
+  "titlePy": "yuē péng you",
+  "after": 34,
+  "scene": "Bạn gọi cho Vương Minh rủ đi xem phim.",
+  "who": "Vương Minh",
+  "v": "m",
+  "turns": [
+   {
+    "they": {
+     "zh": "喂，你好！",
+     "py": "wèi nǐ hǎo",
+     "vi": "A lô, xin chào!"
+    }
+   },
+   {
+    "want": "Tự giới thiệu và hỏi có rảnh không",
+    "say": {
+     "zh": "喂，我是阿兰。你明天有时间吗？",
+     "py": "wèi wǒ shì ā lán nǐ míng tiān yǒu shí jiān ma",
+     "vi": "A lô, tôi là Lan. Mai bạn có thời gian không?"
+    },
+    "no": [
+     {
+      "zh": "喂，你是阿兰吗？",
+      "py": "wèi nǐ shì ā lán ma",
+      "why": "Bạn mới là Lan chứ."
+     },
+     {
+      "zh": "喂，现在几点？",
+      "py": "wèi xiàn zài jǐ diǎn",
+      "why": "Gọi điện chỉ để hỏi giờ thì hơi lạ."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "有啊，什么事？",
+     "py": "yǒu a shén me shì",
+     "vi": "Có chứ, chuyện gì thế?"
+    }
+   },
+   {
+    "want": "Rủ cùng đi xem phim",
+    "say": {
+     "zh": "我们一起去看电影吧！",
+     "py": "wǒ men yì qǐ qù kàn diàn yǐng ba",
+     "vi": "Mình cùng đi xem phim đi!"
+    },
+    "no": [
+     {
+      "zh": "我昨天看了电影。",
+      "py": "wǒ zuó tiān kàn le diàn yǐng",
+      "why": "Câu này kể chuyện hôm qua, không phải lời rủ."
+     },
+     {
+      "zh": "你别看电影。",
+      "py": "nǐ bié kàn diàn yǐng",
+      "why": "Câu này là cấm bạn xem phim."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好啊！几点见？",
+     "py": "hǎo a jǐ diǎn jiàn",
+     "vi": "Hay đấy! Mấy giờ gặp?"
+    }
+   },
+   {
+    "want": "Bảy giờ tối, ở cửa rạp",
+    "say": {
+     "zh": "晚上七点，在电影院门口见。",
+     "py": "wǎn shang qī diǎn zài diàn yǐng yuàn mén kǒu jiàn",
+     "vi": "Bảy giờ tối, gặp ở cửa rạp phim."
+    },
+    "no": [
+     {
+      "zh": "晚上七点，在我家睡觉。",
+      "py": "wǎn shang qī diǎn zài wǒ jiā shuì jiào",
+      "why": "Câu này là bảy giờ tối ngủ ở nhà tôi."
+     },
+     {
+      "zh": "七个电影院。",
+      "py": "qī gè diàn yǐng yuàn",
+      "why": "Câu này là bảy cái rạp phim."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "七点太早了，我六点半才下班。",
+     "py": "qī diǎn tài zǎo le wǒ liù diǎn bàn cái xià bān",
+     "vi": "Bảy giờ sớm quá, sáu rưỡi tôi mới tan làm."
+    }
+   },
+   {
+    "want": "Đề nghị đổi sang tám giờ",
+    "say": {
+     "zh": "那八点怎么样？",
+     "py": "nà bā diǎn zěn me yàng",
+     "vi": "Thế tám giờ thì sao?"
+    },
+    "no": [
+     {
+      "zh": "那六点怎么样？",
+      "py": "nà liù diǎn zěn me yàng",
+      "why": "Sáu rưỡi bạn ấy mới tan làm, sáu giờ thì càng không kịp."
+     },
+     {
+      "zh": "那我不去了。",
+      "py": "nà wǒ bú qù le",
+      "why": "Vừa rủ xong mà bỏ thì phũ quá."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "可以，八点见！",
+     "py": "kě yǐ bā diǎn jiàn",
+     "vi": "Được, tám giờ gặp!"
+    }
+   },
+   {
+    "want": "Chào, hẹn mai gặp",
+    "say": {
+     "zh": "好，明天见！",
+     "py": "hǎo míng tiān jiàn",
+     "vi": "Được, mai gặp!"
+    },
+    "no": [
+     {
+      "zh": "好，昨天见！",
+      "py": "hǎo zuó tiān jiàn",
+      "why": "昨天 là hôm qua."
+     },
+     {
+      "zh": "好久不见！",
+      "py": "hǎo jiǔ bú jiàn",
+      "why": "Câu này dùng khi lâu rồi mới gặp lại."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "才",
+    "py": "cái",
+    "hv": "tài",
+    "vi": "mới (muộn)"
+   },
+   {
+    "zh": "好久",
+    "py": "hǎo jiǔ",
+    "hv": "hảo cửu",
+    "vi": "rất lâu"
+   },
+   {
+    "zh": "约",
+    "py": "yuē",
+    "hv": "ước",
+    "vi": "hẹn"
+   }
+  ]
+ },
+ {
+  "id": "n7",
+  "titleVi": "Lạc đường",
+  "title": "问路",
+  "titlePy": "wèn lù",
+  "after": 38,
+  "scene": "Bạn không tìm thấy ngân hàng.",
+  "who": "Người đi đường",
+  "v": "f",
+  "turns": [
+   {
+    "want": "Chào và hỏi gần đây có ngân hàng không",
+    "say": {
+     "zh": "不好意思，请问附近有银行吗？",
+     "py": "bù hǎo yì si qǐng wèn fù jìn yǒu yín háng ma",
+     "vi": "Xin lỗi, cho hỏi gần đây có ngân hàng không ạ?"
+    },
+    "no": [
+     {
+      "zh": "喂！银行在哪儿！",
+      "py": "wèi yín háng zài nǎ r",
+      "why": "Gọi trống không thế này rất bất lịch sự."
+     },
+     {
+      "zh": "请问，你是银行吗？",
+      "py": "qǐng wèn nǐ shì yín háng ma",
+      "why": "Câu này hỏi người ta có phải ngân hàng không."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "有，一直往前走，到路口往左走。",
+     "py": "yǒu yì zhí wǎng qián zǒu dào lù kǒu wǎng zuǒ zǒu",
+     "vi": "Có, đi thẳng, đến ngã tư thì rẽ trái."
+    }
+   },
+   {
+    "want": "Hỏi lại cho chắc: đến ngã tư rẽ trái, đúng không",
+    "say": {
+     "zh": "到路口往左走，对吗？",
+     "py": "dào lù kǒu wǎng zuǒ zǒu duì ma",
+     "vi": "Đến ngã tư rẽ trái đúng không ạ?"
+    },
+    "no": [
+     {
+      "zh": "到路口往右走，对吗？",
+      "py": "dào lù kǒu wǎng yòu zǒu duì ma",
+      "why": "右 là phải. Người ta vừa nói 左."
+     },
+     {
+      "zh": "我不走。",
+      "py": "wǒ bù zǒu",
+      "why": "Câu này là tôi không đi."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "对，过了马路就看见了。",
+     "py": "duì guò le mǎ lù jiù kàn jiàn le",
+     "vi": "Đúng, sang đường là thấy."
+    }
+   },
+   {
+    "want": "Hỏi đi bộ mất bao lâu",
+    "say": {
+     "zh": "走路要多长时间？",
+     "py": "zǒu lù yào duō cháng shí jiān",
+     "vi": "Đi bộ mất bao lâu?"
+    },
+    "no": [
+     {
+      "zh": "走路多少钱？",
+      "py": "zǒu lù duō shao qián",
+      "why": "Đi bộ thì không mất tiền."
+     },
+     {
+      "zh": "你走路吗？",
+      "py": "nǐ zǒu lù ma",
+      "why": "Câu này hỏi người ta có đi bộ không."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "五分钟左右，很近。",
+     "py": "wǔ fēn zhōng zuǒ yòu hěn jìn",
+     "vi": "Khoảng năm phút, gần lắm."
+    }
+   },
+   {
+    "want": "Cảm ơn",
+    "say": {
+     "zh": "太谢谢您了！",
+     "py": "tài xiè xie nín le",
+     "vi": "Cảm ơn chị nhiều lắm!"
+    },
+    "no": [
+     {
+      "zh": "没关系！",
+      "py": "méi guān xi",
+      "why": "没关系 là để đáp lại lời xin lỗi."
+     },
+     {
+      "zh": "您太远了！",
+      "py": "nín tài yuǎn le",
+      "why": "Câu này nói người ta ở xa quá."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "不客气，慢走！",
+     "py": "bú kè qi màn zǒu",
+     "vi": "Không có gì, đi cẩn thận nhé!"
+    }
+   }
+  ],
+  "extra": [
+   {
+    "zh": "左右",
+    "py": "zuǒ yòu",
+    "hv": "tả hữu",
+    "vi": "khoảng"
+   },
+   {
+    "zh": "慢走",
+    "py": "màn zǒu",
+    "hv": "mạn tẩu",
+    "vi": "đi cẩn thận nhé (lời tiễn)"
+   }
+  ]
+ },
+ {
+  "id": "n8",
+  "titleVi": "Trả lại hàng",
+  "title": "退换",
+  "titlePy": "tuì huàn",
+  "after": 45,
+  "scene": "Đôi giày mua hôm qua bị chật.",
+  "who": "Người bán",
+  "v": "m",
+  "turns": [
+   {
+    "they": {
+     "zh": "您好，需要帮忙吗？",
+     "py": "nín hǎo xū yào bāng máng ma",
+     "vi": "Chào chị, chị cần giúp gì không ạ?"
+    }
+   },
+   {
+    "want": "Nói đôi giày mua hôm qua hơi nhỏ",
+    "say": {
+     "zh": "这双鞋是昨天买的，有点儿小。",
+     "py": "zhè shuāng xié shì zuó tiān mǎi de yǒu diǎn r xiǎo",
+     "vi": "Đôi giày này mua hôm qua, hơi nhỏ."
+    },
+    "no": [
+     {
+      "zh": "这双鞋昨天很小。",
+      "py": "zhè shuāng xié zuó tiān hěn xiǎo",
+      "why": "Thành ra hôm qua đôi giày bé, hôm nay thì không."
+     },
+     {
+      "zh": "我昨天买了一双小鞋，很合适。",
+      "py": "wǒ zuó tiān mǎi le yì shuāng xiǎo xié hěn hé shì",
+      "why": "合适 là vừa rồi, vậy thì đổi làm gì."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "您想换一双还是退钱？",
+     "py": "nín xiǎng huàn yì shuāng hái shi tuì qián",
+     "vi": "Chị muốn đổi đôi khác hay lấy lại tiền?"
+    }
+   },
+   {
+    "want": "Muốn đổi đôi to hơn một chút",
+    "say": {
+     "zh": "我想换一双大一点儿的。",
+     "py": "wǒ xiǎng huàn yì shuāng dà yì diǎn r de",
+     "vi": "Tôi muốn đổi đôi to hơn một chút."
+    },
+    "no": [
+     {
+      "zh": "我想换一双小一点儿的。",
+      "py": "wǒ xiǎng huàn yì shuāng xiǎo yì diǎn r de",
+      "why": "小 là nhỏ, đổi thế thì còn chật hơn."
+     },
+     {
+      "zh": "我想换钱。",
+      "py": "wǒ xiǎng huàn qián",
+      "why": "换钱 là đổi ngoại tệ."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好的。这个颜色没有大的了，黑色的行吗？",
+     "py": "hǎo de zhè gè yán sè méi yǒu dà de le hēi sè de xíng ma",
+     "vi": "Vâng. Màu này hết cỡ to, màu đen được không ạ?"
+    }
+   },
+   {
+    "want": "Nói cũng được, xin thử",
+    "say": {
+     "zh": "也可以，我试一下。",
+     "py": "yě kě yǐ wǒ shì yí xià",
+     "vi": "Cũng được, tôi thử một chút."
+    },
+    "no": [
+     {
+      "zh": "也可以，我吃一下。",
+      "py": "yě kě yǐ wǒ chī yí xià",
+      "why": "Giày thì thử (试), không ăn (吃)."
+     },
+     {
+      "zh": "我不喜欢你。",
+      "py": "wǒ bù xǐ huan nǐ",
+      "why": "Câu này là tôi không thích anh."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "怎么样？合适吗？",
+     "py": "zěn me yàng hé shì ma",
+     "vi": "Thế nào ạ? Có vừa không?"
+    }
+   },
+   {
+    "want": "Rất vừa, hỏi giá có bằng đôi cũ không",
+    "say": {
+     "zh": "很合适。跟那双一样贵吗？",
+     "py": "hěn hé shì gēn nà shuāng yí yàng guì ma",
+     "vi": "Rất vừa. Giá có bằng đôi kia không?"
+    },
+    "no": [
+     {
+      "zh": "很合适。跟那双一样高吗？",
+      "py": "hěn hé shì gēn nà shuāng yí yàng gāo ma",
+      "why": "高 là cao, hỏi giá thì dùng 贵."
+     },
+     {
+      "zh": "不合适。再见！",
+      "py": "bù hé shì zài jiàn",
+      "why": "Vừa rồi mà lại bảo không."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "一样，不用再付钱。",
+     "py": "yí yàng bú yòng zài fù qián",
+     "vi": "Bằng nhau, không cần trả thêm."
+    }
+   },
+   {
+    "want": "Cảm ơn, khen phục vụ tốt",
+    "say": {
+     "zh": "谢谢，你们的服务真好！",
+     "py": "xiè xie nǐ men de fú wù zhēn hǎo",
+     "vi": "Cảm ơn, phục vụ của các bạn tốt thật!"
+    },
+    "no": [
+     {
+      "zh": "谢谢，你们真贵！",
+      "py": "xiè xie nǐ men zhēn guì",
+      "why": "Câu này là các anh đắt thật."
+     },
+     {
+      "zh": "欢迎再来！",
+      "py": "huān yíng zài lái",
+      "why": "Đây là câu người bán nói với khách."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "需要",
+    "py": "xū yào",
+    "hv": "nhu yếu",
+    "vi": "cần"
+   },
+   {
+    "zh": "退",
+    "py": "tuì",
+    "hv": "thoái",
+    "vi": "trả lại"
+   },
+   {
+    "zh": "行",
+    "py": "xíng",
+    "hv": "hành",
+    "vi": "được"
+   },
+   {
+    "zh": "付钱",
+    "py": "fù qián",
+    "hv": "phó tiền",
+    "vi": "trả tiền"
+   },
+   {
+    "zh": "退换",
+    "py": "tuì huàn",
+    "hv": "thoái hoán",
+    "vi": "đổi trả"
+   }
+  ]
+ },
+ {
+  "id": "n9",
+  "titleVi": "Xin nghỉ phép",
+  "title": "请假",
+  "titlePy": "qǐng jià",
+  "after": 52,
+  "scene": "Con bạn ốm, bạn xin quản lý cho nghỉ.",
+  "who": "Quản lý",
+  "v": "f",
+  "turns": [
+   {
+    "they": {
+     "zh": "请进！有什么事吗？",
+     "py": "qǐng jìn yǒu shén me shì ma",
+     "vi": "Mời vào! Có việc gì không?"
+    }
+   },
+   {
+    "want": "Chào quản lý, xin nghỉ một ngày mai",
+    "say": {
+     "zh": "经理，我明天想请一天假。",
+     "py": "jīng lǐ wǒ míng tiān xiǎng qǐng yì tiān jià",
+     "vi": "Chị ơi, mai tôi muốn xin nghỉ một ngày."
+    },
+    "no": [
+     {
+      "zh": "经理，明天你请客。",
+      "py": "jīng lǐ míng tiān nǐ qǐng kè",
+      "why": "请客 là mời ăn, khác 请假 là xin nghỉ."
+     },
+     {
+      "zh": "我明天不来了！",
+      "py": "wǒ míng tiān bù lái le",
+      "why": "Báo cộc lốc thế này thì khó được duyệt."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "怎么了？身体不舒服吗？",
+     "py": "zěn me le shēn tǐ bù shū fu ma",
+     "vi": "Sao thế? Không khoẻ à?"
+    }
+   },
+   {
+    "want": "Con sốt, phải đưa đi viện",
+    "say": {
+     "zh": "我孩子发烧了，我要带他去医院。",
+     "py": "wǒ hái zi fā shāo le wǒ yào dài tā qù yī yuàn",
+     "vi": "Con tôi bị sốt, tôi phải đưa cháu đi viện."
+    },
+    "no": [
+     {
+      "zh": "我孩子放学了，我要带他去公园。",
+      "py": "wǒ hái zi fàng xué le wǒ yào dài tā qù gōng yuán",
+      "why": "Lý do này nghe chưa được cấp bách lắm."
+     },
+     {
+      "zh": "我发现了一个孩子。",
+      "py": "wǒ fā xiàn le yí gè hái zi",
+      "why": "Câu này là tôi phát hiện một đứa bé."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "真让人担心。明天下午的会议怎么办？",
+     "py": "zhēn ràng rén dān xīn míng tiān xià wǔ de huì yì zěn me bàn",
+     "vi": "Lo thật đấy. Cuộc họp chiều mai thì sao?"
+    }
+   },
+   {
+    "want": "Đồng nghiệp sẽ họp thay, email đã gửi cho người đó",
+    "say": {
+     "zh": "小王替我参加，邮件我已经发给他了。",
+     "py": "xiǎo wáng tì wǒ cān jiā yóu jiàn wǒ yǐ jīng fā gěi tā le",
+     "vi": "Tiểu Vương dự thay tôi, email tôi gửi cho cậu ấy rồi."
+    },
+    "no": [
+     {
+      "zh": "会议很有意思。",
+      "py": "huì yì hěn yǒu yì si",
+      "why": "Không trả lời vào câu hỏi."
+     },
+     {
+      "zh": "我不知道，你解决吧。",
+      "py": "wǒ bù zhī dào nǐ jiě jué ba",
+      "why": "Đẩy việc cho quản lý thì không ổn."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "好，我同意。好好儿照顾孩子。",
+     "py": "hǎo wǒ tóng yì hǎo hāo r zhào gu hái zi",
+     "vi": "Được, tôi đồng ý. Chăm cháu cho tốt nhé."
+    }
+   },
+   {
+    "want": "Cảm ơn, hứa ngày kia đi làm lại",
+    "say": {
+     "zh": "谢谢经理，我后天就来上班。",
+     "py": "xiè xie jīng lǐ wǒ hòu tiān jiù lái shàng bān",
+     "vi": "Cảm ơn chị, ngày kia tôi đi làm lại."
+    },
+    "no": [
+     {
+      "zh": "谢谢经理，我前天来上班。",
+      "py": "xiè xie jīng lǐ wǒ qián tiān lái shàng bān",
+      "why": "前天 là hôm kia, ngày kia là 后天."
+     },
+     {
+      "zh": "谢谢经理，我明年来上班。",
+      "py": "xiè xie jīng lǐ wǒ míng nián lái shàng bān",
+      "why": "Nghỉ hẳn một năm thì lâu quá."
+     }
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "替",
+    "py": "tì",
+    "hv": "thế",
+    "vi": "thay cho"
+   },
+   {
+    "zh": "好好儿",
+    "py": "hǎo hāo r",
+    "hv": "hảo hảo nhi",
+    "vi": "cho tốt, đàng hoàng"
+   },
+   {
+    "zh": "后天",
+    "py": "hòu tiān",
+    "hv": "hậu thiên",
+    "vi": "ngày kia"
+   },
+   {
+    "zh": "前天",
+    "py": "qián tiān",
+    "hv": "tiền thiên",
+    "vi": "hôm kia"
+   },
+   {
+    "zh": "一天",
+    "py": "yì tiān",
+    "hv": "nhất thiên",
+    "vi": "một ngày"
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "titleVi": "Phỏng vấn xin việc",
+  "title": "面试",
+  "titlePy": "miàn shì",
+  "after": 60,
+  "scene": "Bạn phỏng vấn ở một công ty Trung Quốc.",
+  "who": "Giám đốc",
+  "v": "m",
+  "turns": [
+   {
+    "they": {
+     "zh": "请先介绍一下自己。",
+     "py": "qǐng xiān jiè shào yí xià zì jǐ",
+     "vi": "Xin giới thiệu bản thân trước."
+    }
+   },
+   {
+    "want": "Nói tên, đến từ Việt Nam, học tiếng Trung hai năm",
+    "say": {
+     "zh": "您好，我叫阿兰，来自越南，学了两年汉语。",
+     "py": "nín hǎo wǒ jiào ā lán lái zì yuè nán xué le liǎng nián hàn yǔ",
+     "vi": "Chào anh, tôi tên Lan, đến từ Việt Nam, học tiếng Trung hai năm."
+    },
+    "no": [
+     {
+      "zh": "我叫阿兰，今天很累。",
+      "py": "wǒ jiào ā lán jīn tiān hěn lèi",
+      "why": "Kể mệt lúc phỏng vấn thì mất điểm."
+     },
+     {
+      "zh": "您好，请介绍一下您自己。",
+      "py": "nín hǎo qǐng jiè shào yí xià nín zì jǐ",
+      "why": "Người ta đang hỏi mình."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "你为什么对我们公司感兴趣？",
+     "py": "nǐ wèi shén me duì wǒ men gōng sī gǎn xìng qù",
+     "vi": "Vì sao bạn quan tâm đến công ty chúng tôi?"
+    }
+   },
+   {
+    "want": "Công ty phát triển nhanh, muốn có thêm cơ hội học hỏi",
+    "say": {
+     "zh": "因为贵公司发展得很快，我能学到很多东西。",
+     "py": "yīn wèi guì gōng sī fā zhǎn de hěn kuài wǒ néng xué dào hěn duō dōng xi",
+     "vi": "Vì quý công ty phát triển nhanh, tôi học được nhiều điều."
+    },
+    "no": [
+     {
+      "zh": "因为公司离我家很近。",
+      "py": "yīn wèi gōng sī lí wǒ jiā hěn jìn",
+      "why": "Có thể là thật, nhưng chưa phải lý do hay."
+     },
+     {
+      "zh": "因为贵公司的东西很贵。",
+      "py": "yīn wèi guì gōng sī de dōng xi hěn guì",
+      "why": "贵公司 là quý công ty, còn 很贵 là đắt."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "你以前做过什么工作？",
+     "py": "nǐ yǐ qián zuò guo shén me gōng zuò",
+     "vi": "Trước đây bạn từng làm việc gì?"
+    }
+   },
+   {
+    "want": "Từng làm ở ngân hàng ba năm",
+    "say": {
+     "zh": "我在银行工作过三年，主要做客户服务。",
+     "py": "wǒ zài yín háng gōng zuò guo sān nián zhǔ yào zuò kè hù fú wù",
+     "vi": "Tôi từng làm ở ngân hàng ba năm, chủ yếu chăm sóc khách hàng."
+    },
+    "no": [
+     {
+      "zh": "我去过银行三次。",
+      "py": "wǒ qù guo yín háng sān cì",
+      "why": "Câu này là tôi từng đến ngân hàng ba lần."
+     },
+     {
+      "zh": "我以后想休息。",
+      "py": "wǒ yǐ hòu xiǎng xiū xi",
+      "why": "以后 là sau này, câu hỏi là 以前."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "如果工作很忙，你怎么办？",
+     "py": "rú guǒ gōng zuò hěn máng nǐ zěn me bàn",
+     "vi": "Nếu công việc rất bận, bạn làm thế nào?"
+    }
+   },
+   {
+    "want": "Làm việc quan trọng trước, cần thì nhờ đồng nghiệp",
+    "say": {
+     "zh": "我会先做重要的事，需要的话，请同事帮忙。",
+     "py": "wǒ huì xiān zuò zhòng yào de shì xū yào de huà qǐng tóng shì bāng máng",
+     "vi": "Tôi sẽ làm việc quan trọng trước, nếu cần thì nhờ đồng nghiệp giúp."
+    },
+    "no": [
+     {
+      "zh": "我会马上请假。",
+      "py": "wǒ huì mǎ shàng qǐng jià",
+      "why": "请假 là xin nghỉ."
+     },
+     {
+      "zh": "忙的话，我就不做了。",
+      "py": "máng de huà wǒ jiù bú zuò le",
+      "why": "Câu này là bận thì tôi không làm nữa."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "很好。你有问题想问我吗？",
+     "py": "hěn hǎo nǐ yǒu wèn tí xiǎng wèn wǒ ma",
+     "vi": "Tốt lắm. Bạn có câu hỏi gì cho tôi không?"
+    }
+   },
+   {
+    "want": "Hỏi khi nào có kết quả",
+    "say": {
+     "zh": "请问，什么时候能知道结果？",
+     "py": "qǐng wèn shén me shí hou néng zhī dào jié guǒ",
+     "vi": "Xin hỏi, khi nào thì biết kết quả ạ?"
+    },
+    "no": [
+     {
+      "zh": "没有，再见！",
+      "py": "méi yǒu zài jiàn",
+      "why": "Nên hỏi lại một câu để tỏ ra quan tâm."
+     },
+     {
+      "zh": "你什么时候结婚？",
+      "py": "nǐ shén me shí hou jié hūn",
+      "why": "Hỏi chuyện cưới xin của giám đốc là quá riêng tư."
+     }
+    ]
+   },
+   {
+    "they": {
+     "zh": "下周我们给你打电话。谢谢你来！",
+     "py": "xià zhōu wǒ men gěi nǐ dǎ diàn huà xiè xie nǐ lái",
+     "vi": "Tuần sau chúng tôi sẽ gọi cho bạn. Cảm ơn bạn đã đến!"
+    }
+   }
+  ],
+  "extra": [
+   {
+    "zh": "贵公司",
+    "py": "guì gōng sī",
+    "hv": "quý công ty",
+    "vi": "quý công ty"
+   },
+   {
+    "zh": "客户",
+    "py": "kè hù",
+    "hv": "khách hộ",
+    "vi": "khách hàng"
+   },
+   {
+    "zh": "结果",
+    "py": "jié guǒ",
+    "hv": "kết quả",
+    "vi": "kết quả"
+   },
+   {
+    "zh": "面试",
+    "py": "miàn shì",
+    "hv": "diện thí",
+    "vi": "phỏng vấn"
+   },
+   {
+    "zh": "学到",
+    "py": "xué dào",
+    "hv": "học đáo",
+    "vi": "học được"
+   },
+   {
+    "zh": "下周",
+    "py": "xià zhōu",
+    "hv": "hạ chu",
+    "vi": "tuần sau"
+   }
+  ]
+ }
+]

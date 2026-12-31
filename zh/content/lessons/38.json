@@ -1,0 +1,439 @@
+{
+ "id": "38",
+ "level": 3,
+ "title": "往东走还是往西走？",
+ "titlePy": "wǎng dōng zǒu hái shi wǎng xī zǒu",
+ "titleVi": "Phương hướng trong thành phố",
+ "goal": "Dùng đông tây nam bắc, bản đồ và ngã tư.",
+ "scene": "Lan xem bản đồ với một người dân.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người dân",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请问，这个路口往东走还是往西走？",
+   "py": "qǐng wèn zhè gè lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
+   "vi": "Xin hỏi, ngã tư này đi về phía đông hay phía tây ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "你要去哪儿？我看看地图。",
+   "py": "nǐ yào qù nǎ r wǒ kàn kan dì tú",
+   "vi": "Chị muốn đi đâu? Để tôi xem bản đồ."
+  },
+  {
+   "who": "A",
+   "zh": "我要去北京饭店，在城市的中间。",
+   "py": "wǒ yào qù běi jīng fàn diàn zài chéng shì de zhōng jiān",
+   "vi": "Tôi muốn đến khách sạn Bắc Kinh, ở giữa thành phố."
+  },
+  {
+   "who": "B",
+   "zh": "方向错了，要往南走，过两条街。",
+   "py": "fāng xiàng cuò le yào wǎng nán zǒu guò liǎng tiáo jiē",
+   "vi": "Sai hướng rồi, phải đi về phía nam, qua hai con phố."
+  },
+  {
+   "who": "A",
+   "zh": "过马路以后就到了吗？",
+   "py": "guò mǎ lù yǐ hòu jiù dào le ma",
+   "vi": "Sang đường là đến ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "对，就在路边，银行的东边。",
+   "py": "duì jiù zài lù biān yín háng de dōng bian",
+   "vi": "Đúng, ngay bên đường, phía đông ngân hàng."
+  }
+ ],
+ "words": [
+  {
+   "zh": "东",
+   "py": "dōng",
+   "hv": "đông",
+   "vi": "đông",
+   "ex": {
+    "zh": "往东走。",
+    "py": "wǎng dōng zǒu",
+    "vi": "Đi về phía đông."
+   }
+  },
+  {
+   "zh": "西",
+   "py": "xī",
+   "hv": "tây",
+   "vi": "tây",
+   "ex": {
+    "zh": "车站在西边。",
+    "py": "chē zhàn zài xī bian",
+    "vi": "Bến xe ở phía tây."
+   }
+  },
+  {
+   "zh": "南",
+   "py": "nán",
+   "hv": "nam",
+   "vi": "nam",
+   "ex": {
+    "zh": "一直往南走。",
+    "py": "yì zhí wǎng nán zǒu",
+    "vi": "Đi thẳng về phía nam."
+   }
+  },
+  {
+   "zh": "北",
+   "py": "běi",
+   "hv": "bắc",
+   "vi": "bắc",
+   "ex": {
+    "zh": "学校在公园北边。",
+    "py": "xué xiào zài gōng yuán běi bian",
+    "vi": "Trường ở phía bắc công viên."
+   }
+  },
+  {
+   "zh": "东北",
+   "py": "dōng běi",
+   "hv": "đông bắc",
+   "vi": "đông bắc",
+   "ex": {
+    "zh": "东北的冬天很冷。",
+    "py": "dōng běi de dōng tiān hěn lěng",
+    "vi": "Mùa đông vùng Đông Bắc rất lạnh."
+   },
+   "note": "Người Trung nói theo thứ tự đông, tây trước: 东北, 西南, giống tiếng Việt."
+  },
+  {
+   "zh": "东南",
+   "py": "dōng nán",
+   "hv": "đông nam",
+   "vi": "đông nam",
+   "ex": {
+    "zh": "公园在学校的东南边。",
+    "py": "gōng yuán zài xué xiào de dōng nán biān",
+    "vi": "Công viên ở phía đông nam của trường."
+   }
+  },
+  {
+   "zh": "西北",
+   "py": "xī běi",
+   "hv": "tây bắc",
+   "vi": "tây bắc",
+   "ex": {
+    "zh": "他的家在西北。",
+    "py": "tā de jiā zài xī běi",
+    "vi": "Nhà anh ấy ở vùng Tây Bắc."
+   }
+  },
+  {
+   "zh": "西南",
+   "py": "xī nán",
+   "hv": "tây nam",
+   "vi": "tây nam",
+   "ex": {
+    "zh": "车往西南开。",
+    "py": "chē wǎng xī nán kāi",
+    "vi": "Xe chạy về hướng tây nam."
+   }
+  },
+  {
+   "zh": "北方",
+   "py": "běi fāng",
+   "hv": "bắc phương",
+   "vi": "miền Bắc",
+   "ex": {
+    "zh": "北方人喜欢吃面。",
+    "py": "běi fāng rén xǐ huan chī miàn",
+    "vi": "Người miền Bắc thích ăn mì."
+   }
+  },
+  {
+   "zh": "南方",
+   "py": "nán fāng",
+   "hv": "nam phương",
+   "vi": "miền Nam",
+   "ex": {
+    "zh": "南方人喜欢吃米饭。",
+    "py": "nán fāng rén xǐ huan chī mǐ fàn",
+    "vi": "Người miền Nam thích ăn cơm."
+   }
+  },
+  {
+   "zh": "东方",
+   "py": "dōng fāng",
+   "hv": "đông phương",
+   "vi": "phương Đông",
+   "ex": {
+    "zh": "太阳从东方出来。",
+    "py": "tài yang cóng dōng fāng chū lái",
+    "vi": "Mặt trời mọc từ phương Đông."
+   }
+  },
+  {
+   "zh": "西方",
+   "py": "xī fāng",
+   "hv": "tây phương",
+   "vi": "phương Tây",
+   "ex": {
+    "zh": "西方人也喜欢喝茶。",
+    "py": "xī fāng rén yě xǐ huan hē chá",
+    "vi": "Người phương Tây cũng thích uống trà."
+   }
+  },
+  {
+   "zh": "中间",
+   "py": "zhōng jiān",
+   "hv": "trung gian",
+   "vi": "ở giữa",
+   "ex": {
+    "zh": "他坐在中间。",
+    "py": "tā zuò zài zhōng jiān",
+    "vi": "Anh ấy ngồi giữa."
+   }
+  },
+  {
+   "zh": "城市",
+   "py": "chéng shì",
+   "hv": "thành thị",
+   "vi": "thành phố",
+   "ex": {
+    "zh": "这个城市很漂亮。",
+    "py": "zhè gè chéng shì hěn piào liang",
+    "vi": "Thành phố này rất đẹp."
+   }
+  },
+  {
+   "zh": "市",
+   "py": "shì",
+   "hv": "thị",
+   "vi": "thành phố (đơn vị)",
+   "ex": {
+    "zh": "河内市很大。",
+    "py": "hé nèi shì hěn dà",
+    "vi": "Thành phố Hà Nội rất rộng."
+   }
+  },
+  {
+   "zh": "街",
+   "py": "jiē",
+   "hv": "nhai",
+   "vi": "phố",
+   "ex": {
+    "zh": "这条街很安静。",
+    "py": "zhè tiáo jiē hěn ān jìng",
+    "vi": "Con phố này rất yên tĩnh."
+   }
+  },
+  {
+   "zh": "路口",
+   "py": "lù kǒu",
+   "hv": "lộ khẩu",
+   "vi": "ngã ba, ngã tư",
+   "ex": {
+    "zh": "到路口往右走。",
+    "py": "dào lù kǒu wǎng yòu zǒu",
+    "vi": "Đến ngã tư thì rẽ phải."
+   }
+  },
+  {
+   "zh": "路边",
+   "py": "lù biān",
+   "hv": "lộ biên",
+   "vi": "bên đường",
+   "ex": {
+    "zh": "路边有很多车。",
+    "py": "lù biān yǒu hěn duō chē",
+    "vi": "Bên đường có rất nhiều xe."
+   }
+  },
+  {
+   "zh": "马路",
+   "py": "mǎ lù",
+   "hv": "mã lộ",
+   "vi": "đường phố lớn",
+   "ex": {
+    "zh": "过马路要小心。",
+    "py": "guò mǎ lù yào xiǎo xīn",
+    "vi": "Sang đường phải cẩn thận."
+   }
+  },
+  {
+   "zh": "地图",
+   "py": "dì tú",
+   "hv": "địa đồ",
+   "vi": "bản đồ",
+   "ex": {
+    "zh": "手机上有地图。",
+    "py": "shǒu jī shàng yǒu dì tú",
+    "vi": "Trên điện thoại có bản đồ."
+   }
+  },
+  {
+   "zh": "方向",
+   "py": "fāng xiàng",
+   "hv": "phương hướng",
+   "vi": "hướng, phương hướng",
+   "ex": {
+    "zh": "我们走错方向了。",
+    "py": "wǒ men zǒu cuò fāng xiàng le",
+    "vi": "Mình đi sai hướng rồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "公园",
+   "py": "gōng yuán",
+   "hv": "công viên",
+   "vi": "công viên"
+  },
+  {
+   "zh": "银行",
+   "py": "yín háng",
+   "hv": "ngân hàng",
+   "vi": "ngân hàng"
+  },
+  {
+   "zh": "以后",
+   "py": "yǐ hòu",
+   "hv": "dĩ hậu",
+   "vi": "sau khi; sau này"
+  },
+  {
+   "zh": "小心",
+   "py": "xiǎo xīn",
+   "hv": "tiểu tâm",
+   "vi": "cẩn thận"
+  },
+  {
+   "zh": "东边",
+   "py": "dōng bian",
+   "hv": "đông biên",
+   "vi": "phía đông"
+  },
+  {
+   "zh": "西边",
+   "py": "xī bian",
+   "hv": "tây biên",
+   "vi": "phía tây"
+  },
+  {
+   "zh": "北边",
+   "py": "běi bian",
+   "hv": "bắc biên",
+   "vi": "phía bắc"
+  }
+ ],
+ "grammar": {
+  "title": "Vị trí tương đối: A 在 B 的 + hướng",
+  "body": [
+   "**A 在 B 的 + hướng + 边**: 学校在公园的北边 = trường ở phía bắc công viên. Bỏ 的 cũng được.",
+   "Chỉ hướng đi vẫn là **往 + hướng + 走**: 往东走, 往南开."
+  ],
+  "examples": [
+   {
+    "zh": "银行在学校的东边。",
+    "py": "yín háng zài xué xiào de dōng bian",
+    "vi": "Ngân hàng ở phía đông trường học."
+   },
+   {
+    "zh": "过了路口往北走。",
+    "py": "guò le lù kǒu wǎng běi zǒu",
+    "vi": "Qua ngã tư thì đi về phía bắc."
+   },
+   {
+    "zh": "我家在城市的西边。",
+    "py": "wǒ jiā zài chéng shì de xī bian",
+    "vi": "Nhà tôi ở phía tây thành phố."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "太阳从___方出来。",
+    "options": [
+     "东",
+     "西",
+     "北"
+    ],
+    "answer": "东",
+    "vi": "Mặt trời mọc từ phương Đông."
+   },
+   {
+    "q": "___南走，过两条街。",
+    "options": [
+     "往",
+     "在",
+     "离"
+    ],
+    "answer": "往",
+    "vi": "Đi về phía nam, qua hai con phố."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "学校",
+    "在",
+    "公园",
+    "的",
+    "北边"
+   ],
+   "end": "。",
+   "vi": "Trường ở phía bắc công viên."
+  },
+  {
+   "parts": [
+    "我们",
+    "走",
+    "错",
+    "方向",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Mình đi sai hướng rồi.",
+   "alt": [
+    "方向我们走错了"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "请问，这个路口往东走还是往西走？",
+   "py": "qǐng wèn zhè gè lù kǒu wǎng dōng zǒu hái shi wǎng xī zǒu",
+   "vi": "Xin hỏi, ngã tư này đi về phía đông hay phía tây ạ?"
+  },
+  {
+   "zh": "方向错了，要往南走，过两条街。",
+   "py": "fāng xiàng cuò le yào wǎng nán zǒu guò liǎng tiáo jiē",
+   "vi": "Sai hướng rồi, phải đi về phía nam, qua hai con phố."
+  },
+  {
+   "zh": "过马路以后就到了吗？",
+   "py": "guò mǎ lù yǐ hòu jiù dào le ma",
+   "vi": "Sang đường là đến ạ?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "东",
+   "hint": "Năm nét, nét móc giữa viết thứ ba."
+  },
+  {
+   "zh": "西",
+   "hint": "Sáu nét, trông như cái tổ có nắp."
+  },
+  {
+   "zh": "北",
+   "hint": "Hai người quay lưng vào nhau."
+  }
+ ]
+}
