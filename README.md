@@ -216,6 +216,15 @@ Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả
 - **Không bao giờ báo “sai”**: lần 1 chưa khớp thì Bix nói “Try again!”; lần 2 thì “Good try! Let's go on.” rồi sang từ khác.
 - Khi máy không thu được giọng (trình duyệt không hỗ trợ, chưa cấp quyền micro, mất mạng), sẽ hiện 2 nút nhỏ cho bố mẹ: **“✓ Bé nói đúng”** / **“↻ Thử lại”**. Khi máy nghe ra từ khác, 2 nút này cũng hiện để bố mẹ chấm lại.
 
+## App tiếng Trung cho người lớn (`zh/`, bản thử)
+
+App riêng, chung kho mã và chung lần build: `npm run build` tạo thêm `dist/zh/`, nên lệnh cập nhật VPS như cũ là có, mở ở `<tên miền>/zh/`. App của bé không có link sang đây; tiến độ và bộ nhớ offline của hai app tách riêng. Thiết kế: `docs/superpowers/specs/2026-12-31-tieng-trung-ban-thu-design.md`.
+
+- Chạy thử: `npm run dev:zh`. Kiểm thử: `tests/zh.test.ts`, `tests/e2e/zh.mjs` (cần `npm run build` trước).
+- Thêm bài: sửa `zh/content/lessons/*.json` (pinyin mỗi chữ một âm, cách nhau dấu cách). Sau đó chạy `scripts/zh-assets.py` (font, nét chữ) và `scripts/zh-voice.mjs` (giọng đọc). Test báo nếu thiếu.
+- `scripts/zh-tones.mts` đo thanh điệu các bản thu một âm.
+- Phần Nói chỉ kiểm tra âm, không chấm thanh. Thanh xem ở mục Soi giọng, tính ngay trên máy.
+
 ## Thử trước khi lên VPS
 
 ### Bước 1: trên máy tính (5 phút)

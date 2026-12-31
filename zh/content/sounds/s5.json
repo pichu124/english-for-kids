@@ -1,0 +1,81 @@
+{
+ "id": "s5",
+ "title": "Ghép thanh và biến điệu",
+ "sub": "nǐ hǎo → ní hǎo",
+ "icon": "ǎ+ǎ",
+ "blocks": [
+  {
+   "type": "text",
+   "body": [
+    "Ghép hai chữ, ba quy tắc đổi thanh hay gặp nhất:",
+    "**Hai thanh 3 liền nhau**: chữ đầu đọc thành thanh 2. 你好 viết nǐ hǎo, đọc ní hǎo.",
+    "**不** trước thanh 4 đọc bú: 不是 bú shì.",
+    "**一** trước thanh 4 đọc yí, trước thanh khác đọc yì: 一个 yí gè, 一点儿 yì diǎnr. Khi đếm số vẫn là yī."
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "zh": "今天",
+     "py": "jīn tiān",
+     "tip": "1 + 1 · hôm nay"
+    },
+    {
+     "zh": "中国",
+     "py": "zhōng guó",
+     "tip": "1 + 2 · Trung Quốc"
+    },
+    {
+     "zh": "高兴",
+     "py": "gāo xìng",
+     "tip": "1 + 4 · vui"
+    },
+    {
+     "zh": "明天",
+     "py": "míng tiān",
+     "tip": "2 + 1 · ngày mai"
+    },
+    {
+     "zh": "学校",
+     "py": "xué xiào",
+     "tip": "2 + 4 · trường học"
+    },
+    {
+     "zh": "老师",
+     "py": "lǎo shī",
+     "tip": "3 + 1 · thầy cô"
+    },
+    {
+     "zh": "你好",
+     "py": "nǐ hǎo",
+     "tip": "3 + 3 → 2 + 3 · xin chào"
+    },
+    {
+     "zh": "再见",
+     "py": "zài jiàn",
+     "tip": "4 + 4 · tạm biệt"
+    },
+    {
+     "zh": "不是",
+     "py": "bú shì",
+     "tip": "不 → bú · không phải"
+    },
+    {
+     "zh": "一个",
+     "py": "yí gè",
+     "tip": "一 → yí · một cái"
+    }
+   ]
+  },
+  {
+   "type": "tonelab",
+   "items": [
+    "你好",
+    "再见",
+    "高兴",
+    "明天"
+   ]
+  }
+ ]
+}

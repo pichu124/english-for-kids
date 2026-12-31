@@ -1,0 +1,307 @@
+{
+ "id": "4",
+ "title": "明天见！",
+ "titlePy": "míng tiān jiàn",
+ "titleVi": "Giờ giấc và hẹn gặp",
+ "goal": "Hỏi giờ, nói sẽ đi đâu và hẹn một buổi gặp.",
+ "scene": "Lan và Vương Minh hẹn nhau.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "现在几点？",
+   "py": "xiàn zài jǐ diǎn",
+   "vi": "Bây giờ mấy giờ?"
+  },
+  {
+   "who": "B",
+   "zh": "现在两点半。",
+   "py": "xiàn zài liǎng diǎn bàn",
+   "vi": "Bây giờ hai giờ rưỡi."
+  },
+  {
+   "who": "A",
+   "zh": "你今天下午去哪儿？",
+   "py": "nǐ jīn tiān xià wǔ qù nǎ r",
+   "vi": "Chiều nay bạn đi đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "我去学校。你明天有时间吗？",
+   "py": "wǒ qù xué xiào nǐ míng tiān yǒu shí jiān ma",
+   "vi": "Tôi đi đến trường. Mai bạn có thời gian không?"
+  },
+  {
+   "who": "A",
+   "zh": "有，明天上午好吗？",
+   "py": "yǒu míng tiān shàng wǔ hǎo ma",
+   "vi": "Có, sáng mai được không?"
+  },
+  {
+   "who": "B",
+   "zh": "好，明天上午十点见！",
+   "py": "hǎo míng tiān shàng wǔ shí diǎn jiàn",
+   "vi": "Được, mười giờ sáng mai gặp!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "现在",
+   "py": "xiàn zài",
+   "hv": "hiện tại",
+   "vi": "bây giờ",
+   "ex": {
+    "zh": "现在三点。",
+    "py": "xiàn zài sān diǎn",
+    "vi": "Bây giờ là ba giờ."
+   }
+  },
+  {
+   "zh": "点",
+   "py": "diǎn",
+   "hv": "điểm",
+   "vi": "giờ (trên đồng hồ)",
+   "ex": {
+    "zh": "八点见！",
+    "py": "bā diǎn jiàn",
+    "vi": "Tám giờ gặp nhé!"
+   }
+  },
+  {
+   "zh": "两",
+   "py": "liǎng",
+   "hv": "lưỡng",
+   "vi": "hai (khi đếm đồ vật, giờ)",
+   "ex": {
+    "zh": "两点",
+    "py": "liǎng diǎn",
+    "vi": "hai giờ"
+   },
+   "note": "Đếm số thì dùng 二; đứng trước giờ, người, đồ vật thì dùng 两."
+  },
+  {
+   "zh": "半",
+   "py": "bàn",
+   "hv": "bán",
+   "vi": "rưỡi, một nửa",
+   "ex": {
+    "zh": "九点半",
+    "py": "jiǔ diǎn bàn",
+    "vi": "chín giờ rưỡi"
+   }
+  },
+  {
+   "zh": "今天",
+   "py": "jīn tiān",
+   "hv": "kim thiên",
+   "vi": "hôm nay",
+   "ex": {
+    "zh": "今天我很高兴。",
+    "py": "jīn tiān wǒ hěn gāo xìng",
+    "vi": "Hôm nay tôi rất vui."
+   }
+  },
+  {
+   "zh": "明天",
+   "py": "míng tiān",
+   "hv": "minh thiên",
+   "vi": "ngày mai",
+   "ex": {
+    "zh": "明天见！",
+    "py": "míng tiān jiàn",
+    "vi": "Mai gặp nhé!"
+   }
+  },
+  {
+   "zh": "上午",
+   "py": "shàng wǔ",
+   "hv": "thượng ngọ",
+   "vi": "buổi sáng (đến trưa)",
+   "ex": {
+    "zh": "上午九点",
+    "py": "shàng wǔ jiǔ diǎn",
+    "vi": "chín giờ sáng"
+   },
+   "note": "Sáng sớm lúc mới dậy là 早上 (zǎo shang)."
+  },
+  {
+   "zh": "下午",
+   "py": "xià wǔ",
+   "hv": "hạ ngọ",
+   "vi": "buổi chiều",
+   "ex": {
+    "zh": "下午我去学校。",
+    "py": "xià wǔ wǒ qù xué xiào",
+    "vi": "Chiều tôi đi đến trường."
+   }
+  },
+  {
+   "zh": "去",
+   "py": "qù",
+   "hv": "khứ",
+   "vi": "đi (đến đâu)",
+   "ex": {
+    "zh": "你去吗？",
+    "py": "nǐ qù ma",
+    "vi": "Bạn có đi không?"
+   },
+   "note": "Môi tròn như thổi sáo: ü chứ không phải u."
+  },
+  {
+   "zh": "哪儿",
+   "py": "nǎ r",
+   "vi": "đâu, ở đâu",
+   "ex": {
+    "zh": "你去哪儿？",
+    "py": "nǐ qù nǎ r",
+    "vi": "Bạn đi đâu?"
+   },
+   "note": "Miền Nam Trung Quốc và Đài Loan hay nói 哪里 (nǎ lǐ)."
+  },
+  {
+   "zh": "学校",
+   "py": "xué xiào",
+   "hv": "học hiệu",
+   "vi": "trường học",
+   "ex": {
+    "zh": "我的学校很好。",
+    "py": "wǒ de xué xiào hěn hǎo",
+    "vi": "Trường của tôi rất tốt."
+   }
+  },
+  {
+   "zh": "时间",
+   "py": "shí jiān",
+   "hv": "thời gian",
+   "vi": "thời gian",
+   "ex": {
+    "zh": "我没有时间。",
+    "py": "wǒ méi yǒu shí jiān",
+    "vi": "Tôi không có thời gian."
+   }
+  },
+  {
+   "zh": "见",
+   "py": "jiàn",
+   "hv": "kiến",
+   "vi": "gặp, thấy",
+   "ex": {
+    "zh": "下午见！",
+    "py": "xià wǔ jiàn",
+    "vi": "Chiều gặp nhé!"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "Thời gian đứng trước động từ",
+  "body": [
+   "Tiếng Việt nói \"Tôi đi **sáng mai**\" cũng được. Tiếng Trung bắt buộc để thời gian **trước** động từ: 我明天去.",
+   "Thời gian xếp từ lớn đến nhỏ: 明天 → 上午 → 十点. Ngược với \"mười giờ sáng mai\"."
+  ],
+  "examples": [
+   {
+    "zh": "我明天去学校。",
+    "py": "wǒ míng tiān qù xué xiào",
+    "vi": "Mai tôi đi đến trường."
+   },
+   {
+    "zh": "他今天下午三点去。",
+    "py": "tā jīn tiān xià wǔ sān diǎn qù",
+    "vi": "Ba giờ chiều nay anh ấy đi."
+   },
+   {
+    "zh": "明天上午九点半见。",
+    "py": "míng tiān shàng wǔ jiǔ diǎn bàn jiàn",
+    "vi": "Chín giờ rưỡi sáng mai gặp."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Mười giờ sáng mai\" là:",
+    "options": [
+     "明天上午十点",
+     "十点上午明天",
+     "上午明天十点"
+    ],
+    "answer": "明天上午十点",
+    "plain": true
+   },
+   {
+    "q": "现在___点。",
+    "vi": "Bây giờ hai giờ.",
+    "options": [
+     "两",
+     "二",
+     "半"
+    ],
+    "answer": "两"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "明天",
+    "去",
+    "学校"
+   ],
+   "end": "。",
+   "vi": "Mai tôi đi đến trường.",
+   "alt": [
+    "明天我去学校"
+   ]
+  },
+  {
+   "parts": [
+    "明天",
+    "上午",
+    "十",
+    "点",
+    "见"
+   ],
+   "end": "！",
+   "vi": "Mười giờ sáng mai gặp!"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "现在几点？",
+   "py": "xiàn zài jǐ diǎn",
+   "vi": "Bây giờ mấy giờ?"
+  },
+  {
+   "zh": "你明天有时间吗？",
+   "py": "nǐ míng tiān yǒu shí jiān ma",
+   "vi": "Mai bạn có thời gian không?"
+  },
+  {
+   "zh": "明天上午十点见！",
+   "py": "míng tiān shàng wǔ shí diǎn jiàn",
+   "vi": "Mười giờ sáng mai gặp!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "今",
+   "hint": "Bốn nét, phần trên giống mái nhà."
+  },
+  {
+   "zh": "天",
+   "hint": "Hai nét ngang trên chữ 人: bầu trời trên đầu người."
+  },
+  {
+   "zh": "明",
+   "hint": "日 (mặt trời) + 月 (mặt trăng): sáng."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+/** The Chinese app: content, speaking check, reviews, pitch. */
+// @ts-expect-error node types are not part of the app's setup
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { allLines, bestMatch, digitsToHan, hanOf, lessons, matchSpoken, plainPy, sounds, toneOf, toneSets, withTone, words } from '../zh/src/content';
+import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
+import { sanitize } from '../zh/src/store';
+// @ts-expect-error a plain script without types
+import { fileFor, wanted } from '../scripts/zh-voice.mjs';
+
+const SYL = /^(b|p|m|f|d|t|n|l|g|k|h|j|q|x|zh|ch|sh|r|z|c|s|y|w)?(a|o|e|i|u|ü|ai|ei|ao|ou|an|en|ang|eng|er|ong|ia|ie|iao|iu|ian|in|iang|ing|iong|ua|uo|uai|ui|uan|un|uang|ue|üe)$|^r$/;
+
+describe('content', () => {
+  it('has one pinyin syllable per character, spelled as real syllables', () => {
+    for (const l of allLines) {
+      const s = l.py.split(' ');
+      expect(s.length, `${l.zh} · ${l.py}`).toBe(hanOf(l.zh).length);
+      for (const x of s) expect(plainPy(x), l.zh).toMatch(SYL);
+    }
+  });
+  it('writes the sound changes: 不 → bú before tone 4, 一 → yí / yì', () => {
+    for (const l of allLines) {
+      const c = hanOf(l.zh), s = l.py.split(' ');
+      c.forEach((x, i) => {
+        if (x === '不' && c[i + 1] && toneOf(s[i + 1]) === 4) expect(s[i], l.zh).toBe('bú');
+        if (x === '一' && c[i + 1] === '点') expect(s[i], l.zh).toBe('yì');
+        if (x === '一' && c[i + 1] === '个') expect(s[i], l.zh).toBe('yí');
+      });
+    }
+  });
+  it('uses only characters already taught', () => {
+    const seen = new Set('您阿兰王明没');
+    for (const l of lessons) {
+      l.words.forEach((w) => hanOf(w.zh).forEach((c) => seen.add(c)));
+      const lines = [...l.dialogue.map((d) => d.zh), ...l.words.flatMap((w) => (w.ex ? [w.ex.zh] : [])), ...l.grammar.examples.map((e) => e.zh), ...l.speak.map((e) => e.zh), ...l.order.map((o) => o.parts.join('')), ...l.grammar.quiz.flatMap((q) => q.options)];
+      for (const x of lines) for (const c of hanOf(x)) expect(seen.has(c), `bài ${l.id}: ${c} trong ${x}`).toBe(true);
+    }
+  });
+  it('has complete exercises', () => {
+    expect(new Set(words.map((w) => w.zh)).size).toBe(words.length);
+    for (const l of lessons) {
+      for (const q of l.grammar.quiz) { expect(q.options).toContain(q.answer); expect(new Set(q.options).size).toBe(q.options.length); }
+      for (const o of l.order) expect(o.parts.length).toBeGreaterThan(2);
+      for (const d of l.dialogue) expect(l.cast[d.who]).toBeTruthy();
+    }
+    for (const c of Object.values(toneSets)) expect([...c].length).toBe(4);
+    for (const s of sounds) for (const b of s.blocks) if (b.type === 'pairs') for (const [x, y] of b.pairs) expect(x.py).not.toBe(y.py);
+  });
+  it('ships the strokes and the font characters it needs', () => {
+    for (const l of lessons) for (const w of l.write) expect(existsSync(`zh/public/strokes/${w.zh.codePointAt(0)!.toString(16)}.json`), w.zh).toBe(true);
+    expect(existsSync('zh/public/strokes/ARPHICPL.TXT')).toBe(true);
+  });
+  it('has a recording for every line, and no stray files', () => {
+    const lines = JSON.parse(readFileSync('zh/public/audio/manifest.json', 'utf8')).lines;
+    const missing = (wanted() as { key: string }[]).filter((w) => lines[w.key] !== fileFor(w.key) || !existsSync(`zh/public/audio/${fileFor(w.key)}`));
+    expect(missing.map((w) => w.key)).toEqual([]);
+    expect(readdirSync('zh/public/audio').filter((f: string) => f.endsWith('.mp3')).length).toBe(Object.keys(lines).length);
+  });
+});
+
+describe('pinyin helpers', () => {
+  it('reads and writes tones', () => {
+    expect(['mā', 'má', 'mǎ', 'mà', 'ma', 'nǚ', 'r'].map(toneOf)).toEqual([1, 2, 3, 4, 5, 3, 5]);
+    expect([withTone('xie', 4), withTone('hao', 3), withTone('gui', 4), withTone('liu', 4), withTone('kou', 3), withTone('nü', 3)]).toEqual(['xiè', 'hǎo', 'guì', 'liù', 'kǒu', 'nǚ']);
+    for (const l of allLines) for (const s of l.py.split(' ')) expect(withTone(plainPy(s), toneOf(s))).toBe(s);
+  });
+});
+
+describe('speaking check', () => {
+  it('accepts homophones and digits', () => {
+    expect(matchSpoken('他是谁？', '她是谁')).toEqual([true, true, true]);
+    expect(matchSpoken('他二十八岁。', '他28岁').every(Boolean)).toBe(true);
+    expect(matchSpoken('现在两点半。', '现在2点半').every(Boolean)).toBe(true);
+    expect(digitsToHan('10点 12块 99')).toBe('十点 十二块 九十九');
+  });
+  it('marks only what was heard', () => {
+    expect(matchSpoken('我是越南人。', '我是中国人')).toEqual([true, true, false, false, true]);
+    expect(matchSpoken('你好！', '')).toEqual([false, false]);
+    expect(bestMatch('你好', ['哈喽', '你好']).ok).toEqual([true, true]);
+  });
+});
+
+describe('progress', () => {
+  it('survives damaged data', () => {
+    expect(sanitize(null).settings.rate).toBe(1);
+    const s = sanitize({ done: { 'bai-1': 2, x: 'no' }, cards: { 你: { box: 99, due: '2026-01-02' }, 好: { box: 1, due: 'later' } }, settings: { rate: 50, pinyin: false } });
+    expect(s).toMatchObject({ done: { 'bai-1': 2 }, cards: { 你: { box: 7, due: '2026-01-02' } }, settings: { rate: 1, pinyin: false } });
+    expect(s.cards['好']).toBeUndefined();
+  });
+});
+
+describe('pitch', () => {
+  /** A buzzy voice following a pitch line (Hz over 0…1). */
+  const voice = (hz: (t: number) => number, sec = 0.5, rate = 48000) => {
+    const x = new Float32Array(Math.round((sec + 0.4) * rate));
+    let ph = 0;
+    for (let i = 0; i < sec * rate; i++) {
+      const t = i / (sec * rate);
+      ph += hz(t) / rate;
+      const env = Math.min(1, t * 12, (1 - t) * 12);
+      x[Math.round(0.2 * rate) + i] = 0.2 * env * [1, 0.6, 0.4, 0.25, 0.15].reduce((s, a, k) => s + a * Math.sin(2 * Math.PI * ph * (k + 1)), 0);
+    }
+    return x;
+  };
+  const shape = (f: (t: number) => number, base: number, rate = 48000) => shapeOf(curve(pitchTrack(voice((t) => base * 2 ** (f(t) / 12), 0.5, rate), rate)));
+  it('finds the four tones in a low and a high voice', () => {
+    for (const base of [110, 240]) for (const rate of [44100, 48000]) {
+      expect(shape(() => 5, base, rate)).toBe(1);
+      expect(shape((t) => 7 * t, base, rate)).toBe(2);
+      expect(shape((t) => (t < 0.5 ? -10 * t : -5 + 12 * (t - 0.5)), base, rate)).toBe(3);
+      expect(shape((t) => 7 - 11 * t, base, rate)).toBe(4);
+    }
+  });
+  it('says nothing about silence', () => { expect(shapeOf(curve(pitchTrack(new Float32Array(48000), 48000)))).toBe(0); });
+});

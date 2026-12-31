@@ -1,0 +1,124 @@
+{
+ "id": "s4",
+ "title": "Vần khó",
+ "sub": "ü · e · an ang",
+ "icon": "ü",
+ "blocks": [
+  {
+   "type": "text",
+   "body": [
+    "**ü**: đọc \"i\" rồi chu môi lại, giữ nguyên lưỡi. Sau j q x y, chữ u luôn đọc là ü: 去 là qü.",
+    "**e** đứng một mình gần \"ơ\" lùi sâu vào họng. **-i** sau z c s zh ch sh r đọc gần \"ư\": 四 (sì) nghe như \"xư\", không phải \"xi\"."
+   ]
+  },
+  {
+   "type": "table",
+   "head": [
+    "Viết",
+    "Gần với",
+    "Ví dụ"
+   ],
+   "rows": [
+    [
+     "ian",
+     "iên",
+     "天 tiān"
+    ],
+    [
+     "ui",
+     "uây",
+     "岁 suì"
+    ],
+    [
+     "iu",
+     "iâu",
+     "六 liù"
+    ],
+    [
+     "ong",
+     "ung",
+     "中 zhōng"
+    ],
+    [
+     "en / eng",
+     "ân / âng",
+     "分 fēn · 风 fēng"
+    ],
+    [
+     "in / ing",
+     "in / ing",
+     "心 xīn · 星 xīng"
+    ]
+   ]
+  },
+  {
+   "type": "pairs",
+   "pairs": [
+    [
+     {
+      "zh": "女",
+      "py": "nǚ",
+      "tip": "nữ"
+     },
+     {
+      "zh": "努",
+      "py": "nǔ",
+      "tip": "gắng"
+     }
+    ],
+    [
+     {
+      "zh": "山",
+      "py": "shān",
+      "tip": "núi"
+     },
+     {
+      "zh": "伤",
+      "py": "shāng",
+      "tip": "bị thương"
+     }
+    ],
+    [
+     {
+      "zh": "心",
+      "py": "xīn",
+      "tip": "tim"
+     },
+     {
+      "zh": "星",
+      "py": "xīng",
+      "tip": "ngôi sao"
+     }
+    ],
+    [
+     {
+      "zh": "分",
+      "py": "fēn",
+      "tip": "phút"
+     },
+     {
+      "zh": "风",
+      "py": "fēng",
+      "tip": "gió"
+     }
+    ],
+    [
+     {
+      "zh": "钱",
+      "py": "qián",
+      "tip": "tiền"
+     },
+     {
+      "zh": "强",
+      "py": "qiáng",
+      "tip": "mạnh"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "pairquiz",
+   "n": 8
+  }
+ ]
+}

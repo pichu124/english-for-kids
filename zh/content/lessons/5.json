@@ -1,0 +1,328 @@
+{
+ "id": "5",
+ "title": "多少钱？",
+ "titlePy": "duō shao qián",
+ "titleVi": "Mua đồ và trả giá",
+ "goal": "Hỏi giá, chê đắt, trả giá và cảm ơn.",
+ "scene": "Lan mua đồ ở chợ.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người bán",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请问，这个多少钱？",
+   "py": "qǐng wèn zhè ge duō shao qián",
+   "vi": "Cho hỏi, cái này bao nhiêu tiền?"
+  },
+  {
+   "who": "B",
+   "zh": "十五块。",
+   "py": "shí wǔ kuài",
+   "vi": "Mười lăm tệ."
+  },
+  {
+   "who": "A",
+   "zh": "太贵了！便宜一点儿，好吗？",
+   "py": "tài guì le pián yi yì diǎn r hǎo ma",
+   "vi": "Đắt quá! Rẻ hơn một chút được không?"
+  },
+  {
+   "who": "B",
+   "zh": "好，十二块。你要几个？",
+   "py": "hǎo shí èr kuài nǐ yào jǐ ge",
+   "vi": "Được, mười hai tệ. Bạn muốn mấy cái?"
+  },
+  {
+   "who": "A",
+   "zh": "我要两个。谢谢！",
+   "py": "wǒ yào liǎng ge xiè xie",
+   "vi": "Tôi lấy hai cái. Cảm ơn!"
+  },
+  {
+   "who": "B",
+   "zh": "不客气，再见！",
+   "py": "bú kè qi zài jiàn",
+   "vi": "Không có gì, tạm biệt!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "请问",
+   "py": "qǐng wèn",
+   "hv": "thỉnh vấn",
+   "vi": "cho hỏi",
+   "ex": {
+    "zh": "请问，你叫什么名字？",
+    "py": "qǐng wèn nǐ jiào shén me míng zi",
+    "vi": "Cho hỏi, bạn tên là gì?"
+   }
+  },
+  {
+   "zh": "这",
+   "py": "zhè",
+   "hv": "giá",
+   "vi": "này, đây",
+   "ex": {
+    "zh": "这是什么？",
+    "py": "zhè shì shén me",
+    "vi": "Đây là cái gì?"
+   }
+  },
+  {
+   "zh": "个",
+   "py": "gè",
+   "hv": "cá",
+   "vi": "cái (lượng từ chung)",
+   "ex": {
+    "zh": "三个人",
+    "py": "sān ge rén",
+    "vi": "ba người"
+   },
+   "note": "Trong câu thường đọc nhẹ thành ge. Chưa biết dùng lượng từ nào thì dùng 个."
+  },
+  {
+   "zh": "多少",
+   "py": "duō shao",
+   "hv": "đa thiểu",
+   "vi": "bao nhiêu",
+   "ex": {
+    "zh": "多少人？",
+    "py": "duō shao rén",
+    "vi": "Bao nhiêu người?"
+   },
+   "note": "Khác 几: hỏi được số lớn, và không bắt buộc có lượng từ."
+  },
+  {
+   "zh": "钱",
+   "py": "qián",
+   "hv": "tiền",
+   "vi": "tiền",
+   "ex": {
+    "zh": "我没有钱。",
+    "py": "wǒ méi yǒu qián",
+    "vi": "Tôi không có tiền."
+   }
+  },
+  {
+   "zh": "块",
+   "py": "kuài",
+   "hv": "khối",
+   "vi": "tệ, đồng (khi nói)",
+   "ex": {
+    "zh": "五块钱",
+    "py": "wǔ kuài qián",
+    "vi": "năm tệ"
+   },
+   "note": "Trên giấy tờ viết là 元 (yuán)."
+  },
+  {
+   "zh": "太",
+   "py": "tài",
+   "hv": "thái",
+   "vi": "quá",
+   "ex": {
+    "zh": "太贵了！",
+    "py": "tài guì le",
+    "vi": "Đắt quá!"
+   },
+   "note": "Hay đi thành cặp: 太…了."
+  },
+  {
+   "zh": "了",
+   "py": "le",
+   "vi": "(đứng cuối câu, đi với 太)",
+   "ex": {
+    "zh": "太好了！",
+    "py": "tài hǎo le",
+    "vi": "Tốt quá!"
+   },
+   "note": "了 còn nhiều cách dùng khác, sẽ học ở các bài sau."
+  },
+  {
+   "zh": "贵",
+   "py": "guì",
+   "hv": "quý",
+   "vi": "đắt",
+   "ex": {
+    "zh": "这个很贵。",
+    "py": "zhè ge hěn guì",
+    "vi": "Cái này rất đắt."
+   }
+  },
+  {
+   "zh": "便宜",
+   "py": "pián yi",
+   "hv": "tiện nghi",
+   "vi": "rẻ",
+   "ex": {
+    "zh": "这个很便宜。",
+    "py": "zhè ge hěn pián yi",
+    "vi": "Cái này rất rẻ."
+   },
+   "note": "Bẫy lớn: không phải \"tiện nghi, thoải mái\" mà là \"rẻ\"."
+  },
+  {
+   "zh": "一点儿",
+   "py": "yì diǎn r",
+   "vi": "một chút",
+   "ex": {
+    "zh": "我要一点儿。",
+    "py": "wǒ yào yì diǎn r",
+    "vi": "Tôi lấy một chút."
+   }
+  },
+  {
+   "zh": "要",
+   "py": "yào",
+   "hv": "yếu",
+   "vi": "muốn, cần, lấy",
+   "ex": {
+    "zh": "我要这个。",
+    "py": "wǒ yào zhè ge",
+    "vi": "Tôi lấy cái này."
+   }
+  },
+  {
+   "zh": "谢谢",
+   "py": "xiè xie",
+   "hv": "tạ tạ",
+   "vi": "cảm ơn",
+   "ex": {
+    "zh": "谢谢老师！",
+    "py": "xiè xie lǎo shī",
+    "vi": "Cảm ơn thầy/cô!"
+   }
+  },
+  {
+   "zh": "不客气",
+   "py": "bú kè qi",
+   "hv": "bất khách khí",
+   "vi": "không có gì",
+   "ex": {
+    "zh": "不客气！",
+    "py": "bú kè qi",
+    "vi": "Không có gì!"
+   },
+   "note": "Nghĩa đen: đừng khách khí."
+  },
+  {
+   "zh": "再见",
+   "py": "zài jiàn",
+   "hv": "tái kiến",
+   "vi": "tạm biệt",
+   "ex": {
+    "zh": "老师再见！",
+    "py": "lǎo shī zài jiàn",
+    "vi": "Tạm biệt thầy/cô!"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "太…了 và cách trả giá",
+  "body": [
+   "太 + tính từ + 了 = \"… quá!\": 太贵了 = đắt quá.",
+   "Tính từ + 一点儿 = \"… hơn một chút\": 便宜一点儿 = rẻ hơn một chút.",
+   "Thêm 好吗？ vào cuối để hỏi ý người nghe: \"…được không?\""
+  ],
+  "examples": [
+   {
+    "zh": "太贵了！",
+    "py": "tài guì le",
+    "vi": "Đắt quá!"
+   },
+   {
+    "zh": "便宜一点儿，好吗？",
+    "py": "pián yi yì diǎn r hǎo ma",
+    "vi": "Rẻ hơn một chút được không?"
+   },
+   {
+    "zh": "太好了，谢谢！",
+    "py": "tài hǎo le xiè xie",
+    "vi": "Tốt quá, cảm ơn!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "太贵___！",
+    "vi": "Đắt quá!",
+    "options": [
+     "了",
+     "吗",
+     "的"
+    ],
+    "answer": "了"
+   },
+   {
+    "q": "这个___钱？",
+    "vi": "Cái này bao nhiêu tiền?",
+    "options": [
+     "多少",
+     "几",
+     "多大"
+    ],
+    "answer": "多少"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "个",
+    "多少",
+    "钱"
+   ],
+   "end": "？",
+   "vi": "Cái này bao nhiêu tiền?"
+  },
+  {
+   "parts": [
+    "便宜",
+    "一点儿",
+    "好",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Rẻ hơn một chút được không?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这个多少钱？",
+   "py": "zhè ge duō shao qián",
+   "vi": "Cái này bao nhiêu tiền?"
+  },
+  {
+   "zh": "太贵了！便宜一点儿。",
+   "py": "tài guì le pián yi yì diǎn r",
+   "vi": "Đắt quá! Rẻ hơn chút đi."
+  },
+  {
+   "zh": "我要两个，谢谢！",
+   "py": "wǒ yào liǎng ge xiè xie",
+   "vi": "Tôi lấy hai cái, cảm ơn!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "个",
+   "hint": "Mái 人 ở trên, một nét sổ ở dưới."
+  },
+  {
+   "zh": "大",
+   "hint": "Một người dang tay: to, lớn."
+  },
+  {
+   "zh": "太",
+   "hint": "Chữ 大 thêm một chấm: quá."
+  }
+ ]
+}

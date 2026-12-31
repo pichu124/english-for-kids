@@ -1,0 +1,85 @@
+{
+ "id": "s2",
+ "title": "Thanh 1 và thanh 4",
+ "sub": "chỗ người Việt hay lẫn",
+ "icon": "1·4",
+ "blocks": [
+  {
+   "type": "text",
+   "body": [
+    "Người Việt hay nghe cả hai thành thanh ngang. Mẹo: thanh 1 **không đổi độ cao**, thanh 4 **rơi mạnh và ngắn**.",
+    "Nói lẫn là đổi nghĩa: 妈 mẹ, 骂 mắng. 书 sách, 树 cây. 汤 canh, 烫 bỏng."
+   ]
+  },
+  {
+   "type": "pairs",
+   "pairs": [
+    [
+     {
+      "zh": "妈",
+      "py": "mā",
+      "tip": "mẹ"
+     },
+     {
+      "zh": "骂",
+      "py": "mà",
+      "tip": "mắng"
+     }
+    ],
+    [
+     {
+      "zh": "书",
+      "py": "shū",
+      "tip": "sách"
+     },
+     {
+      "zh": "树",
+      "py": "shù",
+      "tip": "cây"
+     }
+    ],
+    [
+     {
+      "zh": "汤",
+      "py": "tāng",
+      "tip": "canh"
+     },
+     {
+      "zh": "烫",
+      "py": "tàng",
+      "tip": "bỏng"
+     }
+    ],
+    [
+     {
+      "zh": "八",
+      "py": "bā",
+      "tip": "tám"
+     },
+     {
+      "zh": "爸",
+      "py": "bà",
+      "tip": "bố"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "tonequiz",
+   "tones": [
+    1,
+    4
+   ],
+   "n": 10
+  },
+  {
+   "type": "tonelab",
+   "items": [
+    "妈",
+    "骂",
+    "书",
+    "树"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "s3",
+ "title": "Âm đầu dễ nhầm",
+ "sub": "b p · d t · zh ch sh",
+ "icon": "zh",
+ "blocks": [
+  {
+   "type": "text",
+   "body": [
+    "Phần lớn âm đầu có âm gần giống trong tiếng Việt. Khác biệt lớn nhất là **bật hơi**: đặt tay trước miệng, đọc p t k q ch c phải thấy hơi phả ra."
+   ]
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pinyin",
+    "Gần với tiếng Việt",
+    "Ghi nhớ"
+   ],
+   "rows": [
+    [
+     "b / p",
+     "p không bật hơi / p bật hơi",
+     "b không rung như \"b\" của ta"
+    ],
+    [
+     "d / t",
+     "t / th",
+     "d của pinyin là \"t\""
+    ],
+    [
+     "g / k",
+     "c / kh bật hơi",
+     "g của pinyin là \"c\""
+    ],
+    [
+     "h",
+     "kh, nhẹ hơn",
+     "từ cổ họng"
+    ],
+    [
+     "j / q / x",
+     "ch / ch bật hơi / x",
+     "lưỡi phẳng, môi cười"
+    ],
+    [
+     "z / c / s",
+     "\"ch\" đầu lưỡi thẳng / thêm hơi / x",
+     "lưỡi chạm sau răng"
+    ],
+    [
+     "zh / ch / sh / r",
+     "tr / tr bật hơi / s / r",
+     "cong lưỡi như giọng miền Trung, Nam"
+    ]
+   ]
+  },
+  {
+   "type": "pairs",
+   "pairs": [
+    [
+     {
+      "zh": "爸",
+      "py": "bà",
+      "tip": "bố"
+     },
+     {
+      "zh": "怕",
+      "py": "pà",
+      "tip": "sợ"
+     }
+    ],
+    [
+     {
+      "zh": "大",
+      "py": "dà",
+      "tip": "to"
+     },
+     {
+      "zh": "踏",
+      "py": "tà",
+      "tip": "giẫm"
+     }
+    ],
+    [
+     {
+      "zh": "哥",
+      "py": "gē",
+      "tip": "anh"
+     },
+     {
+      "zh": "科",
+      "py": "kē",
+      "tip": "khoa"
+     }
+    ],
+    [
+     {
+      "zh": "鸡",
+      "py": "jī",
+      "tip": "gà"
+     },
+     {
+      "zh": "七",
+      "py": "qī",
+      "tip": "bảy"
+     }
+    ],
+    [
+     {
+      "zh": "猪",
+      "py": "zhū",
+      "tip": "lợn"
+     },
+     {
+      "zh": "租",
+      "py": "zū",
+      "tip": "thuê"
+     }
+    ],
+    [
+     {
+      "zh": "书",
+      "py": "shū",
+      "tip": "sách"
+     },
+     {
+      "zh": "苏",
+      "py": "sū",
+      "tip": "họ Tô"
+     }
+    ],
+    [
+     {
+      "zh": "西",
+      "py": "xī",
+      "tip": "tây"
+     },
+     {
+      "zh": "师",
+      "py": "shī",
+      "tip": "thầy"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "pairquiz",
+   "n": 8
+  }
+ ]
+}

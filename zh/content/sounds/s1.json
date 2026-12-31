@@ -1,0 +1,56 @@
+{
+ "id": "s1",
+ "title": "Bốn thanh",
+ "sub": "mā má mǎ mà",
+ "icon": "mā",
+ "blocks": [
+  {
+   "type": "text",
+   "body": [
+    "Tiếng Trung có 4 thanh và một thanh nhẹ. Người Việt có lợi thế lớn: ta đã quen nghe thanh điệu từ bé.",
+    "Nhưng thanh tiếng Trung **không trùng** với thanh tiếng Việt. Nghe kỹ độ cao, rồi mới bắt chước."
+   ]
+  },
+  {
+   "type": "tones",
+   "items": [
+    {
+     "zh": "妈",
+     "py": "mā",
+     "tip": "Cao và ngang, giữ đều. Cao hơn thanh ngang của ta."
+    },
+    {
+     "zh": "麻",
+     "py": "má",
+     "tip": "Đi lên từ giữa, giống thanh sắc nhưng lên chậm hơn."
+    },
+    {
+     "zh": "马",
+     "py": "mǎ",
+     "tip": "Xuống thấp rồi mới lên, giống thanh hỏi. Nói nhanh thì chỉ cần thấp."
+    },
+    {
+     "zh": "骂",
+     "py": "mà",
+     "tip": "Từ rất cao rơi thẳng xuống, dứt khoát như ra lệnh. Không phải thanh huyền."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": [
+    "**Thanh nhẹ** đọc ngắn và lướt, không có dấu: chữ thứ hai trong 妈妈 (mā ma) hay 爸爸 (bà ba)."
+   ]
+  },
+  {
+   "type": "tonequiz",
+   "tones": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n": 8
+  }
+ ]
+}

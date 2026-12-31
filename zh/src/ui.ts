@@ -1,0 +1,104 @@
+/** Small building blocks shared by the screens. */
+import { h, fromHTML, shuffle } from '../../src/lib/dom';
+import { isHan, toneOf } from './content';
+import { say } from './audio';
+
+const ICONS = {
+  play: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none"/>',
+  slow: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 12h5" fill="none"/>',
+  mic: '<rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none"/>',
+  stop: '<rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/>',
+  back: '<path d="M14.5 5.5 8 12l6.5 6.5" fill="none"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18" fill="none"/>',
+  next: '<path d="M9.5 5.5 16 12l-6.5 6.5" fill="none"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5" fill="none"/>',
+  gear: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9" fill="none"/><circle cx="15" cy="7" r="2" fill="none"/><circle cx="9" cy="17" r="2" fill="none"/>',
+} as const;
+export const icon = (n: keyof typeof ICONS) => fromHTML<SVGElement>(`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`);
+
+export const btn = (label: string, onclick: () => void, cls = '') => h('button', { class: `btn ${cls}`, type: 'button', onclick }, label);
+export const iconBtn = (n: keyof typeof ICONS, label: string, onclick: () => void, cls = '') => h('button', { class: `ibtn ${cls}`, type: 'button', 'aria-label': label, title: label, onclick }, icon(n));
+/** Listen, and listen slowly. */
+export const listenBtns = (zh: string, v?: 'm' | 'f') =>
+  h('span', { class: 'listen' }, iconBtn('play', `Nghe ${zh}`, () => void say(zh, { v })), iconBtn('slow', `Nghe chậm ${zh}`, () => void say(zh, { v, slow: true })));
+
+/** Characters with their pinyin on top, each syllable in the colour of its tone. */
+export function hanzi(zh: string, py: string, cls = ''): HTMLElement {
+  const syl = py.split(' ');
+  let i = 0;
+  const out: HTMLElement[] = [];
+  for (const c of zh) {
+    if (!isHan(c)) { out.push(h('span', { class: 'pu' }, c)); continue; }
+    const s = syl[i++] ?? '';
+    out.push(h('span', { class: `ch t${toneOf(s)}` }, h('i', { lang: 'zh-Latn' }, s), h('b', { lang: 'zh-CN' }, c)));
+  }
+  return h('span', { class: `hz ${cls}` }, out);
+}
+export const han = (zh: string, cls = '') => h('span', { class: `han ${cls}`, lang: 'zh-CN' }, zh);
+export const pinyin = (py: string) => h('span', { class: 'py', lang: 'zh-Latn' }, py.split(' ').flatMap((s, i) => [i ? ' ' : null, h('span', { class: `t${toneOf(s)}` }, s)]));
+
+/** Text with **bold** and {Chinese} runs. */
+export const para = (s: string) =>
+  h('p', {}, s.split(/(\*\*[^*]+\*\*)/).map((p) => (p.startsWith('**') ? h('strong', {}, runs(p.slice(2, -2))) : runs(p))));
+const runs = (s: string) => s.split(/([\u4e00-\u9fff]+)/).map((p) => (isHan(p[0] ?? '') ? han(p) : p));
+
+/** Pitch of the four tones on the five-line scale teachers use (5 = high, 1 = low). */
+export const CONTOUR: Record<number, [number, number][]> = {
+  1: [[0, 5], [1, 5]], 2: [[0, 3], [0.35, 3.3], [1, 5]], 3: [[0, 2.2], [0.45, 1], [0.6, 1], [1, 3.8]], 4: [[0, 5], [1, 1]], 5: [[0.35, 2.6], [0.65, 2.4]],
+};
+export function contour(tones: number[], cls = ''): SVGElement {
+  const w = 26, y = (v: number) => 27 - v * 5;
+  const lines = tones.map((t, i) => `<path class="t${t}" d="M${CONTOUR[t].map(([x, v]) => `${(i * w + 4 + x * 18).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}"/>`).join('');
+  return fromHTML(`<svg class="contour ${cls}" viewBox="0 0 ${tones.length * w} 26" style="--n:${tones.length}" aria-hidden="true">${lines}</svg>`);
+}
+
+export type Question = {
+  key?: string;
+  prompt: () => Node;
+  /** Said when the question appears, and by the listen button. */
+  audio?: string;
+  options: { label: () => Node | string; value: string }[];
+  answer: string;
+  why?: () => Node | string;
+  cols?: 1 | 2;
+};
+export type QuizResult = { right: number; total: number; byKey: Record<string, boolean> };
+
+/** One question at a time. A missed question comes back at the end; only the first try counts for the result. */
+export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) => void, progress?: (part: number) => void): void {
+  const queue = list.map((q) => ({ q, again: false }));
+  const res: QuizResult = { right: 0, total: list.length, byKey: {} };
+  let n = 0;
+  const show = () => {
+    const cur = queue.shift();
+    if (!cur) return done(res);
+    progress?.(n / list.length);
+    const { q, again } = cur;
+    if (!again) n++;
+    const foot = h('div', { class: 'foot', 'aria-live': 'polite' });
+    let answered = false;
+    const opts = q.options.map((o) => {
+      const b = h('button', { class: 'opt', type: 'button', 'data-ok': o.value === q.answer ? '1' : null, onclick: () => pick(b, o.value) }, o.label());
+      return b;
+    });
+    const pick = (b: HTMLButtonElement, v: string) => {
+      if (answered) return;
+      answered = true;
+      const ok = v === q.answer;
+      if (!again) { if (ok) res.right++; if (q.key) res.byKey[q.key] = ok; }
+      if (!ok) queue.push({ q, again: true });
+      for (const [i, el] of opts.entries()) { el.disabled = true; if (q.options[i].value === q.answer) el.classList.add('good'); }
+      if (!ok) b.classList.add('miss');
+      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, ok ? 'Đúng rồi.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
+      foot.querySelector('button')?.focus({ preventScroll: true });
+      foot.scrollIntoView({ block: 'nearest' });
+      if (q.audio && !ok) void say(q.audio);
+    };
+    host.replaceChildren(h('div', { class: 'quiz' }, again ? h('p', { class: 'hintline' }, 'Làm lại câu lúc nãy') : null, h('div', { class: 'prompt' }, q.prompt(), q.audio ? listenBtns(q.audio) : null), h('div', { class: `opts c${q.cols ?? 1}` }, opts), foot));
+    if (q.audio) void say(q.audio);
+  };
+  show();
+}
+
+/** `n` wrong options drawn from a pool, without repeats of the answer. */
+export const others = (answer: string, pool: string[], n: number) => shuffle([...new Set(pool)].filter((x) => x !== answer)).slice(0, n);

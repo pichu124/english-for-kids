@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
+import { SW_RANGED } from './build/sw-ranged.ts';
 
 /** List files in /public (they are copied to dist as-is). */
 function publicFiles(dir = 'public'): string[] {
@@ -82,32 +83,13 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-/** The part of a recording an audio element asks for ("Range: bytes=…"), from the whole file. */
-async function ranged(req, res) {
-  const range = req.headers.get('range');
-  if (!range) return res;
-  const buf = await res.arrayBuffer();
-  const size = buf.byteLength;
-  const m = /bytes=([0-9]*)-([0-9]*)/.exec(range);
-  let start = m && m[1] ? Number(m[1]) : 0;
-  let end = m && m[2] ? Number(m[2]) : size - 1;
-  if (m && !m[1] && m[2]) {
-    start = Math.max(0, size - Number(m[2]));
-    end = size - 1;
-  }
-  end = Math.min(end, size - 1);
-  if (start > end) return new Response('', { status: 416, headers: { 'Content-Range': 'bytes */' + size } });
-  return new Response(buf.slice(start, end + 1), {
-    status: 206,
-    headers: { 'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg', 'Content-Range': 'bytes ' + start + '-' + end + '/' + size, 'Content-Length': String(end - start + 1), 'Accept-Ranges': 'bytes' },
-  });
-}
-
+${SW_RANGED}
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname === '/zh' || url.pathname.startsWith('/zh/')) return; // the Chinese app has its own worker
   if (url.searchParams.has('probe')) return; // "are we online?" checks go to the network, never cached
 
   // Voice recordings: from their cache, else the whole file from the network (and keep a copy).

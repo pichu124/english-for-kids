@@ -1,0 +1,280 @@
+{
+ "id": "1",
+ "title": "你好！",
+ "titlePy": "nǐ hǎo",
+ "titleVi": "Chào hỏi, giới thiệu tên",
+ "goal": "Chào, hỏi tên và nói rất vui được quen biết.",
+ "scene": "Vương Minh (Trung Quốc) gặp Lan (Việt Nam) ở lớp học.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好！",
+   "py": "nǐ hǎo",
+   "vi": "Chào bạn!"
+  },
+  {
+   "who": "B",
+   "zh": "你好！",
+   "py": "nǐ hǎo",
+   "vi": "Chào bạn!"
+  },
+  {
+   "who": "A",
+   "zh": "你叫什么名字？",
+   "py": "nǐ jiào shén me míng zi",
+   "vi": "Bạn tên là gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我叫阿兰。你呢？",
+   "py": "wǒ jiào ā lán nǐ ne",
+   "vi": "Tôi tên là Lan. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我叫王明。很高兴认识你。",
+   "py": "wǒ jiào wáng míng hěn gāo xìng rèn shi nǐ",
+   "vi": "Tôi tên là Vương Minh. Rất vui được quen bạn."
+  },
+  {
+   "who": "B",
+   "zh": "我也很高兴。",
+   "py": "wǒ yě hěn gāo xìng",
+   "vi": "Tôi cũng rất vui."
+  }
+ ],
+ "words": [
+  {
+   "zh": "你",
+   "py": "nǐ",
+   "hv": "nhĩ",
+   "vi": "bạn, anh, chị",
+   "ex": {
+    "zh": "你好！",
+    "py": "nǐ hǎo",
+    "vi": "Chào bạn!"
+   },
+   "note": "Với người lớn tuổi hoặc khách, dùng 您 (nín) để lịch sự hơn."
+  },
+  {
+   "zh": "好",
+   "py": "hǎo",
+   "hv": "hảo",
+   "vi": "tốt, khoẻ",
+   "ex": {
+    "zh": "很好！",
+    "py": "hěn hǎo",
+    "vi": "Rất tốt!"
+   }
+  },
+  {
+   "zh": "我",
+   "py": "wǒ",
+   "hv": "ngã",
+   "vi": "tôi",
+   "ex": {
+    "zh": "我叫阿兰。",
+    "py": "wǒ jiào ā lán",
+    "vi": "Tôi tên là Lan."
+   }
+  },
+  {
+   "zh": "叫",
+   "py": "jiào",
+   "hv": "khiếu",
+   "vi": "tên là, gọi là",
+   "ex": {
+    "zh": "你叫什么？",
+    "py": "nǐ jiào shén me",
+    "vi": "Bạn tên gì?"
+   }
+  },
+  {
+   "zh": "什么",
+   "py": "shén me",
+   "vi": "gì, cái gì",
+   "ex": {
+    "zh": "什么名字？",
+    "py": "shén me míng zi",
+    "vi": "Tên gì?"
+   }
+  },
+  {
+   "zh": "名字",
+   "py": "míng zi",
+   "hv": "danh tự",
+   "vi": "tên",
+   "ex": {
+    "zh": "你叫什么名字？",
+    "py": "nǐ jiào shén me míng zi",
+    "vi": "Bạn tên là gì?"
+   }
+  },
+  {
+   "zh": "呢",
+   "py": "ne",
+   "vi": "còn… thì sao?",
+   "ex": {
+    "zh": "我很好，你呢？",
+    "py": "wǒ hěn hǎo nǐ ne",
+    "vi": "Tôi khoẻ, còn bạn?"
+   }
+  },
+  {
+   "zh": "很",
+   "py": "hěn",
+   "hv": "ngận",
+   "vi": "rất",
+   "ex": {
+    "zh": "我很好。",
+    "py": "wǒ hěn hǎo",
+    "vi": "Tôi rất khoẻ."
+   },
+   "note": "Trước tính từ thường phải có 很, kể cả khi không nhấn mạnh \"rất\"."
+  },
+  {
+   "zh": "高兴",
+   "py": "gāo xìng",
+   "hv": "cao hứng",
+   "vi": "vui",
+   "ex": {
+    "zh": "我很高兴。",
+    "py": "wǒ hěn gāo xìng",
+    "vi": "Tôi rất vui."
+   },
+   "note": "Khác tiếng Việt: chỉ là \"vui\", không phải \"cao hứng, nổi hứng\"."
+  },
+  {
+   "zh": "认识",
+   "py": "rèn shi",
+   "hv": "nhận thức",
+   "vi": "quen, biết (ai đó)",
+   "ex": {
+    "zh": "我认识你。",
+    "py": "wǒ rèn shi nǐ",
+    "vi": "Tôi biết bạn."
+   },
+   "note": "Khác tiếng Việt: nghĩa là \"quen biết\", không phải \"nhận thức vấn đề\"."
+  },
+  {
+   "zh": "也",
+   "py": "yě",
+   "hv": "dã",
+   "vi": "cũng",
+   "ex": {
+    "zh": "我也很好。",
+    "py": "wǒ yě hěn hǎo",
+    "vi": "Tôi cũng khoẻ."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "Hỏi bằng 什么 và 呢",
+  "body": [
+   "Từ để hỏi đứng đúng chỗ của câu trả lời, không đảo lên đầu. Giống hệt tiếng Việt: \"Bạn tên là **gì**?\"",
+   "Muốn hỏi ngược lại, chỉ cần thêm 呢: 你呢？ = \"Còn bạn thì sao?\""
+  ],
+  "examples": [
+   {
+    "zh": "你叫什么名字？",
+    "py": "nǐ jiào shén me míng zi",
+    "vi": "Bạn tên là gì?"
+   },
+   {
+    "zh": "我叫王明，你呢？",
+    "py": "wǒ jiào wáng míng nǐ ne",
+    "vi": "Tôi tên Vương Minh, còn bạn?"
+   },
+   {
+    "zh": "我很好，你呢？",
+    "py": "wǒ hěn hǎo nǐ ne",
+    "vi": "Tôi khoẻ, còn bạn?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你叫___名字？",
+    "vi": "Bạn tên là gì?",
+    "options": [
+     "什么",
+     "呢",
+     "也"
+    ],
+    "answer": "什么"
+   },
+   {
+    "q": "我很高兴，你___？",
+    "vi": "Tôi rất vui, còn bạn?",
+    "options": [
+     "呢",
+     "叫",
+     "很"
+    ],
+    "answer": "呢"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "叫",
+    "什么",
+    "名字"
+   ],
+   "end": "？",
+   "vi": "Bạn tên là gì?"
+  },
+  {
+   "parts": [
+    "我",
+    "也",
+    "很",
+    "高兴"
+   ],
+   "end": "。",
+   "vi": "Tôi cũng rất vui."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你叫什么名字？",
+   "py": "nǐ jiào shén me míng zi",
+   "vi": "Bạn tên là gì?"
+  },
+  {
+   "zh": "很高兴认识你。",
+   "py": "hěn gāo xìng rèn shi nǐ",
+   "vi": "Rất vui được quen bạn."
+  },
+  {
+   "zh": "我也很高兴。",
+   "py": "wǒ yě hěn gāo xìng",
+   "vi": "Tôi cũng rất vui."
+  }
+ ],
+ "write": [
+  {
+   "zh": "你",
+   "hint": "Bên trái là bộ nhân đứng 亻: người."
+  },
+  {
+   "zh": "好",
+   "hint": "女 (nữ) + 子 (tử): mẹ và con, là điều tốt."
+  },
+  {
+   "zh": "我",
+   "hint": "Bảy nét, nét móc dài viết thứ năm."
+  }
+ ]
+}

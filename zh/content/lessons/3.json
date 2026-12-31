@@ -1,0 +1,341 @@
+{
+ "id": "3",
+ "title": "你家有几口人？",
+ "titlePy": "nǐ jiā yǒu jǐ kǒu rén",
+ "titleVi": "Gia đình và số đếm",
+ "goal": "Đếm từ 1 đến 99, nói về gia đình và tuổi.",
+ "scene": "Vương Minh hỏi thăm gia đình Lan.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你家有几口人？",
+   "py": "nǐ jiā yǒu jǐ kǒu rén",
+   "vi": "Nhà bạn có mấy người?"
+  },
+  {
+   "who": "B",
+   "zh": "我家有四口人。",
+   "py": "wǒ jiā yǒu sì kǒu rén",
+   "vi": "Nhà tôi có bốn người."
+  },
+  {
+   "who": "A",
+   "zh": "你家有什么人？",
+   "py": "nǐ jiā yǒu shén me rén",
+   "vi": "Nhà bạn có những ai?"
+  },
+  {
+   "who": "B",
+   "zh": "爸爸、妈妈、哥哥和我。",
+   "py": "bà ba mā ma gē ge hé wǒ",
+   "vi": "Bố, mẹ, anh trai và tôi."
+  },
+  {
+   "who": "A",
+   "zh": "你哥哥多大？",
+   "py": "nǐ gē ge duō dà",
+   "vi": "Anh trai bạn bao nhiêu tuổi?"
+  },
+  {
+   "who": "B",
+   "zh": "他二十八岁。",
+   "py": "tā èr shí bā suì",
+   "vi": "Anh ấy hai mươi tám tuổi."
+  }
+ ],
+ "words": [
+  {
+   "zh": "家",
+   "py": "jiā",
+   "hv": "gia",
+   "vi": "nhà, gia đình",
+   "ex": {
+    "zh": "我的家",
+    "py": "wǒ de jiā",
+    "vi": "nhà của tôi"
+   }
+  },
+  {
+   "zh": "有",
+   "py": "yǒu",
+   "hv": "hữu",
+   "vi": "có",
+   "ex": {
+    "zh": "我有哥哥。",
+    "py": "wǒ yǒu gē ge",
+    "vi": "Tôi có anh trai."
+   },
+   "note": "Phủ định là 没有 (méi yǒu), không nói 不有."
+  },
+  {
+   "zh": "几",
+   "py": "jǐ",
+   "hv": "kỷ",
+   "vi": "mấy",
+   "ex": {
+    "zh": "你家有几口人？",
+    "py": "nǐ jiā yǒu jǐ kǒu rén",
+    "vi": "Nhà bạn có mấy người?"
+   },
+   "note": "Dùng khi đoán số nhỏ, thường dưới 10."
+  },
+  {
+   "zh": "口",
+   "py": "kǒu",
+   "hv": "khẩu",
+   "vi": "(đếm số người trong nhà)",
+   "ex": {
+    "zh": "三口人",
+    "py": "sān kǒu rén",
+    "vi": "ba người trong nhà"
+   },
+   "note": "Giống \"nhân khẩu\" trong tiếng Việt."
+  },
+  {
+   "zh": "爸爸",
+   "py": "bà ba",
+   "vi": "bố",
+   "ex": {
+    "zh": "我爸爸是老师。",
+    "py": "wǒ bà ba shì lǎo shī",
+    "vi": "Bố tôi là giáo viên."
+   }
+  },
+  {
+   "zh": "妈妈",
+   "py": "mā ma",
+   "vi": "mẹ",
+   "ex": {
+    "zh": "妈妈很高兴。",
+    "py": "mā ma hěn gāo xìng",
+    "vi": "Mẹ rất vui."
+   }
+  },
+  {
+   "zh": "哥哥",
+   "py": "gē ge",
+   "hv": "ca ca",
+   "vi": "anh trai",
+   "ex": {
+    "zh": "他是我哥哥。",
+    "py": "tā shì wǒ gē ge",
+    "vi": "Anh ấy là anh trai tôi."
+   }
+  },
+  {
+   "zh": "和",
+   "py": "hé",
+   "hv": "hoà",
+   "vi": "và",
+   "ex": {
+    "zh": "你和我",
+    "py": "nǐ hé wǒ",
+    "vi": "bạn và tôi"
+   }
+  },
+  {
+   "zh": "多大",
+   "py": "duō dà",
+   "hv": "đa đại",
+   "vi": "bao nhiêu tuổi",
+   "ex": {
+    "zh": "你多大？",
+    "py": "nǐ duō dà",
+    "vi": "Bạn bao nhiêu tuổi?"
+   },
+   "note": "Hỏi người lớn tuổi thì dùng cách lịch sự hơn: 您多大年纪？"
+  },
+  {
+   "zh": "岁",
+   "py": "suì",
+   "hv": "tuế",
+   "vi": "tuổi",
+   "ex": {
+    "zh": "我三十岁。",
+    "py": "wǒ sān shí suì",
+    "vi": "Tôi ba mươi tuổi."
+   }
+  },
+  {
+   "zh": "一",
+   "py": "yī",
+   "hv": "nhất",
+   "vi": "một",
+   "group": "num"
+  },
+  {
+   "zh": "二",
+   "py": "èr",
+   "hv": "nhị",
+   "vi": "hai",
+   "group": "num"
+  },
+  {
+   "zh": "三",
+   "py": "sān",
+   "hv": "tam",
+   "vi": "ba",
+   "group": "num"
+  },
+  {
+   "zh": "四",
+   "py": "sì",
+   "hv": "tứ",
+   "vi": "bốn",
+   "group": "num"
+  },
+  {
+   "zh": "五",
+   "py": "wǔ",
+   "hv": "ngũ",
+   "vi": "năm",
+   "group": "num"
+  },
+  {
+   "zh": "六",
+   "py": "liù",
+   "hv": "lục",
+   "vi": "sáu",
+   "group": "num"
+  },
+  {
+   "zh": "七",
+   "py": "qī",
+   "hv": "thất",
+   "vi": "bảy",
+   "group": "num"
+  },
+  {
+   "zh": "八",
+   "py": "bā",
+   "hv": "bát",
+   "vi": "tám",
+   "group": "num"
+  },
+  {
+   "zh": "九",
+   "py": "jiǔ",
+   "hv": "cửu",
+   "vi": "chín",
+   "group": "num"
+  },
+  {
+   "zh": "十",
+   "py": "shí",
+   "hv": "thập",
+   "vi": "mười",
+   "group": "num"
+  }
+ ],
+ "grammar": {
+  "title": "Đếm số, và 有",
+  "body": [
+   "Đếm y như tiếng Việt: 十一 = mười một, 二十 = hai mươi, 二十八 = hai mươi tám. Biết 10 số đầu là đếm được đến 99.",
+   "Giữa số và danh từ phải có **lượng từ**: 三口人 (ba người trong nhà). Tiếng Việt cũng vậy: ba *con* mèo.",
+   "Nói tuổi không cần 是: 我三十岁."
+  ],
+  "examples": [
+   {
+    "zh": "我家有五口人。",
+    "py": "wǒ jiā yǒu wǔ kǒu rén",
+    "vi": "Nhà tôi có năm người."
+   },
+   {
+    "zh": "妈妈五十六岁。",
+    "py": "mā ma wǔ shí liù suì",
+    "vi": "Mẹ năm mươi sáu tuổi."
+   },
+   {
+    "zh": "我没有哥哥。",
+    "py": "wǒ méi yǒu gē ge",
+    "vi": "Tôi không có anh trai."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我家有四___人。",
+    "vi": "Nhà tôi có bốn người.",
+    "options": [
+     "口",
+     "岁",
+     "家"
+    ],
+    "answer": "口"
+   },
+   {
+    "q": "他___哥哥。",
+    "vi": "Anh ấy không có anh trai.",
+    "options": [
+     "没有",
+     "不有",
+     "不是有"
+    ],
+    "answer": "没有"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "家",
+    "有",
+    "四",
+    "口",
+    "人"
+   ],
+   "end": "。",
+   "vi": "Nhà tôi có bốn người."
+  },
+  {
+   "parts": [
+    "你",
+    "哥哥",
+    "多大"
+   ],
+   "end": "？",
+   "vi": "Anh trai bạn bao nhiêu tuổi?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我家有四口人。",
+   "py": "wǒ jiā yǒu sì kǒu rén",
+   "vi": "Nhà tôi có bốn người."
+  },
+  {
+   "zh": "爸爸、妈妈和我。",
+   "py": "bà ba mā ma hé wǒ",
+   "vi": "Bố, mẹ và tôi."
+  },
+  {
+   "zh": "他二十八岁。",
+   "py": "tā èr shí bā suì",
+   "vi": "Anh ấy hai mươi tám tuổi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "家",
+   "hint": "Mái nhà 宀 ở trên, 豕 (con lợn) ở dưới: có nhà, có lợn là thành gia đình."
+  },
+  {
+   "zh": "四",
+   "hint": "Khung vuông, hai nét bên trong, đóng khung sau cùng."
+  },
+  {
+   "zh": "八",
+   "hint": "Hai nét tách ra hai bên."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "2",
+ "title": "你是中国人吗？",
+ "titlePy": "nǐ shì zhōng guó rén ma",
+ "titleVi": "Bạn là người nước nào?",
+ "goal": "Nói mình là ai, người nước nào, và hỏi câu có/không.",
+ "scene": "Lan và Vương Minh hỏi thêm về nhau.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你是中国人吗？",
+   "py": "nǐ shì zhōng guó rén ma",
+   "vi": "Bạn là người Trung Quốc à?"
+  },
+  {
+   "who": "B",
+   "zh": "是，我是中国人。你呢？",
+   "py": "shì wǒ shì zhōng guó rén nǐ ne",
+   "vi": "Vâng, tôi là người Trung Quốc. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我是越南人。你是老师吗？",
+   "py": "wǒ shì yuè nán rén nǐ shì lǎo shī ma",
+   "vi": "Tôi là người Việt Nam. Bạn là giáo viên à?"
+  },
+  {
+   "who": "B",
+   "zh": "不是，我是学生。",
+   "py": "bú shì wǒ shì xué sheng",
+   "vi": "Không, tôi là sinh viên."
+  },
+  {
+   "who": "A",
+   "zh": "他是谁？",
+   "py": "tā shì shéi",
+   "vi": "Anh ấy là ai?"
+  },
+  {
+   "who": "B",
+   "zh": "他是我的老师。",
+   "py": "tā shì wǒ de lǎo shī",
+   "vi": "Anh ấy là thầy của tôi."
+  }
+ ],
+ "words": [
+  {
+   "zh": "是",
+   "py": "shì",
+   "hv": "thị",
+   "vi": "là; phải, đúng",
+   "ex": {
+    "zh": "我是阿兰。",
+    "py": "wǒ shì ā lán",
+    "vi": "Tôi là Lan."
+   }
+  },
+  {
+   "zh": "不",
+   "py": "bù",
+   "hv": "bất",
+   "vi": "không",
+   "ex": {
+    "zh": "我不高兴。",
+    "py": "wǒ bù gāo xìng",
+    "vi": "Tôi không vui."
+   },
+   "note": "Trước một thanh 4, 不 đổi sang thanh 2: 不是 đọc là bú shì."
+  },
+  {
+   "zh": "吗",
+   "py": "ma",
+   "vi": "…không? …à?",
+   "ex": {
+    "zh": "你好吗？",
+    "py": "nǐ hǎo ma",
+    "vi": "Bạn khoẻ không?"
+   }
+  },
+  {
+   "zh": "中国",
+   "py": "zhōng guó",
+   "hv": "Trung Quốc",
+   "vi": "Trung Quốc",
+   "ex": {
+    "zh": "我是中国人。",
+    "py": "wǒ shì zhōng guó rén",
+    "vi": "Tôi là người Trung Quốc."
+   }
+  },
+  {
+   "zh": "越南",
+   "py": "yuè nán",
+   "hv": "Việt Nam",
+   "vi": "Việt Nam",
+   "ex": {
+    "zh": "他是越南人。",
+    "py": "tā shì yuè nán rén",
+    "vi": "Anh ấy là người Việt Nam."
+   },
+   "note": "Chữ này ngoài danh sách HSK 1, nhưng người Việt dùng ngay từ ngày đầu."
+  },
+  {
+   "zh": "人",
+   "py": "rén",
+   "hv": "nhân",
+   "vi": "người",
+   "ex": {
+    "zh": "他是什么人？",
+    "py": "tā shì shén me rén",
+    "vi": "Anh ấy là người thế nào?"
+   }
+  },
+  {
+   "zh": "学生",
+   "py": "xué sheng",
+   "hv": "học sinh",
+   "vi": "học sinh, sinh viên",
+   "ex": {
+    "zh": "他也是学生。",
+    "py": "tā yě shì xué sheng",
+    "vi": "Anh ấy cũng là học sinh."
+   },
+   "note": "Rộng hơn tiếng Việt: sinh viên đại học cũng gọi là 学生."
+  },
+  {
+   "zh": "老师",
+   "py": "lǎo shī",
+   "hv": "lão sư",
+   "vi": "thầy, cô giáo",
+   "ex": {
+    "zh": "老师，您好！",
+    "py": "lǎo shī nín hǎo",
+    "vi": "Em chào thầy/cô ạ!"
+   },
+   "note": "老 ở đây không có nghĩa là già: cô giáo trẻ cũng là 老师."
+  },
+  {
+   "zh": "他",
+   "py": "tā",
+   "hv": "tha",
+   "vi": "anh ấy, ông ấy",
+   "ex": {
+    "zh": "他叫王明。",
+    "py": "tā jiào wáng míng",
+    "vi": "Anh ấy tên là Vương Minh."
+   },
+   "note": "她 (cô ấy) viết khác nhưng đọc giống hệt: tā."
+  },
+  {
+   "zh": "谁",
+   "py": "shéi",
+   "hv": "thuỳ",
+   "vi": "ai",
+   "ex": {
+    "zh": "谁是老师？",
+    "py": "shéi shì lǎo shī",
+    "vi": "Ai là giáo viên?"
+   }
+  },
+  {
+   "zh": "的",
+   "py": "de",
+   "hv": "đích",
+   "vi": "của",
+   "ex": {
+    "zh": "我的老师",
+    "py": "wǒ de lǎo shī",
+    "vi": "thầy giáo của tôi"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "Câu 是, câu hỏi 吗, và 的",
+  "body": [
+   "A 是 B = \"A là B\". Phủ định: thêm 不 vào trước 是.",
+   "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự câu giữ nguyên.",
+   "的 ngược với \"của\": người sở hữu đứng **trước**. 我的老师 = thầy của tôi."
+  ],
+  "examples": [
+   {
+    "zh": "我是学生。",
+    "py": "wǒ shì xué sheng",
+    "vi": "Tôi là học sinh."
+   },
+   {
+    "zh": "我不是老师。",
+    "py": "wǒ bú shì lǎo shī",
+    "vi": "Tôi không phải là giáo viên."
+   },
+   {
+    "zh": "他是你的老师吗？",
+    "py": "tā shì nǐ de lǎo shī ma",
+    "vi": "Ông ấy là thầy của bạn à?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你是学生___？",
+    "vi": "Bạn là học sinh à?",
+    "options": [
+     "吗",
+     "的",
+     "谁"
+    ],
+    "answer": "吗"
+   },
+   {
+    "q": "他是我___老师。",
+    "vi": "Ông ấy là thầy của tôi.",
+    "options": [
+     "的",
+     "吗",
+     "不"
+    ],
+    "answer": "的"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "不",
+    "是",
+    "老师"
+   ],
+   "end": "。",
+   "vi": "Tôi không phải là giáo viên."
+  },
+  {
+   "parts": [
+    "他",
+    "是",
+    "我",
+    "的",
+    "老师"
+   ],
+   "end": "。",
+   "vi": "Ông ấy là thầy của tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我是越南人。",
+   "py": "wǒ shì yuè nán rén",
+   "vi": "Tôi là người Việt Nam."
+  },
+  {
+   "zh": "你是中国人吗？",
+   "py": "nǐ shì zhōng guó rén ma",
+   "vi": "Bạn là người Trung Quốc à?"
+  },
+  {
+   "zh": "他是我的老师。",
+   "py": "tā shì wǒ de lǎo shī",
+   "vi": "Ông ấy là thầy của tôi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "人",
+   "hint": "Hai nét: phẩy rồi mác, như người đang bước."
+  },
+  {
+   "zh": "中",
+   "hint": "Khung vuông rồi một nét sổ xuyên giữa: ở giữa."
+  },
+  {
+   "zh": "不",
+   "hint": "Bốn nét, nét ngang trên viết trước."
+  }
+ ]
+}
