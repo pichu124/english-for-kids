@@ -10,6 +10,7 @@
  * A woman's voice reads everything; the man's lines in dialogues are made in a man's voice too ("line|m").
  * Single words are sent with their pinyin, so 长 or 觉 cannot be read the wrong way. The free tier allows about
  * 20 requests a minute, so 12 lines go into one request and are cut at the pauses.
+ * The lone syllables of the pronunciation pages are Gemini recordings of 31 Dec 2026, kept because they measured well.
  * Afterwards check the tones: scripts/zh-tones.mts.
  */
 import { createHash } from 'node:crypto';
@@ -55,8 +56,11 @@ function manifest() {
   writeFileSync(`${DIR}/manifest.json`, JSON.stringify({ lines }));
   return Object.keys(lines).length;
 }
+/** Said alone, the voice leaves tone 3 almost flat; learners need to hear it fall and rise. */
+const DIP = '(0%,+2%) (45%,-38%) (100%,+15%)';
 /** What Azure gets for a line: a word with its pinyin, or the plain sentence. */
-const said = (w) => (w.py && !w.py.some(([s]) => s === 'r') && /^[\u4e00-\u9fff]+$/.test(w.text) ? { text: w.text, ph: w.py.map(([s, t]) => `${s.replace(/ü/g, 'v')} ${t}`).join(' - ') } : w.text);
+const said = (w) => (w.py && !w.py.some(([s]) => s === 'r') && /^[\u4e00-\u9fff]+$/.test(w.text) ? { text: w.text, ph: w.py.map(([s, t]) => `${s.replace(/ü/g, 'v')} ${t}`).join(' - '), ...(w.py.length === 1 && w.py[0][1] === 3 ? { contour: DIP } : {}) } : w.text);
+
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const args = process.argv.slice(2);
