@@ -1,0 +1,334 @@
+{
+ "id": "9",
+ "level": 1,
+ "title": "饺子很好吃！",
+ "titlePy": "jiǎo zi hěn hǎo chī",
+ "titleVi": "Ở quán ăn",
+ "goal": "Gọi món, khen ngon và nói mình thích gì.",
+ "scene": "Lan và Vương Minh vào một quán ăn.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您好，我们要两个菜和一些饺子。",
+   "py": "nín hǎo wǒ men yào liǎng gè cài hé yì xiē jiǎo zi",
+   "vi": "Chào chị, cho chúng tôi hai món và ít sủi cảo."
+  },
+  {
+   "who": "B",
+   "zh": "你喜欢吃饺子吗？",
+   "py": "nǐ xǐ huan chī jiǎo zi ma",
+   "vi": "Bạn thích ăn sủi cảo à?"
+  },
+  {
+   "who": "A",
+   "zh": "喜欢，饺子和包子我都喜欢。",
+   "py": "xǐ huan jiǎo zi hé bāo zi wǒ dōu xǐ huan",
+   "vi": "Thích, sủi cảo với bánh bao tôi đều thích."
+  },
+  {
+   "who": "B",
+   "zh": "我还想要面条儿。",
+   "py": "wǒ hái xiǎng yào miàn tiáo r",
+   "vi": "Tôi còn muốn mì nữa."
+  },
+  {
+   "who": "A",
+   "zh": "好，请吃吧！",
+   "py": "hǎo qǐng chī ba",
+   "vi": "Được, mời bạn ăn đi!"
+  },
+  {
+   "who": "B",
+   "zh": "真好吃！我们明天再来吧。",
+   "py": "zhēn hǎo chī wǒ men míng tiān zài lái ba",
+   "vi": "Ngon thật! Mai mình lại đến nhé."
+  }
+ ],
+ "words": [
+  {
+   "zh": "喜欢",
+   "py": "xǐ huan",
+   "hv": "hỉ hoan",
+   "vi": "thích",
+   "ex": {
+    "zh": "我喜欢你。",
+    "py": "wǒ xǐ huan nǐ",
+    "vi": "Tôi thích bạn."
+   }
+  },
+  {
+   "zh": "都",
+   "py": "dōu",
+   "hv": "đô",
+   "vi": "đều",
+   "ex": {
+    "zh": "我们都是越南人。",
+    "py": "wǒ men dōu shì yuè nán rén",
+    "vi": "Chúng tôi đều là người Việt Nam."
+   },
+   "note": "都 luôn đứng sau chủ ngữ, trước động từ."
+  },
+  {
+   "zh": "还",
+   "py": "hái",
+   "hv": "hoàn",
+   "vi": "còn, vẫn",
+   "ex": {
+    "zh": "你还要什么？",
+    "py": "nǐ hái yào shén me",
+    "vi": "Bạn còn lấy gì nữa?"
+   }
+  },
+  {
+   "zh": "饺子",
+   "py": "jiǎo zi",
+   "hv": "giảo tử",
+   "vi": "sủi cảo",
+   "ex": {
+    "zh": "我妈妈的饺子很好吃。",
+    "py": "wǒ mā ma de jiǎo zi hěn hǎo chī",
+    "vi": "Sủi cảo mẹ tôi làm rất ngon."
+   }
+  },
+  {
+   "zh": "包子",
+   "py": "bāo zi",
+   "hv": "bao tử",
+   "vi": "bánh bao",
+   "ex": {
+    "zh": "一个包子两块钱。",
+    "py": "yí gè bāo zi liǎng kuài qián",
+    "vi": "Một cái bánh bao hai tệ."
+   }
+  },
+  {
+   "zh": "面条儿",
+   "py": "miàn tiáo r",
+   "hv": "diện điều",
+   "vi": "mì sợi",
+   "ex": {
+    "zh": "他喜欢吃面条儿。",
+    "py": "tā xǐ huan chī miàn tiáo r",
+    "vi": "Anh ấy thích ăn mì."
+   }
+  },
+  {
+   "zh": "好吃",
+   "py": "hǎo chī",
+   "hv": "hảo ngật",
+   "vi": "ngon (đồ ăn)",
+   "ex": {
+    "zh": "这个菜很好吃。",
+    "py": "zhè gè cài hěn hǎo chī",
+    "vi": "Món này rất ngon."
+   },
+   "note": "Đồ uống ngon thì nói 好喝."
+  },
+  {
+   "zh": "请",
+   "py": "qǐng",
+   "hv": "thỉnh",
+   "vi": "mời; xin, làm ơn",
+   "ex": {
+    "zh": "请坐！",
+    "py": "qǐng zuò",
+    "vi": "Mời ngồi!"
+   }
+  },
+  {
+   "zh": "坐",
+   "py": "zuò",
+   "hv": "toạ",
+   "vi": "ngồi; đi (xe, máy bay)",
+   "ex": {
+    "zh": "坐这儿吧。",
+    "py": "zuò zhè r ba",
+    "vi": "Ngồi đây đi."
+   }
+  },
+  {
+   "zh": "这儿",
+   "py": "zhè r",
+   "vi": "đây, ở đây",
+   "ex": {
+    "zh": "这儿有茶。",
+    "py": "zhè r yǒu chá",
+    "vi": "Ở đây có trà."
+   }
+  },
+  {
+   "zh": "吧",
+   "py": "ba",
+   "vi": "(rủ rê, đề nghị) đi, nhé",
+   "ex": {
+    "zh": "我们吃饭吧。",
+    "py": "wǒ men chī fàn ba",
+    "vi": "Mình ăn cơm đi."
+   }
+  },
+  {
+   "zh": "真",
+   "py": "zhēn",
+   "hv": "chân",
+   "vi": "thật là",
+   "ex": {
+    "zh": "真好！",
+    "py": "zhēn hǎo",
+    "vi": "Tốt thật!"
+   }
+  },
+  {
+   "zh": "来",
+   "py": "lái",
+   "hv": "lai",
+   "vi": "đến, lại đây",
+   "ex": {
+    "zh": "你来我家吧。",
+    "py": "nǐ lái wǒ jiā ba",
+    "vi": "Bạn đến nhà tôi đi."
+   }
+  },
+  {
+   "zh": "店",
+   "py": "diàn",
+   "hv": "điếm",
+   "vi": "cửa hàng, quán",
+   "ex": {
+    "zh": "这个店很大。",
+    "py": "zhè gè diàn hěn dà",
+    "vi": "Quán này rất lớn."
+   }
+  },
+  {
+   "zh": "饭店",
+   "py": "fàn diàn",
+   "hv": "phạn điếm",
+   "vi": "nhà hàng; khách sạn",
+   "ex": {
+    "zh": "这个饭店的菜很好吃。",
+    "py": "zhè gè fàn diàn de cài hěn hǎo chī",
+    "vi": "Món của nhà hàng này rất ngon."
+   }
+  },
+  {
+   "zh": "一些",
+   "py": "yì xiē",
+   "hv": "nhất ta",
+   "vi": "một ít, một số",
+   "ex": {
+    "zh": "我要一些水果。",
+    "py": "wǒ yào yì xiē shuǐ guǒ",
+    "vi": "Tôi lấy một ít hoa quả."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "都 và 还",
+  "body": [
+   "**都** (đều) gom những thứ đứng **trước** nó: 饺子和包子我都喜欢.",
+   "**还** (còn, vẫn) đứng trước động từ: 我还要一个 = tôi lấy thêm một cái."
+  ],
+  "examples": [
+   {
+    "zh": "他们都来。",
+    "py": "tā men dōu lái",
+    "vi": "Họ đều đến."
+   },
+   {
+    "zh": "你还想吃什么？",
+    "py": "nǐ hái xiǎng chī shén me",
+    "vi": "Bạn còn muốn ăn gì nữa?"
+   },
+   {
+    "zh": "我们去吃饭吧！",
+    "py": "wǒ men qù chī fàn ba",
+    "vi": "Mình đi ăn đi!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "茶和水我___喝。",
+    "options": [
+     "都",
+     "还",
+     "吧"
+    ],
+    "answer": "都",
+    "vi": "Trà và nước tôi đều uống."
+   },
+   {
+    "q": "我们去饭店___！",
+    "options": [
+     "吧",
+     "呢",
+     "吗"
+    ],
+    "answer": "吧",
+    "vi": "Mình đi nhà hàng đi!"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我们",
+    "都",
+    "喜欢",
+    "饺子"
+   ],
+   "end": "。",
+   "vi": "Chúng tôi đều thích sủi cảo."
+  },
+  {
+   "parts": [
+    "你",
+    "还",
+    "要",
+    "什么"
+   ],
+   "end": "？",
+   "vi": "Bạn còn lấy gì nữa?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你喜欢吃饺子吗？",
+   "py": "nǐ xǐ huan chī jiǎo zi ma",
+   "vi": "Bạn thích ăn sủi cảo à?"
+  },
+  {
+   "zh": "我还想要面条儿。",
+   "py": "wǒ hái xiǎng yào miàn tiáo r",
+   "vi": "Tôi còn muốn mì nữa."
+  },
+  {
+   "zh": "真好吃！我们明天再来吧。",
+   "py": "zhēn hǎo chī wǒ men míng tiān zài lái ba",
+   "vi": "Ngon thật! Mai mình lại đến nhé."
+  }
+ ],
+ "write": [
+  {
+   "zh": "吃",
+   "hint": "Miệng 口 ở bên trái."
+  },
+  {
+   "zh": "来",
+   "hint": "Bảy nét, nét sổ giữa viết sau hai chấm và nét ngang dài."
+  },
+  {
+   "zh": "店",
+   "hint": "Mái nhà 广, bên trong là 占."
+  }
+ ]
+}

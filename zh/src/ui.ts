@@ -12,6 +12,7 @@ const ICONS = {
   close: '<path d="m6 6 12 12M18 6 6 18" fill="none"/>',
   next: '<path d="M9.5 5.5 16 12l-6.5 6.5" fill="none"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5" fill="none"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6" fill="none"/><path d="m15 15 5 5" fill="none"/>',
   gear: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9" fill="none"/><circle cx="15" cy="7" r="2" fill="none"/><circle cx="9" cy="17" r="2" fill="none"/>',
 } as const;
 export const icon = (n: keyof typeof ICONS) => fromHTML<SVGElement>(`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`);
@@ -28,7 +29,14 @@ export function hanzi(zh: string, py: string, cls = ''): HTMLElement {
   let i = 0;
   const out: HTMLElement[] = [];
   for (const c of zh) {
-    if (!isHan(c)) { out.push(h('span', { class: 'pu' }, c)); continue; }
+    if (!isHan(c)) {
+      // punctuation stays with the character before it, never alone at the start of a line
+      const pu = h('span', { class: 'pu' }, c), last = out[out.length - 1] as HTMLElement | undefined;
+      if (!last) out.push(pu);
+      else if (last.classList.contains('nb')) last.append(pu);
+      else { out.pop(); out.push(h('span', { class: 'nb' }, last, pu)); }
+      continue;
+    }
     const s = syl[i++] ?? '';
     out.push(h('span', { class: `ch t${toneOf(s)}` }, h('i', { lang: 'zh-Latn' }, s), h('b', { lang: 'zh-CN' }, c)));
   }
@@ -64,8 +72,8 @@ export type Question = {
 };
 export type QuizResult = { right: number; total: number; byKey: Record<string, boolean> };
 
-/** One question at a time. A missed question comes back at the end; only the first try counts for the result. */
-export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) => void, progress?: (part: number) => void): void {
+/** One question at a time (`test`: no second try). A missed question comes back at the end; only the first try counts for the result. */
+export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) => void, progress?: (part: number) => void, test = false): void {
   const queue = list.map((q) => ({ q, again: false }));
   const res: QuizResult = { right: 0, total: list.length, byKey: {} };
   let n = 0;
@@ -86,10 +94,10 @@ export function quiz(host: HTMLElement, list: Question[], done: (r: QuizResult) 
       answered = true;
       const ok = v === q.answer;
       if (!again) { if (ok) res.right++; if (q.key) res.byKey[q.key] = ok; }
-      if (!ok) queue.push({ q, again: true });
+      if (!ok && !test) queue.push({ q, again: true });
       for (const [i, el] of opts.entries()) { el.disabled = true; if (q.options[i].value === q.answer) el.classList.add('good'); }
       if (!ok) b.classList.add('miss');
-      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, ok ? 'Đúng rồi.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
+      foot.append(h('div', { class: `verdict ${ok ? 'good' : 'miss'}` }, h('strong', {}, ok ? 'Đúng rồi.' : test ? 'Chưa đúng.' : 'Chưa đúng, câu này sẽ quay lại.'), q.why ? h('div', {}, q.why()) : null), btn('Tiếp', show, 'main'));
       foot.querySelector('button')?.focus({ preventScroll: true });
       foot.scrollIntoView({ block: 'nearest' });
       if (q.audio && !ok) void say(q.audio);

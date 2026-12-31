@@ -216,12 +216,14 @@ Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả
 - **Không bao giờ báo “sai”**: lần 1 chưa khớp thì Bix nói “Try again!”; lần 2 thì “Good try! Let's go on.” rồi sang từ khác.
 - Khi máy không thu được giọng (trình duyệt không hỗ trợ, chưa cấp quyền micro, mất mạng), sẽ hiện 2 nút nhỏ cho bố mẹ: **“✓ Bé nói đúng”** / **“↻ Thử lại”**. Khi máy nghe ra từ khác, 2 nút này cũng hiện để bố mẹ chấm lại.
 
-## App tiếng Trung cho người lớn (`zh/`, bản thử)
+## App tiếng Trung cho người lớn (`zh/`)
 
 App riêng, chung kho mã và chung lần build: `npm run build` tạo thêm `dist/zh/`, nên lệnh cập nhật VPS như cũ là có, mở ở `<tên miền>/zh/`. App của bé không có link sang đây; tiến độ và bộ nhớ offline của hai app tách riêng. Thiết kế: `docs/superpowers/specs/2026-12-31-tieng-trung-ban-thu-design.md`.
 
 - Chạy thử: `npm run dev:zh`. Kiểm thử: `tests/zh.test.ts`, `tests/e2e/zh.mjs` (cần `npm run build` trước).
-- Thêm bài: sửa `zh/content/lessons/*.json` (pinyin mỗi chữ một âm, cách nhau dấu cách). Sau đó chạy `scripts/zh-assets.py` (font, nét chữ) và `scripts/zh-voice.mjs` (giọng đọc). Test báo nếu thiếu.
+- Nội dung: 5 bài phát âm, 21 bài HSK 1 và 13 bài HSK 2 (đủ 491 từ của hai cấp, thêm vài tên riêng). Bài 1 đến 5 là JSON viết tay; từ bài 6, sửa `zh/content/src/hsk1.txt`, `hsk2.txt` rồi chạy `python3 scripts/zh-lessons.py --check` (tự ghép pinyin, báo chữ dùng trước khi dạy; cách ghi nằm đầu script).
+- Thêm hoặc sửa bài xong thì chạy `scripts/zh-assets.py` (font, nét chữ) và `node scripts/zh-voice.mjs` (giọng Azure, chỉ thu câu còn thiếu). Test báo nếu thiếu.
+- Tra từ: `zh/src/dict.ts`. Bài kiểm tra trình độ: `zh/src/level.ts`. Giọng đọc không tải hết lúc cài: mở bài nào lưu bài đó, hoặc tải hết trong Cài đặt.
 - `scripts/zh-tones.mts` đo thanh điệu các bản thu một âm.
 - Phần Nói chỉ kiểm tra âm, không chấm thanh. Thanh xem ở mục Soi giọng, tính ngay trên máy.
 

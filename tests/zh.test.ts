@@ -2,11 +2,12 @@
 // @ts-expect-error node types are not part of the app's setup
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { allLines, bestMatch, digitsToHan, hanOf, lessons, matchSpoken, plainPy, sounds, toneOf, toneSets, withTone, words } from '../zh/src/content';
+import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpoken, plainPy, search, sounds, toneOf, toneSets, withTone, wordOf, words } from '../zh/src/content';
 import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
-import { sanitize } from '../zh/src/store';
+import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
+import { addDays, get, known, reset, sanitize } from '../zh/src/store';
 // @ts-expect-error a plain script without types
-import { fileFor, wanted } from '../scripts/zh-voice.mjs';
+import { address, fileFor, wanted } from '../scripts/zh-voice.mjs';
 
 const SYL = /^(b|p|m|f|d|t|n|l|g|k|h|j|q|x|zh|ch|sh|r|z|c|s|y|w)?(a|o|e|i|u|ü|ai|ei|ao|ou|an|en|ang|eng|er|ong|ia|ie|iao|iu|ian|in|iang|ing|iong|ua|uo|uai|ui|uan|un|uang|ue|üe)$|^r$/;
 
@@ -22,16 +23,16 @@ describe('content', () => {
     for (const l of allLines) {
       const c = hanOf(l.zh), s = l.py.split(' ');
       c.forEach((x, i) => {
-        if (x === '不' && c[i + 1] && toneOf(s[i + 1]) === 4) expect(s[i], l.zh).toBe('bú');
-        if (x === '一' && c[i + 1] === '点') expect(s[i], l.zh).toBe('yì');
+        if (x === '不' && c[i + 1] && l.zh.includes(x + c[i + 1]) && toneOf(s[i + 1]) === 4) expect(s[i], l.zh).toBe('bú');
+        if (x === '一' && c[i + 1] === '点' && c[i - 1] !== '十') expect(s[i], l.zh).toBe('yì');
         if (x === '一' && c[i + 1] === '个') expect(s[i], l.zh).toBe('yí');
       });
     }
   });
   it('uses only characters already taught', () => {
-    const seen = new Set('您阿兰王明没');
+    const seen = new Set('您阿兰王明没李小美了');
     for (const l of lessons) {
-      l.words.forEach((w) => hanOf(w.zh).forEach((c) => seen.add(c)));
+      [...l.words, ...(l.extra ?? [])].forEach((w) => hanOf(w.zh).forEach((c) => seen.add(c)));
       const lines = [...l.dialogue.map((d) => d.zh), ...l.words.flatMap((w) => (w.ex ? [w.ex.zh] : [])), ...l.grammar.examples.map((e) => e.zh), ...l.speak.map((e) => e.zh), ...l.order.map((o) => o.parts.join('')), ...l.grammar.quiz.flatMap((q) => q.options)];
       for (const x of lines) for (const c of hanOf(x)) expect(seen.has(c), `bài ${l.id}: ${c} trong ${x}`).toBe(true);
     }
@@ -52,9 +53,51 @@ describe('content', () => {
   });
   it('has a recording for every line, and no stray files', () => {
     const lines = JSON.parse(readFileSync('zh/public/audio/manifest.json', 'utf8')).lines;
-    const missing = (wanted() as { key: string }[]).filter((w) => lines[w.key] !== fileFor(w.key) || !existsSync(`zh/public/audio/${fileFor(w.key)}`));
+    const missing = (wanted() as { key: string }[]).filter((w) => !existsSync(`zh/public/audio/${fileFor(w.key)}`) || lines[w.key] !== address(w.key));
     expect(missing.map((w) => w.key)).toEqual([]);
     expect(readdirSync('zh/public/audio').filter((f: string) => f.endsWith('.mp3')).length).toBe(Object.keys(lines).length);
+  });
+});
+
+describe('dictionary', () => {
+  const first = (q: string) => search(q).words[0]?.zh;
+  it('finds a word by characters, pinyin, Vietnamese and Hán Việt, accents or not', () => {
+    expect(first('医院')).toBe('医院');
+    for (const q of ['yīyuàn', 'yi yuan', 'yiyuan', 'bệnh viện', 'benh vien', 'y viện']) expect(search(q).words.slice(0, 3).map((w) => w.zh), q).toContain('医院');
+    expect(first('mua')).toBe('买');
+    expect(first('bán')).toBe('卖');
+    expect(first('đường')).toBe('路');
+    expect(search('nǚ').words.map((w) => w.zh)).toContain('女');
+  });
+  it('shows sentences, and nothing for nonsense', () => {
+    expect(search('医院').lines.length).toBeGreaterThan(1);
+    expect(search('医院').lines.every((l) => l.zh.includes('医院'))).toBe(true);
+    for (const q of ['', '  ', 'zzzz', '(', '\\']) expect(search(q)).toEqual({ words: [], lines: [] });
+  });
+  it('keeps look-alike answers out of one question', () => {
+    const w = (zh: string) => wordOf(zh)!;
+    expect([confusable(w('这儿'), w('这里')), confusable(w('他'), w('她')), confusable(w('外边'), w('外面')), confusable(w('猫'), w('狗'))]).toEqual([true, true, true, false]);
+  });
+});
+
+describe('placement test', () => {
+  it('covers every lesson once, with four answerable questions a group', () => {
+    expect(GROUPS.flat().map((l) => l.id)).toEqual(lessons.map((l) => l.id));
+    for (const g of GROUPS) for (let i = 0; i < 20; i++) {
+      const qs = groupQuestions(g);
+      expect(qs.length).toBe(NEED + 1);
+      for (const q of qs) { const v = q.options.map((o) => o.value); expect(new Set(v).size).toBe(5); expect(v).toContain(q.answer); }
+    }
+  });
+  it('spreads known words over the coming weeks and keeps earlier progress', () => {
+    reset();
+    get().cards['你'] = { box: 2, due: '2026-01-01' };
+    known(['1', '2'], lessons.slice(0, 2).flatMap((l) => l.words.map((w) => w.zh)));
+    expect(get().cards['你'].box).toBe(2);
+    expect(get().done).toEqual({ 'bai-1': 1, 'bai-2': 1 });
+    const dues = Object.values(get().cards).map((c) => c.due);
+    expect(dues.filter((d) => d === addDays(3)).length).toBe(12);
+    reset();
   });
 });
 

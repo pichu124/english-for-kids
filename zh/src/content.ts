@@ -2,10 +2,12 @@
 export type Line = { zh: string; py: string; vi: string };
 export type Word = { zh: string; py: string; hv?: string; vi: string; ex?: Line; note?: string; group?: 'num' };
 export type Lesson = {
-  id: string; title: string; titlePy: string; titleVi: string; goal: string; scene: string;
+  id: string; level?: 1 | 2; title: string; titlePy: string; titleVi: string; goal: string; scene: string;
   cast: Record<string, { name: string; v: 'm' | 'f' }>;
   dialogue: (Line & { who: string })[];
   words: Word[];
+  /** Helper words of the dialogue and examples, explained but not taught. */
+  extra?: Word[];
   grammar: { title: string; body: string[]; examples: Line[]; quiz: { q: string; vi?: string; options: string[]; answer: string; plain?: boolean }[] };
   order: { parts: string[]; end: string; vi: string; alt?: string[] }[];
   speak: Line[];
@@ -31,6 +33,7 @@ import tones from '../content/tones.json';
 export const toneSets: Record<string, string> = tones;
 
 export const words: (Word & { lesson: string })[] = lessons.flatMap((l) => l.words.map((w) => ({ ...w, lesson: l.id })));
+export const levels = [1, 2].map((n) => ({ n, lessons: lessons.filter((l) => (l.level ?? 1) === n) }));
 export const wordOf = (zh: string) => words.find((w) => w.zh === zh);
 
 export const isHan = (c: string) => /[\u4e00-\u9fff]/.test(c);
@@ -52,6 +55,41 @@ export function withTone(syl: string, tone: number): string {
   if (at < 0) at = Math.max(...[...vowels].map((v) => syl.lastIndexOf(v)));
   if (at < 0) return syl;
   return syl.slice(0, at) + ACCENT[vowels.indexOf(syl[at])][tone - 1] + syl.slice(at + 1);
+}
+
+/** Lower case, no accents: how people type when they search. */
+export const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().trim();
+const glosses = (s: string) => s.replace(/\([^)]*\)/g, '').split(/[;,]/).map((x) => x.trim()).filter(Boolean);
+/** Two words a learner cannot tell apart in a question: same sound, or one meaning inside the other (这儿, 这里). */
+export const confusable = (a: Word, b: Word) =>
+  a.zh === b.zh || a.py === b.py || glosses(a.vi).some((x) => glosses(b.vi).some((y) => ` ${x} `.includes(` ${y} `) || ` ${y} `.includes(` ${x} `)));
+
+export type Found = { words: ((Word & { lesson: string; score: number }))[]; lines: (Line & { lesson: string })[] };
+const extras = lessons.flatMap((l) => (l.extra ?? []).map((w) => ({ ...w, lesson: l.id }))).filter((w, i, all) => !words.some((x) => x.zh === w.zh) && all.findIndex((x) => x.zh === w.zh) === i);
+const index = [...words, ...extras].map((w) => ({ w, py: fold(w.py).replace(/ /g, ''), vi: fold(w.vi), hv: fold(w.hv ?? '') }));
+/** The dictionary: characters, pinyin (with or without tones and spaces), Vietnamese or Hán Việt (with or without accents). */
+export function search(text: string): Found {
+  const raw = text.trim().toLowerCase(), q = fold(text), tight = q.replace(/ /g, '');
+  if (!q) return { words: [], lines: [] };
+  const zh = hanOf(raw).join('');
+  const word = (s: string) => ` ${s.replace(/[^a-z0-9]+/g, ' ')} `.includes(` ${q} `);
+  const found = index.map(({ w, py, vi, hv }) => {
+    let score = 0;
+    if (zh) score = w.zh === zh ? 9 : w.zh.includes(zh) ? 6 : zh.includes(w.zh) ? 4 : 0;
+    else {
+      if (word(vi)) score = glosses(w.vi).some((g) => fold(g) === q) ? 8 : 5;
+      if (py === tight) score = Math.max(score, 7);
+      else if (tight.length > 1 && py.startsWith(tight)) score = Math.max(score, 3);
+      if (hv === q) score = Math.max(score, 6); else if (word(hv)) score = Math.max(score, 3);
+      // what was typed with its accents beats the same letters without
+      if (score && raw !== q && ` ${w.vi} ${w.hv ?? ''} ${w.py} ${w.py.replace(/ /g, '')} `.toLowerCase().includes(raw)) score += 5;
+    }
+    return { ...w, score };
+  }).filter((w) => w.score).sort((a, b) => b.score - a.score || a.zh.length - b.zh.length).slice(0, 30);
+  const key = zh || found[0]?.zh;
+  const seen = new Set<string>();
+  const lines = key ? lessons.flatMap((l) => [...l.dialogue, ...l.grammar.examples, ...l.words.flatMap((w) => (w.ex ? [w.ex] : []))].map((x) => ({ zh: x.zh, py: x.py, vi: x.vi, lesson: l.id }))).filter((x) => x.zh.includes(key) && !seen.has(x.zh) && seen.add(x.zh)).slice(0, 8) : [];
+  return { words: found, lines };
 }
 
 /** Every line with its pinyin (for the speaking check). */

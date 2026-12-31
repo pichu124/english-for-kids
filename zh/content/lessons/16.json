@@ -1,0 +1,350 @@
+{
+ "id": "16",
+ "level": 1,
+ "title": "你会说汉语吗？",
+ "titlePy": "nǐ huì shuō hàn yǔ ma",
+ "titleVi": "Học tiếng Trung",
+ "goal": "Nói mình biết làm gì và đang học gì.",
+ "scene": "Một bạn Trung Quốc bắt chuyện với Lan.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你会说汉语吗？",
+   "py": "nǐ huì shuō hàn yǔ ma",
+   "vi": "Bạn biết nói tiếng Trung không?"
+  },
+  {
+   "who": "B",
+   "zh": "会一点儿，我在学习汉语。",
+   "py": "huì yì diǎn r wǒ zài xué xí hàn yǔ",
+   "vi": "Biết một chút, tôi đang học tiếng Trung."
+  },
+  {
+   "who": "A",
+   "zh": "你会写汉字吗？",
+   "py": "nǐ huì xiě hàn zì ma",
+   "vi": "Bạn biết viết chữ Hán không?"
+  },
+  {
+   "who": "B",
+   "zh": "我会读，但是不会写。",
+   "py": "wǒ huì dú dàn shì bú huì xiě",
+   "vi": "Tôi biết đọc nhưng không biết viết."
+  },
+  {
+   "who": "A",
+   "zh": "你们星期几上课？",
+   "py": "nǐ men xīng qī jǐ shàng kè",
+   "vi": "Các bạn học vào thứ mấy?"
+  },
+  {
+   "who": "B",
+   "zh": "星期二和星期四。下课后我和同学去喝茶。",
+   "py": "xīng qī èr hé xīng qī sì xià kè hòu wǒ hé tóng xué qù hē chá",
+   "vi": "Thứ ba và thứ năm. Tan học tôi với bạn học đi uống trà."
+  }
+ ],
+ "words": [
+  {
+   "zh": "学",
+   "py": "xué",
+   "hv": "học",
+   "vi": "học",
+   "ex": {
+    "zh": "我想学做饭。",
+    "py": "wǒ xiǎng xué zuò fàn",
+    "vi": "Tôi muốn học nấu ăn."
+   }
+  },
+  {
+   "zh": "学习",
+   "py": "xué xí",
+   "hv": "học tập",
+   "vi": "học tập",
+   "ex": {
+    "zh": "他学习很好。",
+    "py": "tā xué xí hěn hǎo",
+    "vi": "Anh ấy học rất giỏi."
+   }
+  },
+  {
+   "zh": "汉语",
+   "py": "hàn yǔ",
+   "hv": "Hán ngữ",
+   "vi": "tiếng Trung (Hán ngữ)",
+   "ex": {
+    "zh": "汉语很好听。",
+    "py": "hàn yǔ hěn hǎo tīng",
+    "vi": "Tiếng Trung nghe rất hay."
+   }
+  },
+  {
+   "zh": "汉字",
+   "py": "hàn zì",
+   "hv": "Hán tự",
+   "vi": "chữ Hán",
+   "ex": {
+    "zh": "这个汉字怎么读？",
+    "py": "zhè gè hàn zì zěn me dú",
+    "vi": "Chữ Hán này đọc thế nào?"
+   }
+  },
+  {
+   "zh": "中文",
+   "py": "zhōng wén",
+   "hv": "Trung văn",
+   "vi": "tiếng Trung",
+   "ex": {
+    "zh": "你的中文真好！",
+    "py": "nǐ de zhōng wén zhēn hǎo",
+    "vi": "Tiếng Trung của bạn giỏi thật!"
+   }
+  },
+  {
+   "zh": "好听",
+   "py": "hǎo tīng",
+   "hv": "hảo thính",
+   "vi": "hay, êm tai",
+   "ex": {
+    "zh": "你的名字很好听。",
+    "py": "nǐ de míng zi hěn hǎo tīng",
+    "vi": "Tên bạn nghe rất hay."
+   }
+  },
+  {
+   "zh": "会",
+   "py": "huì",
+   "hv": "hội",
+   "vi": "biết (do học); sẽ",
+   "ex": {
+    "zh": "我不会做饭。",
+    "py": "wǒ bú huì zuò fàn",
+    "vi": "Tôi không biết nấu ăn."
+   },
+   "note": "会 là biết làm vì đã học. 认识 là quen ai, 知道 là biết một chuyện."
+  },
+  {
+   "zh": "说话",
+   "py": "shuō huà",
+   "hv": "thuyết thoại",
+   "vi": "nói chuyện",
+   "ex": {
+    "zh": "不要说话。",
+    "py": "bú yào shuō huà",
+    "vi": "Đừng nói chuyện."
+   }
+  },
+  {
+   "zh": "听",
+   "py": "tīng",
+   "hv": "thính",
+   "vi": "nghe",
+   "ex": {
+    "zh": "请听老师说。",
+    "py": "qǐng tīng lǎo shī shuō",
+    "vi": "Hãy nghe thầy cô nói."
+   }
+  },
+  {
+   "zh": "读",
+   "py": "dú",
+   "hv": "độc",
+   "vi": "đọc",
+   "ex": {
+    "zh": "请大家读书。",
+    "py": "qǐng dà jiā dú shū",
+    "vi": "Mời cả lớp đọc bài."
+   }
+  },
+  {
+   "zh": "读书",
+   "py": "dú shū",
+   "hv": "độc thư",
+   "vi": "đọc sách; đi học",
+   "ex": {
+    "zh": "他在大学读书。",
+    "py": "tā zài dà xué dú shū",
+    "vi": "Anh ấy học đại học."
+   }
+  },
+  {
+   "zh": "课",
+   "py": "kè",
+   "hv": "khoá",
+   "vi": "tiết học, bài học",
+   "ex": {
+    "zh": "今天有几节课？",
+    "py": "jīn tiān yǒu jǐ jié kè",
+    "vi": "Hôm nay có mấy tiết?"
+   }
+  },
+  {
+   "zh": "上课",
+   "py": "shàng kè",
+   "hv": "thượng khoá",
+   "vi": "vào học, lên lớp",
+   "ex": {
+    "zh": "八点上课。",
+    "py": "bā diǎn shàng kè",
+    "vi": "Tám giờ vào học."
+   }
+  },
+  {
+   "zh": "下课",
+   "py": "xià kè",
+   "hv": "hạ khoá",
+   "vi": "tan học",
+   "ex": {
+    "zh": "下课了！",
+    "py": "xià kè le",
+    "vi": "Tan học rồi!"
+   }
+  },
+  {
+   "zh": "上学",
+   "py": "shàng xué",
+   "hv": "thượng học",
+   "vi": "đi học",
+   "ex": {
+    "zh": "孩子去上学了。",
+    "py": "hái zi qù shàng xué le",
+    "vi": "Con đi học rồi."
+   }
+  },
+  {
+   "zh": "同学",
+   "py": "tóng xué",
+   "hv": "đồng học",
+   "vi": "bạn cùng lớp",
+   "ex": {
+    "zh": "他是我的同学。",
+    "py": "tā shì wǒ de tóng xué",
+    "vi": "Anh ấy là bạn cùng lớp tôi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "越南语",
+   "py": "yuè nán yǔ",
+   "hv": "Việt Nam ngữ",
+   "vi": "tiếng Việt"
+  },
+  {
+   "zh": "节",
+   "py": "jié",
+   "hv": "tiết",
+   "vi": "tiết (học)"
+  }
+ ],
+ "grammar": {
+  "title": "会 và 在 trước động từ",
+  "body": [
+   "**会** + động từ: biết làm vì đã học. 我会说汉语. Phủ định: 不会.",
+   "Đang làm gì: **在** + động từ. 我在学习 = tôi đang học."
+  ],
+  "examples": [
+   {
+    "zh": "你会说越南语吗？",
+    "py": "nǐ huì shuō yuè nán yǔ ma",
+    "vi": "Bạn biết nói tiếng Việt không?"
+   },
+   {
+    "zh": "他在写汉字。",
+    "py": "tā zài xiě hàn zì",
+    "vi": "Anh ấy đang viết chữ Hán."
+   },
+   {
+    "zh": "我女儿会读中文。",
+    "py": "wǒ nǚ ér huì dú zhōng wén",
+    "vi": "Con gái tôi biết đọc tiếng Trung."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我不___写汉字。",
+    "options": [
+     "会",
+     "有",
+     "是"
+    ],
+    "answer": "会",
+    "vi": "Tôi không biết viết chữ Hán."
+   },
+   {
+    "q": "他们___上课。",
+    "options": [
+     "在",
+     "会",
+     "想"
+    ],
+    "answer": "在",
+    "vi": "Họ đang học."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "会",
+    "说",
+    "汉语",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Bạn biết nói tiếng Trung không?"
+  },
+  {
+   "parts": [
+    "我",
+    "在",
+    "学习",
+    "汉字"
+   ],
+   "end": "。",
+   "vi": "Tôi đang học chữ Hán."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你会说汉语吗？",
+   "py": "nǐ huì shuō hàn yǔ ma",
+   "vi": "Bạn biết nói tiếng Trung không?"
+  },
+  {
+   "zh": "会一点儿，我在学习汉语。",
+   "py": "huì yì diǎn r wǒ zài xué xí hàn yǔ",
+   "vi": "Biết một chút, tôi đang học tiếng Trung."
+  },
+  {
+   "zh": "你会写汉字吗？",
+   "py": "nǐ huì xiě hàn zì ma",
+   "vi": "Bạn biết viết chữ Hán không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "会",
+   "hint": "人 trên 云: người tụ lại."
+  },
+  {
+   "zh": "语",
+   "hint": "Bộ 讠 (lời nói) bên trái."
+  },
+  {
+   "zh": "文",
+   "hint": "Chấm, ngang, rồi hai nét chéo."
+  }
+ ]
+}

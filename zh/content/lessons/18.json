@@ -1,0 +1,339 @@
+{
+ "id": "18",
+ "level": 1,
+ "title": "你喜欢唱歌吗？",
+ "titlePy": "nǐ xǐ huan chàng gē ma",
+ "titleVi": "Rảnh rỗi làm gì",
+ "goal": "Nói về sở thích và lúc rảnh.",
+ "scene": "Cuối tuần, hai người nói chuyện phiếm.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "休息的时候你喜欢做什么？",
+   "py": "xiū xi de shí hou nǐ xǐ huan zuò shén me",
+   "vi": "Lúc nghỉ bạn thích làm gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我喜欢听歌，有时候也唱歌。",
+   "py": "wǒ xǐ huan tīng gē yǒu shí hou yě chàng gē",
+   "vi": "Tôi thích nghe nhạc, thỉnh thoảng cũng hát."
+  },
+  {
+   "who": "A",
+   "zh": "你唱中文歌吗？",
+   "py": "nǐ chàng zhōng wén gē ma",
+   "vi": "Bạn có hát bài tiếng Trung không?"
+  },
+  {
+   "who": "B",
+   "zh": "唱，有些歌很好听。",
+   "py": "chàng yǒu xiē gē hěn hǎo tīng",
+   "vi": "Có, có những bài rất hay."
+  },
+  {
+   "who": "A",
+   "zh": "星期六来我家玩吧，我们一起唱！",
+   "py": "xīng qī liù lái wǒ jiā wán ba wǒ men yì qǐ chàng",
+   "vi": "Thứ bảy đến nhà tôi chơi đi, mình cùng hát!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊，一定很好玩儿！",
+   "py": "hǎo a yí dìng hěn hǎo wán r",
+   "vi": "Hay đấy, chắc vui lắm!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "休息",
+   "py": "xiū xi",
+   "hv": "hưu tức",
+   "vi": "nghỉ ngơi",
+   "ex": {
+    "zh": "我想休息一天。",
+    "py": "wǒ xiǎng xiū xi yì tiān",
+    "vi": "Tôi muốn nghỉ một ngày."
+   }
+  },
+  {
+   "zh": "时候",
+   "py": "shí hou",
+   "hv": "thời hậu",
+   "vi": "lúc, khi",
+   "ex": {
+    "zh": "你什么时候来？",
+    "py": "nǐ shén me shí hou lái",
+    "vi": "Khi nào bạn đến?"
+   },
+   "note": "什么时候 = khi nào. …的时候 = khi…."
+  },
+  {
+   "zh": "唱",
+   "py": "chàng",
+   "hv": "xướng",
+   "vi": "hát",
+   "ex": {
+    "zh": "她唱得很好。",
+    "py": "tā chàng de hěn hǎo",
+    "vi": "Cô ấy hát rất hay."
+   }
+  },
+  {
+   "zh": "歌",
+   "py": "gē",
+   "hv": "ca",
+   "vi": "bài hát",
+   "ex": {
+    "zh": "这个歌叫什么？",
+    "py": "zhè gè gē jiào shén me",
+    "vi": "Bài hát này tên gì?"
+   }
+  },
+  {
+   "zh": "玩",
+   "py": "wán",
+   "hv": "ngoạn",
+   "vi": "chơi",
+   "ex": {
+    "zh": "孩子在外边玩。",
+    "py": "hái zi zài wài bian wán",
+    "vi": "Bọn trẻ chơi ở ngoài."
+   }
+  },
+  {
+   "zh": "好玩儿",
+   "py": "hǎo wán r",
+   "hv": "hảo ngoạn",
+   "vi": "vui, thú vị",
+   "ex": {
+    "zh": "那里很好玩儿。",
+    "py": "nà lǐ hěn hǎo wán r",
+    "vi": "Ở đó rất vui."
+   }
+  },
+  {
+   "zh": "有的",
+   "py": "yǒu de",
+   "hv": "hữu đích",
+   "vi": "có cái, có người",
+   "ex": {
+    "zh": "有的人喜欢狗，有的人喜欢猫。",
+    "py": "yǒu de rén xǐ huan gǒu yǒu de rén xǐ huan māo",
+    "vi": "Có người thích chó, có người thích mèo."
+   }
+  },
+  {
+   "zh": "有些",
+   "py": "yǒu xiē",
+   "hv": "hữu ta",
+   "vi": "có những, một số",
+   "ex": {
+    "zh": "有些字我不认识。",
+    "py": "yǒu xiē zì wǒ bú rèn shi",
+    "vi": "Có những chữ tôi không biết."
+   }
+  },
+  {
+   "zh": "一半",
+   "py": "yí bàn",
+   "hv": "nhất bán",
+   "vi": "một nửa",
+   "ex": {
+    "zh": "一半是我的。",
+    "py": "yí bàn shì wǒ de",
+    "vi": "Một nửa là của tôi."
+   }
+  },
+  {
+   "zh": "小朋友",
+   "py": "xiǎo péng you",
+   "hv": "tiểu bằng hữu",
+   "vi": "em nhỏ, các bạn nhỏ",
+   "ex": {
+    "zh": "小朋友，你几岁？",
+    "py": "xiǎo péng you nǐ jǐ suì",
+    "vi": "Cháu bé, cháu mấy tuổi?"
+   }
+  },
+  {
+   "zh": "小学",
+   "py": "xiǎo xué",
+   "hv": "tiểu học",
+   "vi": "trường tiểu học",
+   "ex": {
+    "zh": "我儿子上小学。",
+    "py": "wǒ ér zi shàng xiǎo xué",
+    "vi": "Con trai tôi học tiểu học."
+   }
+  },
+  {
+   "zh": "小学生",
+   "py": "xiǎo xué shēng",
+   "hv": "tiểu học sinh",
+   "vi": "học sinh tiểu học",
+   "ex": {
+    "zh": "小学生八点上课。",
+    "py": "xiǎo xué shēng bā diǎn shàng kè",
+    "vi": "Học sinh tiểu học tám giờ vào học."
+   }
+  },
+  {
+   "zh": "中学",
+   "py": "zhōng xué",
+   "hv": "trung học",
+   "vi": "trường trung học",
+   "ex": {
+    "zh": "她在中学工作。",
+    "py": "tā zài zhōng xué gōng zuò",
+    "vi": "Cô ấy làm ở trường trung học."
+   }
+  },
+  {
+   "zh": "中学生",
+   "py": "zhōng xué shēng",
+   "hv": "trung học sinh",
+   "vi": "học sinh trung học",
+   "ex": {
+    "zh": "我妹妹是中学生。",
+    "py": "wǒ mèi mei shì zhōng xué shēng",
+    "vi": "Em gái tôi là học sinh trung học."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "有时候",
+   "py": "yǒu shí hou",
+   "hv": "hữu thời hậu",
+   "vi": "thỉnh thoảng"
+  },
+  {
+   "zh": "一起",
+   "py": "yì qǐ",
+   "hv": "nhất khởi",
+   "vi": "cùng nhau"
+  },
+  {
+   "zh": "啊",
+   "py": "a",
+   "vi": "(nhấn giọng) đấy, nhỉ"
+  },
+  {
+   "zh": "一定",
+   "py": "yí dìng",
+   "hv": "nhất định",
+   "vi": "chắc chắn"
+  }
+ ],
+ "grammar": {
+  "title": "…的时候: khi, lúc",
+  "body": [
+   "Tiếng Việt: \"**khi** nghỉ ngơi\". Tiếng Trung đặt ở **cuối**: 休息**的时候**.",
+   "Mệnh đề thời gian này luôn đứng trước ý chính: 吃饭的时候不要看手机."
+  ],
+  "examples": [
+   {
+    "zh": "吃饭的时候不要看手机。",
+    "py": "chī fàn de shí hou bú yào kàn shǒu jī",
+    "vi": "Khi ăn cơm đừng xem điện thoại."
+   },
+   {
+    "zh": "我上大学的时候住在学校。",
+    "py": "wǒ shàng dà xué de shí hou zhù zài xué xiào",
+    "vi": "Hồi học đại học tôi ở trong trường."
+   },
+   {
+    "zh": "你什么时候休息？",
+    "py": "nǐ shén me shí hou xiū xi",
+    "vi": "Khi nào bạn nghỉ?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "上课的___不要说话。",
+    "options": [
+     "时候",
+     "时间",
+     "小时"
+    ],
+    "answer": "时候",
+    "vi": "Trong giờ học đừng nói chuyện."
+   },
+   {
+    "q": "你___时候来？",
+    "options": [
+     "什么",
+     "怎么",
+     "多少"
+    ],
+    "answer": "什么",
+    "vi": "Khi nào bạn đến?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "什么",
+    "时候",
+    "来"
+   ],
+   "end": "？",
+   "vi": "Khi nào bạn đến?"
+  },
+  {
+   "parts": [
+    "我",
+    "喜欢",
+    "唱",
+    "中文",
+    "歌"
+   ],
+   "end": "。",
+   "vi": "Tôi thích hát bài tiếng Trung."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "休息的时候你喜欢做什么？",
+   "py": "xiū xi de shí hou nǐ xǐ huan zuò shén me",
+   "vi": "Lúc nghỉ bạn thích làm gì?"
+  },
+  {
+   "zh": "我喜欢听歌，有时候也唱歌。",
+   "py": "wǒ xǐ huan tīng gē yǒu shí hou yě chàng gē",
+   "vi": "Tôi thích nghe nhạc, thỉnh thoảng cũng hát."
+  },
+  {
+   "zh": "星期六来我家玩吧，我们一起唱！",
+   "py": "xīng qī liù lái wǒ jiā wán ba wǒ men yì qǐ chàng",
+   "vi": "Thứ bảy đến nhà tôi chơi đi, mình cùng hát!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "休",
+   "hint": "Người 亻 tựa vào cây 木: nghỉ ngơi."
+  },
+  {
+   "zh": "玩",
+   "hint": "Bộ 王 bên trái, 元 bên phải."
+  },
+  {
+   "zh": "唱",
+   "hint": "口 (miệng) và 昌."
+  }
+ ]
+}

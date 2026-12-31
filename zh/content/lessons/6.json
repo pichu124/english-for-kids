@@ -1,0 +1,308 @@
+{
+ "id": "6",
+ "level": 1,
+ "title": "她是你妹妹吗？",
+ "titlePy": "tā shì nǐ mèi mei ma",
+ "titleVi": "Anh chị em, bạn bè",
+ "goal": "Nói về anh chị em, con cái và bạn bè.",
+ "scene": "Lan xem ảnh trên điện thoại của Vương Minh.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你有姐姐吗？",
+   "py": "nǐ yǒu jiě jie ma",
+   "vi": "Bạn có chị gái không?"
+  },
+  {
+   "who": "B",
+   "zh": "没有，我有一个弟弟和一个妹妹。",
+   "py": "méi yǒu wǒ yǒu yí gè dì di hé yí gè mèi mei",
+   "vi": "Không, tôi có một em trai và một em gái."
+  },
+  {
+   "who": "A",
+   "zh": "她是你妹妹吗？",
+   "py": "tā shì nǐ mèi mei ma",
+   "vi": "Cô ấy là em gái bạn à?"
+  },
+  {
+   "who": "B",
+   "zh": "不是，她是我的女朋友。",
+   "py": "bú shì tā shì wǒ de nǚ péng you",
+   "vi": "Không, cô ấy là bạn gái tôi."
+  },
+  {
+   "who": "A",
+   "zh": "她也是学生吗？",
+   "py": "tā yě shì xué sheng ma",
+   "vi": "Cô ấy cũng là sinh viên à?"
+  },
+  {
+   "who": "B",
+   "zh": "不是，她是老师。",
+   "py": "bú shì tā shì lǎo shī",
+   "vi": "Không, cô ấy là giáo viên."
+  }
+ ],
+ "words": [
+  {
+   "zh": "她",
+   "py": "tā",
+   "hv": "tha",
+   "vi": "cô ấy, chị ấy, bà ấy",
+   "ex": {
+    "zh": "她是我妈妈。",
+    "py": "tā shì wǒ mā ma",
+    "vi": "Bà ấy là mẹ tôi."
+   },
+   "note": "Đọc giống hệt 他 (anh ấy), chỉ khác bộ 女 khi viết."
+  },
+  {
+   "zh": "没有",
+   "py": "méi yǒu",
+   "hv": "một hữu",
+   "vi": "không có",
+   "ex": {
+    "zh": "我没有姐姐。",
+    "py": "wǒ méi yǒu jiě jie",
+    "vi": "Tôi không có chị gái."
+   },
+   "note": "有 phủ định bằng 没, không bao giờ bằng 不."
+  },
+  {
+   "zh": "姐姐",
+   "py": "jiě jie",
+   "hv": "thư thư",
+   "vi": "chị gái",
+   "ex": {
+    "zh": "我姐姐是老师。",
+    "py": "wǒ jiě jie shì lǎo shī",
+    "vi": "Chị tôi là giáo viên."
+   }
+  },
+  {
+   "zh": "弟弟",
+   "py": "dì di",
+   "hv": "đệ đệ",
+   "vi": "em trai",
+   "ex": {
+    "zh": "弟弟八岁。",
+    "py": "dì di bā suì",
+    "vi": "Em trai tám tuổi."
+   }
+  },
+  {
+   "zh": "妹妹",
+   "py": "mèi mei",
+   "hv": "muội muội",
+   "vi": "em gái",
+   "ex": {
+    "zh": "我有两个妹妹。",
+    "py": "wǒ yǒu liǎng gè mèi mei",
+    "vi": "Tôi có hai em gái."
+   }
+  },
+  {
+   "zh": "儿子",
+   "py": "ér zi",
+   "hv": "nhi tử",
+   "vi": "con trai",
+   "ex": {
+    "zh": "他儿子三岁。",
+    "py": "tā ér zi sān suì",
+    "vi": "Con trai anh ấy ba tuổi."
+   }
+  },
+  {
+   "zh": "女儿",
+   "py": "nǚ ér",
+   "hv": "nữ nhi",
+   "vi": "con gái",
+   "ex": {
+    "zh": "我女儿是学生。",
+    "py": "wǒ nǚ ér shì xué sheng",
+    "vi": "Con gái tôi là học sinh."
+   },
+   "note": "Ở đây 儿 đọc đủ là ér, không cuốn lưỡi thành r."
+  },
+  {
+   "zh": "孩子",
+   "py": "hái zi",
+   "hv": "hài tử",
+   "vi": "con, đứa trẻ",
+   "ex": {
+    "zh": "你有几个孩子？",
+    "py": "nǐ yǒu jǐ gè hái zi",
+    "vi": "Bạn có mấy con?"
+   }
+  },
+  {
+   "zh": "朋友",
+   "py": "péng you",
+   "hv": "bằng hữu",
+   "vi": "bạn bè",
+   "ex": {
+    "zh": "他是我的朋友。",
+    "py": "tā shì wǒ de péng you",
+    "vi": "Anh ấy là bạn tôi."
+   }
+  },
+  {
+   "zh": "男",
+   "py": "nán",
+   "hv": "nam",
+   "vi": "nam",
+   "ex": {
+    "zh": "男老师",
+    "py": "nán lǎo shī",
+    "vi": "thầy giáo"
+   }
+  },
+  {
+   "zh": "女",
+   "py": "nǚ",
+   "hv": "nữ",
+   "vi": "nữ",
+   "ex": {
+    "zh": "女学生",
+    "py": "nǚ xué sheng",
+    "vi": "nữ sinh"
+   },
+   "note": "ü: đọc \"i\" rồi chu môi."
+  },
+  {
+   "zh": "男朋友",
+   "py": "nán péng you",
+   "hv": "nam bằng hữu",
+   "vi": "bạn trai",
+   "ex": {
+    "zh": "她没有男朋友。",
+    "py": "tā méi yǒu nán péng you",
+    "vi": "Cô ấy không có bạn trai."
+   },
+   "note": "Chỉ dùng cho người yêu, không phải \"bạn là nam\"."
+  },
+  {
+   "zh": "女朋友",
+   "py": "nǚ péng you",
+   "hv": "nữ bằng hữu",
+   "vi": "bạn gái (người yêu)",
+   "ex": {
+    "zh": "他有女朋友吗？",
+    "py": "tā yǒu nǚ péng you ma",
+    "vi": "Anh ấy có bạn gái không?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "Có và không có",
+  "body": [
+   "Phủ định của 有 là **没有**. Câu hỏi thêm 吗: 你有孩子吗？ Trả lời ngắn: 有 hoặc 没有.",
+   "Với người thân và bạn thân, thường bỏ 的: 我妈妈, 我朋友."
+  ],
+  "examples": [
+   {
+    "zh": "我有一个姐姐。",
+    "py": "wǒ yǒu yí gè jiě jie",
+    "vi": "Tôi có một chị gái."
+   },
+   {
+    "zh": "他没有孩子。",
+    "py": "tā méi yǒu hái zi",
+    "vi": "Anh ấy không có con."
+   },
+   {
+    "zh": "你有几个朋友？",
+    "py": "nǐ yǒu jǐ gè péng you",
+    "vi": "Bạn có mấy người bạn?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___姐姐。",
+    "options": [
+     "没有",
+     "不有",
+     "不是"
+    ],
+    "answer": "没有",
+    "vi": "Tôi không có chị gái."
+   },
+   {
+    "q": "你有几___孩子？",
+    "options": [
+     "个",
+     "口",
+     "岁"
+    ],
+    "answer": "个",
+    "vi": "Bạn có mấy con?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "有",
+    "一",
+    "个",
+    "妹妹"
+   ],
+   "end": "。",
+   "vi": "Tôi có một em gái."
+  },
+  {
+   "parts": [
+    "她",
+    "是",
+    "我",
+    "的",
+    "朋友"
+   ],
+   "end": "。",
+   "vi": "Cô ấy là bạn tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你有姐姐吗？",
+   "py": "nǐ yǒu jiě jie ma",
+   "vi": "Bạn có chị gái không?"
+  },
+  {
+   "zh": "她是你妹妹吗？",
+   "py": "tā shì nǐ mèi mei ma",
+   "vi": "Cô ấy là em gái bạn à?"
+  },
+  {
+   "zh": "不是，她是我的女朋友。",
+   "py": "bú shì tā shì wǒ de nǚ péng you",
+   "vi": "Không, cô ấy là bạn gái tôi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "女",
+   "hint": "Ba nét, nét ngang viết sau cùng."
+  },
+  {
+   "zh": "子",
+   "hint": "Ba nét: đứa bé quấn tã, dang hai tay."
+  },
+  {
+   "zh": "友",
+   "hint": "Hai bàn tay chồng lên nhau: bạn bè."
+  }
+ ]
+}

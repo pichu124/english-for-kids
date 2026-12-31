@@ -1,0 +1,223 @@
+{
+ "id": "34",
+ "level": 2,
+ "title": "我在网上学汉语。",
+ "titlePy": "wǒ zài wǎng shàng xué hàn yǔ",
+ "titleVi": "Lên mạng và nhìn lại",
+ "goal": "Nói về việc đang diễn ra và cách mình học.",
+ "scene": "Một người bạn hỏi Lan học tiếng Trung thế nào.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你的汉语说得真好！怎么学的？",
+   "py": "nǐ de hàn yǔ shuō de zhēn hǎo zěn me xué de",
+   "vi": "Bạn nói tiếng Trung giỏi thật! Học thế nào vậy?"
+  },
+  {
+   "who": "B",
+   "zh": "我每天在网上学半个小时。",
+   "py": "wǒ měi tiān zài wǎng shàng xué bàn gè xiǎo shí",
+   "vi": "Ngày nào tôi cũng học nửa tiếng trên mạng."
+  },
+  {
+   "who": "A",
+   "zh": "我上网就想看电影，学得很慢。",
+   "py": "wǒ shàng wǎng jiù xiǎng kàn diàn yǐng xué de hěn màn",
+   "vi": "Tôi lên mạng là muốn xem phim, học chậm lắm."
+  },
+  {
+   "who": "B",
+   "zh": "慢慢地学，别着急。",
+   "py": "màn màn de xué bié zháo jí",
+   "vi": "Cứ học từ từ, đừng sốt ruột."
+  },
+  {
+   "who": "A",
+   "zh": "你正看着什么呢？",
+   "py": "nǐ zhèng kàn zhe shén me ne",
+   "vi": "Bạn đang xem gì đấy?"
+  },
+  {
+   "who": "B",
+   "zh": "我正准备下一次考试，HSK 三！",
+   "py": "wǒ zhèng zhǔn bèi xià yí cì kǎo shì sān",
+   "vi": "Tôi đang chuẩn bị cho kỳ thi tiếp theo, HSK 3!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "上网",
+   "py": "shàng wǎng",
+   "hv": "thượng võng",
+   "vi": "lên mạng",
+   "ex": {
+    "zh": "我不经常上网。",
+    "py": "wǒ bù jīng cháng shàng wǎng",
+    "vi": "Tôi không hay lên mạng."
+   }
+  },
+  {
+   "zh": "网上",
+   "py": "wǎng shàng",
+   "hv": "võng thượng",
+   "vi": "trên mạng",
+   "ex": {
+    "zh": "我在网上买衣服。",
+    "py": "wǒ zài wǎng shàng mǎi yī fu",
+    "vi": "Tôi mua quần áo trên mạng."
+   }
+  },
+  {
+   "zh": "地",
+   "py": "de",
+   "hv": "địa",
+   "vi": "(biến tính từ thành cách làm)",
+   "ex": {
+    "zh": "他高兴地笑了。",
+    "py": "tā gāo xìng de xiào le",
+    "vi": "Anh ấy cười vui vẻ."
+   },
+   "note": "Ba chữ cùng đọc de: 的 trước danh từ, 地 trước động từ, 得 sau động từ."
+  },
+  {
+   "zh": "着",
+   "py": "zhe",
+   "hv": "trước",
+   "vi": "(đang trong trạng thái)",
+   "ex": {
+    "zh": "门开着。",
+    "py": "mén kāi zhe",
+    "vi": "Cửa đang mở."
+   }
+  },
+  {
+   "zh": "正",
+   "py": "zhèng",
+   "hv": "chính",
+   "vi": "đang, đúng lúc",
+   "ex": {
+    "zh": "我正想给你打电话。",
+    "py": "wǒ zhèng xiǎng gěi nǐ dǎ diàn huà",
+    "vi": "Tôi đang định gọi cho bạn."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "着急",
+   "py": "zháo jí",
+   "hv": "trước cấp",
+   "vi": "sốt ruột"
+  }
+ ],
+ "grammar": {
+  "title": "的, 地, 得: ba chữ đọc giống nhau",
+  "body": [
+   "**的** + danh từ: 我**的**书. **地** + động từ: 慢慢**地**走. Động từ + **得**: 走**得**慢.",
+   "Động từ + **着**: trạng thái đang kéo dài. 门开**着** = cửa đang mở, 他站**着** = anh ấy đang đứng."
+  ],
+  "examples": [
+   {
+    "zh": "他慢慢地走过来。",
+    "py": "tā màn màn de zǒu guò lái",
+    "vi": "Anh ấy từ từ đi lại đây."
+   },
+   {
+    "zh": "老师站着，学生坐着。",
+    "py": "lǎo shī zhàn zhe xué sheng zuò zhe",
+    "vi": "Thầy đứng, học sinh ngồi."
+   },
+   {
+    "zh": "我正看着书呢。",
+    "py": "wǒ zhèng kàn zhe shū ne",
+    "vi": "Tôi đang đọc sách."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他高兴___笑了。",
+    "options": [
+     "地",
+     "的",
+     "得"
+    ],
+    "answer": "地",
+    "vi": "Anh ấy cười vui vẻ."
+   },
+   {
+    "q": "她唱___很好。",
+    "options": [
+     "得",
+     "地",
+     "的"
+    ],
+    "answer": "得",
+    "vi": "Cô ấy hát rất hay."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "在",
+    "网上",
+    "学",
+    "汉语"
+   ],
+   "end": "。",
+   "vi": "Tôi học tiếng Trung trên mạng."
+  },
+  {
+   "parts": [
+    "门",
+    "开",
+    "着",
+    "呢"
+   ],
+   "end": "。",
+   "vi": "Cửa đang mở đấy."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你的汉语说得真好！怎么学的？",
+   "py": "nǐ de hàn yǔ shuō de zhēn hǎo zěn me xué de",
+   "vi": "Bạn nói tiếng Trung giỏi thật! Học thế nào vậy?"
+  },
+  {
+   "zh": "我每天在网上学半个小时。",
+   "py": "wǒ měi tiān zài wǎng shàng xué bàn gè xiǎo shí",
+   "vi": "Ngày nào tôi cũng học nửa tiếng trên mạng."
+  },
+  {
+   "zh": "慢慢地学，别着急。",
+   "py": "màn màn de xué bié zháo jí",
+   "vi": "Cứ học từ từ, đừng sốt ruột."
+  }
+ ],
+ "write": [
+  {
+   "zh": "网",
+   "hint": "Khung lưới, bên trong là hai dấu chéo."
+  },
+  {
+   "zh": "正",
+   "hint": "Năm nét: ngang, sổ, ngang, sổ, ngang."
+  },
+  {
+   "zh": "地",
+   "hint": "Bộ đất 土 bên trái, 也 bên phải."
+  }
+ ]
+}

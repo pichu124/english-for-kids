@@ -2,8 +2,8 @@
 import HanziWriter from 'hanzi-writer';
 import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/shared/listen-core';
-import { bestMatch, hanOf, isHan, lessons, plainPy, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
-import { hush, say } from './audio';
+import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
+import { fetchLines, hush, say } from './audio';
 import { due, finish, get, grade, learn, save } from './store';
 import { btn, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, quiz, type Question } from './ui';
 
@@ -22,10 +22,15 @@ export function wordQuestion(w: Word, kind: 'nghe' | 'chu' | 'nghia' | 'thanh', 
   return { ...base, answer: alt[t - 1], cols: 2, prompt: () => h('div', {}, h('p', { class: 'ask' }, 'Từ này đọc thế nào?'), han(w.zh, 'huge'), h('p', { class: 'mean' }, w.vi)), options: alt.map((p) => ({ value: p, label: () => pinyin(p) })) };
 }
 function pick(w: Word, pool: Word[]): Word[] {
-  const same = pool.filter((x) => x.zh !== w.zh && x.vi !== w.vi && !!x.group === !!w.group);
+  const same = pool.filter((x) => !confusable(x, w) && !!x.group === !!w.group);
   const near = shuffle(same.filter((x) => hanOf(x.zh).length === hanOf(w.zh).length));
   return [...near, ...shuffle(same.filter((x) => !near.includes(x)))].slice(0, 3);
 }
+/** Every recording a lesson needs. */
+export const linesOf = (l: Lesson): string[] => [
+  ...l.dialogue.flatMap((d) => (l.cast[d.who].v === 'm' ? [`${d.zh}|m`, d.zh] : [d.zh])),
+  ...l.words.flatMap((w) => [w.zh, ...(w.ex ? [w.ex.zh] : [])]), ...l.grammar.examples.map((x) => x.zh), ...l.speak.map((x) => x.zh), ...l.order.map((o) => o.parts.join('') + o.end),
+];
 /** Words met up to this lesson. */
 const met = (l: Lesson) => words.filter((w) => Number(w.lesson) <= Number(l.id));
 
@@ -60,11 +65,11 @@ const dialogueStep = (l: Lesson): Step => ({
       rows.forEach((r) => r.classList.remove('on'));
     }, 'ghost');
     box.addEventListener('click', () => { run++; rows.forEach((r) => r.classList.remove('on')); });
-    host.replaceChildren(head(l.titleVi, l.scene), h('div', { class: 'row' }, all, toggle('pinyin', 'Pinyin'), toggle('vi', 'Nghĩa')), box, h('div', { class: 'foot' }, btn('Học từ mới', next, 'main')));
+    host.replaceChildren(head(l.titleVi, l.scene), h('div', { class: 'row' }, all, toggle('pinyin', 'Pinyin'), toggle('vi', 'Nghĩa')), box, l.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, l.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '', h('div', { class: 'foot' }, btn('Học từ mới', next, 'main')));
   },
 });
 
-function card(w: Word): HTMLElement {
+export function card(w: Word): HTMLElement {
   return h('article', { class: 'card' },
     hanzi(w.zh, w.py, 'big'), listenBtns(w.zh),
     h('p', { class: 'mean' }, w.vi),
@@ -252,6 +257,7 @@ const summaryStep = (l: Lesson): Step => ({
 });
 
 export function lessonScreen(l: Lesson, app: HTMLElement): void {
+  void fetchLines(linesOf(l));
   const old = due().filter((zh) => !l.words.some((w) => w.zh === zh)).slice(0, 8);
   const steps = [...(old.length ? [reviewStep(old)] : []), dialogueStep(l), wordsStep(l), grammarStep(l), practiceStep(l), speakStep(l), ...(get().settings.write ? [writeStep(l)] : []), summaryStep(l)];
   const host = h('main', { class: 'step' });

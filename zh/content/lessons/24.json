@@ -1,0 +1,347 @@
+{
+ "id": "24",
+ "level": 2,
+ "title": "我要去北京旅游。",
+ "titlePy": "wǒ yào qù běi jīng lǚ yóu",
+ "titleVi": "Chuẩn bị đi du lịch",
+ "goal": "Nói kế hoạch đi chơi xa, vé và khách sạn.",
+ "scene": "Lan kể kế hoạch nghỉ hè.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "听说你要出国旅游？",
+   "py": "tīng shuō nǐ yào chū guó lǚ yóu",
+   "vi": "Nghe nói bạn sắp đi du lịch nước ngoài?"
+  },
+  {
+   "who": "B",
+   "zh": "对，我想去北京，机票已经买了。",
+   "py": "duì wǒ xiǎng qù běi jīng jī piào yǐ jīng mǎi le",
+   "vi": "Ừ, tôi muốn đi Bắc Kinh, vé máy bay mua rồi."
+  },
+  {
+   "who": "A",
+   "zh": "酒店呢？准备好了吗？",
+   "py": "jiǔ diàn ne zhǔn bèi hǎo le ma",
+   "vi": "Còn khách sạn? Chuẩn bị xong chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "准备好了，离机场不远。",
+   "py": "zhǔn bèi hǎo le lí jī chǎng bù yuǎn",
+   "vi": "Chuẩn bị xong rồi, cách sân bay không xa."
+  },
+  {
+   "who": "A",
+   "zh": "我北京的朋友可以给你介绍好玩儿的地方。",
+   "py": "wǒ běi jīng de péng you kě yǐ gěi nǐ jiè shào hǎo wán r de dì fang",
+   "vi": "Bạn tôi ở Bắc Kinh có thể giới thiệu chỗ chơi vui cho bạn."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！我希望快点儿开始。",
+   "py": "tài hǎo le wǒ xī wàng kuài diǎn r kāi shǐ",
+   "vi": "Tuyệt quá! Tôi mong mau bắt đầu."
+  }
+ ],
+ "words": [
+  {
+   "zh": "旅游",
+   "py": "lǚ yóu",
+   "hv": "lữ du",
+   "vi": "du lịch",
+   "ex": {
+    "zh": "我喜欢旅游。",
+    "py": "wǒ xǐ huan lǚ yóu",
+    "vi": "Tôi thích du lịch."
+   }
+  },
+  {
+   "zh": "出国",
+   "py": "chū guó",
+   "hv": "xuất quốc",
+   "vi": "ra nước ngoài",
+   "ex": {
+    "zh": "他明年出国。",
+    "py": "tā míng nián chū guó",
+    "vi": "Sang năm anh ấy ra nước ngoài."
+   }
+  },
+  {
+   "zh": "外国",
+   "py": "wài guó",
+   "hv": "ngoại quốc",
+   "vi": "nước ngoài",
+   "ex": {
+    "zh": "他有很多外国朋友。",
+    "py": "tā yǒu hěn duō wài guó péng you",
+    "vi": "Anh ấy có rất nhiều bạn nước ngoài."
+   }
+  },
+  {
+   "zh": "机场",
+   "py": "jī chǎng",
+   "hv": "cơ trường",
+   "vi": "sân bay",
+   "ex": {
+    "zh": "我去机场等你。",
+    "py": "wǒ qù jī chǎng děng nǐ",
+    "vi": "Tôi ra sân bay đợi bạn."
+   }
+  },
+  {
+   "zh": "机票",
+   "py": "jī piào",
+   "hv": "cơ phiếu",
+   "vi": "vé máy bay",
+   "ex": {
+    "zh": "去北京的机票多少钱？",
+    "py": "qù běi jīng de jī piào duō shao qián",
+    "vi": "Vé máy bay đi Bắc Kinh bao nhiêu tiền?"
+   }
+  },
+  {
+   "zh": "票",
+   "py": "piào",
+   "hv": "phiếu",
+   "vi": "vé",
+   "ex": {
+    "zh": "我买了两张票。",
+    "py": "wǒ mǎi le liǎng zhāng piào",
+    "vi": "Tôi mua hai tấm vé rồi."
+   }
+  },
+  {
+   "zh": "门票",
+   "py": "mén piào",
+   "hv": "môn phiếu",
+   "vi": "vé vào cửa",
+   "ex": {
+    "zh": "门票一百块。",
+    "py": "mén piào yì bǎi kuài",
+    "vi": "Vé vào cửa một trăm tệ."
+   }
+  },
+  {
+   "zh": "飞",
+   "py": "fēi",
+   "hv": "phi",
+   "vi": "bay",
+   "ex": {
+    "zh": "飞机飞得很快。",
+    "py": "fēi jī fēi de hěn kuài",
+    "vi": "Máy bay bay rất nhanh."
+   }
+  },
+  {
+   "zh": "酒店",
+   "py": "jiǔ diàn",
+   "hv": "tửu điếm",
+   "vi": "khách sạn",
+   "ex": {
+    "zh": "这个酒店很漂亮。",
+    "py": "zhè gè jiǔ diàn hěn piào liang",
+    "vi": "Khách sạn này rất đẹp."
+   },
+   "note": "Bẫy: không phải quán rượu, mà là khách sạn."
+  },
+  {
+   "zh": "准备",
+   "py": "zhǔn bèi",
+   "hv": "chuẩn bị",
+   "vi": "chuẩn bị",
+   "ex": {
+    "zh": "我在准备早饭。",
+    "py": "wǒ zài zhǔn bèi zǎo fàn",
+    "vi": "Tôi đang chuẩn bị bữa sáng."
+   }
+  },
+  {
+   "zh": "开始",
+   "py": "kāi shǐ",
+   "hv": "khai thuỷ",
+   "vi": "bắt đầu",
+   "ex": {
+    "zh": "电影八点开始。",
+    "py": "diàn yǐng bā diǎn kāi shǐ",
+    "vi": "Phim tám giờ bắt đầu."
+   }
+  },
+  {
+   "zh": "希望",
+   "py": "xī wàng",
+   "hv": "hy vọng",
+   "vi": "hy vọng, mong",
+   "ex": {
+    "zh": "我希望你来。",
+    "py": "wǒ xī wàng nǐ lái",
+    "vi": "Tôi mong bạn đến."
+   }
+  },
+  {
+   "zh": "介绍",
+   "py": "jiè shào",
+   "hv": "giới thiệu",
+   "vi": "giới thiệu",
+   "ex": {
+    "zh": "我介绍一下。",
+    "py": "wǒ jiè shào yí xià",
+    "vi": "Để tôi giới thiệu một chút."
+   }
+  },
+  {
+   "zh": "已经",
+   "py": "yǐ jīng",
+   "hv": "dĩ kinh",
+   "vi": "đã… rồi",
+   "ex": {
+    "zh": "他已经走了。",
+    "py": "tā yǐ jīng zǒu le",
+    "vi": "Anh ấy đã đi rồi."
+   }
+  },
+  {
+   "zh": "万",
+   "py": "wàn",
+   "hv": "vạn",
+   "vi": "mười nghìn, vạn",
+   "ex": {
+    "zh": "机票一万块。",
+    "py": "jī piào yí wàn kuài",
+    "vi": "Vé máy bay mười nghìn tệ."
+   },
+   "note": "Người Trung đếm theo vạn: 10.000 là 一万, 20.000 là 两万, không nói \"mười nghìn\" (十千)."
+  }
+ ],
+ "extra": [
+  {
+   "zh": "张",
+   "py": "zhāng",
+   "hv": "trương",
+   "vi": "tấm, tờ"
+  },
+  {
+   "zh": "听说",
+   "py": "tīng shuō",
+   "hv": "thính thuyết",
+   "vi": "nghe nói"
+  },
+  {
+   "zh": "地方",
+   "py": "dì fang",
+   "hv": "địa phương",
+   "vi": "nơi, chỗ"
+  }
+ ],
+ "grammar": {
+  "title": "已经…了 và 要",
+  "body": [
+   "**已经 + động từ + 了** = đã… rồi: 机票已经买了.",
+   "Động từ + **好了** = làm xong xuôi: 准备好了, 做好了."
+  ],
+  "examples": [
+   {
+    "zh": "我已经吃饭了。",
+    "py": "wǒ yǐ jīng chī fàn le",
+    "vi": "Tôi ăn cơm rồi."
+   },
+   {
+    "zh": "晚饭做好了。",
+    "py": "wǎn fàn zuò hǎo le",
+    "vi": "Bữa tối nấu xong rồi."
+   },
+   {
+    "zh": "他们已经到机场了。",
+    "py": "tā men yǐ jīng dào jī chǎng le",
+    "vi": "Họ đã đến sân bay rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___走了。",
+    "options": [
+     "已经",
+     "准备",
+     "希望"
+    ],
+    "answer": "已经",
+    "vi": "Anh ấy đã đi rồi."
+   },
+   {
+    "q": "20.000 là:",
+    "options": [
+     "两万",
+     "二十千",
+     "两千"
+    ],
+    "answer": "两万",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "已经",
+    "到",
+    "机场",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Anh ấy đã đến sân bay rồi."
+  },
+  {
+   "parts": [
+    "我",
+    "想",
+    "去",
+    "北京",
+    "旅游"
+   ],
+   "end": "。",
+   "vi": "Tôi muốn đi du lịch Bắc Kinh."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "听说你要出国旅游？",
+   "py": "tīng shuō nǐ yào chū guó lǚ yóu",
+   "vi": "Nghe nói bạn sắp đi du lịch nước ngoài?"
+  },
+  {
+   "zh": "对，我想去北京，机票已经买了。",
+   "py": "duì wǒ xiǎng qù běi jīng jī piào yǐ jīng mǎi le",
+   "vi": "Ừ, tôi muốn đi Bắc Kinh, vé máy bay mua rồi."
+  },
+  {
+   "zh": "酒店呢？准备好了吗？",
+   "py": "jiǔ diàn ne zhǔn bèi hǎo le ma",
+   "vi": "Còn khách sạn? Chuẩn bị xong chưa?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "机",
+   "hint": "木 (cây, máy bằng gỗ ngày xưa) và 几."
+  },
+  {
+   "zh": "开",
+   "hint": "Bốn nét: hai tay kéo then mở cửa."
+  },
+  {
+   "zh": "票",
+   "hint": "Mười một nét, phía dưới là 示."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "8",
+ "level": 1,
+ "title": "你想喝什么？",
+ "titlePy": "nǐ xiǎng hē shén me",
+ "titleVi": "Ăn và uống",
+ "goal": "Nói muốn ăn gì, uống gì, và từ chối lịch sự.",
+ "scene": "Lan đến nhà Vương Minh chơi.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你想喝什么？茶、牛奶？",
+   "py": "nǐ xiǎng hē shén me chá niú nǎi",
+   "vi": "Bạn muốn uống gì? Trà hay sữa?"
+  },
+  {
+   "who": "B",
+   "zh": "我想喝水，谢谢。",
+   "py": "wǒ xiǎng hē shuǐ xiè xie",
+   "vi": "Tôi muốn uống nước, cảm ơn."
+  },
+  {
+   "who": "A",
+   "zh": "你吃水果吗？有苹果。",
+   "py": "nǐ chī shuǐ guǒ ma yǒu píng guǒ",
+   "vi": "Bạn ăn hoa quả không? Có táo đấy."
+  },
+  {
+   "who": "B",
+   "zh": "好，我吃一个苹果。",
+   "py": "hǎo wǒ chī yí gè píng guǒ",
+   "vi": "Được, tôi ăn một quả táo."
+  },
+  {
+   "who": "A",
+   "zh": "今天我们家吃米饭和鸡蛋。",
+   "py": "jīn tiān wǒ men jiā chī mǐ fàn hé jī dàn",
+   "vi": "Hôm nay nhà tôi ăn cơm với trứng."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！我很想吃你妈妈的菜。",
+   "py": "tài hǎo le wǒ hěn xiǎng chī nǐ mā ma de cài",
+   "vi": "Tuyệt quá! Tôi rất muốn ăn món mẹ bạn nấu."
+  }
+ ],
+ "words": [
+  {
+   "zh": "想",
+   "py": "xiǎng",
+   "hv": "tưởng",
+   "vi": "muốn; nhớ; nghĩ",
+   "ex": {
+    "zh": "我想妈妈。",
+    "py": "wǒ xiǎng mā ma",
+    "vi": "Tôi nhớ mẹ."
+   },
+   "note": "想 + động từ = muốn làm gì; 想 + người = nhớ ai."
+  },
+  {
+   "zh": "吃",
+   "py": "chī",
+   "hv": "ngật",
+   "vi": "ăn",
+   "ex": {
+    "zh": "你想吃什么？",
+    "py": "nǐ xiǎng chī shén me",
+    "vi": "Bạn muốn ăn gì?"
+   }
+  },
+  {
+   "zh": "喝",
+   "py": "hē",
+   "hv": "hát",
+   "vi": "uống",
+   "ex": {
+    "zh": "我不喝茶。",
+    "py": "wǒ bù hē chá",
+    "vi": "Tôi không uống trà."
+   }
+  },
+  {
+   "zh": "水",
+   "py": "shuǐ",
+   "hv": "thuỷ",
+   "vi": "nước",
+   "ex": {
+    "zh": "我要喝水。",
+    "py": "wǒ yào hē shuǐ",
+    "vi": "Tôi cần uống nước."
+   }
+  },
+  {
+   "zh": "茶",
+   "py": "chá",
+   "hv": "trà",
+   "vi": "trà",
+   "ex": {
+    "zh": "中国茶很好。",
+    "py": "zhōng guó chá hěn hǎo",
+    "vi": "Trà Trung Quốc rất ngon."
+   }
+  },
+  {
+   "zh": "牛奶",
+   "py": "niú nǎi",
+   "hv": "ngưu nãi",
+   "vi": "sữa bò",
+   "ex": {
+    "zh": "孩子喝牛奶。",
+    "py": "hái zi hē niú nǎi",
+    "vi": "Trẻ con uống sữa."
+   }
+  },
+  {
+   "zh": "水果",
+   "py": "shuǐ guǒ",
+   "hv": "thuỷ quả",
+   "vi": "hoa quả",
+   "ex": {
+    "zh": "你吃什么水果？",
+    "py": "nǐ chī shén me shuǐ guǒ",
+    "vi": "Bạn ăn quả gì?"
+   }
+  },
+  {
+   "zh": "苹果",
+   "py": "píng guǒ",
+   "hv": "bình quả",
+   "vi": "táo",
+   "ex": {
+    "zh": "三个苹果",
+    "py": "sān gè píng guǒ",
+    "vi": "ba quả táo"
+   }
+  },
+  {
+   "zh": "饭",
+   "py": "fàn",
+   "hv": "phạn",
+   "vi": "cơm, bữa ăn",
+   "ex": {
+    "zh": "你吃饭了吗？",
+    "py": "nǐ chī fàn le ma",
+    "vi": "Bạn ăn cơm chưa?"
+   },
+   "note": "Câu này còn là lời chào thân mật, y như \"ăn cơm chưa?\"."
+  },
+  {
+   "zh": "米饭",
+   "py": "mǐ fàn",
+   "hv": "mễ phạn",
+   "vi": "cơm trắng",
+   "ex": {
+    "zh": "我要一个米饭。",
+    "py": "wǒ yào yí gè mǐ fàn",
+    "vi": "Cho tôi một bát cơm."
+   }
+  },
+  {
+   "zh": "菜",
+   "py": "cài",
+   "hv": "thái",
+   "vi": "món ăn; rau",
+   "ex": {
+    "zh": "越南菜很好。",
+    "py": "yuè nán cài hěn hǎo",
+    "vi": "Món Việt Nam rất ngon."
+   }
+  },
+  {
+   "zh": "鸡蛋",
+   "py": "jī dàn",
+   "hv": "kê đản",
+   "vi": "trứng gà",
+   "ex": {
+    "zh": "两个鸡蛋",
+    "py": "liǎng gè jī dàn",
+    "vi": "hai quả trứng"
+   }
+  },
+  {
+   "zh": "面包",
+   "py": "miàn bāo",
+   "hv": "diện bao",
+   "vi": "bánh mì",
+   "ex": {
+    "zh": "我吃面包和鸡蛋。",
+    "py": "wǒ chī miàn bāo hé jī dàn",
+    "vi": "Tôi ăn bánh mì và trứng."
+   }
+  },
+  {
+   "zh": "杯子",
+   "py": "bēi zi",
+   "hv": "bôi tử",
+   "vi": "cái cốc",
+   "ex": {
+    "zh": "这个杯子多少钱？",
+    "py": "zhè gè bēi zi duō shao qián",
+    "vi": "Cái cốc này bao nhiêu tiền?"
+   }
+  },
+  {
+   "zh": "不要",
+   "py": "bú yào",
+   "hv": "bất yếu",
+   "vi": "đừng; không cần, không lấy",
+   "ex": {
+    "zh": "我不要茶。",
+    "py": "wǒ bú yào chá",
+    "vi": "Tôi không lấy trà."
+   },
+   "note": "不要 + động từ là \"đừng\": 不要去 = đừng đi."
+  }
+ ],
+ "grammar": {
+  "title": "Muốn: 想 và 要",
+  "body": [
+   "**想** là muốn, mong (nhẹ nhàng). **要** là cần, lấy (dứt khoát). Gọi món, mua đồ thường nói 我要….",
+   "Phủ định: 我不想去 = tôi không muốn đi. 我不要 = tôi không lấy."
+  ],
+  "examples": [
+   {
+    "zh": "我想吃越南菜。",
+    "py": "wǒ xiǎng chī yuè nán cài",
+    "vi": "Tôi muốn ăn món Việt Nam."
+   },
+   {
+    "zh": "我要两个面包。",
+    "py": "wǒ yào liǎng gè miàn bāo",
+    "vi": "Cho tôi hai cái bánh mì."
+   },
+   {
+    "zh": "他不想喝牛奶。",
+    "py": "tā bù xiǎng hē niú nǎi",
+    "vi": "Anh ấy không muốn uống sữa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你___喝什么？",
+    "options": [
+     "想",
+     "是",
+     "有"
+    ],
+    "answer": "想",
+    "vi": "Bạn muốn uống gì?"
+   },
+   {
+    "q": "我___两个苹果，谢谢。",
+    "options": [
+     "要",
+     "叫",
+     "见"
+    ],
+    "answer": "要",
+    "vi": "Cho tôi hai quả táo, cảm ơn."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "想",
+    "喝",
+    "水"
+   ],
+   "end": "。",
+   "vi": "Tôi muốn uống nước."
+  },
+  {
+   "parts": [
+    "他",
+    "不",
+    "想",
+    "吃",
+    "米饭"
+   ],
+   "end": "。",
+   "vi": "Anh ấy không muốn ăn cơm."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你想喝什么？茶、牛奶？",
+   "py": "nǐ xiǎng hē shén me chá niú nǎi",
+   "vi": "Bạn muốn uống gì? Trà hay sữa?"
+  },
+  {
+   "zh": "我想喝水，谢谢。",
+   "py": "wǒ xiǎng hē shuǐ xiè xie",
+   "vi": "Tôi muốn uống nước, cảm ơn."
+  },
+  {
+   "zh": "你吃水果吗？有苹果。",
+   "py": "nǐ chī shuǐ guǒ ma yǒu píng guǒ",
+   "vi": "Bạn ăn hoa quả không? Có táo đấy."
+  }
+ ],
+ "write": [
+  {
+   "zh": "水",
+   "hint": "Nét móc ở giữa trước, rồi hai bên."
+  },
+  {
+   "zh": "米",
+   "hint": "Như những hạt gạo toả ra bốn phía."
+  },
+  {
+   "zh": "牛",
+   "hint": "Bốn nét, nét sổ xuyên qua sau cùng."
+  }
+ ]
+}

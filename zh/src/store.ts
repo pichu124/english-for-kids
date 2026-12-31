@@ -40,4 +40,9 @@ export const due = (): string[] => Object.entries(get().cards).filter(([, c]) =>
 export const grade = (zh: string, right: boolean) =>
   save((s) => { const box = right ? Math.min(BOXES.length, (s.cards[zh]?.box ?? 0) + 1) : 1; s.cards[zh] = { box, due: addDays(BOXES[box - 1]) }; });
 export const learn = (list: string[]) => save((s) => list.forEach((zh) => (s.cards[zh] ??= { box: 1, due: addDays(1) })));
+/** Words known before the course: spread over the coming weeks, so they never come back all at once. */
+export const known = (lessonIds: string[], list: string[]) => save((s) => {
+  for (const id of lessonIds) s.done[`bai-${id}`] ??= 1;
+  list.filter((zh) => !s.cards[zh]).forEach((zh, i) => (s.cards[zh] = { box: 4, due: addDays(3 + Math.floor(i / 12)) }));
+});
 export const finish = (id: string) => save((s) => { s.done[id] = (s.done[id] ?? 0) + 1; s.days[dayKey()] = (s.days[dayKey()] ?? 0) + 1; });

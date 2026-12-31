@@ -36,7 +36,8 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 /** SSML for one line (or several, `text` as an array, with a long pause between them): the voice, an optional speaking style and a slightly slower pace for young children. */
 export function ssml(text, { voice, style, rate = '-8%' }) {
   const lang = voice.slice(0, 5);
-  const body = Array.isArray(text) ? text.map(esc).join(`<break time="${PAUSE_MS}ms"/>`) : esc(text);
+  const one = (t) => (t.ph ? `<phoneme alphabet="sapi" ph="${esc(t.ph)}">${esc(t.text)}</phoneme>` : esc(t)); // {text, ph}: read exactly like this
+  const body = Array.isArray(text) ? text.map(one).join(`<break time="${PAUSE_MS}ms"/>`) : one(text);
   let inner = `<prosody rate="${rate}">${body}</prosody>`;
   if (style) inner = `<mstts:express-as style="${style}">${inner}</mstts:express-as>`;
   return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;

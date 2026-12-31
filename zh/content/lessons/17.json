@@ -1,0 +1,323 @@
+{
+ "id": "17",
+ "level": 1,
+ "title": "喂，你在做什么？",
+ "titlePy": "wèi nǐ zài zuò shén me",
+ "titleVi": "Gọi điện thoại",
+ "goal": "Gọi điện, hỏi đang làm gì và nhờ việc.",
+ "scene": "Vương Minh gọi điện cho Lan.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "喂，阿兰，你正在做什么？",
+   "py": "wèi ā lán nǐ zhèng zài zuò shén me",
+   "vi": "A lô, Lan à, bạn đang làm gì đấy?"
+  },
+  {
+   "who": "B",
+   "zh": "我在看电视。你呢？",
+   "py": "wǒ zài kàn diàn shì nǐ ne",
+   "vi": "Tôi đang xem tivi. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我在电影院，这儿有一个新电影。",
+   "py": "wǒ zài diàn yǐng yuàn zhè r yǒu yí gè xīn diàn yǐng",
+   "vi": "Tôi ở rạp phim, ở đây có một phim mới."
+  },
+  {
+   "who": "B",
+   "zh": "是中国电影吗？",
+   "py": "shì zhōng guó diàn yǐng ma",
+   "vi": "Phim Trung Quốc à?"
+  },
+  {
+   "who": "A",
+   "zh": "对！你能来吗？",
+   "py": "duì nǐ néng lái ma",
+   "vi": "Đúng! Bạn đến được không?"
+  },
+  {
+   "who": "B",
+   "zh": "可以，你给我买票吧。",
+   "py": "kě yǐ nǐ gěi wǒ mǎi piào ba",
+   "vi": "Được, bạn mua vé cho tôi nhé."
+  }
+ ],
+ "words": [
+  {
+   "zh": "喂",
+   "py": "wèi",
+   "hv": "uy",
+   "vi": "a lô",
+   "ex": {
+    "zh": "喂，你好！",
+    "py": "wèi nǐ hǎo",
+    "vi": "A lô, xin chào!"
+   },
+   "note": "Khi nghe điện thoại nhiều người đọc thành wéi, thanh 2."
+  },
+  {
+   "zh": "正在",
+   "py": "zhèng zài",
+   "hv": "chính tại",
+   "vi": "đang (đúng lúc này)",
+   "ex": {
+    "zh": "他正在吃饭。",
+    "py": "tā zhèng zài chī fàn",
+    "vi": "Anh ấy đang ăn cơm."
+   }
+  },
+  {
+   "zh": "电视",
+   "py": "diàn shì",
+   "hv": "điện thị",
+   "vi": "tivi",
+   "ex": {
+    "zh": "孩子喜欢看电视。",
+    "py": "hái zi xǐ huan kàn diàn shì",
+    "vi": "Trẻ con thích xem tivi."
+   }
+  },
+  {
+   "zh": "电影",
+   "py": "diàn yǐng",
+   "hv": "điện ảnh",
+   "vi": "phim",
+   "ex": {
+    "zh": "我们去看电影吧。",
+    "py": "wǒ men qù kàn diàn yǐng ba",
+    "vi": "Mình đi xem phim đi."
+   }
+  },
+  {
+   "zh": "电影院",
+   "py": "diàn yǐng yuàn",
+   "hv": "điện ảnh viện",
+   "vi": "rạp chiếu phim",
+   "ex": {
+    "zh": "电影院在那边。",
+    "py": "diàn yǐng yuàn zài nà biān",
+    "vi": "Rạp phim ở đằng kia."
+   }
+  },
+  {
+   "zh": "电话",
+   "py": "diàn huà",
+   "hv": "điện thoại",
+   "vi": "điện thoại, cuộc gọi",
+   "ex": {
+    "zh": "你的电话是多少？",
+    "py": "nǐ de diàn huà shì duō shao",
+    "vi": "Số điện thoại của bạn là bao nhiêu?"
+   }
+  },
+  {
+   "zh": "打电话",
+   "py": "dǎ diàn huà",
+   "hv": "đả điện thoại",
+   "vi": "gọi điện",
+   "ex": {
+    "zh": "他在打电话。",
+    "py": "tā zài dǎ diàn huà",
+    "vi": "Anh ấy đang gọi điện."
+   }
+  },
+  {
+   "zh": "给",
+   "py": "gěi",
+   "hv": "cấp",
+   "vi": "cho; đưa cho",
+   "ex": {
+    "zh": "妈妈给我钱。",
+    "py": "mā ma gěi wǒ qián",
+    "vi": "Mẹ cho tôi tiền."
+   }
+  },
+  {
+   "zh": "能",
+   "py": "néng",
+   "hv": "năng",
+   "vi": "có thể (đủ điều kiện)",
+   "ex": {
+    "zh": "我今天不能去。",
+    "py": "wǒ jīn tiān bù néng qù",
+    "vi": "Hôm nay tôi không đi được."
+   }
+  },
+  {
+   "zh": "可以",
+   "py": "kě yǐ",
+   "hv": "khả dĩ",
+   "vi": "được, được phép",
+   "ex": {
+    "zh": "我可以坐这儿吗？",
+    "py": "wǒ kě yǐ zuò zhè r ma",
+    "vi": "Tôi ngồi đây được không?"
+   },
+   "note": "Khác \"khả dĩ\" tiếng Việt (tạm được): 可以 là được phép, đồng ý."
+  },
+  {
+   "zh": "听见",
+   "py": "tīng jiàn",
+   "hv": "thính kiến",
+   "vi": "nghe thấy",
+   "ex": {
+    "zh": "你听见了吗？",
+    "py": "nǐ tīng jiàn le ma",
+    "vi": "Bạn nghe thấy không?"
+   }
+  },
+  {
+   "zh": "知道",
+   "py": "zhī dào",
+   "hv": "tri đạo",
+   "vi": "biết",
+   "ex": {
+    "zh": "我不知道。",
+    "py": "wǒ bù zhī dào",
+    "vi": "Tôi không biết."
+   }
+  },
+  {
+   "zh": "书店",
+   "py": "shū diàn",
+   "hv": "thư điếm",
+   "vi": "hiệu sách",
+   "ex": {
+    "zh": "我在书店工作。",
+    "py": "wǒ zài shū diàn gōng zuò",
+    "vi": "Tôi làm ở hiệu sách."
+   }
+  },
+  {
+   "zh": "事",
+   "py": "shì",
+   "hv": "sự",
+   "vi": "việc, chuyện",
+   "ex": {
+    "zh": "你有什么事？",
+    "py": "nǐ yǒu shén me shì",
+    "vi": "Bạn có việc gì?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "票",
+   "py": "piào",
+   "hv": "phiếu",
+   "vi": "vé"
+  }
+ ],
+ "grammar": {
+  "title": "给 ai làm gì, và 会 · 能 · 可以",
+  "body": [
+   "**给 + người + động từ** = làm gì cho ai: 我**给你**打电话 = tôi gọi điện cho bạn. Phần \"cho bạn\" đứng trước động từ.",
+   "**会**: biết vì học. **能**: có điều kiện làm. **可以**: được phép."
+  ],
+  "examples": [
+   {
+    "zh": "我给妈妈打电话。",
+    "py": "wǒ gěi mā ma dǎ diàn huà",
+    "vi": "Tôi gọi điện cho mẹ."
+   },
+   {
+    "zh": "明天你能来吗？",
+    "py": "míng tiān nǐ néng lái ma",
+    "vi": "Mai bạn đến được không?"
+   },
+   {
+    "zh": "这里可以打电话吗？",
+    "py": "zhè lǐ kě yǐ dǎ diàn huà ma",
+    "vi": "Ở đây được gọi điện không?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我晚上___你打电话。",
+    "options": [
+     "给",
+     "在",
+     "和"
+    ],
+    "answer": "给",
+    "vi": "Tối tôi gọi cho bạn."
+   },
+   {
+    "q": "我有事，今天不___去。",
+    "options": [
+     "能",
+     "会",
+     "要"
+    ],
+    "answer": "能",
+    "vi": "Tôi có việc, hôm nay không đi được."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "正在",
+    "打",
+    "电话"
+   ],
+   "end": "。",
+   "vi": "Anh ấy đang gọi điện."
+  },
+  {
+   "parts": [
+    "我",
+    "给",
+    "妈妈",
+    "打",
+    "电话"
+   ],
+   "end": "。",
+   "vi": "Tôi gọi điện cho mẹ."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "喂，阿兰，你正在做什么？",
+   "py": "wèi ā lán nǐ zhèng zài zuò shén me",
+   "vi": "A lô, Lan à, bạn đang làm gì đấy?"
+  },
+  {
+   "zh": "我在电影院，这儿有一个新电影。",
+   "py": "wǒ zài diàn yǐng yuàn zhè r yǒu yí gè xīn diàn yǐng",
+   "vi": "Tôi ở rạp phim, ở đây có một phim mới."
+  },
+  {
+   "zh": "对！你能来吗？",
+   "py": "duì nǐ néng lái ma",
+   "vi": "Đúng! Bạn đến được không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "电",
+   "hint": "日 thêm một nét móc xuyên qua: tia chớp."
+  },
+  {
+   "zh": "可",
+   "hint": "Ngang, 口, rồi nét móc."
+  },
+  {
+   "zh": "打",
+   "hint": "Bộ tay 扌 bên trái."
+  }
+ ]
+}

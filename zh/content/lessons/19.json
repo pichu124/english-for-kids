@@ -1,0 +1,254 @@
+{
+ "id": "19",
+ "level": 1,
+ "title": "明天天气怎么样？",
+ "titlePy": "míng tiān tiān qì zěn me yàng",
+ "titleVi": "Thời tiết",
+ "goal": "Hỏi và nói về thời tiết.",
+ "scene": "Lan định rủ bạn đi chơi.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "明天天气怎么样？",
+   "py": "míng tiān tiān qì zěn me yàng",
+   "vi": "Mai thời tiết thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "明天下雨，非常冷。",
+   "py": "míng tiān xià yǔ fēi cháng lěng",
+   "vi": "Mai mưa, rất lạnh."
+  },
+  {
+   "who": "A",
+   "zh": "真的吗？今天那么热！",
+   "py": "zhēn de ma jīn tiān nà me rè",
+   "vi": "Thật à? Hôm nay nóng thế cơ mà!"
+  },
+  {
+   "who": "B",
+   "zh": "对，白天热，晚上会下雨。",
+   "py": "duì bái tiān rè wǎn shang huì xià yǔ",
+   "vi": "Ừ, ban ngày nóng, buổi tối sẽ mưa."
+  },
+  {
+   "who": "A",
+   "zh": "那我们星期天再去玩吧。",
+   "py": "nà wǒ men xīng qī tiān zài qù wán ba",
+   "vi": "Vậy chủ nhật mình hẵng đi chơi."
+  },
+  {
+   "who": "B",
+   "zh": "好，星期天天气会很好。",
+   "py": "hǎo xīng qī tiān tiān qì huì hěn hǎo",
+   "vi": "Được, chủ nhật thời tiết sẽ rất đẹp."
+  }
+ ],
+ "words": [
+  {
+   "zh": "天气",
+   "py": "tiān qì",
+   "hv": "thiên khí",
+   "vi": "thời tiết",
+   "ex": {
+    "zh": "今天天气真好！",
+    "py": "jīn tiān tiān qì zhēn hǎo",
+    "vi": "Hôm nay thời tiết đẹp thật!"
+   }
+  },
+  {
+   "zh": "雨",
+   "py": "yǔ",
+   "hv": "vũ",
+   "vi": "mưa",
+   "ex": {
+    "zh": "雨很大。",
+    "py": "yǔ hěn dà",
+    "vi": "Mưa rất to."
+   }
+  },
+  {
+   "zh": "下雨",
+   "py": "xià yǔ",
+   "hv": "hạ vũ",
+   "vi": "mưa, đổ mưa",
+   "ex": {
+    "zh": "外边下雨了。",
+    "py": "wài bian xià yǔ le",
+    "vi": "Bên ngoài mưa rồi."
+   }
+  },
+  {
+   "zh": "雪",
+   "py": "xuě",
+   "hv": "tuyết",
+   "vi": "tuyết",
+   "ex": {
+    "zh": "越南很少下雪。",
+    "py": "yuè nán hěn shǎo xià xuě",
+    "vi": "Việt Nam rất ít khi có tuyết."
+   }
+  },
+  {
+   "zh": "非常",
+   "py": "fēi cháng",
+   "hv": "phi thường",
+   "vi": "vô cùng, rất",
+   "ex": {
+    "zh": "我非常高兴。",
+    "py": "wǒ fēi cháng gāo xìng",
+    "vi": "Tôi vô cùng vui."
+   },
+   "note": "Nhẹ hơn \"phi thường\" tiếng Việt: chỉ là \"rất, vô cùng\"."
+  },
+  {
+   "zh": "再",
+   "py": "zài",
+   "hv": "tái",
+   "vi": "lại, nữa; rồi hẵng",
+   "ex": {
+    "zh": "请再说一次。",
+    "py": "qǐng zài shuō yí cì",
+    "vi": "Xin nói lại một lần nữa."
+   }
+  },
+  {
+   "zh": "国",
+   "py": "guó",
+   "hv": "quốc",
+   "vi": "nước, quốc gia",
+   "ex": {
+    "zh": "你去哪国？",
+    "py": "nǐ qù nǎ guó",
+    "vi": "Bạn đi nước nào?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "次",
+   "py": "cì",
+   "hv": "thứ",
+   "vi": "lần"
+  },
+  {
+   "zh": "高",
+   "py": "gāo",
+   "hv": "cao",
+   "vi": "cao"
+  },
+  {
+   "zh": "真的",
+   "py": "zhēn de",
+   "hv": "chân đích",
+   "vi": "thật"
+  }
+ ],
+ "grammar": {
+  "title": "Chuyện sẽ xảy ra: 会 và 再",
+  "body": [
+   "**会** còn để đoán chuyện sắp tới: 晚上**会**下雨 = tối sẽ mưa.",
+   "**再** + động từ = làm lại lần nữa, hoặc để đến lúc nào hẵng làm: 明天再去 = mai hẵng đi."
+  ],
+  "examples": [
+   {
+    "zh": "明天会下雪吗？",
+    "py": "míng tiān huì xià xuě ma",
+    "vi": "Mai có tuyết không?"
+   },
+   {
+    "zh": "我们明天再说吧。",
+    "py": "wǒ men míng tiān zài shuō ba",
+    "vi": "Mai mình hẵng nói tiếp."
+   },
+   {
+    "zh": "今天非常热。",
+    "py": "jīn tiān fēi cháng rè",
+    "vi": "Hôm nay rất nóng."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "晚上___下雨。",
+    "options": [
+     "会",
+     "能",
+     "可以"
+    ],
+    "answer": "会",
+    "vi": "Tối sẽ mưa."
+   },
+   {
+    "q": "请___说一次。",
+    "options": [
+     "再",
+     "还",
+     "都"
+    ],
+    "answer": "再",
+    "vi": "Xin nói lại lần nữa."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "明天",
+    "天气",
+    "怎么样"
+   ],
+   "end": "？",
+   "vi": "Mai thời tiết thế nào?"
+  },
+  {
+   "parts": [
+    "今天",
+    "非常",
+    "冷"
+   ],
+   "end": "。",
+   "vi": "Hôm nay rất lạnh."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "明天天气怎么样？",
+   "py": "míng tiān tiān qì zěn me yàng",
+   "vi": "Mai thời tiết thế nào?"
+  },
+  {
+   "zh": "明天下雨，非常冷。",
+   "py": "míng tiān xià yǔ fēi cháng lěng",
+   "vi": "Mai mưa, rất lạnh."
+  },
+  {
+   "zh": "好，星期天天气会很好。",
+   "py": "hǎo xīng qī tiān tiān qì huì hěn hǎo",
+   "vi": "Được, chủ nhật thời tiết sẽ rất đẹp."
+  }
+ ],
+ "write": [
+  {
+   "zh": "雨",
+   "hint": "Khung mây và bốn giọt mưa."
+  },
+  {
+   "zh": "气",
+   "hint": "Bốn nét, nét cuối móc lên."
+  },
+  {
+   "zh": "再",
+   "hint": "Sáu nét, nét ngang dài viết sau cùng."
+  }
+ ]
+}

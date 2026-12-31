@@ -1,0 +1,367 @@
+{
+ "id": "23",
+ "level": 2,
+ "title": "我们坐地铁还是打车？",
+ "titlePy": "wǒ men zuò dì tiě hái shi dǎ chē",
+ "titleVi": "Đi lại trong thành phố",
+ "goal": "Chọn phương tiện, nói lên xuống, ra vào.",
+ "scene": "Lan và Vương Minh đi vào trung tâm.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我们坐地铁还是打车？",
+   "py": "wǒ men zuò dì tiě hái shi dǎ chē",
+   "vi": "Mình đi tàu điện ngầm hay gọi taxi?"
+  },
+  {
+   "who": "B",
+   "zh": "路上车太多了，坐地铁快。",
+   "py": "lù shang chē tài duō le zuò dì tiě kuài",
+   "vi": "Đường đông xe quá, đi tàu điện ngầm nhanh hơn."
+  },
+  {
+   "who": "A",
+   "zh": "地铁站在哪儿？",
+   "py": "dì tiě zhàn zài nǎ r",
+   "vi": "Ga tàu điện ngầm ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "从这个门出去，往右走就是。",
+   "py": "cóng zhè gè mén chū qù wǎng yòu zǒu jiù shì",
+   "vi": "Ra khỏi cửa này, đi về bên phải là tới."
+  },
+  {
+   "who": "A",
+   "zh": "人真多！你先进去吧。",
+   "py": "rén zhēn duō nǐ xiān jìn qù ba",
+   "vi": "Đông người thật! Bạn vào trước đi."
+  },
+  {
+   "who": "B",
+   "zh": "慢点儿，等一下，车还没来。",
+   "py": "màn diǎn r děng yí xià chē hái méi lái",
+   "vi": "Từ từ thôi, đợi chút, tàu chưa đến."
+  }
+ ],
+ "words": [
+  {
+   "zh": "地铁",
+   "py": "dì tiě",
+   "hv": "địa thiết",
+   "vi": "tàu điện ngầm",
+   "ex": {
+    "zh": "我坐地铁上班。",
+    "py": "wǒ zuò dì tiě shàng bān",
+    "vi": "Tôi đi làm bằng tàu điện ngầm."
+   }
+  },
+  {
+   "zh": "公交车",
+   "py": "gōng jiāo chē",
+   "hv": "công giao xa",
+   "vi": "xe buýt",
+   "ex": {
+    "zh": "公交车来了！",
+    "py": "gōng jiāo chē lái le",
+    "vi": "Xe buýt đến rồi!"
+   }
+  },
+  {
+   "zh": "打车",
+   "py": "dǎ chē",
+   "hv": "đả xa",
+   "vi": "gọi taxi, bắt taxi",
+   "ex": {
+    "zh": "我们打车去吧。",
+    "py": "wǒ men dǎ chē qù ba",
+    "vi": "Mình gọi taxi đi đi."
+   }
+  },
+  {
+   "zh": "站",
+   "py": "zhàn",
+   "hv": "trạm",
+   "vi": "ga, bến; đứng",
+   "ex": {
+    "zh": "下一站是哪儿？",
+    "py": "xià yí zhàn shì nǎ r",
+    "vi": "Ga tiếp theo là đâu?"
+   },
+   "note": "Vừa là \"trạm, ga\" vừa là \"đứng\": 站在门外 = đứng ngoài cửa."
+  },
+  {
+   "zh": "车站",
+   "py": "chē zhàn",
+   "hv": "xa trạm",
+   "vi": "bến xe, nhà ga",
+   "ex": {
+    "zh": "车站离这儿不远。",
+    "py": "chē zhàn lí zhè r bù yuǎn",
+    "vi": "Bến xe cách đây không xa."
+   }
+  },
+  {
+   "zh": "路上",
+   "py": "lù shang",
+   "hv": "lộ thượng",
+   "vi": "trên đường",
+   "ex": {
+    "zh": "我在路上。",
+    "py": "wǒ zài lù shang",
+    "vi": "Tôi đang trên đường."
+   }
+  },
+  {
+   "zh": "从",
+   "py": "cóng",
+   "hv": "tòng",
+   "vi": "từ (nơi nào, lúc nào)",
+   "ex": {
+    "zh": "我从越南来。",
+    "py": "wǒ cóng yuè nán lái",
+    "vi": "Tôi từ Việt Nam đến."
+   }
+  },
+  {
+   "zh": "出",
+   "py": "chū",
+   "hv": "xuất",
+   "vi": "ra",
+   "ex": {
+    "zh": "他出门了。",
+    "py": "tā chū mén le",
+    "vi": "Anh ấy ra ngoài rồi."
+   }
+  },
+  {
+   "zh": "出来",
+   "py": "chū lái",
+   "hv": "xuất lai",
+   "vi": "đi ra (về phía mình)",
+   "ex": {
+    "zh": "你快出来！",
+    "py": "nǐ kuài chū lái",
+    "vi": "Bạn ra đây mau!"
+   }
+  },
+  {
+   "zh": "出去",
+   "py": "chū qù",
+   "hv": "xuất khứ",
+   "vi": "đi ra (xa mình)",
+   "ex": {
+    "zh": "我想出去玩。",
+    "py": "wǒ xiǎng chū qù wán",
+    "vi": "Tôi muốn ra ngoài chơi."
+   }
+  },
+  {
+   "zh": "进",
+   "py": "jìn",
+   "hv": "tiến",
+   "vi": "vào",
+   "ex": {
+    "zh": "请进！",
+    "py": "qǐng jìn",
+    "vi": "Mời vào!"
+   }
+  },
+  {
+   "zh": "进来",
+   "py": "jìn lái",
+   "hv": "tiến lai",
+   "vi": "vào đây",
+   "ex": {
+    "zh": "外边冷，进来吧。",
+    "py": "wài bian lěng jìn lái ba",
+    "vi": "Bên ngoài lạnh, vào đây đi."
+   }
+  },
+  {
+   "zh": "进去",
+   "py": "jìn qù",
+   "hv": "tiến khứ",
+   "vi": "vào trong đó",
+   "ex": {
+    "zh": "我可以进去吗？",
+    "py": "wǒ kě yǐ jìn qù ma",
+    "vi": "Tôi vào được không?"
+   }
+  },
+  {
+   "zh": "快",
+   "py": "kuài",
+   "hv": "khoái",
+   "vi": "nhanh",
+   "ex": {
+    "zh": "火车很快。",
+    "py": "huǒ chē hěn kuài",
+    "vi": "Tàu hoả rất nhanh."
+   }
+  },
+  {
+   "zh": "慢",
+   "py": "màn",
+   "hv": "mạn",
+   "vi": "chậm",
+   "ex": {
+    "zh": "请慢一点儿说。",
+    "py": "qǐng màn yì diǎn r shuō",
+    "vi": "Xin nói chậm một chút."
+   }
+  },
+  {
+   "zh": "等",
+   "py": "děng",
+   "hv": "đẳng",
+   "vi": "đợi",
+   "ex": {
+    "zh": "你等我一下。",
+    "py": "nǐ děng wǒ yí xià",
+    "vi": "Bạn đợi tôi một chút."
+   }
+  },
+  {
+   "zh": "还是",
+   "py": "hái shi",
+   "hv": "hoàn thị",
+   "vi": "hay là (trong câu hỏi)",
+   "ex": {
+    "zh": "你喝茶还是喝水？",
+    "py": "nǐ hē chá hái shi hē shuǐ",
+    "vi": "Bạn uống trà hay uống nước?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "一下",
+   "py": "yí xià",
+   "hv": "nhất hạ",
+   "vi": "một chút, một cái"
+  },
+  {
+   "zh": "先",
+   "py": "xiān",
+   "hv": "tiên",
+   "vi": "trước, trước tiên"
+  },
+  {
+   "zh": "咖啡",
+   "py": "kā fēi",
+   "hv": "ca phê",
+   "vi": "cà phê"
+  }
+ ],
+ "grammar": {
+  "title": "Đi vào, đi ra: 来 hay 去?",
+  "body": [
+   "**来** = về phía người nói, **去** = xa người nói. 进**来** nếu bạn đang ở trong, 进**去** nếu bạn đang ở ngoài.",
+   "Hỏi chọn một trong hai: A **还是** B？ Chỉ dùng để hỏi."
+  ],
+  "examples": [
+   {
+    "zh": "我在里边，你进来吧。",
+    "py": "wǒ zài lǐ biān nǐ jìn lái ba",
+    "vi": "Tôi ở trong này, bạn vào đi."
+   },
+   {
+    "zh": "他从家里出去了。",
+    "py": "tā cóng jiā lǐ chū qù le",
+    "vi": "Anh ấy từ nhà đi ra ngoài rồi."
+   },
+   {
+    "zh": "你坐地铁还是坐公交车？",
+    "py": "nǐ zuò dì tiě hái shi zuò gōng jiāo chē",
+    "vi": "Bạn đi tàu điện ngầm hay xe buýt?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你喝茶___喝咖啡？",
+    "options": [
+     "还是",
+     "和",
+     "也"
+    ],
+    "answer": "还是",
+    "vi": "Bạn uống trà hay cà phê?"
+   },
+   {
+    "q": "Bạn đang ở trong phòng, gọi bạn mình vào:",
+    "options": [
+     "进来吧",
+     "进去吧",
+     "出去吧"
+    ],
+    "answer": "进来吧",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "坐",
+    "地铁",
+    "去",
+    "上班"
+   ],
+   "end": "。",
+   "vi": "Tôi đi làm bằng tàu điện ngầm."
+  },
+  {
+   "parts": [
+    "你",
+    "等",
+    "我",
+    "一下"
+   ],
+   "end": "。",
+   "vi": "Bạn đợi tôi một chút."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我们坐地铁还是打车？",
+   "py": "wǒ men zuò dì tiě hái shi dǎ chē",
+   "vi": "Mình đi tàu điện ngầm hay gọi taxi?"
+  },
+  {
+   "zh": "路上车太多了，坐地铁快。",
+   "py": "lù shang chē tài duō le zuò dì tiě kuài",
+   "vi": "Đường đông xe quá, đi tàu điện ngầm nhanh hơn."
+  },
+  {
+   "zh": "地铁站在哪儿？",
+   "py": "dì tiě zhàn zài nǎ r",
+   "vi": "Ga tàu điện ngầm ở đâu?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "从",
+   "hint": "Hai chữ 人 đi theo nhau."
+  },
+  {
+   "zh": "出",
+   "hint": "Năm nét, nét sổ xuyên giữa."
+  },
+  {
+   "zh": "进",
+   "hint": "Bộ 辶 (bước đi) viết sau cùng."
+  }
+ ]
+}

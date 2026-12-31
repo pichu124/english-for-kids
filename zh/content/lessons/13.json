@@ -1,0 +1,390 @@
+{
+ "id": "13",
+ "level": 1,
+ "title": "你几点起床？",
+ "titlePy": "nǐ jǐ diǎn qǐ chuáng",
+ "titleVi": "Một ngày của tôi",
+ "goal": "Kể giờ giấc sinh hoạt trong ngày.",
+ "scene": "Hai người nói chuyện về thói quen hằng ngày.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你早上几点起床？",
+   "py": "nǐ zǎo shang jǐ diǎn qǐ chuáng",
+   "vi": "Buổi sáng bạn dậy lúc mấy giờ?"
+  },
+  {
+   "who": "B",
+   "zh": "六点半。七点吃早饭。",
+   "py": "liù diǎn bàn qī diǎn chī zǎo fàn",
+   "vi": "Sáu rưỡi. Bảy giờ ăn sáng."
+  },
+  {
+   "who": "A",
+   "zh": "真早！你晚上几点睡觉？",
+   "py": "zhēn zǎo nǐ wǎn shang jǐ diǎn shuì jiào",
+   "vi": "Sớm thật! Buổi tối bạn ngủ lúc mấy giờ?"
+  },
+  {
+   "who": "B",
+   "zh": "十一点。我一天睡七个小时。",
+   "py": "shí yī diǎn wǒ yì tiān shuì qī gè xiǎo shí",
+   "vi": "Mười một giờ. Mỗi ngày tôi ngủ bảy tiếng."
+  },
+  {
+   "who": "A",
+   "zh": "你在家做饭吗？",
+   "py": "nǐ zài jiā zuò fàn ma",
+   "vi": "Bạn có nấu ăn ở nhà không?"
+  },
+  {
+   "who": "B",
+   "zh": "中午不做，晚饭是我做的。",
+   "py": "zhōng wǔ bú zuò wǎn fàn shì wǒ zuò de",
+   "vi": "Buổi trưa không nấu, bữa tối là tôi nấu."
+  }
+ ],
+ "words": [
+  {
+   "zh": "早上",
+   "py": "zǎo shang",
+   "hv": "tảo thượng",
+   "vi": "buổi sáng sớm",
+   "ex": {
+    "zh": "早上好！",
+    "py": "zǎo shang hǎo",
+    "vi": "Chào buổi sáng!"
+   }
+  },
+  {
+   "zh": "中午",
+   "py": "zhōng wǔ",
+   "hv": "trung ngọ",
+   "vi": "buổi trưa",
+   "ex": {
+    "zh": "中午我吃面条儿。",
+    "py": "zhōng wǔ wǒ chī miàn tiáo r",
+    "vi": "Buổi trưa tôi ăn mì."
+   }
+  },
+  {
+   "zh": "晚上",
+   "py": "wǎn shang",
+   "hv": "vãn thượng",
+   "vi": "buổi tối",
+   "ex": {
+    "zh": "晚上见！",
+    "py": "wǎn shang jiàn",
+    "vi": "Tối gặp nhé!"
+   }
+  },
+  {
+   "zh": "早",
+   "py": "zǎo",
+   "hv": "tảo",
+   "vi": "sớm",
+   "ex": {
+    "zh": "他来得很早。",
+    "py": "tā lái de hěn zǎo",
+    "vi": "Anh ấy đến rất sớm."
+   },
+   "note": "Gặp nhau buổi sáng chỉ cần nói 早！ là đủ chào."
+  },
+  {
+   "zh": "晚",
+   "py": "wǎn",
+   "hv": "vãn",
+   "vi": "muộn; tối",
+   "ex": {
+    "zh": "太晚了！",
+    "py": "tài wǎn le",
+    "vi": "Muộn quá!"
+   }
+  },
+  {
+   "zh": "起床",
+   "py": "qǐ chuáng",
+   "hv": "khởi sàng",
+   "vi": "ngủ dậy",
+   "ex": {
+    "zh": "我七点起床。",
+    "py": "wǒ qī diǎn qǐ chuáng",
+    "vi": "Tôi dậy lúc bảy giờ."
+   }
+  },
+  {
+   "zh": "睡",
+   "py": "shuì",
+   "hv": "thuỵ",
+   "vi": "ngủ",
+   "ex": {
+    "zh": "孩子睡了。",
+    "py": "hái zi shuì le",
+    "vi": "Con ngủ rồi."
+   }
+  },
+  {
+   "zh": "睡觉",
+   "py": "shuì jiào",
+   "hv": "thuỵ giác",
+   "vi": "đi ngủ",
+   "ex": {
+    "zh": "我想睡觉。",
+    "py": "wǒ xiǎng shuì jiào",
+    "vi": "Tôi muốn đi ngủ."
+   },
+   "note": "Ở đây 觉 đọc jiào, còn trong 觉得 đọc jué."
+  },
+  {
+   "zh": "早饭",
+   "py": "zǎo fàn",
+   "hv": "tảo phạn",
+   "vi": "bữa sáng",
+   "ex": {
+    "zh": "早饭吃什么？",
+    "py": "zǎo fàn chī shén me",
+    "vi": "Bữa sáng ăn gì?"
+   }
+  },
+  {
+   "zh": "午饭",
+   "py": "wǔ fàn",
+   "hv": "ngọ phạn",
+   "vi": "bữa trưa",
+   "ex": {
+    "zh": "我们去吃午饭吧。",
+    "py": "wǒ men qù chī wǔ fàn ba",
+    "vi": "Mình đi ăn trưa đi."
+   }
+  },
+  {
+   "zh": "晚饭",
+   "py": "wǎn fàn",
+   "hv": "vãn phạn",
+   "vi": "bữa tối",
+   "ex": {
+    "zh": "妈妈在做晚饭。",
+    "py": "mā ma zài zuò wǎn fàn",
+    "vi": "Mẹ đang nấu bữa tối."
+   }
+  },
+  {
+   "zh": "做",
+   "py": "zuò",
+   "hv": "tố",
+   "vi": "làm",
+   "ex": {
+    "zh": "你在做什么？",
+    "py": "nǐ zài zuò shén me",
+    "vi": "Bạn đang làm gì?"
+   }
+  },
+  {
+   "zh": "做饭",
+   "py": "zuò fàn",
+   "hv": "tố phạn",
+   "vi": "nấu ăn",
+   "ex": {
+    "zh": "爸爸喜欢做饭。",
+    "py": "bà ba xǐ huan zuò fàn",
+    "vi": "Bố thích nấu ăn."
+   }
+  },
+  {
+   "zh": "分",
+   "py": "fēn",
+   "hv": "phân",
+   "vi": "phút",
+   "ex": {
+    "zh": "七点十分",
+    "py": "qī diǎn shí fēn",
+    "vi": "bảy giờ mười phút"
+   }
+  },
+  {
+   "zh": "分钟",
+   "py": "fēn zhōng",
+   "hv": "phân chung",
+   "vi": "phút (khoảng thời gian)",
+   "ex": {
+    "zh": "我要十分钟。",
+    "py": "wǒ yào shí fēn zhōng",
+    "vi": "Tôi cần mười phút."
+   },
+   "note": "分 là thời điểm trên đồng hồ, 分钟 là kéo dài bao lâu."
+  },
+  {
+   "zh": "小时",
+   "py": "xiǎo shí",
+   "hv": "tiểu thì",
+   "vi": "tiếng đồng hồ",
+   "ex": {
+    "zh": "两个小时",
+    "py": "liǎng gè xiǎo shí",
+    "vi": "hai tiếng đồng hồ"
+   },
+   "note": "点 là mấy giờ, 小时 là mấy tiếng."
+  },
+  {
+   "zh": "前",
+   "py": "qián",
+   "hv": "tiền",
+   "vi": "trước",
+   "ex": {
+    "zh": "三天前",
+    "py": "sān tiān qián",
+    "vi": "ba ngày trước"
+   }
+  },
+  {
+   "zh": "后",
+   "py": "hòu",
+   "hv": "hậu",
+   "vi": "sau",
+   "ex": {
+    "zh": "两个小时后见。",
+    "py": "liǎng gè xiǎo shí hòu jiàn",
+    "vi": "Hai tiếng nữa gặp."
+   }
+  },
+  {
+   "zh": "白天",
+   "py": "bái tiān",
+   "hv": "bạch thiên",
+   "vi": "ban ngày",
+   "ex": {
+    "zh": "他白天睡觉。",
+    "py": "tā bái tiān shuì jiào",
+    "vi": "Anh ấy ngủ ban ngày."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "得",
+   "py": "de",
+   "hv": "đắc",
+   "vi": "(nối động từ với mức độ)"
+  },
+  {
+   "zh": "每",
+   "py": "měi",
+   "hv": "mỗi",
+   "vi": "mỗi"
+  }
+ ],
+ "grammar": {
+  "title": "Thời điểm và khoảng thời gian",
+  "body": [
+   "**Khi nào** thì đứng **trước** động từ: 我**七点**起床.",
+   "**Bao lâu** thì đứng **sau** động từ: 我睡**七个小时**. Giống tiếng Việt: ngủ bảy tiếng."
+  ],
+  "examples": [
+   {
+    "zh": "我每天睡八个小时。",
+    "py": "wǒ měi tiān shuì bā gè xiǎo shí",
+    "vi": "Mỗi ngày tôi ngủ tám tiếng."
+   },
+   {
+    "zh": "他晚上十点睡觉。",
+    "py": "tā wǎn shang shí diǎn shuì jiào",
+    "vi": "Mười giờ tối anh ấy ngủ."
+   },
+   {
+    "zh": "十分钟后吃饭。",
+    "py": "shí fēn zhōng hòu chī fàn",
+    "vi": "Mười phút nữa ăn cơm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我一天睡七个___。",
+    "options": [
+     "小时",
+     "点",
+     "分"
+    ],
+    "answer": "小时",
+    "vi": "Một ngày tôi ngủ bảy tiếng."
+   },
+   {
+    "q": "她早上六___起床。",
+    "options": [
+     "点",
+     "小时",
+     "分钟"
+    ],
+    "answer": "点",
+    "vi": "Sáu giờ sáng cô ấy dậy."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "早上",
+    "几",
+    "点",
+    "起床"
+   ],
+   "end": "？",
+   "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+   "alt": [
+    "早上你几点起床"
+   ]
+  },
+  {
+   "parts": [
+    "我",
+    "睡",
+    "八",
+    "个",
+    "小时"
+   ],
+   "end": "。",
+   "vi": "Tôi ngủ tám tiếng."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你早上几点起床？",
+   "py": "nǐ zǎo shang jǐ diǎn qǐ chuáng",
+   "vi": "Buổi sáng bạn dậy lúc mấy giờ?"
+  },
+  {
+   "zh": "真早！你晚上几点睡觉？",
+   "py": "zhēn zǎo nǐ wǎn shang jǐ diǎn shuì jiào",
+   "vi": "Sớm thật! Buổi tối bạn ngủ lúc mấy giờ?"
+  },
+  {
+   "zh": "中午不做，晚饭是我做的。",
+   "py": "zhōng wǔ bú zuò wǎn fàn shì wǒ zuò de",
+   "vi": "Buổi trưa không nấu, bữa tối là tôi nấu."
+  }
+ ],
+ "write": [
+  {
+   "zh": "早",
+   "hint": "日 (mặt trời) mọc trên 十."
+  },
+  {
+   "zh": "晚",
+   "hint": "日 và 免: mặt trời đã lặn."
+  },
+  {
+   "zh": "分",
+   "hint": "八 trên 刀: lấy dao chia đôi."
+  }
+ ]
+}

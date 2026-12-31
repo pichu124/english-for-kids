@@ -1,0 +1,323 @@
+{
+ "id": "15",
+ "level": 1,
+ "title": "我的猫在哪儿？",
+ "titlePy": "wǒ de māo zài nǎ r",
+ "titleVi": "Ở đâu, chỗ nào",
+ "goal": "Hỏi và chỉ vị trí của người, đồ vật.",
+ "scene": "Lan đi tìm con mèo.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我的猫不在房间里。",
+   "py": "wǒ de māo bú zài fáng jiān lǐ",
+   "vi": "Con mèo của tôi không có trong phòng."
+  },
+  {
+   "who": "B",
+   "zh": "外边找了吗？",
+   "py": "wài bian zhǎo le ma",
+   "vi": "Tìm bên ngoài chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "找了，那边只有一只狗。",
+   "py": "zhǎo le nà biān zhǐ yǒu yì zhī gǒu",
+   "vi": "Tìm rồi, đằng kia chỉ có một con chó."
+  },
+  {
+   "who": "B",
+   "zh": "你看，它在那儿！在椅子下。",
+   "py": "nǐ kàn tā zài nà r zài yǐ zi xià",
+   "vi": "Nhìn kìa, nó ở kia! Ở dưới ghế."
+  },
+  {
+   "who": "A",
+   "zh": "哪里？我没看见。",
+   "py": "nǎ lǐ wǒ méi kàn jiàn",
+   "vi": "Đâu? Tôi không thấy."
+  },
+  {
+   "who": "B",
+   "zh": "这边，来这边看。",
+   "py": "zhè biān lái zhè biān kàn",
+   "vi": "Bên này, lại đây mà xem."
+  }
+ ],
+ "words": [
+  {
+   "zh": "猫",
+   "py": "māo",
+   "hv": "miêu",
+   "vi": "con mèo",
+   "ex": {
+    "zh": "我家有两只猫。",
+    "py": "wǒ jiā yǒu liǎng zhī māo",
+    "vi": "Nhà tôi có hai con mèo."
+   }
+  },
+  {
+   "zh": "狗",
+   "py": "gǒu",
+   "hv": "cẩu",
+   "vi": "con chó",
+   "ex": {
+    "zh": "他的狗很大。",
+    "py": "tā de gǒu hěn dà",
+    "vi": "Con chó của anh ấy rất to."
+   }
+  },
+  {
+   "zh": "只",
+   "py": "zhī",
+   "hv": "chích",
+   "vi": "con (lượng từ con vật)",
+   "ex": {
+    "zh": "一只狗",
+    "py": "yì zhī gǒu",
+    "vi": "một con chó"
+   },
+   "note": "Cùng chữ 只: đọc zhī là \"con\", đọc zhǐ là \"chỉ\"."
+  },
+  {
+   "zh": "房间",
+   "py": "fáng jiān",
+   "hv": "phòng gian",
+   "vi": "căn phòng",
+   "ex": {
+    "zh": "我的房间很小。",
+    "py": "wǒ de fáng jiān hěn xiǎo",
+    "vi": "Phòng tôi rất nhỏ."
+   }
+  },
+  {
+   "zh": "找",
+   "py": "zhǎo",
+   "hv": "trảo",
+   "vi": "tìm",
+   "ex": {
+    "zh": "你找谁？",
+    "py": "nǐ zhǎo shéi",
+    "vi": "Bạn tìm ai?"
+   }
+  },
+  {
+   "zh": "看",
+   "py": "kàn",
+   "hv": "khán",
+   "vi": "nhìn, xem, đọc",
+   "ex": {
+    "zh": "你看什么书？",
+    "py": "nǐ kàn shén me shū",
+    "vi": "Bạn đọc sách gì?"
+   }
+  },
+  {
+   "zh": "看见",
+   "py": "kàn jiàn",
+   "hv": "khán kiến",
+   "vi": "nhìn thấy",
+   "ex": {
+    "zh": "我看见他了。",
+    "py": "wǒ kàn jiàn tā le",
+    "vi": "Tôi nhìn thấy anh ấy rồi."
+   }
+  },
+  {
+   "zh": "外",
+   "py": "wài",
+   "hv": "ngoại",
+   "vi": "ngoài",
+   "ex": {
+    "zh": "学校外",
+    "py": "xué xiào wài",
+    "vi": "ngoài trường"
+   }
+  },
+  {
+   "zh": "外边",
+   "py": "wài bian",
+   "hv": "ngoại biên",
+   "vi": "bên ngoài",
+   "ex": {
+    "zh": "外边很冷。",
+    "py": "wài bian hěn lěng",
+    "vi": "Bên ngoài rất lạnh."
+   }
+  },
+  {
+   "zh": "边",
+   "py": "biān",
+   "hv": "biên",
+   "vi": "bên, phía",
+   "ex": {
+    "zh": "坐这边吧。",
+    "py": "zuò zhè biān ba",
+    "vi": "Ngồi bên này đi."
+   }
+  },
+  {
+   "zh": "这边",
+   "py": "zhè biān",
+   "hv": "giá biên",
+   "vi": "bên này",
+   "ex": {
+    "zh": "请来这边。",
+    "py": "qǐng lái zhè biān",
+    "vi": "Mời lại bên này."
+   }
+  },
+  {
+   "zh": "那边",
+   "py": "nà biān",
+   "hv": "na biên",
+   "vi": "bên kia",
+   "ex": {
+    "zh": "那边是医院。",
+    "py": "nà biān shì yī yuàn",
+    "vi": "Bên kia là bệnh viện."
+   }
+  },
+  {
+   "zh": "那儿",
+   "py": "nà r",
+   "vi": "chỗ kia, ở kia",
+   "ex": {
+    "zh": "那儿有超市。",
+    "py": "nà r yǒu chāo shì",
+    "vi": "Chỗ kia có siêu thị."
+   }
+  },
+  {
+   "zh": "那里",
+   "py": "nà lǐ",
+   "vi": "chỗ kia, ở kia",
+   "ex": {
+    "zh": "他住在那里。",
+    "py": "tā zhù zài nà lǐ",
+    "vi": "Anh ấy sống ở kia."
+   }
+  },
+  {
+   "zh": "哪里",
+   "py": "nǎ lǐ",
+   "vi": "đâu, ở đâu",
+   "ex": {
+    "zh": "你去哪里？",
+    "py": "nǐ qù nǎ lǐ",
+    "vi": "Bạn đi đâu?"
+   },
+   "note": "Khi được khen, người Trung hay đáp 哪里哪里: \"đâu có, đâu có\"."
+  }
+ ],
+ "grammar": {
+  "title": "有 và 在 khi chỉ vị trí",
+  "body": [
+   "Nơi chốn + **有** + vật: giới thiệu có cái gì ở đó. 那边**有**一只狗.",
+   "Vật + **在** + nơi chốn: nói vật đã biết nằm ở đâu. 狗**在**那边.",
+   "Kể chuyện chưa làm hoặc không làm được: dùng **没** trước động từ, không dùng 了. 我没看见."
+  ],
+  "examples": [
+   {
+    "zh": "房间里有一个桌子。",
+    "py": "fáng jiān lǐ yǒu yí gè zhuō zi",
+    "vi": "Trong phòng có một cái bàn."
+   },
+   {
+    "zh": "你的手机在这儿。",
+    "py": "nǐ de shǒu jī zài zhè r",
+    "vi": "Điện thoại của bạn ở đây."
+   },
+   {
+    "zh": "我没看见你的狗。",
+    "py": "wǒ méi kàn jiàn nǐ de gǒu",
+    "vi": "Tôi không nhìn thấy con chó của bạn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "那边___一只猫。",
+    "options": [
+     "有",
+     "在",
+     "是"
+    ],
+    "answer": "有",
+    "vi": "Đằng kia có một con mèo."
+   },
+   {
+    "q": "一___狗",
+    "options": [
+     "只",
+     "个",
+     "本"
+    ],
+    "answer": "只",
+    "vi": "một con chó"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "猫",
+    "在",
+    "椅子",
+    "下"
+   ],
+   "end": "。",
+   "vi": "Con mèo ở dưới ghế."
+  },
+  {
+   "parts": [
+    "房间",
+    "里",
+    "没有",
+    "人"
+   ],
+   "end": "。",
+   "vi": "Trong phòng không có ai."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我的猫不在房间里。",
+   "py": "wǒ de māo bú zài fáng jiān lǐ",
+   "vi": "Con mèo của tôi không có trong phòng."
+  },
+  {
+   "zh": "找了，那边只有一只狗。",
+   "py": "zhǎo le nà biān zhǐ yǒu yì zhī gǒu",
+   "vi": "Tìm rồi, đằng kia chỉ có một con chó."
+  },
+  {
+   "zh": "哪里？我没看见。",
+   "py": "nǎ lǐ wǒ méi kàn jiàn",
+   "vi": "Đâu? Tôi không thấy."
+  }
+ ],
+ "write": [
+  {
+   "zh": "外",
+   "hint": "夕 (buổi tối) và 卜."
+  },
+  {
+   "zh": "看",
+   "hint": "Bàn tay 手 che trên mắt 目 để nhìn xa."
+  },
+  {
+   "zh": "只",
+   "hint": "口 ở trên, hai chân ở dưới."
+  }
+ ]
+}

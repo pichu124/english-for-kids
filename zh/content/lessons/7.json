@@ -1,0 +1,342 @@
+{
+ "id": "7",
+ "level": 1,
+ "title": "这是谁的书？",
+ "titlePy": "zhè shì shéi de shū",
+ "titleVi": "Đồ vật quanh ta",
+ "goal": "Hỏi \"cái này, cái kia là gì, của ai\".",
+ "scene": "Trong lớp học, thầy nhặt được đồ để quên.",
+ "cast": {
+  "A": {
+   "name": "Thầy Vương",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这是谁的手机？",
+   "py": "zhè shì shéi de shǒu jī",
+   "vi": "Đây là điện thoại của ai?"
+  },
+  {
+   "who": "B",
+   "zh": "是我的。谢谢老师！",
+   "py": "shì wǒ de xiè xie lǎo shī",
+   "vi": "Của em ạ. Em cảm ơn thầy!"
+  },
+  {
+   "who": "A",
+   "zh": "那本书也是你的吗？",
+   "py": "nà běn shū yě shì nǐ de ma",
+   "vi": "Quyển sách kia cũng của em à?"
+  },
+  {
+   "who": "B",
+   "zh": "不是，那是她的书。",
+   "py": "bú shì nà shì tā de shū",
+   "vi": "Không ạ, đó là sách của bạn ấy."
+  },
+  {
+   "who": "A",
+   "zh": "你们的东西太多了！",
+   "py": "nǐ men de dōng xi tài duō le",
+   "vi": "Đồ của các em nhiều quá!"
+  },
+  {
+   "who": "B",
+   "zh": "哪个是老师的电脑？",
+   "py": "nǎ gè shì lǎo shī de diàn nǎo",
+   "vi": "Cái nào là máy tính của thầy ạ?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "那",
+   "py": "nà",
+   "hv": "na",
+   "vi": "kia, đó",
+   "ex": {
+    "zh": "那是什么？",
+    "py": "nà shì shén me",
+    "vi": "Kia là cái gì?"
+   }
+  },
+  {
+   "zh": "哪",
+   "py": "nǎ",
+   "hv": "na",
+   "vi": "nào",
+   "ex": {
+    "zh": "你是哪国人？",
+    "py": "nǐ shì nǎ guó rén",
+    "vi": "Bạn là người nước nào?"
+   },
+   "note": "那 (kia) thanh 4, 哪 (nào) thanh 3: chỉ khác thanh là đổi nghĩa."
+  },
+  {
+   "zh": "书",
+   "py": "shū",
+   "hv": "thư",
+   "vi": "sách",
+   "ex": {
+    "zh": "这是我的书。",
+    "py": "zhè shì wǒ de shū",
+    "vi": "Đây là sách của tôi."
+   },
+   "note": "Khác tiếng Việt: là quyển sách, không phải lá thư."
+  },
+  {
+   "zh": "本",
+   "py": "běn",
+   "hv": "bản",
+   "vi": "quyển (lượng từ của sách)",
+   "ex": {
+    "zh": "三本书",
+    "py": "sān běn shū",
+    "vi": "ba quyển sách"
+   }
+  },
+  {
+   "zh": "手机",
+   "py": "shǒu jī",
+   "hv": "thủ cơ",
+   "vi": "điện thoại di động",
+   "ex": {
+    "zh": "我有两个手机。",
+    "py": "wǒ yǒu liǎng gè shǒu jī",
+    "vi": "Tôi có hai cái điện thoại."
+   }
+  },
+  {
+   "zh": "电脑",
+   "py": "diàn nǎo",
+   "hv": "điện não",
+   "vi": "máy tính",
+   "ex": {
+    "zh": "他没有电脑。",
+    "py": "tā méi yǒu diàn nǎo",
+    "vi": "Anh ấy không có máy tính."
+   },
+   "note": "Nghĩa đen: bộ não điện."
+  },
+  {
+   "zh": "桌子",
+   "py": "zhuō zi",
+   "hv": "trác tử",
+   "vi": "cái bàn",
+   "ex": {
+    "zh": "这个桌子很大。",
+    "py": "zhè gè zhuō zi hěn dà",
+    "vi": "Cái bàn này rất to."
+   }
+  },
+  {
+   "zh": "椅子",
+   "py": "yǐ zi",
+   "hv": "ỷ tử",
+   "vi": "cái ghế",
+   "ex": {
+    "zh": "那个椅子很好。",
+    "py": "nà gè yǐ zi hěn hǎo",
+    "vi": "Cái ghế kia rất tốt."
+   }
+  },
+  {
+   "zh": "东西",
+   "py": "dōng xi",
+   "hv": "đông tây",
+   "vi": "đồ, thứ",
+   "ex": {
+    "zh": "这是什么东西？",
+    "py": "zhè shì shén me dōng xi",
+    "vi": "Đây là cái gì vậy?"
+   },
+   "note": "Bẫy: 西 đọc nhẹ thì là \"đồ vật\"; đọc đủ dōng xī là \"đông tây\"."
+  },
+  {
+   "zh": "们",
+   "py": "men",
+   "hv": "môn",
+   "vi": "(chỉ số nhiều của người)",
+   "ex": {
+    "zh": "老师们好！",
+    "py": "lǎo shī men hǎo",
+    "vi": "Chào các thầy cô!"
+   },
+   "note": "Chỉ dùng cho người, không dùng khi đã có số đếm."
+  },
+  {
+   "zh": "我们",
+   "py": "wǒ men",
+   "hv": "ngã môn",
+   "vi": "chúng tôi, chúng ta",
+   "ex": {
+    "zh": "我们是学生。",
+    "py": "wǒ men shì xué sheng",
+    "vi": "Chúng tôi là học sinh."
+   }
+  },
+  {
+   "zh": "你们",
+   "py": "nǐ men",
+   "hv": "nhĩ môn",
+   "vi": "các bạn",
+   "ex": {
+    "zh": "你们好！",
+    "py": "nǐ men hǎo",
+    "vi": "Chào các bạn!"
+   }
+  },
+  {
+   "zh": "他们",
+   "py": "tā men",
+   "hv": "tha môn",
+   "vi": "họ, bọn họ",
+   "ex": {
+    "zh": "他们是谁？",
+    "py": "tā men shì shéi",
+    "vi": "Họ là ai?"
+   }
+  },
+  {
+   "zh": "她们",
+   "py": "tā men",
+   "hv": "tha môn",
+   "vi": "họ (toàn nữ)",
+   "ex": {
+    "zh": "她们是我的姐姐。",
+    "py": "tā men shì wǒ de jiě jie",
+    "vi": "Họ là các chị gái của tôi."
+   }
+  },
+  {
+   "zh": "它",
+   "py": "tā",
+   "hv": "tha",
+   "vi": "nó (vật, con vật)",
+   "ex": {
+    "zh": "它叫什么？",
+    "py": "tā jiào shén me",
+    "vi": "Nó tên là gì?"
+   }
+  },
+  {
+   "zh": "它们",
+   "py": "tā men",
+   "hv": "tha môn",
+   "vi": "chúng nó (vật, con vật)",
+   "ex": {
+    "zh": "它们是什么？",
+    "py": "tā men shì shén me",
+    "vi": "Chúng là cái gì?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "这, 那, 哪 đi với lượng từ",
+  "body": [
+   "Đứng một mình: 这是…, 那是…. Đứng trước danh từ thì cần **lượng từ**: 这**本**书, 那**个**桌子.",
+   "Khi đã rõ đang nói về đồ vật nào, bỏ luôn danh từ sau 的: 是我的 = của tôi."
+  ],
+  "examples": [
+   {
+    "zh": "那本书是我的。",
+    "py": "nà běn shū shì wǒ de",
+    "vi": "Quyển sách kia là của tôi."
+   },
+   {
+    "zh": "这个手机太贵了！",
+    "py": "zhè gè shǒu jī tài guì le",
+    "vi": "Cái điện thoại này đắt quá!"
+   },
+   {
+    "zh": "哪个是你的？",
+    "py": "nǎ gè shì nǐ de",
+    "vi": "Cái nào là của bạn?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "那___书是谁的？",
+    "options": [
+     "本",
+     "个",
+     "口"
+    ],
+    "answer": "本",
+    "vi": "Quyển sách kia của ai?"
+   },
+   {
+    "q": "___是什么？",
+    "options": [
+     "那",
+     "哪",
+     "们"
+    ],
+    "answer": "那",
+    "vi": "Kia là cái gì?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "是",
+    "谁",
+    "的",
+    "手机"
+   ],
+   "end": "？",
+   "vi": "Đây là điện thoại của ai?"
+  },
+  {
+   "parts": [
+    "那",
+    "本",
+    "书",
+    "是",
+    "我",
+    "的"
+   ],
+   "end": "。",
+   "vi": "Quyển sách kia là của tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这是谁的手机？",
+   "py": "zhè shì shéi de shǒu jī",
+   "vi": "Đây là điện thoại của ai?"
+  },
+  {
+   "zh": "那本书也是你的吗？",
+   "py": "nà běn shū yě shì nǐ de ma",
+   "vi": "Quyển sách kia cũng của em à?"
+  },
+  {
+   "zh": "哪个是老师的电脑？",
+   "py": "nǎ gè shì lǎo shī de diàn nǎo",
+   "vi": "Cái nào là máy tính của thầy ạ?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "书",
+   "hint": "Bốn nét, chấm nhỏ viết cuối cùng."
+  },
+  {
+   "zh": "本",
+   "hint": "木 (cây) thêm một gạch ở gốc: gốc rễ, quyển."
+  },
+  {
+   "zh": "手",
+   "hint": "Phẩy, hai ngang, rồi nét móc dài."
+  }
+ ]
+}

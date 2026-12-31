@@ -1,0 +1,339 @@
+{
+ "id": "25",
+ "level": 2,
+ "title": "你每天都很忙吗？",
+ "titlePy": "nǐ měi tiān dōu hěn máng ma",
+ "titleVi": "Thói quen hằng ngày",
+ "goal": "Nói việc làm thường xuyên, sắp xảy ra, đi về.",
+ "scene": "Hai đồng nghiệp nói chuyện giờ nghỉ.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你每天都这么忙吗？",
+   "py": "nǐ měi tiān dōu zhè me máng ma",
+   "vi": "Ngày nào bạn cũng bận thế này à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，我经常很晚回来。",
+   "py": "duì wǒ jīng cháng hěn wǎn huí lai",
+   "vi": "Ừ, tôi thường về rất muộn."
+  },
+  {
+   "who": "A",
+   "zh": "这周有时间吗？快要过年了。",
+   "py": "zhè zhōu yǒu shí jiān ma kuài yào guò nián le",
+   "vi": "Tuần này có thời gian không? Sắp Tết rồi."
+  },
+  {
+   "who": "B",
+   "zh": "周五可能有时间，我们一起吃饭吧。",
+   "py": "zhōu wǔ kě néng yǒu shí jiān wǒ men yì qǐ chī fàn ba",
+   "vi": "Thứ sáu có thể có, mình cùng ăn cơm đi."
+  },
+  {
+   "who": "A",
+   "zh": "好，你忙的时候，有时也要休息一会儿。",
+   "py": "hǎo nǐ máng de shí hou yǒu shí yě yào xiū xi yí huì r",
+   "vi": "Được, lúc bận thỉnh thoảng cũng phải nghỉ một lát chứ."
+  },
+  {
+   "who": "B",
+   "zh": "知道了，我一会儿就回去。",
+   "py": "zhī dào le wǒ yí huì r jiù huí qù",
+   "vi": "Biết rồi, lát nữa tôi về ngay."
+  }
+ ],
+ "words": [
+  {
+   "zh": "每",
+   "py": "měi",
+   "hv": "mỗi",
+   "vi": "mỗi",
+   "ex": {
+    "zh": "我每天七点起床。",
+    "py": "wǒ měi tiān qī diǎn qǐ chuáng",
+    "vi": "Mỗi ngày tôi dậy lúc bảy giờ."
+   },
+   "note": "Đi với 每 thường có 都: 每天都 = ngày nào cũng."
+  },
+  {
+   "zh": "经常",
+   "py": "jīng cháng",
+   "hv": "kinh thường",
+   "vi": "thường xuyên",
+   "ex": {
+    "zh": "他经常打电话。",
+    "py": "tā jīng cháng dǎ diàn huà",
+    "vi": "Anh ấy thường gọi điện."
+   }
+  },
+  {
+   "zh": "有时",
+   "py": "yǒu shí",
+   "hv": "hữu thời",
+   "vi": "có lúc, thỉnh thoảng",
+   "ex": {
+    "zh": "我有时走路去。",
+    "py": "wǒ yǒu shí zǒu lù qù",
+    "vi": "Có lúc tôi đi bộ đi."
+   }
+  },
+  {
+   "zh": "时",
+   "py": "shí",
+   "hv": "thời",
+   "vi": "lúc, khi (văn viết)",
+   "ex": {
+    "zh": "上课时不要说话。",
+    "py": "shàng kè shí bú yào shuō huà",
+    "vi": "Khi học đừng nói chuyện."
+   }
+  },
+  {
+   "zh": "周",
+   "py": "zhōu",
+   "hv": "chu",
+   "vi": "tuần; thứ",
+   "ex": {
+    "zh": "周三我休息。",
+    "py": "zhōu sān wǒ xiū xi",
+    "vi": "Thứ tư tôi nghỉ."
+   },
+   "note": "周一 = 星期一. Chủ nhật là 周日."
+  },
+  {
+   "zh": "这么",
+   "py": "zhè me",
+   "vi": "thế này, đến thế",
+   "ex": {
+    "zh": "你的汉字这么好看！",
+    "py": "nǐ de hàn zì zhè me hǎo kàn",
+    "vi": "Chữ Hán của bạn đẹp thế!"
+   }
+  },
+  {
+   "zh": "一会儿",
+   "py": "yí huì r",
+   "hv": "nhất hội",
+   "vi": "một lát",
+   "ex": {
+    "zh": "等一会儿。",
+    "py": "děng yí huì r",
+    "vi": "Đợi một lát."
+   }
+  },
+  {
+   "zh": "快要",
+   "py": "kuài yào",
+   "hv": "khoái yếu",
+   "vi": "sắp",
+   "ex": {
+    "zh": "快要下雨了。",
+    "py": "kuài yào xià yǔ le",
+    "vi": "Sắp mưa rồi."
+   },
+   "note": "Luôn có 了 ở cuối: 快要…了."
+  },
+  {
+   "zh": "过",
+   "py": "guò",
+   "hv": "quá",
+   "vi": "qua; đón (lễ, sinh nhật)",
+   "ex": {
+    "zh": "我过去问一下。",
+    "py": "wǒ guò qù wèn yí xià",
+    "vi": "Để tôi qua đó hỏi một chút."
+   }
+  },
+  {
+   "zh": "过年",
+   "py": "guò nián",
+   "hv": "quá niên",
+   "vi": "ăn Tết, đón năm mới",
+   "ex": {
+    "zh": "你回家过年吗？",
+    "py": "nǐ huí jiā guò nián ma",
+    "vi": "Bạn có về nhà ăn Tết không?"
+   },
+   "note": "Khác \"quá niên\" tiếng Việt: chỉ là đón Tết."
+  },
+  {
+   "zh": "可能",
+   "py": "kě néng",
+   "hv": "khả năng",
+   "vi": "có lẽ, có thể",
+   "ex": {
+    "zh": "他可能不来。",
+    "py": "tā kě néng bù lái",
+    "vi": "Có lẽ anh ấy không đến."
+   },
+   "note": "Khác \"khả năng\" (năng lực) tiếng Việt: 可能 là \"có lẽ\"."
+  },
+  {
+   "zh": "一起",
+   "py": "yì qǐ",
+   "hv": "nhất khởi",
+   "vi": "cùng nhau",
+   "ex": {
+    "zh": "我们一起去吧！",
+    "py": "wǒ men yì qǐ qù ba",
+    "vi": "Mình cùng đi nhé!"
+   }
+  },
+  {
+   "zh": "回来",
+   "py": "huí lai",
+   "hv": "hồi lai",
+   "vi": "về đây",
+   "ex": {
+    "zh": "妈妈回来了。",
+    "py": "mā ma huí lai le",
+    "vi": "Mẹ về rồi."
+   }
+  },
+  {
+   "zh": "回去",
+   "py": "huí qù",
+   "hv": "hồi khứ",
+   "vi": "về (chỗ kia)",
+   "ex": {
+    "zh": "太晚了，我回去了。",
+    "py": "tài wǎn le wǒ huí qù le",
+    "vi": "Muộn quá rồi, tôi về đây."
+   }
+  },
+  {
+   "zh": "过来",
+   "py": "guò lái",
+   "hv": "quá lai",
+   "vi": "lại đây",
+   "ex": {
+    "zh": "你过来看！",
+    "py": "nǐ guò lái kàn",
+    "vi": "Bạn lại đây xem!"
+   }
+  },
+  {
+   "zh": "过去",
+   "py": "guò qù",
+   "hv": "quá khứ",
+   "vi": "qua đó; quá khứ",
+   "ex": {
+    "zh": "我们过去吧。",
+    "py": "wǒ men guò qù ba",
+    "vi": "Mình qua đó đi."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "每…都 và 快要…了",
+  "body": [
+   "**每 + (lượng từ) + danh từ + 都**: 每天都, 每个人都. Tiếng Việt: \"ngày nào **cũng**\".",
+   "**快要 + việc + 了**: sắp xảy ra. 快要过年了 = sắp Tết rồi."
+  ],
+  "examples": [
+   {
+    "zh": "他每天都看书。",
+    "py": "tā měi tiān dōu kàn shū",
+    "vi": "Ngày nào anh ấy cũng đọc sách."
+   },
+   {
+    "zh": "快要上课了，快进去吧！",
+    "py": "kuài yào shàng kè le kuài jìn qù ba",
+    "vi": "Sắp vào học rồi, vào mau đi!"
+   },
+   {
+    "zh": "每个人都有名字。",
+    "py": "měi gè rén dōu yǒu míng zì",
+    "vi": "Ai cũng có tên."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我每天___喝茶。",
+    "options": [
+     "都",
+     "也",
+     "还"
+    ],
+    "answer": "都",
+    "vi": "Ngày nào tôi cũng uống trà."
+   },
+   {
+    "q": "快要下雨___。",
+    "options": [
+     "了",
+     "吗",
+     "吧"
+    ],
+    "answer": "了",
+    "vi": "Sắp mưa rồi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "每",
+    "天",
+    "都",
+    "很",
+    "忙"
+   ],
+   "end": "。",
+   "vi": "Ngày nào anh ấy cũng bận."
+  },
+  {
+   "parts": [
+    "快要",
+    "过年",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Sắp Tết rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你每天都这么忙吗？",
+   "py": "nǐ měi tiān dōu zhè me máng ma",
+   "vi": "Ngày nào bạn cũng bận thế này à?"
+  },
+  {
+   "zh": "对，我经常很晚回来。",
+   "py": "duì wǒ jīng cháng hěn wǎn huí lai",
+   "vi": "Ừ, tôi thường về rất muộn."
+  },
+  {
+   "zh": "这周有时间吗？快要过年了。",
+   "py": "zhè zhōu yǒu shí jiān ma kuài yào guò nián le",
+   "vi": "Tuần này có thời gian không? Sắp Tết rồi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "每",
+   "hint": "Bảy nét, phía dưới là 母 (mẹ)."
+  },
+  {
+   "zh": "周",
+   "hint": "Tám nét, khung ngoài viết trước."
+  },
+  {
+   "zh": "过",
+   "hint": "Bộ 辶 viết sau cùng."
+  }
+ ]
+}

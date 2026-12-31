@@ -1,0 +1,283 @@
+{
+ "id": "20",
+ "level": 1,
+ "title": "我坐飞机去北京。",
+ "titlePy": "wǒ zuò fēi jī qù běi jīng",
+ "titleVi": "Đi lại",
+ "goal": "Nói đi đâu bằng phương tiện gì.",
+ "scene": "Lan kể về chuyến đi sắp tới.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么去北京？坐火车吗？",
+   "py": "nǐ zěn me qù běi jīng zuò huǒ chē ma",
+   "vi": "Bạn đi Bắc Kinh bằng gì? Đi tàu à?"
+  },
+  {
+   "who": "B",
+   "zh": "不，我坐飞机去。",
+   "py": "bù wǒ zuò fēi jī qù",
+   "vi": "Không, tôi đi máy bay."
+  },
+  {
+   "who": "A",
+   "zh": "什么时候到？",
+   "py": "shén me shí hou dào",
+   "vi": "Khi nào đến nơi?"
+  },
+  {
+   "who": "B",
+   "zh": "下午三点到。我坐出租车去饭店。",
+   "py": "xià wǔ sān diǎn dào wǒ zuò chū zū chē qù fàn diàn",
+   "vi": "Ba giờ chiều đến. Tôi đi taxi về khách sạn."
+  },
+  {
+   "who": "A",
+   "zh": "我可以开车去找你。",
+   "py": "wǒ kě yǐ kāi chē qù zhǎo nǐ",
+   "vi": "Tôi có thể lái xe đến tìm bạn."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！我星期天回河内。",
+   "py": "tài hǎo le wǒ xīng qī tiān huí hé nèi",
+   "vi": "Tuyệt quá! Chủ nhật tôi về Hà Nội."
+  }
+ ],
+ "words": [
+  {
+   "zh": "车",
+   "py": "chē",
+   "hv": "xa",
+   "vi": "xe",
+   "ex": {
+    "zh": "他买新车了。",
+    "py": "tā mǎi xīn chē le",
+    "vi": "Anh ấy mua xe mới rồi."
+   }
+  },
+  {
+   "zh": "开",
+   "py": "kāi",
+   "hv": "khai",
+   "vi": "mở; lái",
+   "ex": {
+    "zh": "请开门。",
+    "py": "qǐng kāi mén",
+    "vi": "Làm ơn mở cửa."
+   }
+  },
+  {
+   "zh": "门",
+   "py": "mén",
+   "hv": "môn",
+   "vi": "cửa",
+   "ex": {
+    "zh": "门外有人。",
+    "py": "mén wài yǒu rén",
+    "vi": "Ngoài cửa có người."
+   }
+  },
+  {
+   "zh": "开车",
+   "py": "kāi chē",
+   "hv": "khai xa",
+   "vi": "lái xe",
+   "ex": {
+    "zh": "我不会开车。",
+    "py": "wǒ bú huì kāi chē",
+    "vi": "Tôi không biết lái xe."
+   }
+  },
+  {
+   "zh": "火车",
+   "py": "huǒ chē",
+   "hv": "hoả xa",
+   "vi": "tàu hoả",
+   "ex": {
+    "zh": "火车几点开？",
+    "py": "huǒ chē jǐ diǎn kāi",
+    "vi": "Tàu mấy giờ chạy?"
+   }
+  },
+  {
+   "zh": "飞机",
+   "py": "fēi jī",
+   "hv": "phi cơ",
+   "vi": "máy bay",
+   "ex": {
+    "zh": "飞机到了。",
+    "py": "fēi jī dào le",
+    "vi": "Máy bay đến rồi."
+   }
+  },
+  {
+   "zh": "出租车",
+   "py": "chū zū chē",
+   "hv": "xuất tô xa",
+   "vi": "taxi",
+   "ex": {
+    "zh": "我们坐出租车吧。",
+    "py": "wǒ men zuò chū zū chē ba",
+    "vi": "Mình đi taxi đi."
+   }
+  },
+  {
+   "zh": "到",
+   "py": "dào",
+   "hv": "đáo",
+   "vi": "đến, tới nơi",
+   "ex": {
+    "zh": "他到家了。",
+    "py": "tā dào jiā le",
+    "vi": "Anh ấy về đến nhà rồi."
+   }
+  },
+  {
+   "zh": "回",
+   "py": "huí",
+   "hv": "hồi",
+   "vi": "về, quay về",
+   "ex": {
+    "zh": "你几点回家？",
+    "py": "nǐ jǐ diǎn huí jiā",
+    "vi": "Mấy giờ bạn về nhà?"
+   }
+  },
+  {
+   "zh": "北京",
+   "py": "běi jīng",
+   "hv": "Bắc Kinh",
+   "vi": "Bắc Kinh",
+   "ex": {
+    "zh": "北京很大。",
+    "py": "běi jīng hěn dà",
+    "vi": "Bắc Kinh rất lớn."
+   },
+   "note": "Tên riêng, ngoài danh sách HSK."
+  },
+  {
+   "zh": "河内",
+   "py": "hé nèi",
+   "hv": "Hà Nội",
+   "vi": "Hà Nội",
+   "ex": {
+    "zh": "我家在河内。",
+    "py": "wǒ jiā zài hé nèi",
+    "vi": "Nhà tôi ở Hà Nội."
+   },
+   "note": "Tên riêng, ngoài danh sách HSK."
+  }
+ ],
+ "grammar": {
+  "title": "Đi bằng gì, đi đến đâu",
+  "body": [
+   "**坐 + phương tiện + 去 + nơi**: 我坐飞机去北京. Phương tiện nói trước, nơi đến nói sau.",
+   "Tự lái ô tô thì dùng 开车: 我开车去."
+  ],
+  "examples": [
+   {
+    "zh": "他坐火车回家。",
+    "py": "tā zuò huǒ chē huí jiā",
+    "vi": "Anh ấy đi tàu về nhà."
+   },
+   {
+    "zh": "我爸爸开车去上班。",
+    "py": "wǒ bà ba kāi chē qù shàng bān",
+    "vi": "Bố tôi lái xe đi làm."
+   },
+   {
+    "zh": "你坐什么车来的？",
+    "py": "nǐ zuò shén me chē lái de",
+    "vi": "Bạn đi xe gì đến?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___飞机去北京。",
+    "options": [
+     "坐",
+     "开",
+     "做"
+    ],
+    "answer": "坐",
+    "vi": "Tôi đi Bắc Kinh bằng máy bay."
+   },
+   {
+    "q": "你几点___家？",
+    "options": [
+     "回",
+     "来",
+     "坐"
+    ],
+    "answer": "回",
+    "vi": "Mấy giờ bạn về nhà?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "坐",
+    "火车",
+    "去",
+    "北京"
+   ],
+   "end": "。",
+   "vi": "Tôi đi tàu đến Bắc Kinh."
+  },
+  {
+   "parts": [
+    "你",
+    "几",
+    "点",
+    "到",
+    "家"
+   ],
+   "end": "？",
+   "vi": "Mấy giờ bạn về đến nhà?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你怎么去北京？坐火车吗？",
+   "py": "nǐ zěn me qù běi jīng zuò huǒ chē ma",
+   "vi": "Bạn đi Bắc Kinh bằng gì? Đi tàu à?"
+  },
+  {
+   "zh": "不，我坐飞机去。",
+   "py": "bù wǒ zuò fēi jī qù",
+   "vi": "Không, tôi đi máy bay."
+  },
+  {
+   "zh": "太好了！我星期天回河内。",
+   "py": "tài hǎo le wǒ xīng qī tiān huí hé nèi",
+   "vi": "Tuyệt quá! Chủ nhật tôi về Hà Nội."
+  }
+ ],
+ "write": [
+  {
+   "zh": "车",
+   "hint": "Bốn nét, nét sổ dài viết cuối."
+  },
+  {
+   "zh": "门",
+   "hint": "Chấm, sổ, rồi nét móc: khung cửa."
+  },
+  {
+   "zh": "飞",
+   "hint": "Cánh chim đang bay."
+  }
+ ]
+}

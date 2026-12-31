@@ -1,0 +1,344 @@
+{
+ "id": "28",
+ "level": 2,
+ "title": "你怎么了？哪儿疼？",
+ "titlePy": "nǐ zěn me le nǎ r téng",
+ "titleVi": "Đi khám bệnh",
+ "goal": "Kể triệu chứng, hiểu lời bác sĩ, mua thuốc.",
+ "scene": "Lan đi khám ở bệnh viện.",
+ "cast": {
+  "A": {
+   "name": "Bác sĩ",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么了？哪儿疼？",
+   "py": "nǐ zěn me le nǎ r téng",
+   "vi": "Chị sao rồi? Đau ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "医生，我头疼，身体不舒服。",
+   "py": "yī shēng wǒ tóu téng shēn tǐ bù shū fu",
+   "vi": "Bác sĩ, tôi đau đầu, người khó chịu."
+  },
+  {
+   "who": "A",
+   "zh": "晚上睡得好吗？",
+   "py": "wǎn shang shuì de hǎo ma",
+   "vi": "Buổi tối ngủ có ngon không?"
+  },
+  {
+   "who": "B",
+   "zh": "睡得很少，工作太累了。",
+   "py": "shuì de hěn shǎo gōng zuò tài lèi le",
+   "vi": "Ngủ rất ít, công việc mệt quá."
+  },
+  {
+   "who": "A",
+   "zh": "吃点儿药，每天三次，多休息。",
+   "py": "chī diǎn r yào měi tiān sān cì duō xiū xi",
+   "vi": "Uống ít thuốc, mỗi ngày ba lần, nghỉ nhiều vào."
+  },
+  {
+   "who": "B",
+   "zh": "谢谢医生。药店在下面吗？",
+   "py": "xiè xie yī shēng yào diàn zài xià miàn ma",
+   "vi": "Cảm ơn bác sĩ. Hiệu thuốc ở dưới nhà à?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "身体",
+   "py": "shēn tǐ",
+   "hv": "thân thể",
+   "vi": "sức khoẻ, cơ thể",
+   "ex": {
+    "zh": "爷爷身体很好。",
+    "py": "yé ye shēn tǐ hěn hǎo",
+    "vi": "Ông tôi rất khoẻ."
+   }
+  },
+  {
+   "zh": "舒服",
+   "py": "shū fu",
+   "hv": "thư phục",
+   "vi": "dễ chịu, thoải mái",
+   "ex": {
+    "zh": "这个椅子很舒服。",
+    "py": "zhè gè yǐ zi hěn shū fu",
+    "vi": "Cái ghế này rất thoải mái."
+   }
+  },
+  {
+   "zh": "疼",
+   "py": "téng",
+   "hv": "đông",
+   "vi": "đau",
+   "ex": {
+    "zh": "我手疼。",
+    "py": "wǒ shǒu téng",
+    "vi": "Tôi đau tay."
+   }
+  },
+  {
+   "zh": "累",
+   "py": "lèi",
+   "hv": "luỵ",
+   "vi": "mệt",
+   "ex": {
+    "zh": "今天我很累。",
+    "py": "jīn tiān wǒ hěn lèi",
+    "vi": "Hôm nay tôi rất mệt."
+   }
+  },
+  {
+   "zh": "药",
+   "py": "yào",
+   "hv": "dược",
+   "vi": "thuốc",
+   "ex": {
+    "zh": "你吃药了吗？",
+    "py": "nǐ chī yào le ma",
+    "vi": "Bạn uống thuốc chưa?"
+   },
+   "note": "Người Trung nói \"ăn thuốc\": 吃药, kể cả thuốc nước."
+  },
+  {
+   "zh": "药店",
+   "py": "yào diàn",
+   "hv": "dược điếm",
+   "vi": "hiệu thuốc",
+   "ex": {
+    "zh": "药店在医院旁边。",
+    "py": "yào diàn zài yī yuàn páng biān",
+    "vi": "Hiệu thuốc ở cạnh bệnh viện."
+   }
+  },
+  {
+   "zh": "次",
+   "py": "cì",
+   "hv": "thứ",
+   "vi": "lần",
+   "ex": {
+    "zh": "我去过两次。",
+    "py": "wǒ qù guo liǎng cì",
+    "vi": "Tôi đi hai lần rồi."
+   }
+  },
+  {
+   "zh": "得",
+   "py": "de",
+   "hv": "đắc",
+   "vi": "(nối động từ với mức độ)",
+   "ex": {
+    "zh": "他说得很快。",
+    "py": "tā shuō de hěn kuài",
+    "vi": "Anh ấy nói rất nhanh."
+   }
+  },
+  {
+   "zh": "上面",
+   "py": "shàng miàn",
+   "hv": "thượng diện",
+   "vi": "phía trên",
+   "ex": {
+    "zh": "书在桌子上面。",
+    "py": "shū zài zhuō zi shàng miàn",
+    "vi": "Sách ở trên bàn."
+   }
+  },
+  {
+   "zh": "下面",
+   "py": "xià miàn",
+   "hv": "hạ diện",
+   "vi": "phía dưới",
+   "ex": {
+    "zh": "猫在床下面。",
+    "py": "māo zài chuáng xià miàn",
+    "vi": "Con mèo ở dưới gầm giường."
+   }
+  },
+  {
+   "zh": "里面",
+   "py": "lǐ miàn",
+   "hv": "lý diện",
+   "vi": "bên trong",
+   "ex": {
+    "zh": "里面有人吗？",
+    "py": "lǐ miàn yǒu rén ma",
+    "vi": "Bên trong có ai không?"
+   }
+  },
+  {
+   "zh": "外面",
+   "py": "wài miàn",
+   "hv": "ngoại diện",
+   "vi": "bên ngoài",
+   "ex": {
+    "zh": "外面太热了。",
+    "py": "wài miàn tài rè le",
+    "vi": "Bên ngoài nóng quá."
+   }
+  },
+  {
+   "zh": "床",
+   "py": "chuáng",
+   "hv": "sàng",
+   "vi": "cái giường",
+   "ex": {
+    "zh": "这个床很舒服。",
+    "py": "zhè gè chuáng hěn shū fu",
+    "vi": "Cái giường này rất êm."
+   }
+  },
+  {
+   "zh": "洗",
+   "py": "xǐ",
+   "hv": "tẩy",
+   "vi": "rửa, giặt",
+   "ex": {
+    "zh": "你洗手了吗？",
+    "py": "nǐ xǐ shǒu le ma",
+    "vi": "Bạn rửa tay chưa?"
+   }
+  },
+  {
+   "zh": "洗手间",
+   "py": "xǐ shǒu jiān",
+   "hv": "tẩy thủ gian",
+   "vi": "nhà vệ sinh",
+   "ex": {
+    "zh": "请问，洗手间在哪儿？",
+    "py": "qǐng wèn xǐ shǒu jiān zài nǎ r",
+    "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+   }
+  },
+  {
+   "zh": "间",
+   "py": "jiān",
+   "hv": "gian",
+   "vi": "gian, phòng (lượng từ)",
+   "ex": {
+    "zh": "一间房间",
+    "py": "yì jiān fáng jiān",
+    "vi": "một căn phòng"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "过",
+   "py": "guo",
+   "hv": "quá",
+   "vi": "đã từng"
+  }
+ ],
+ "grammar": {
+  "title": "得 nối với mức độ",
+  "body": [
+   "**Động từ + 得 + 很 + tính từ**: làm việc đó ra sao. 他说**得**很快. Giống tiếng Việt \"nói **rất nhanh**\", chỉ thêm 得 ở giữa.",
+   "Phủ định đặt sau 得: 我睡得**不**好 = tôi ngủ không ngon."
+  ],
+  "examples": [
+   {
+    "zh": "她唱得真好听。",
+    "py": "tā chàng de zhēn hǎo tīng",
+    "vi": "Cô ấy hát hay thật."
+   },
+   {
+    "zh": "你汉语说得很好。",
+    "py": "nǐ hàn yǔ shuō de hěn hǎo",
+    "vi": "Bạn nói tiếng Trung rất tốt."
+   },
+   {
+    "zh": "我昨天睡得不好。",
+    "py": "wǒ zuó tiān shuì de bù hǎo",
+    "vi": "Hôm qua tôi ngủ không ngon."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他走___很慢。",
+    "options": [
+     "得",
+     "的",
+     "了"
+    ],
+    "answer": "得",
+    "vi": "Anh ấy đi rất chậm."
+   },
+   {
+    "q": "我头___。",
+    "options": [
+     "疼",
+     "累",
+     "病"
+    ],
+    "answer": "疼",
+    "vi": "Tôi đau đầu."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "身体",
+    "不",
+    "舒服"
+   ],
+   "end": "。",
+   "vi": "Tôi thấy khó chịu trong người."
+  },
+  {
+   "parts": [
+    "他",
+    "说",
+    "得",
+    "很",
+    "快"
+   ],
+   "end": "。",
+   "vi": "Anh ấy nói rất nhanh."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你怎么了？哪儿疼？",
+   "py": "nǐ zěn me le nǎ r téng",
+   "vi": "Chị sao rồi? Đau ở đâu?"
+  },
+  {
+   "zh": "医生，我头疼，身体不舒服。",
+   "py": "yī shēng wǒ tóu téng shēn tǐ bù shū fu",
+   "vi": "Bác sĩ, tôi đau đầu, người khó chịu."
+  },
+  {
+   "zh": "睡得很少，工作太累了。",
+   "py": "shuì de hěn shǎo gōng zuò tài lèi le",
+   "vi": "Ngủ rất ít, công việc mệt quá."
+  }
+ ],
+ "write": [
+  {
+   "zh": "身",
+   "hint": "Bảy nét, hình người có thai nhìn nghiêng."
+  },
+  {
+   "zh": "药",
+   "hint": "Bộ cỏ 艹 ở trên: thuốc từ cây cỏ."
+  },
+  {
+   "zh": "洗",
+   "hint": "Bộ nước 氵 bên trái."
+  }
+ ]
+}

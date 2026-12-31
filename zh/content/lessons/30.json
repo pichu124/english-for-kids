@@ -1,0 +1,366 @@
+{
+ "id": "30",
+ "level": 2,
+ "title": "考试难不难？",
+ "titlePy": "kǎo shì nán bù nán",
+ "titleVi": "Lớp học và kỳ thi",
+ "goal": "Nói về bài học, từ mới, thi cử, hiểu và quên.",
+ "scene": "Sau giờ thi, hai người gặp nhau.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "考试难不难？",
+   "py": "kǎo shì nán bù nán",
+   "vi": "Thi có khó không?"
+  },
+  {
+   "who": "B",
+   "zh": "有的题我不懂，写错了三个词。",
+   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān gè cí",
+   "vi": "Có câu tôi không hiểu, viết sai ba từ."
+  },
+  {
+   "who": "A",
+   "zh": "没关系，老师教得很快。",
+   "py": "méi guān xi lǎo shī jiāo de hěn kuài",
+   "vi": "Không sao, thầy dạy nhanh mà."
+  },
+  {
+   "who": "B",
+   "zh": "我经常忘，学完就不记得了。",
+   "py": "wǒ jīng cháng wàng xué wán jiù bú jì de le",
+   "vi": "Tôi hay quên, học xong là không nhớ nữa."
+  },
+  {
+   "who": "A",
+   "zh": "写在本子上，每天看一次。",
+   "py": "xiě zài běn zi shàng měi tiān kàn yí cì",
+   "vi": "Viết vào vở, mỗi ngày xem một lần."
+  },
+  {
+   "who": "B",
+   "zh": "好，下次我准备得好一点儿。",
+   "py": "hǎo xià cì wǒ zhǔn bèi de hǎo yì diǎn r",
+   "vi": "Được, lần sau tôi chuẩn bị tốt hơn."
+  }
+ ],
+ "words": [
+  {
+   "zh": "教室",
+   "py": "jiào shì",
+   "hv": "giáo thất",
+   "vi": "phòng học",
+   "ex": {
+    "zh": "教室里有三十个学生。",
+    "py": "jiào shì lǐ yǒu sān shí gè xué sheng",
+    "vi": "Trong phòng học có ba mươi học sinh."
+   }
+  },
+  {
+   "zh": "教",
+   "py": "jiāo",
+   "hv": "giáo",
+   "vi": "dạy",
+   "ex": {
+    "zh": "王老师教我们汉语。",
+    "py": "wáng lǎo shī jiāo wǒ men hàn yǔ",
+    "vi": "Thầy Vương dạy chúng tôi tiếng Trung."
+   },
+   "note": "教 (dạy) đọc jiāo, còn 教室 (phòng học) đọc jiào."
+  },
+  {
+   "zh": "班",
+   "py": "bān",
+   "hv": "ban",
+   "vi": "lớp",
+   "ex": {
+    "zh": "你在哪个班？",
+    "py": "nǐ zài nǎ gè bān",
+    "vi": "Bạn học lớp nào?"
+   }
+  },
+  {
+   "zh": "高中",
+   "py": "gāo zhōng",
+   "hv": "cao trung",
+   "vi": "trường cấp ba",
+   "ex": {
+    "zh": "我弟弟上高中。",
+    "py": "wǒ dì di shàng gāo zhōng",
+    "vi": "Em trai tôi học cấp ba."
+   }
+  },
+  {
+   "zh": "开学",
+   "py": "kāi xué",
+   "hv": "khai học",
+   "vi": "khai giảng",
+   "ex": {
+    "zh": "九月一日开学。",
+    "py": "jiǔ yuè yī rì kāi xué",
+    "vi": "Mùng một tháng chín khai giảng."
+   }
+  },
+  {
+   "zh": "考",
+   "py": "kǎo",
+   "hv": "khảo",
+   "vi": "thi, kiểm tra",
+   "ex": {
+    "zh": "你考得怎么样？",
+    "py": "nǐ kǎo de zěn me yàng",
+    "vi": "Bạn thi thế nào?"
+   }
+  },
+  {
+   "zh": "考试",
+   "py": "kǎo shì",
+   "hv": "khảo thí",
+   "vi": "kỳ thi; thi",
+   "ex": {
+    "zh": "明天有考试。",
+    "py": "míng tiān yǒu kǎo shì",
+    "vi": "Mai có bài thi."
+   }
+  },
+  {
+   "zh": "题",
+   "py": "tí",
+   "hv": "đề",
+   "vi": "câu hỏi, bài tập",
+   "ex": {
+    "zh": "这道题我不会。",
+    "py": "zhè dào tí wǒ bú huì",
+    "vi": "Câu này tôi không làm được."
+   }
+  },
+  {
+   "zh": "词",
+   "py": "cí",
+   "hv": "từ",
+   "vi": "từ",
+   "ex": {
+    "zh": "这个词是什么意思？",
+    "py": "zhè gè cí shì shén me yì si",
+    "vi": "Từ này nghĩa là gì?"
+   },
+   "note": "字 là một chữ, 词 là một từ, thường gồm hai chữ."
+  },
+  {
+   "zh": "意思",
+   "py": "yì si",
+   "hv": "ý tứ",
+   "vi": "ý nghĩa",
+   "ex": {
+    "zh": "你是什么意思？",
+    "py": "nǐ shì shén me yì si",
+    "vi": "Ý bạn là gì?"
+   }
+  },
+  {
+   "zh": "笔",
+   "py": "bǐ",
+   "hv": "bút",
+   "vi": "cái bút",
+   "ex": {
+    "zh": "你有笔吗？",
+    "py": "nǐ yǒu bǐ ma",
+    "vi": "Bạn có bút không?"
+   }
+  },
+  {
+   "zh": "本子",
+   "py": "běn zi",
+   "hv": "bản tử",
+   "vi": "quyển vở",
+   "ex": {
+    "zh": "我买了一个新本子。",
+    "py": "wǒ mǎi le yí gè xīn běn zi",
+    "vi": "Tôi mua một quyển vở mới."
+   }
+  },
+  {
+   "zh": "懂",
+   "py": "dǒng",
+   "hv": "đổng",
+   "vi": "hiểu",
+   "ex": {
+    "zh": "我听不懂。",
+    "py": "wǒ tīng bù dǒng",
+    "vi": "Tôi nghe không hiểu."
+   },
+   "note": "Câu cứu nguy khi ra ngoài: 我听不懂，请慢一点儿说."
+  },
+  {
+   "zh": "错",
+   "py": "cuò",
+   "hv": "thác",
+   "vi": "sai",
+   "ex": {
+    "zh": "这个字写错了。",
+    "py": "zhè gè zì xiě cuò le",
+    "vi": "Chữ này viết sai rồi."
+   }
+  },
+  {
+   "zh": "完",
+   "py": "wán",
+   "hv": "hoàn",
+   "vi": "xong, hết",
+   "ex": {
+    "zh": "我看完了。",
+    "py": "wǒ kàn wán le",
+    "vi": "Tôi xem xong rồi."
+   }
+  },
+  {
+   "zh": "记得",
+   "py": "jì de",
+   "hv": "ký đắc",
+   "vi": "nhớ",
+   "ex": {
+    "zh": "你还记得我吗？",
+    "py": "nǐ hái jì de wǒ ma",
+    "vi": "Bạn còn nhớ tôi không?"
+   }
+  },
+  {
+   "zh": "忘",
+   "py": "wàng",
+   "hv": "vong",
+   "vi": "quên",
+   "ex": {
+    "zh": "我忘了他的名字。",
+    "py": "wǒ wàng le tā de míng zi",
+    "vi": "Tôi quên tên anh ấy rồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "难",
+   "py": "nán",
+   "hv": "nan",
+   "vi": "khó"
+  },
+  {
+   "zh": "道",
+   "py": "dào",
+   "hv": "đạo",
+   "vi": "(lượng từ của câu hỏi)"
+  }
+ ],
+ "grammar": {
+  "title": "Kết quả của việc làm",
+  "body": [
+   "Động từ + **完 / 错 / 懂 / 见 / 到**: làm rồi thì ra sao. 看**完** = xem xong, 写**错** = viết sai, 听**懂** = nghe hiểu.",
+   "Phủ định bằng **没**: 我**没**看完 = tôi chưa xem xong. \"Không thể\" thì chen 不 vào giữa: 听**不**懂."
+  ],
+  "examples": [
+   {
+    "zh": "你听懂了吗？",
+    "py": "nǐ tīng dǒng le ma",
+    "vi": "Bạn nghe hiểu chưa?"
+   },
+   {
+    "zh": "我还没写完。",
+    "py": "wǒ hái méi xiě wán",
+    "vi": "Tôi vẫn chưa viết xong."
+   },
+   {
+    "zh": "对不起，我听不懂。",
+    "py": "duì bu qǐ wǒ tīng bù dǒng",
+    "vi": "Xin lỗi, tôi nghe không hiểu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我听不___，请再说一次。",
+    "options": [
+     "懂",
+     "完",
+     "错"
+    ],
+    "answer": "懂",
+    "vi": "Tôi nghe không hiểu, xin nói lại."
+   },
+   {
+    "q": "这个词我写___了。",
+    "options": [
+     "错",
+     "懂",
+     "忘"
+    ],
+    "answer": "错",
+    "vi": "Từ này tôi viết sai rồi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "个",
+    "词",
+    "是",
+    "什么",
+    "意思"
+   ],
+   "end": "？",
+   "vi": "Từ này nghĩa là gì?"
+  },
+  {
+   "parts": [
+    "我",
+    "忘",
+    "了",
+    "他",
+    "的",
+    "名字"
+   ],
+   "end": "。",
+   "vi": "Tôi quên tên anh ấy rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "考试难不难？",
+   "py": "kǎo shì nán bù nán",
+   "vi": "Thi có khó không?"
+  },
+  {
+   "zh": "有的题我不懂，写错了三个词。",
+   "py": "yǒu de tí wǒ bù dǒng xiě cuò le sān gè cí",
+   "vi": "Có câu tôi không hiểu, viết sai ba từ."
+  },
+  {
+   "zh": "好，下次我准备得好一点儿。",
+   "py": "hǎo xià cì wǒ zhǔn bèi de hǎo yì diǎn r",
+   "vi": "Được, lần sau tôi chuẩn bị tốt hơn."
+  }
+ ],
+ "write": [
+  {
+   "zh": "词",
+   "hint": "Bộ lời nói 讠 bên trái."
+  },
+  {
+   "zh": "完",
+   "hint": "Mái nhà 宀 trên chữ 元."
+  },
+  {
+   "zh": "忘",
+   "hint": "亡 (mất) trên 心 (tim): mất khỏi tim là quên."
+  }
+ ]
+}

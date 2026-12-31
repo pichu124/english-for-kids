@@ -1,0 +1,387 @@
+{
+ "id": "11",
+ "level": 1,
+ "title": "苹果怎么卖？",
+ "titlePy": "píng guǒ zěn me mài",
+ "titleVi": "Đi siêu thị",
+ "goal": "Mua đồ, hỏi giá và đếm tiền đến hàng nghìn.",
+ "scene": "Lan mua hoa quả ở siêu thị.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người bán",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请问，苹果怎么卖？",
+   "py": "qǐng wèn píng guǒ zěn me mài",
+   "vi": "Cho hỏi, táo bán thế nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "这些五块，那些八块。",
+   "py": "zhè xiē wǔ kuài nà xiē bā kuài",
+   "vi": "Chỗ này năm tệ, chỗ kia tám tệ."
+  },
+  {
+   "who": "A",
+   "zh": "我买这些。一共多少钱？",
+   "py": "wǒ mǎi zhè xiē yí gòng duō shao qián",
+   "vi": "Tôi mua chỗ này. Tổng cộng bao nhiêu tiền?"
+  },
+  {
+   "who": "B",
+   "zh": "一百零五块。",
+   "py": "yì bǎi líng wǔ kuài",
+   "vi": "Một trăm linh năm tệ."
+  },
+  {
+   "who": "A",
+   "zh": "这么多！我没有那么多钱。",
+   "py": "zhè me duō wǒ méi yǒu nà me duō qián",
+   "vi": "Nhiều thế! Tôi không có nhiều tiền thế."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，您少买一些吧。",
+   "py": "méi guān xi nín shǎo mǎi yì xiē ba",
+   "vi": "Không sao, chị mua ít đi một chút."
+  }
+ ],
+ "words": [
+  {
+   "zh": "买",
+   "py": "mǎi",
+   "hv": "mãi",
+   "vi": "mua",
+   "ex": {
+    "zh": "我想买手机。",
+    "py": "wǒ xiǎng mǎi shǒu jī",
+    "vi": "Tôi muốn mua điện thoại."
+   },
+   "note": "Thanh 3 là mua, thanh 4 (卖) là bán. Nhầm là đổi vai người bán!"
+  },
+  {
+   "zh": "卖",
+   "py": "mài",
+   "hv": "mại",
+   "vi": "bán",
+   "ex": {
+    "zh": "这儿卖水果吗？",
+    "py": "zhè r mài shuǐ guǒ ma",
+    "vi": "Ở đây có bán hoa quả không?"
+   }
+  },
+  {
+   "zh": "商店",
+   "py": "shāng diàn",
+   "hv": "thương điếm",
+   "vi": "cửa hàng",
+   "ex": {
+    "zh": "我去商店买东西。",
+    "py": "wǒ qù shāng diàn mǎi dōng xi",
+    "vi": "Tôi đi cửa hàng mua đồ."
+   }
+  },
+  {
+   "zh": "超市",
+   "py": "chāo shì",
+   "hv": "siêu thị",
+   "vi": "siêu thị",
+   "ex": {
+    "zh": "超市在哪儿？",
+    "py": "chāo shì zài nǎ r",
+    "vi": "Siêu thị ở đâu?"
+   }
+  },
+  {
+   "zh": "怎么",
+   "py": "zěn me",
+   "vi": "thế nào, bằng cách nào",
+   "ex": {
+    "zh": "这个字怎么写？",
+    "py": "zhè gè zì zěn me xiě",
+    "vi": "Chữ này viết thế nào?"
+   }
+  },
+  {
+   "zh": "字",
+   "py": "zì",
+   "hv": "tự",
+   "vi": "chữ",
+   "ex": {
+    "zh": "这是什么字？",
+    "py": "zhè shì shén me zì",
+    "vi": "Đây là chữ gì?"
+   }
+  },
+  {
+   "zh": "写",
+   "py": "xiě",
+   "hv": "tả",
+   "vi": "viết",
+   "ex": {
+    "zh": "他写字很好看。",
+    "py": "tā xiě zì hěn hǎo kàn",
+    "vi": "Anh ấy viết chữ rất đẹp."
+   }
+  },
+  {
+   "zh": "好看",
+   "py": "hǎo kàn",
+   "hv": "hảo khán",
+   "vi": "đẹp, dễ nhìn",
+   "ex": {
+    "zh": "这个杯子很好看。",
+    "py": "zhè gè bēi zi hěn hǎo kàn",
+    "vi": "Cái cốc này rất đẹp."
+   }
+  },
+  {
+   "zh": "百",
+   "py": "bǎi",
+   "hv": "bách",
+   "vi": "trăm",
+   "ex": {
+    "zh": "三百块",
+    "py": "sān bǎi kuài",
+    "vi": "ba trăm tệ"
+   }
+  },
+  {
+   "zh": "千",
+   "py": "qiān",
+   "hv": "thiên",
+   "vi": "nghìn",
+   "ex": {
+    "zh": "两千五百块",
+    "py": "liǎng qiān wǔ bǎi kuài",
+    "vi": "hai nghìn năm trăm tệ"
+   }
+  },
+  {
+   "zh": "零",
+   "py": "líng",
+   "hv": "linh",
+   "vi": "số không, linh",
+   "ex": {
+    "zh": "一百零八",
+    "py": "yì bǎi líng bā",
+    "vi": "một trăm linh tám"
+   }
+  },
+  {
+   "zh": "元",
+   "py": "yuán",
+   "hv": "nguyên",
+   "vi": "tệ, đồng (văn viết)",
+   "ex": {
+    "zh": "一百元",
+    "py": "yì bǎi yuán",
+    "vi": "một trăm tệ"
+   },
+   "note": "Khi nói thường dùng 块."
+  },
+  {
+   "zh": "多",
+   "py": "duō",
+   "hv": "đa",
+   "vi": "nhiều",
+   "ex": {
+    "zh": "东西太多了。",
+    "py": "dōng xi tài duō le",
+    "vi": "Đồ nhiều quá."
+   }
+  },
+  {
+   "zh": "少",
+   "py": "shǎo",
+   "hv": "thiểu",
+   "vi": "ít",
+   "ex": {
+    "zh": "水太少了。",
+    "py": "shuǐ tài shǎo le",
+    "vi": "Nước ít quá."
+   }
+  },
+  {
+   "zh": "些",
+   "py": "xiē",
+   "hv": "ta",
+   "vi": "(những, một ít)",
+   "ex": {
+    "zh": "这些书",
+    "py": "zhè xiē shū",
+    "vi": "những quyển sách này"
+   }
+  },
+  {
+   "zh": "这些",
+   "py": "zhè xiē",
+   "hv": "giá ta",
+   "vi": "những cái này",
+   "ex": {
+    "zh": "这些都是我的。",
+    "py": "zhè xiē dōu shì wǒ de",
+    "vi": "Những cái này đều là của tôi."
+   }
+  },
+  {
+   "zh": "那些",
+   "py": "nà xiē",
+   "hv": "na ta",
+   "vi": "những cái kia",
+   "ex": {
+    "zh": "那些人是谁？",
+    "py": "nà xiē rén shì shéi",
+    "vi": "Những người kia là ai?"
+   }
+  },
+  {
+   "zh": "哪些",
+   "py": "nǎ xiē",
+   "hv": "na ta",
+   "vi": "những cái nào",
+   "ex": {
+    "zh": "你买哪些？",
+    "py": "nǐ mǎi nǎ xiē",
+    "vi": "Bạn mua những cái nào?"
+   }
+  },
+  {
+   "zh": "没关系",
+   "py": "méi guān xi",
+   "hv": "một quan hệ",
+   "vi": "không sao đâu",
+   "ex": {
+    "zh": "没关系，明天再来。",
+    "py": "méi guān xi míng tiān zài lái",
+    "vi": "Không sao, mai lại đến."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "一共",
+   "py": "yí gòng",
+   "hv": "nhất cộng",
+   "vi": "tổng cộng"
+  },
+  {
+   "zh": "这么",
+   "py": "zhè me",
+   "vi": "thế này"
+  },
+  {
+   "zh": "那么",
+   "py": "nà me",
+   "vi": "thế kia"
+  }
+ ],
+ "grammar": {
+  "title": "怎么 hỏi cách làm",
+  "body": [
+   "**怎么 + động từ** = làm thế nào: 怎么卖 bán thế nào, 怎么写 viết thế nào, 怎么去 đi bằng cách nào.",
+   "Số có hàng chục bằng không phải đọc 零: 105 = 一百**零**五, giống \"một trăm **linh** năm\"."
+  ],
+  "examples": [
+   {
+    "zh": "这个字怎么写？",
+    "py": "zhè gè zì zěn me xiě",
+    "vi": "Chữ này viết thế nào?"
+   },
+   {
+    "zh": "你怎么去超市？",
+    "py": "nǐ zěn me qù chāo shì",
+    "vi": "Bạn đi siêu thị bằng cách nào?"
+   },
+   {
+    "zh": "我买三百块钱的东西。",
+    "py": "wǒ mǎi sān bǎi kuài qián de dōng xi",
+    "vi": "Tôi mua đồ hết ba trăm tệ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "苹果___卖？",
+    "options": [
+     "怎么",
+     "什么",
+     "多少"
+    ],
+    "answer": "怎么",
+    "vi": "Táo bán thế nào?"
+   },
+   {
+    "q": "105 đọc là:",
+    "options": [
+     "一百零五",
+     "一百五",
+     "一零百五"
+    ],
+    "answer": "一百零五",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "去",
+    "超市",
+    "买",
+    "东西"
+   ],
+   "end": "。",
+   "vi": "Tôi đi siêu thị mua đồ."
+  },
+  {
+   "parts": [
+    "这个",
+    "字",
+    "怎么",
+    "写"
+   ],
+   "end": "？",
+   "vi": "Chữ này viết thế nào?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "请问，苹果怎么卖？",
+   "py": "qǐng wèn píng guǒ zěn me mài",
+   "vi": "Cho hỏi, táo bán thế nào ạ?"
+  },
+  {
+   "zh": "我买这些。一共多少钱？",
+   "py": "wǒ mǎi zhè xiē yí gòng duō shao qián",
+   "vi": "Tôi mua chỗ này. Tổng cộng bao nhiêu tiền?"
+  },
+  {
+   "zh": "没关系，您少买一些吧。",
+   "py": "méi guān xi nín shǎo mǎi yì xiē ba",
+   "vi": "Không sao, chị mua ít đi một chút."
+  }
+ ],
+ "write": [
+  {
+   "zh": "买",
+   "hint": "Sáu nét, phần trên như nắp giỏ."
+  },
+  {
+   "zh": "百",
+   "hint": "Một gạch ngang trên chữ 白."
+  },
+  {
+   "zh": "千",
+   "hint": "Phẩy ngắn trên chữ 十."
+  }
+ ]
+}

@@ -59,12 +59,15 @@ const orders = Object.fromEntries(lessons.flatMap((l) => l.order.map((o) => [o.v
 const withOrders = (p) => p.addInitScript((o) => { window.__orders = o; }, orders);
 
 // every lesson from start to finish
-await Promise.all(lessons.map(async (l) => {
+// (node zh.mjs <url> 1/3 runs a third of the lessons; the checks after them go with the first third)
+const [part, parts] = (process.argv[3] ?? '1/1').split('/').map(Number);
+const queue = lessons.filter((_, i) => i % parts === part - 1);
+const one = async (l) => {
   const p = await open();
   await withOrders(p);
   await go(p, `#/bai/${l.id}`);
   await p.click('text=Học từ mới');
-  for (let i = 0; i < 40 && !(await p.locator('text=Thử 2 câu').count()); i++) await p.locator('.foot .main').click();
+  for (let i = 0; i < 60 && !(await p.locator('text=Thử 2 câu').count()); i++) await p.locator('.foot .main').click();
   await p.click('text=Thử 2 câu');
   await answer(p, '.stepname:has-text("Luyện tập")', true);
   await answer(p, '.stepname:has-text("Nói")', true);
@@ -79,10 +82,12 @@ await Promise.all(lessons.map(async (l) => {
   const s = await p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')));
   ok(s.done[`bai-${l.id}`] === 1 && Object.keys(s.cards).length === l.words.length, `bài ${l.id}: học hết và lưu ${l.words.length} từ`);
   const played = await p.evaluate(() => window.__played);
-  ok(played.length > 10 && played.every((u) => /\/zh\/audio\/[0-9a-f]{12}\.mp3$/.test(u)), `bài ${l.id}: câu nào cũng có bản thu`);
+  ok(played.length > 10 && played.every((u) => /\/zh\/audio\/[0-9a-f]{12}\.mp3\?v=[0-9a-f]{6}$/.test(u)), `bài ${l.id}: câu nào cũng có bản thu`);
   ok(!p.errors.length, `bài ${l.id}: không lỗi ${p.errors}`);
   await p.context().close();
-}));
+};
+await Promise.all([1, 2, 3].map(async () => { for (let l; (l = queue.shift()); ) await one(l); }));
+if (part > 1) { await browser.close(); console.log('ALL OK'); process.exit(); }
 
 // speaking: partial, refused; word order: a wrong try, a second accepted order
 {
@@ -167,15 +172,51 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   ok((await p.locator('.seg').count()) === 6, 'tắt phần viết thì bài còn 6 bước');
   for (const w of [320, 390, 768]) {
     await p.setViewportSize({ width: w, height: w === 320 ? 568 : 844 });
-    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/cai-dat']) {
+    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/trinh-do', '#/cai-dat']) {
       await go(p, h);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w} ${h}`);
     }
-    await go(p, '#/bai/5');
-    for (let i = 0; i < 6; i++) { await p.locator('.seg').nth(i).click(); const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w}, bài 5 bước ${i + 1}`); }
+    for (const id of [5, 31]) {
+    await go(p, `#/bai/${id}`);
+    for (let i = 0; i < 6; i++) { await p.locator('.seg').nth(i).click(); const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w}, bài ${id} bước ${i + 1}`); }
+    }
   }
   ok(true, 'không màn hình nào tràn ngang ở 320, 390, 768');
+  await p.context().close();
+}
+
+// dictionary, and the placement test
+{
+  const p = await open();
+  await go(p, '');
+  await p.click('text=Tra từ, sổ từ');
+  await p.fill('.search', 'benh vien');
+  await p.locator('.wordlist li:has-text("bệnh viện")').first().waitFor();
+  await p.locator('.wordlist .more').first().click();
+  await p.locator('.detail .card').waitFor();
+  ok((await p.locator('.examples li').count()) > 1, 'tra từ: gõ không dấu vẫn ra, có thẻ từ và câu ví dụ');
+  await p.fill('.search', 'zzz');
+  await p.locator('text=Không có trong sổ').waitFor();
+  await p.fill('.search', '');
+  await p.locator('.fold summary').nth(21).click();
+  await p.locator('.fold[open] .wordlist li').first().waitFor();
+  ok((await p.locator('.fold[open] .wordlist li').count()) > 10, 'sổ từ: mở từng bài');
+  await go(p, '');
+  await p.click('text=Kiểm tra trình độ >> nth=0');
+  await p.click('.foot .main');
+  // two groups known, the third not
+  for (let i = 0; i < 12; i++) { await p.locator(i < 8 ? '.opt[data-ok]' : 'text=Tôi không biết').click(); await p.locator('.foot .main').click(); }
+  await p.locator('h1:has-text("Bạn vào được bài 10")').waitFor();
+  await p.click('text=Đánh dấu bài 1 đến 9');
+  await p.waitForFunction(() => location.hash === '#/bai/10');
+  const s = await p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')));
+  ok(s.done['bai-9'] === 1 && !s.done['bai-10'] && Object.values(s.cards).every((c) => c.box === 4), 'trình độ: xếp vào bài 10, đánh dấu bài 1 đến 9');
+  await go(p, '#/trinh-do');
+  await p.click('.foot .main');
+  for (let i = 0; i < 4; i++) { await p.locator('text=Tôi không biết').click(); await p.locator('.foot .main').click(); }
+  await p.locator('h1:has-text("Bắt đầu từ bài 1")').waitFor();
+  ok(!p.errors.length, `trình độ: người mới vào bài 1, không lỗi ${p.errors}`);
   await p.context().close();
 }
 
@@ -190,6 +231,12 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   await p.goto(base);
   ok((await p.title()) === 'Tiếng Trung mỗi ngày', 'service worker của Bix không chặn /zh/');
   await p.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/zh/sw.js'), null, { timeout: 20000 });
+  await go(p, '#/bai/2');
+  await p.waitForFunction(async () => (await (await caches.open('tiengtrung-audio')).keys()).length > 30, null, { timeout: 20000 });
+  await go(p, '#/cai-dat');
+  await p.click('text=Tải hết giọng đọc về máy');
+  await p.locator('text=Đã có đủ giọng đọc').waitFor({ timeout: 60000 });
+  ok(true, 'mở bài thì tải giọng của bài; cài đặt tải được hết');
   await p.context().setOffline(true);
   await go(p, '#/bai/1');
   await p.locator('text=Chào hỏi, giới thiệu tên').waitFor();

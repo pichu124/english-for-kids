@@ -1,0 +1,368 @@
+{
+ "id": "26",
+ "level": 2,
+ "title": "你最喜欢什么颜色？",
+ "titlePy": "nǐ zuì xǐ huan shén me yán sè",
+ "titleVi": "Màu sắc và so sánh",
+ "goal": "Nói màu, so sánh hơn và nhất khi mua sắm.",
+ "scene": "Lan và Tiểu Mỹ đi trung tâm thương mại.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这条裤子怎么样？黑色的。",
+   "py": "zhè tiáo kù zi zěn me yàng hēi sè de",
+   "vi": "Cái quần này thế nào? Màu đen."
+  },
+  {
+   "who": "B",
+   "zh": "不错，但是白色的比黑色的好看。",
+   "py": "bú cuò dàn shì bái sè de bǐ hēi sè de hǎo kàn",
+   "vi": "Không tệ, nhưng cái trắng đẹp hơn cái đen."
+  },
+  {
+   "who": "A",
+   "zh": "你最喜欢什么颜色？",
+   "py": "nǐ zuì xǐ huan shén me yán sè",
+   "vi": "Bạn thích màu gì nhất?"
+  },
+  {
+   "who": "B",
+   "zh": "我最喜欢红色，过年时穿真漂亮。",
+   "py": "wǒ zuì xǐ huan hóng sè guò nián shí chuān zhēn piào liang",
+   "vi": "Tôi thích màu đỏ nhất, mặc dịp Tết đẹp lắm."
+  },
+  {
+   "who": "A",
+   "zh": "那这个红色的包呢？",
+   "py": "nà zhè gè hóng sè de bāo ne",
+   "vi": "Thế cái túi đỏ này thì sao?"
+  },
+  {
+   "who": "B",
+   "zh": "那么贵！我不买，我们去商场外面看看。",
+   "py": "nà me guì wǒ bù mǎi wǒ men qù shāng chǎng wài miàn kàn kàn",
+   "vi": "Đắt thế! Tôi không mua, mình ra ngoài trung tâm xem đi."
+  }
+ ],
+ "words": [
+  {
+   "zh": "颜色",
+   "py": "yán sè",
+   "hv": "nhan sắc",
+   "vi": "màu sắc",
+   "ex": {
+    "zh": "这个颜色很漂亮。",
+    "py": "zhè gè yán sè hěn piào liang",
+    "vi": "Màu này rất đẹp."
+   },
+   "note": "Bẫy: không phải \"nhan sắc\" (vẻ đẹp phụ nữ), chỉ là màu."
+  },
+  {
+   "zh": "黑色",
+   "py": "hēi sè",
+   "hv": "hắc sắc",
+   "vi": "màu đen",
+   "ex": {
+    "zh": "我要黑色的。",
+    "py": "wǒ yào hēi sè de",
+    "vi": "Tôi lấy cái màu đen."
+   }
+  },
+  {
+   "zh": "白色",
+   "py": "bái sè",
+   "hv": "bạch sắc",
+   "vi": "màu trắng",
+   "ex": {
+    "zh": "白色的手机",
+    "py": "bái sè de shǒu jī",
+    "vi": "điện thoại màu trắng"
+   }
+  },
+  {
+   "zh": "红色",
+   "py": "hóng sè",
+   "hv": "hồng sắc",
+   "vi": "màu đỏ",
+   "ex": {
+    "zh": "他买了红色的车。",
+    "py": "tā mǎi le hóng sè de chē",
+    "vi": "Anh ấy mua xe màu đỏ rồi."
+   },
+   "note": "Bẫy: 红 là đỏ, không phải hồng nhạt."
+  },
+  {
+   "zh": "绿色",
+   "py": "lǜ sè",
+   "hv": "lục sắc",
+   "vi": "màu xanh lá",
+   "ex": {
+    "zh": "绿色的茶杯",
+    "py": "lǜ sè de chá bēi",
+    "vi": "cốc trà màu xanh lá"
+   }
+  },
+  {
+   "zh": "条",
+   "py": "tiáo",
+   "hv": "điều",
+   "vi": "(lượng từ của vật dài: quần, đường, cá)",
+   "ex": {
+    "zh": "一条路",
+    "py": "yì tiáo lù",
+    "vi": "một con đường"
+   }
+  },
+  {
+   "zh": "裤子",
+   "py": "kù zi",
+   "hv": "khố tử",
+   "vi": "cái quần",
+   "ex": {
+    "zh": "这条裤子太长了。",
+    "py": "zhè tiáo kù zi tài cháng le",
+    "vi": "Cái quần này dài quá."
+   }
+  },
+  {
+   "zh": "包",
+   "py": "bāo",
+   "hv": "bao",
+   "vi": "túi, cặp",
+   "ex": {
+    "zh": "我的包在哪儿？",
+    "py": "wǒ de bāo zài nǎ r",
+    "vi": "Túi của tôi đâu?"
+   }
+  },
+  {
+   "zh": "书包",
+   "py": "shū bāo",
+   "hv": "thư bao",
+   "vi": "cặp sách",
+   "ex": {
+    "zh": "孩子的书包很大。",
+    "py": "hái zi de shū bāo hěn dà",
+    "vi": "Cặp sách của con rất to."
+   }
+  },
+  {
+   "zh": "手表",
+   "py": "shǒu biǎo",
+   "hv": "thủ biểu",
+   "vi": "đồng hồ đeo tay",
+   "ex": {
+    "zh": "这个手表很贵。",
+    "py": "zhè gè shǒu biǎo hěn guì",
+    "vi": "Đồng hồ này rất đắt."
+   }
+  },
+  {
+   "zh": "商场",
+   "py": "shāng chǎng",
+   "hv": "thương trường",
+   "vi": "trung tâm thương mại",
+   "ex": {
+    "zh": "商场里人很多。",
+    "py": "shāng chǎng lǐ rén hěn duō",
+    "vi": "Trong trung tâm thương mại rất đông người."
+   },
+   "note": "Bẫy: là nơi mua sắm, không phải \"thương trường\" kinh doanh."
+  },
+  {
+   "zh": "比",
+   "py": "bǐ",
+   "hv": "tỉ",
+   "vi": "hơn, so với",
+   "ex": {
+    "zh": "我比他大两岁。",
+    "py": "wǒ bǐ tā dà liǎng suì",
+    "vi": "Tôi hơn anh ấy hai tuổi."
+   }
+  },
+  {
+   "zh": "最",
+   "py": "zuì",
+   "hv": "tối",
+   "vi": "nhất",
+   "ex": {
+    "zh": "他最高。",
+    "py": "tā zuì gāo",
+    "vi": "Anh ấy cao nhất."
+   }
+  },
+  {
+   "zh": "长",
+   "py": "cháng",
+   "hv": "trường",
+   "vi": "dài",
+   "ex": {
+    "zh": "她的头发很长。",
+    "py": "tā de tóu fa hěn cháng",
+    "vi": "Tóc cô ấy rất dài."
+   },
+   "note": "Cùng chữ này đọc zhǎng là \"lớn lên\"."
+  },
+  {
+   "zh": "那么",
+   "py": "nà me",
+   "vi": "thế kia, đến thế; vậy thì",
+   "ex": {
+    "zh": "那么多人！",
+    "py": "nà me duō rén",
+    "vi": "Nhiều người thế!"
+   }
+  },
+  {
+   "zh": "不错",
+   "py": "bú cuò",
+   "hv": "bất thác",
+   "vi": "không tệ, khá tốt",
+   "ex": {
+    "zh": "你的汉语不错！",
+    "py": "nǐ de hàn yǔ bú cuò",
+    "vi": "Tiếng Trung của bạn khá lắm!"
+   }
+  },
+  {
+   "zh": "但",
+   "py": "dàn",
+   "hv": "đãn",
+   "vi": "nhưng (ngắn gọn)",
+   "ex": {
+    "zh": "很好看，但太贵。",
+    "py": "hěn hǎo kàn dàn tài guì",
+    "vi": "Rất đẹp, nhưng đắt quá."
+   }
+  },
+  {
+   "zh": "但是",
+   "py": "dàn shì",
+   "hv": "đãn thị",
+   "vi": "nhưng",
+   "ex": {
+    "zh": "我想去，但是没时间。",
+    "py": "wǒ xiǎng qù dàn shì méi shí jiān",
+    "vi": "Tôi muốn đi nhưng không có thời gian."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "头发",
+   "py": "tóu fa",
+   "hv": "đầu phát",
+   "vi": "tóc"
+  }
+ ],
+ "grammar": {
+  "title": "So sánh với 比",
+  "body": [
+   "**A 比 B + tính từ** = A hơn B: 我比他高. Không thêm 很: nói 我比他**很**高 là sai.",
+   "Nhất: **最 + tính từ hoặc động từ**: 最好, 最喜欢."
+  ],
+  "examples": [
+   {
+    "zh": "今天比昨天冷。",
+    "py": "jīn tiān bǐ zuó tiān lěng",
+    "vi": "Hôm nay lạnh hơn hôm qua."
+   },
+   {
+    "zh": "坐飞机比坐火车快。",
+    "py": "zuò fēi jī bǐ zuò huǒ chē kuài",
+    "vi": "Đi máy bay nhanh hơn đi tàu."
+   },
+   {
+    "zh": "我最喜欢吃饺子。",
+    "py": "wǒ zuì xǐ huan chī jiǎo zi",
+    "vi": "Tôi thích ăn sủi cảo nhất."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___他高。",
+    "options": [
+     "比",
+     "最",
+     "离"
+    ],
+    "answer": "比",
+    "vi": "Tôi cao hơn anh ấy."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "今天比昨天热",
+     "今天比昨天很热",
+     "今天热比昨天"
+    ],
+    "answer": "今天比昨天热",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "今天",
+    "比",
+    "昨天",
+    "冷"
+   ],
+   "end": "。",
+   "vi": "Hôm nay lạnh hơn hôm qua."
+  },
+  {
+   "parts": [
+    "你",
+    "最",
+    "喜欢",
+    "什么",
+    "颜色"
+   ],
+   "end": "？",
+   "vi": "Bạn thích màu gì nhất?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这条裤子怎么样？黑色的。",
+   "py": "zhè tiáo kù zi zěn me yàng hēi sè de",
+   "vi": "Cái quần này thế nào? Màu đen."
+  },
+  {
+   "zh": "不错，但是白色的比黑色的好看。",
+   "py": "bú cuò dàn shì bái sè de bǐ hēi sè de hǎo kàn",
+   "vi": "Không tệ, nhưng cái trắng đẹp hơn cái đen."
+  },
+  {
+   "zh": "你最喜欢什么颜色？",
+   "py": "nǐ zuì xǐ huan shén me yán sè",
+   "vi": "Bạn thích màu gì nhất?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "比",
+   "hint": "Bốn nét: hai người đứng cạnh nhau để so."
+  },
+  {
+   "zh": "白",
+   "hint": "日 thêm một phẩy trên đầu."
+  },
+  {
+   "zh": "红",
+   "hint": "Bộ tơ 纟 bên trái, 工 bên phải."
+  }
+ ]
+}

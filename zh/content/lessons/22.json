@@ -1,0 +1,347 @@
+{
+ "id": "22",
+ "level": 2,
+ "title": "请问，地铁站在哪儿？",
+ "titlePy": "qǐng wèn dì tiě zhàn zài nǎ r",
+ "titleVi": "Hỏi đường",
+ "goal": "Hỏi đường và hiểu người ta chỉ trái, phải, trước, sau.",
+ "scene": "Lan hỏi đường một người đi bộ.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Người qua đường",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请问，去医院怎么走？",
+   "py": "qǐng wèn qù yī yuàn zěn me zǒu",
+   "vi": "Xin hỏi, đi đến bệnh viện thế nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "往前走，到了超市往左走。",
+   "py": "wǎng qián zǒu dào le chāo shì wǎng zuǒ zǒu",
+   "vi": "Đi thẳng, đến siêu thị thì rẽ trái."
+  },
+  {
+   "who": "A",
+   "zh": "医院在路的左边吗？",
+   "py": "yī yuàn zài lù de zuǒ bian ma",
+   "vi": "Bệnh viện ở bên trái đường à?"
+  },
+  {
+   "who": "B",
+   "zh": "不，在右边，书店的旁边。",
+   "py": "bù zài yòu bian shū diàn de páng biān",
+   "vi": "Không, ở bên phải, cạnh hiệu sách."
+  },
+  {
+   "who": "A",
+   "zh": "离这儿远吗？",
+   "py": "lí zhè r yuǎn ma",
+   "vi": "Có xa đây không?"
+  },
+  {
+   "who": "B",
+   "zh": "很近，走路五分钟就到。",
+   "py": "hěn jìn zǒu lù wǔ fēn zhōng jiù dào",
+   "vi": "Rất gần, đi bộ năm phút là đến."
+  }
+ ],
+ "words": [
+  {
+   "zh": "走",
+   "py": "zǒu",
+   "hv": "tẩu",
+   "vi": "đi; rời đi",
+   "ex": {
+    "zh": "我们走吧！",
+    "py": "wǒ men zǒu ba",
+    "vi": "Mình đi thôi!"
+   },
+   "note": "Khác \"tẩu\" (chạy trốn) tiếng Việt: 走 là đi bộ, rời đi."
+  },
+  {
+   "zh": "走路",
+   "py": "zǒu lù",
+   "hv": "tẩu lộ",
+   "vi": "đi bộ",
+   "ex": {
+    "zh": "我走路去上班。",
+    "py": "wǒ zǒu lù qù shàng bān",
+    "vi": "Tôi đi bộ đi làm."
+   }
+  },
+  {
+   "zh": "路",
+   "py": "lù",
+   "hv": "lộ",
+   "vi": "đường",
+   "ex": {
+    "zh": "这条路很长。",
+    "py": "zhè tiáo lù hěn cháng",
+    "vi": "Con đường này rất dài."
+   }
+  },
+  {
+   "zh": "往",
+   "py": "wǎng",
+   "hv": "vãng",
+   "vi": "về phía, hướng về",
+   "ex": {
+    "zh": "往右走。",
+    "py": "wǎng yòu zǒu",
+    "vi": "Đi về bên phải."
+   }
+  },
+  {
+   "zh": "左",
+   "py": "zuǒ",
+   "hv": "tả",
+   "vi": "trái",
+   "ex": {
+    "zh": "往左看。",
+    "py": "wǎng zuǒ kàn",
+    "vi": "Nhìn sang trái."
+   }
+  },
+  {
+   "zh": "左边",
+   "py": "zuǒ bian",
+   "hv": "tả biên",
+   "vi": "bên trái",
+   "ex": {
+    "zh": "我坐在他的左边。",
+    "py": "wǒ zuò zài tā de zuǒ bian",
+    "vi": "Tôi ngồi bên trái anh ấy."
+   }
+  },
+  {
+   "zh": "右",
+   "py": "yòu",
+   "hv": "hữu",
+   "vi": "phải (bên phải)",
+   "ex": {
+    "zh": "右手",
+    "py": "yòu shǒu",
+    "vi": "tay phải"
+   }
+  },
+  {
+   "zh": "右边",
+   "py": "yòu bian",
+   "hv": "hữu biên",
+   "vi": "bên phải",
+   "ex": {
+    "zh": "商店在右边。",
+    "py": "shāng diàn zài yòu bian",
+    "vi": "Cửa hàng ở bên phải."
+   }
+  },
+  {
+   "zh": "前面",
+   "py": "qián miàn",
+   "hv": "tiền diện",
+   "vi": "phía trước",
+   "ex": {
+    "zh": "前面有一个超市。",
+    "py": "qián miàn yǒu yí gè chāo shì",
+    "vi": "Phía trước có một siêu thị."
+   }
+  },
+  {
+   "zh": "后面",
+   "py": "hòu mian",
+   "hv": "hậu diện",
+   "vi": "phía sau",
+   "ex": {
+    "zh": "学校后面是医院。",
+    "py": "xué xiào hòu mian shì yī yuàn",
+    "vi": "Phía sau trường là bệnh viện."
+   }
+  },
+  {
+   "zh": "旁边",
+   "py": "páng biān",
+   "hv": "bàng biên",
+   "vi": "bên cạnh",
+   "ex": {
+    "zh": "我家旁边有书店。",
+    "py": "wǒ jiā páng biān yǒu shū diàn",
+    "vi": "Cạnh nhà tôi có hiệu sách."
+   }
+  },
+  {
+   "zh": "离",
+   "py": "lí",
+   "hv": "ly",
+   "vi": "cách (bao xa)",
+   "ex": {
+    "zh": "我家离公司很近。",
+    "py": "wǒ jiā lí gōng sī hěn jìn",
+    "vi": "Nhà tôi rất gần công ty."
+   }
+  },
+  {
+   "zh": "远",
+   "py": "yuǎn",
+   "hv": "viễn",
+   "vi": "xa",
+   "ex": {
+    "zh": "学校不远。",
+    "py": "xué xiào bù yuǎn",
+    "vi": "Trường không xa."
+   }
+  },
+  {
+   "zh": "近",
+   "py": "jìn",
+   "hv": "cận",
+   "vi": "gần",
+   "ex": {
+    "zh": "他家很近。",
+    "py": "tā jiā hěn jìn",
+    "vi": "Nhà anh ấy rất gần."
+   }
+  },
+  {
+   "zh": "就",
+   "py": "jiù",
+   "hv": "tựu",
+   "vi": "là, thì (ngay, chỉ cần vậy)",
+   "ex": {
+    "zh": "他就是王老师。",
+    "py": "tā jiù shì wáng lǎo shī",
+    "vi": "Anh ấy chính là thầy Vương."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "条",
+   "py": "tiáo",
+   "hv": "điều",
+   "vi": "(lượng từ của vật dài)"
+  },
+  {
+   "zh": "长",
+   "py": "cháng",
+   "hv": "trường",
+   "vi": "dài"
+  },
+  {
+   "zh": "手",
+   "py": "shǒu",
+   "hv": "thủ",
+   "vi": "tay"
+  }
+ ],
+ "grammar": {
+  "title": "A 离 B + xa, gần",
+  "body": [
+   "Nói khoảng cách: **A 离 B 很近 / 很远**. Tiếng Việt nói \"nhà tôi gần công ty\", tiếng Trung phải có 离: 我家**离**公司很近.",
+   "Chỉ đường: **往 + hướng + 走**: 往左走, 往前走. Hướng đứng trước động từ."
+  ],
+  "examples": [
+   {
+    "zh": "你家离学校远吗？",
+    "py": "nǐ jiā lí xué xiào yuǎn ma",
+    "vi": "Nhà bạn có xa trường không?"
+   },
+   {
+    "zh": "往前走，就在右边。",
+    "py": "wǎng qián zǒu jiù zài yòu bian",
+    "vi": "Đi thẳng, ở ngay bên phải."
+   },
+   {
+    "zh": "书店在超市的旁边。",
+    "py": "shū diàn zài chāo shì de páng biān",
+    "vi": "Hiệu sách ở cạnh siêu thị."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我家___公司很近。",
+    "options": [
+     "离",
+     "往",
+     "在"
+    ],
+    "answer": "离",
+    "vi": "Nhà tôi gần công ty."
+   },
+   {
+    "q": "___左走。",
+    "options": [
+     "往",
+     "离",
+     "到"
+    ],
+    "answer": "往",
+    "vi": "Đi về bên trái."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "家",
+    "离",
+    "这儿",
+    "远",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Nhà bạn có xa đây không?"
+  },
+  {
+   "parts": [
+    "医院",
+    "在",
+    "书店",
+    "的",
+    "旁边"
+   ],
+   "end": "。",
+   "vi": "Bệnh viện ở cạnh hiệu sách."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "请问，去医院怎么走？",
+   "py": "qǐng wèn qù yī yuàn zěn me zǒu",
+   "vi": "Xin hỏi, đi đến bệnh viện thế nào ạ?"
+  },
+  {
+   "zh": "往前走，到了超市往左走。",
+   "py": "wǎng qián zǒu dào le chāo shì wǎng zuǒ zǒu",
+   "vi": "Đi thẳng, đến siêu thị thì rẽ trái."
+  },
+  {
+   "zh": "很近，走路五分钟就到。",
+   "py": "hěn jìn zǒu lù wǔ fēn zhōng jiù dào",
+   "vi": "Rất gần, đi bộ năm phút là đến."
+  }
+ ],
+ "write": [
+  {
+   "zh": "左",
+   "hint": "Bàn tay cầm thước 工."
+  },
+  {
+   "zh": "右",
+   "hint": "Bàn tay và cái miệng 口."
+  },
+  {
+   "zh": "走",
+   "hint": "Bảy nét: người vung tay, chân bước dài."
+  }
+ ]
+}

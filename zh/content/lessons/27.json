@@ -1,0 +1,380 @@
+{
+ "id": "27",
+ "level": 2,
+ "title": "他个子很高。",
+ "titlePy": "tā gè zi hěn gāo",
+ "titleVi": "Tả người",
+ "goal": "Tả hình dáng, tuổi tác và họ hàng.",
+ "scene": "Hai người xem ảnh gia đình.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这位是你爷爷吗？",
+   "py": "zhè wèi shì nǐ yé ye ma",
+   "vi": "Vị này là ông bạn à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，旁边是我奶奶，她总是笑。",
+   "py": "duì páng biān shì wǒ nǎi nai tā zǒng shì xiào",
+   "vi": "Ừ, bên cạnh là bà tôi, bà lúc nào cũng cười."
+  },
+  {
+   "who": "A",
+   "zh": "这个男孩儿是谁？个子真高！",
+   "py": "zhè gè nán hái r shì shéi gè zi zhēn gāo",
+   "vi": "Cậu bé này là ai? Cao thật!"
+  },
+  {
+   "who": "B",
+   "zh": "我弟弟，他的眼睛很大。",
+   "py": "wǒ dì di tā de yǎn jing hěn dà",
+   "vi": "Em trai tôi, mắt nó rất to."
+  },
+  {
+   "who": "A",
+   "zh": "那个小孩儿呢？",
+   "py": "nà gè xiǎo hái r ne",
+   "vi": "Còn em bé kia?"
+  },
+  {
+   "who": "B",
+   "zh": "是我姐姐和她丈夫的女儿，姓李。",
+   "py": "shì wǒ jiě jie hé tā zhàng fu de nǚ ér xìng lǐ",
+   "vi": "Là con gái của chị tôi và anh rể, họ Lý."
+  }
+ ],
+ "words": [
+  {
+   "zh": "爷爷",
+   "py": "yé ye",
+   "hv": "gia gia",
+   "vi": "ông nội",
+   "ex": {
+    "zh": "爷爷今年八十岁。",
+    "py": "yé ye jīn nián bā shí suì",
+    "vi": "Ông nội năm nay tám mươi tuổi."
+   }
+  },
+  {
+   "zh": "奶奶",
+   "py": "nǎi nai",
+   "hv": "nãi nãi",
+   "vi": "bà nội",
+   "ex": {
+    "zh": "奶奶做的饭很好吃。",
+    "py": "nǎi nai zuò de fàn hěn hǎo chī",
+    "vi": "Cơm bà nấu rất ngon."
+   }
+  },
+  {
+   "zh": "丈夫",
+   "py": "zhàng fu",
+   "hv": "trượng phu",
+   "vi": "chồng",
+   "ex": {
+    "zh": "她丈夫是医生。",
+    "py": "tā zhàng fu shì yī shēng",
+    "vi": "Chồng cô ấy là bác sĩ."
+   },
+   "note": "Bẫy: chỉ là \"chồng\", không phải \"đại trượng phu\"."
+  },
+  {
+   "zh": "妻子",
+   "py": "qī zi",
+   "hv": "thê tử",
+   "vi": "vợ",
+   "ex": {
+    "zh": "我妻子在公司工作。",
+    "py": "wǒ qī zi zài gōng sī gōng zuò",
+    "vi": "Vợ tôi làm ở công ty."
+   },
+   "note": "Bẫy: chỉ là vợ, không gồm con như \"thê tử\" tiếng Việt."
+  },
+  {
+   "zh": "男孩儿",
+   "py": "nán hái r",
+   "hv": "nam hài",
+   "vi": "cậu bé",
+   "ex": {
+    "zh": "那个男孩儿七岁。",
+    "py": "nà gè nán hái r qī suì",
+    "vi": "Cậu bé kia bảy tuổi."
+   }
+  },
+  {
+   "zh": "女孩儿",
+   "py": "nǚ hái r",
+   "hv": "nữ hài",
+   "vi": "cô bé",
+   "ex": {
+    "zh": "女孩儿在唱歌。",
+    "py": "nǚ hái r zài chàng gē",
+    "vi": "Cô bé đang hát."
+   }
+  },
+  {
+   "zh": "小孩儿",
+   "py": "xiǎo hái r",
+   "hv": "tiểu hài",
+   "vi": "trẻ con",
+   "ex": {
+    "zh": "小孩儿都喜欢玩。",
+    "py": "xiǎo hái r dōu xǐ huan wán",
+    "vi": "Trẻ con đều thích chơi."
+   }
+  },
+  {
+   "zh": "个子",
+   "py": "gè zi",
+   "hv": "cá tử",
+   "vi": "vóc người, chiều cao",
+   "ex": {
+    "zh": "他个子不高。",
+    "py": "tā gè zi bù gāo",
+    "vi": "Anh ấy không cao."
+   }
+  },
+  {
+   "zh": "高",
+   "py": "gāo",
+   "hv": "cao",
+   "vi": "cao",
+   "ex": {
+    "zh": "你比我高。",
+    "py": "nǐ bǐ wǒ gāo",
+    "vi": "Bạn cao hơn tôi."
+   }
+  },
+  {
+   "zh": "头",
+   "py": "tóu",
+   "hv": "đầu",
+   "vi": "đầu",
+   "ex": {
+    "zh": "我的头很大。",
+    "py": "wǒ de tóu hěn dà",
+    "vi": "Đầu tôi rất to."
+   }
+  },
+  {
+   "zh": "眼睛",
+   "py": "yǎn jing",
+   "hv": "nhãn tinh",
+   "vi": "mắt",
+   "ex": {
+    "zh": "她的眼睛真漂亮。",
+    "py": "tā de yǎn jing zhēn piào liang",
+    "vi": "Mắt cô ấy đẹp thật."
+   }
+  },
+  {
+   "zh": "手",
+   "py": "shǒu",
+   "hv": "thủ",
+   "vi": "tay",
+   "ex": {
+    "zh": "你的手很冷。",
+    "py": "nǐ de shǒu hěn lěng",
+    "vi": "Tay bạn rất lạnh."
+   }
+  },
+  {
+   "zh": "笑",
+   "py": "xiào",
+   "hv": "tiếu",
+   "vi": "cười",
+   "ex": {
+    "zh": "你笑什么？",
+    "py": "nǐ xiào shén me",
+    "vi": "Bạn cười gì thế?"
+   }
+  },
+  {
+   "zh": "姓",
+   "py": "xìng",
+   "hv": "tính",
+   "vi": "họ; mang họ",
+   "ex": {
+    "zh": "您贵姓？",
+    "py": "nín guì xìng",
+    "vi": "Xin hỏi quý danh?"
+   },
+   "note": "您贵姓？ là cách hỏi họ lịch sự nhất."
+  },
+  {
+   "zh": "姓名",
+   "py": "xìng míng",
+   "hv": "tính danh",
+   "vi": "họ tên",
+   "ex": {
+    "zh": "请写你的姓名。",
+    "py": "qǐng xiě nǐ de xìng míng",
+    "vi": "Hãy viết họ tên của bạn."
+   }
+  },
+  {
+   "zh": "位",
+   "py": "wèi",
+   "hv": "vị",
+   "vi": "vị (lượng từ lịch sự)",
+   "ex": {
+    "zh": "三位老师",
+    "py": "sān wèi lǎo shī",
+    "vi": "ba vị thầy cô"
+   }
+  },
+  {
+   "zh": "从小",
+   "py": "cóng xiǎo",
+   "hv": "tòng tiểu",
+   "vi": "từ nhỏ",
+   "ex": {
+    "zh": "他从小在这儿住。",
+    "py": "tā cóng xiǎo zài zhè r zhù",
+    "vi": "Từ nhỏ anh ấy sống ở đây."
+   }
+  },
+  {
+   "zh": "小时候",
+   "py": "xiǎo shí hou",
+   "hv": "tiểu thời hậu",
+   "vi": "hồi nhỏ",
+   "ex": {
+    "zh": "小时候我很怕狗。",
+    "py": "xiǎo shí hou wǒ hěn pà gǒu",
+    "vi": "Hồi nhỏ tôi rất sợ chó."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "总是",
+   "py": "zǒng shì",
+   "hv": "tổng thị",
+   "vi": "lúc nào cũng"
+  },
+  {
+   "zh": "怕",
+   "py": "pà",
+   "hv": "phạ",
+   "vi": "sợ"
+  },
+  {
+   "zh": "贵姓",
+   "py": "guì xìng",
+   "hv": "quý tính",
+   "vi": "quý danh (hỏi họ)"
+  }
+ ],
+ "grammar": {
+  "title": "Câu có hai chủ ngữ: 他个子很高",
+  "body": [
+   "Nói về **một phần** của ai: **người + bộ phận + 很 + tính từ**: 他个子很高. Giống hệt tiếng Việt \"Anh ấy dáng cao\".",
+   "Lượng từ của người: 个 bình thường, **位** kính trọng, **口** chỉ dùng đếm người trong nhà."
+  ],
+  "examples": [
+   {
+    "zh": "我妹妹眼睛很大。",
+    "py": "wǒ mèi mei yǎn jing hěn dà",
+    "vi": "Em gái tôi mắt rất to."
+   },
+   {
+    "zh": "这位老师姓王。",
+    "py": "zhè wèi lǎo shī xìng wáng",
+    "vi": "Thầy giáo này họ Vương."
+   },
+   {
+    "zh": "他小时候个子不高。",
+    "py": "tā xiǎo shí hou gè zi bù gāo",
+    "vi": "Hồi nhỏ anh ấy không cao."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "请问，三___？ (nhà hàng hỏi khách)",
+    "options": [
+     "位",
+     "口",
+     "本"
+    ],
+    "answer": "位",
+    "vi": "Xin hỏi, ba vị ạ?"
+   },
+   {
+    "q": "他个子很___。",
+    "options": [
+     "高",
+     "多",
+     "长"
+    ],
+    "answer": "高",
+    "vi": "Anh ấy rất cao."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "的",
+    "眼睛",
+    "很",
+    "大"
+   ],
+   "end": "。",
+   "vi": "Mắt anh ấy rất to."
+  },
+  {
+   "parts": [
+    "我",
+    "妻子",
+    "姓",
+    "李"
+   ],
+   "end": "。",
+   "vi": "Vợ tôi họ Lý."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这位是你爷爷吗？",
+   "py": "zhè wèi shì nǐ yé ye ma",
+   "vi": "Vị này là ông bạn à?"
+  },
+  {
+   "zh": "这个男孩儿是谁？个子真高！",
+   "py": "zhè gè nán hái r shì shéi gè zi zhēn gāo",
+   "vi": "Cậu bé này là ai? Cao thật!"
+  },
+  {
+   "zh": "我弟弟，他的眼睛很大。",
+   "py": "wǒ dì di tā de yǎn jing hěn dà",
+   "vi": "Em trai tôi, mắt nó rất to."
+  }
+ ],
+ "write": [
+  {
+   "zh": "高",
+   "hint": "Mười nét: như toà lầu cao."
+  },
+  {
+   "zh": "头",
+   "hint": "Năm nét, hai chấm viết trước."
+  },
+  {
+   "zh": "笑",
+   "hint": "Bộ trúc ⺮ ở trên: như trúc nghiêng trong gió."
+  }
+ ]
+}

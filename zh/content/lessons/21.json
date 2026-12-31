@@ -1,0 +1,249 @@
+{
+ "id": "21",
+ "level": 1,
+ "title": "对不起，我来晚了。",
+ "titlePy": "duì bu qǐ wǒ lái wǎn le",
+ "titleVi": "Bận, ốm và xin lỗi",
+ "goal": "Xin lỗi, giải thích lý do và hỏi thăm sức khoẻ.",
+ "scene": "Vương Minh đến muộn buổi hẹn.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "对不起，我来晚了。",
+   "py": "duì bu qǐ wǒ lái wǎn le",
+   "vi": "Xin lỗi, tôi đến muộn."
+  },
+  {
+   "who": "B",
+   "zh": "没关系。你今天很忙吗？",
+   "py": "méi guān xi nǐ jīn tiān hěn máng ma",
+   "vi": "Không sao. Hôm nay bạn bận à?"
+  },
+  {
+   "who": "A",
+   "zh": "不忙，我去医院看病了。",
+   "py": "bù máng wǒ qù yī yuàn kàn bìng le",
+   "vi": "Không bận, tôi đi khám bệnh."
+  },
+  {
+   "who": "B",
+   "zh": "你生病了？什么病？",
+   "py": "nǐ shēng bìng le shén me bìng",
+   "vi": "Bạn ốm à? Bệnh gì vậy?"
+  },
+  {
+   "who": "A",
+   "zh": "没事，医生说多喝水、多休息。",
+   "py": "méi shì yī shēng shuō duō hē shuǐ duō xiū xi",
+   "vi": "Không sao, bác sĩ bảo uống nhiều nước, nghỉ nhiều."
+  },
+  {
+   "who": "B",
+   "zh": "那你回家休息吧，有问题给我打电话。",
+   "py": "nà nǐ huí jiā xiū xi ba yǒu wèn tí gěi wǒ dǎ diàn huà",
+   "vi": "Vậy bạn về nghỉ đi, có vấn đề gì thì gọi tôi."
+  }
+ ],
+ "words": [
+  {
+   "zh": "对不起",
+   "py": "duì bu qǐ",
+   "hv": "đối bất khởi",
+   "vi": "xin lỗi",
+   "ex": {
+    "zh": "对不起，我不知道。",
+    "py": "duì bu qǐ wǒ bù zhī dào",
+    "vi": "Xin lỗi, tôi không biết."
+   }
+  },
+  {
+   "zh": "病",
+   "py": "bìng",
+   "hv": "bệnh",
+   "vi": "bệnh, ốm",
+   "ex": {
+    "zh": "他病了。",
+    "py": "tā bìng le",
+    "vi": "Anh ấy ốm rồi."
+   }
+  },
+  {
+   "zh": "生病",
+   "py": "shēng bìng",
+   "hv": "sinh bệnh",
+   "vi": "bị ốm",
+   "ex": {
+    "zh": "我儿子生病了。",
+    "py": "wǒ ér zi shēng bìng le",
+    "vi": "Con trai tôi bị ốm."
+   }
+  },
+  {
+   "zh": "看病",
+   "py": "kàn bìng",
+   "hv": "khán bệnh",
+   "vi": "đi khám bệnh",
+   "ex": {
+    "zh": "我想去看病。",
+    "py": "wǒ xiǎng qù kàn bìng",
+    "vi": "Tôi muốn đi khám."
+   },
+   "note": "Bệnh nhân đi khám cũng nói 看病, không chỉ bác sĩ."
+  },
+  {
+   "zh": "忙",
+   "py": "máng",
+   "hv": "mang",
+   "vi": "bận",
+   "ex": {
+    "zh": "我这个月很忙。",
+    "py": "wǒ zhè gè yuè hěn máng",
+    "vi": "Tháng này tôi rất bận."
+   }
+  },
+  {
+   "zh": "问",
+   "py": "wèn",
+   "hv": "vấn",
+   "vi": "hỏi",
+   "ex": {
+    "zh": "我可以问你吗？",
+    "py": "wǒ kě yǐ wèn nǐ ma",
+    "vi": "Tôi hỏi bạn được không?"
+   }
+  },
+  {
+   "zh": "问题",
+   "py": "wèn tí",
+   "hv": "vấn đề",
+   "vi": "câu hỏi; vấn đề",
+   "ex": {
+    "zh": "我有一个问题。",
+    "py": "wǒ yǒu yí gè wèn tí",
+    "vi": "Tôi có một câu hỏi."
+   },
+   "note": "Vừa là \"câu hỏi\" vừa là \"vấn đề\"."
+  }
+ ],
+ "extra": [
+  {
+   "zh": "走",
+   "py": "zǒu",
+   "hv": "tẩu",
+   "vi": "đi"
+  }
+ ],
+ "grammar": {
+  "title": "了 cuối câu: chuyện đã thay đổi",
+  "body": [
+   "**了** cuối câu báo tình hình mới: 我来晚了 (đã đến muộn), 他病了 (ốm rồi), 下雨了 (mưa rồi).",
+   "Khuyên ai làm nhiều hoặc ít đi: **多 / 少 + động từ**: 多喝水 = uống nhiều nước vào."
+  ],
+  "examples": [
+   {
+    "zh": "天气冷了。",
+    "py": "tiān qì lěng le",
+    "vi": "Trời lạnh rồi."
+   },
+   {
+    "zh": "你要多休息。",
+    "py": "nǐ yào duō xiū xi",
+    "vi": "Bạn cần nghỉ ngơi nhiều."
+   },
+   {
+    "zh": "我不忙了，我们走吧。",
+    "py": "wǒ bù máng le wǒ men zǒu ba",
+    "vi": "Tôi hết bận rồi, mình đi thôi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "对不起，我来晚___。",
+    "options": [
+     "了",
+     "吧",
+     "的"
+    ],
+    "answer": "了",
+    "vi": "Xin lỗi, tôi đến muộn."
+   },
+   {
+    "q": "你要___喝水。",
+    "options": [
+     "多",
+     "太",
+     "很"
+    ],
+    "answer": "多",
+    "vi": "Bạn cần uống nhiều nước."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "今天",
+    "不",
+    "忙"
+   ],
+   "end": "。",
+   "vi": "Hôm nay tôi không bận.",
+   "alt": [
+    "今天我不忙"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "去",
+    "医院",
+    "看病",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Anh ấy đi khám bệnh rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "对不起，我来晚了。",
+   "py": "duì bu qǐ wǒ lái wǎn le",
+   "vi": "Xin lỗi, tôi đến muộn."
+  },
+  {
+   "zh": "没关系。你今天很忙吗？",
+   "py": "méi guān xi nǐ jīn tiān hěn máng ma",
+   "vi": "Không sao. Hôm nay bạn bận à?"
+  },
+  {
+   "zh": "不忙，我去医院看病了。",
+   "py": "bù máng wǒ qù yī yuàn kàn bìng le",
+   "vi": "Không bận, tôi đi khám bệnh."
+  }
+ ],
+ "write": [
+  {
+   "zh": "生",
+   "hint": "Năm nét: mầm cây mọc lên từ đất."
+  },
+  {
+   "zh": "问",
+   "hint": "Miệng 口 trong cửa 门: hỏi."
+  },
+  {
+   "zh": "忙",
+   "hint": "Bộ tim 忄 bên trái: lòng không yên."
+  }
+ ]
+}

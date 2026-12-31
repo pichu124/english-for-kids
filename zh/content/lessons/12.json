@@ -1,0 +1,331 @@
+{
+ "id": "12",
+ "level": 1,
+ "title": "这件衣服怎么样？",
+ "titlePy": "zhè jiàn yī fu zěn me yàng",
+ "titleVi": "Mua quần áo",
+ "goal": "Khen, chê và hỏi ý kiến về quần áo.",
+ "scene": "Lan rủ bạn gái của Vương Minh đi mua áo.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你觉得这件衣服怎么样？",
+   "py": "nǐ jué de zhè jiàn yī fu zěn me yàng",
+   "vi": "Bạn thấy cái áo này thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "很漂亮，但是有点儿大。",
+   "py": "hěn piào liang dàn shì yǒu diǎn r dà",
+   "vi": "Rất đẹp, nhưng hơi to."
+  },
+  {
+   "who": "A",
+   "zh": "这件小一点儿，好看吗？",
+   "py": "zhè jiàn xiǎo yì diǎn r hǎo kàn ma",
+   "vi": "Cái này nhỏ hơn một chút, đẹp không?"
+  },
+  {
+   "who": "B",
+   "zh": "真好看！你穿吧。",
+   "py": "zhēn hǎo kàn nǐ chuān ba",
+   "vi": "Đẹp thật! Bạn mặc thử đi."
+  },
+  {
+   "who": "A",
+   "zh": "多少钱？太贵了我不买。",
+   "py": "duō shao qián tài guì le wǒ bù mǎi",
+   "vi": "Bao nhiêu tiền? Đắt quá thì tôi không mua."
+  },
+  {
+   "who": "B",
+   "zh": "不贵，九十九块。",
+   "py": "bú guì jiǔ shí jiǔ kuài",
+   "vi": "Không đắt, chín mươi chín tệ."
+  }
+ ],
+ "words": [
+  {
+   "zh": "衣服",
+   "py": "yī fu",
+   "hv": "y phục",
+   "vi": "quần áo",
+   "ex": {
+    "zh": "我想买新衣服。",
+    "py": "wǒ xiǎng mǎi xīn yī fu",
+    "vi": "Tôi muốn mua quần áo mới."
+   }
+  },
+  {
+   "zh": "件",
+   "py": "jiàn",
+   "hv": "kiện",
+   "vi": "cái, chiếc (áo); việc",
+   "ex": {
+    "zh": "一件衣服",
+    "py": "yí jiàn yī fu",
+    "vi": "một cái áo"
+   }
+  },
+  {
+   "zh": "穿",
+   "py": "chuān",
+   "hv": "xuyên",
+   "vi": "mặc, đi (giày)",
+   "ex": {
+    "zh": "今天穿什么？",
+    "py": "jīn tiān chuān shén me",
+    "vi": "Hôm nay mặc gì?"
+   }
+  },
+  {
+   "zh": "大",
+   "py": "dà",
+   "hv": "đại",
+   "vi": "to, lớn",
+   "ex": {
+    "zh": "这个太大了。",
+    "py": "zhè gè tài dà le",
+    "vi": "Cái này to quá."
+   }
+  },
+  {
+   "zh": "小",
+   "py": "xiǎo",
+   "hv": "tiểu",
+   "vi": "nhỏ, bé",
+   "ex": {
+    "zh": "那件衣服太小了。",
+    "py": "nà jiàn yī fu tài xiǎo le",
+    "vi": "Cái áo kia nhỏ quá."
+   }
+  },
+  {
+   "zh": "新",
+   "py": "xīn",
+   "hv": "tân",
+   "vi": "mới",
+   "ex": {
+    "zh": "这是新手机吗？",
+    "py": "zhè shì xīn shǒu jī ma",
+    "vi": "Đây là điện thoại mới à?"
+   }
+  },
+  {
+   "zh": "漂亮",
+   "py": "piào liang",
+   "hv": "phiêu lượng",
+   "vi": "xinh, đẹp",
+   "ex": {
+    "zh": "你女儿真漂亮！",
+    "py": "nǐ nǚ ér zhēn piào liang",
+    "vi": "Con gái bạn xinh thật!"
+   }
+  },
+  {
+   "zh": "觉得",
+   "py": "jué de",
+   "hv": "giác đắc",
+   "vi": "cảm thấy, thấy rằng",
+   "ex": {
+    "zh": "我觉得很好。",
+    "py": "wǒ jué de hěn hǎo",
+    "vi": "Tôi thấy rất tốt."
+   }
+  },
+  {
+   "zh": "怎么样",
+   "py": "zěn me yàng",
+   "vi": "thế nào, ra sao",
+   "ex": {
+    "zh": "你怎么样？",
+    "py": "nǐ zěn me yàng",
+    "vi": "Bạn thế nào rồi?"
+   }
+  },
+  {
+   "zh": "有点儿",
+   "py": "yǒu diǎn r",
+   "vi": "hơi, có chút",
+   "ex": {
+    "zh": "今天有点儿冷。",
+    "py": "jīn tiān yǒu diǎn r lěng",
+    "vi": "Hôm nay hơi lạnh."
+   },
+   "note": "有点儿 + tính từ mang ý không vừa lòng. Tính từ + 一点儿 là \"… hơn một chút\"."
+  },
+  {
+   "zh": "冷",
+   "py": "lěng",
+   "hv": "lãnh",
+   "vi": "lạnh",
+   "ex": {
+    "zh": "你冷吗？",
+    "py": "nǐ lěng ma",
+    "vi": "Bạn có lạnh không?"
+   }
+  },
+  {
+   "zh": "热",
+   "py": "rè",
+   "hv": "nhiệt",
+   "vi": "nóng",
+   "ex": {
+    "zh": "这儿太热了。",
+    "py": "zhè r tài rè le",
+    "vi": "Ở đây nóng quá."
+   }
+  },
+  {
+   "zh": "爱",
+   "py": "ài",
+   "hv": "ái",
+   "vi": "yêu; thích",
+   "ex": {
+    "zh": "妈妈爱你。",
+    "py": "mā ma ài nǐ",
+    "vi": "Mẹ yêu con."
+   }
+  },
+  {
+   "zh": "先生",
+   "py": "xiān sheng",
+   "hv": "tiên sinh",
+   "vi": "ông, anh (lịch sự)",
+   "ex": {
+    "zh": "王先生，您好！",
+    "py": "wáng xiān sheng nín hǎo",
+    "vi": "Chào anh Vương!"
+   },
+   "note": "Không phải \"thầy giáo\": 先生 chỉ là cách gọi lịch sự với đàn ông."
+  },
+  {
+   "zh": "女士",
+   "py": "nǚ shì",
+   "hv": "nữ sĩ",
+   "vi": "bà, chị (lịch sự)",
+   "ex": {
+    "zh": "女士，请坐。",
+    "py": "nǚ shì qǐng zuò",
+    "vi": "Mời chị ngồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "但是",
+   "py": "dàn shì",
+   "hv": "đãn thị",
+   "vi": "nhưng"
+  }
+ ],
+ "grammar": {
+  "title": "Hơi… và … hơn một chút",
+  "body": [
+   "**有点儿** + tính từ: hơi quá mức mình muốn. 有点儿贵 = hơi đắt.",
+   "Tính từ + **一点儿**: so sánh, hơn một chút. 小一点儿 = nhỏ hơn một chút."
+  ],
+  "examples": [
+   {
+    "zh": "这件衣服有点儿小。",
+    "py": "zhè jiàn yī fu yǒu diǎn r xiǎo",
+    "vi": "Cái áo này hơi nhỏ."
+   },
+   {
+    "zh": "我想要大一点儿的。",
+    "py": "wǒ xiǎng yào dà yì diǎn r de",
+    "vi": "Tôi muốn cái to hơn một chút."
+   },
+   {
+    "zh": "你觉得怎么样？",
+    "py": "nǐ jué de zěn me yàng",
+    "vi": "Bạn thấy thế nào?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这个___贵。",
+    "options": [
+     "有点儿",
+     "一点儿",
+     "一些"
+    ],
+    "answer": "有点儿",
+    "vi": "Cái này hơi đắt."
+   },
+   {
+    "q": "你觉得这件衣服___？",
+    "options": [
+     "怎么样",
+     "什么",
+     "多少"
+    ],
+    "answer": "怎么样",
+    "vi": "Bạn thấy cái áo này thế nào?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "件",
+    "衣服",
+    "有点儿",
+    "大"
+   ],
+   "end": "。",
+   "vi": "Cái áo này hơi to."
+  },
+  {
+   "parts": [
+    "你",
+    "觉得",
+    "怎么样"
+   ],
+   "end": "？",
+   "vi": "Bạn thấy thế nào?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你觉得这件衣服怎么样？",
+   "py": "nǐ jué de zhè jiàn yī fu zěn me yàng",
+   "vi": "Bạn thấy cái áo này thế nào?"
+  },
+  {
+   "zh": "很漂亮，但是有点儿大。",
+   "py": "hěn piào liang dàn shì yǒu diǎn r dà",
+   "vi": "Rất đẹp, nhưng hơi to."
+  },
+  {
+   "zh": "真好看！你穿吧。",
+   "py": "zhēn hǎo kàn nǐ chuān ba",
+   "vi": "Đẹp thật! Bạn mặc thử đi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "衣",
+   "hint": "Sáu nét: cổ áo và hai tà áo."
+  },
+  {
+   "zh": "小",
+   "hint": "Nét móc giữa trước, rồi hai chấm hai bên."
+  },
+  {
+   "zh": "新",
+   "hint": "Bên phải là 斤, cái rìu."
+  }
+ ]
+}

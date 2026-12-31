@@ -6,6 +6,29 @@ export const ready = fetch('./audio/manifest.json').then((r) => (r.ok ? r.json()
 /** 'm' = the man's voice in dialogues; the woman's voice reads everything else. */
 export const fileOf = (zh: string, v: 'm' | 'f' = 'f') => { const f = files[v === 'm' ? `${zh}|m` : zh] ?? files[zh]; return f ? `./audio/${f}` : null; };
 
+const inApp = () => !!navigator.serviceWorker?.controller;
+/** Fetch recordings ahead, so they play at once and without a connection (the service worker keeps them). Returns how many failed. */
+export async function fetchLines(keys: string[] | null, progress?: (part: number) => void): Promise<number> {
+  await ready;
+  if (!inApp()) return 0;
+  const todo = [...new Set(keys ? keys.map((k) => files[k]).filter(Boolean) : Object.values(files))], total = todo.length;
+  let bad = 0;
+  const worker = async () => {
+    for (let f; (f = todo.shift()); progress?.(1 - todo.length / total)) {
+      try { const r = await fetch(`./audio/${f}`); if (!r.ok) bad++; else await r.arrayBuffer(); } catch { bad++; }
+      if (bad > 5) return;
+    }
+  };
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  return bad;
+}
+/** Recordings on this device / in the app. */
+export async function saved(): Promise<[number, number]> {
+  await ready;
+  const all = Object.values(files);
+  try { const have = new Set((await (await caches.open('tiengtrung-audio')).keys()).map((r) => r.url)); return [all.filter((f) => have.has(new URL(`./audio/${f}`, location.href).href)).length, all.length]; } catch { return [0, all.length]; }
+}
+
 let el: HTMLAudioElement | null = null;
 let stopNow: (() => void) | null = null;
 export function hush(): void {

@@ -1,0 +1,338 @@
+{
+ "id": "10",
+ "level": 1,
+ "title": "今天几号？",
+ "titlePy": "jīn tiān jǐ hào",
+ "titleVi": "Ngày, tháng, năm",
+ "goal": "Hỏi ngày tháng và nói việc hôm qua, hôm nay, ngày mai.",
+ "scene": "Lan hỏi Vương Minh về lịch tuần này.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天几月几号？",
+   "py": "jīn tiān jǐ yuè jǐ hào",
+   "vi": "Hôm nay ngày mấy tháng mấy?"
+  },
+  {
+   "who": "B",
+   "zh": "今天九月八号。",
+   "py": "jīn tiān jiǔ yuè bā hào",
+   "vi": "Hôm nay mùng tám tháng chín."
+  },
+  {
+   "who": "A",
+   "zh": "今天星期几？",
+   "py": "jīn tiān xīng qī jǐ",
+   "vi": "Hôm nay thứ mấy?"
+  },
+  {
+   "who": "B",
+   "zh": "星期三。昨天星期二。",
+   "py": "xīng qī sān zuó tiān xīng qī èr",
+   "vi": "Thứ tư. Hôm qua thứ ba."
+  },
+  {
+   "who": "A",
+   "zh": "星期天你有时间吗？",
+   "py": "xīng qī tiān nǐ yǒu shí jiān ma",
+   "vi": "Chủ nhật bạn có thời gian không?"
+  },
+  {
+   "who": "B",
+   "zh": "有，我们一家人去饭店，你也来吧！",
+   "py": "yǒu wǒ men yì jiā rén qù fàn diàn nǐ yě lái ba",
+   "vi": "Có, cả nhà tôi đi nhà hàng, bạn cũng đến nhé!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "年",
+   "py": "nián",
+   "hv": "niên",
+   "vi": "năm",
+   "ex": {
+    "zh": "一年有十二个月。",
+    "py": "yì nián yǒu shí èr gè yuè",
+    "vi": "Một năm có mười hai tháng."
+   },
+   "note": "年 và 天 tự làm lượng từ: 三年, 三天, không thêm 个."
+  },
+  {
+   "zh": "月",
+   "py": "yuè",
+   "hv": "nguyệt",
+   "vi": "tháng",
+   "ex": {
+    "zh": "现在是五月。",
+    "py": "xiàn zài shì wǔ yuè",
+    "vi": "Bây giờ là tháng năm."
+   },
+   "note": "Tháng 5 là 五月, còn năm tháng (khoảng thời gian) là 五个月."
+  },
+  {
+   "zh": "日",
+   "py": "rì",
+   "hv": "nhật",
+   "vi": "ngày (văn viết)",
+   "ex": {
+    "zh": "十月一日",
+    "py": "shí yuè yī rì",
+    "vi": "ngày 1 tháng 10"
+   }
+  },
+  {
+   "zh": "号",
+   "py": "hào",
+   "hv": "hiệu",
+   "vi": "ngày (khi nói); số",
+   "ex": {
+    "zh": "今天二十号。",
+    "py": "jīn tiān èr shí hào",
+    "vi": "Hôm nay ngày hai mươi."
+   }
+  },
+  {
+   "zh": "星期",
+   "py": "xīng qī",
+   "hv": "tinh kỳ",
+   "vi": "tuần; thứ",
+   "ex": {
+    "zh": "一个星期有七天。",
+    "py": "yí gè xīng qī yǒu qī tiān",
+    "vi": "Một tuần có bảy ngày."
+   }
+  },
+  {
+   "zh": "星期日",
+   "py": "xīng qī rì",
+   "hv": "tinh kỳ nhật",
+   "vi": "chủ nhật (văn viết)",
+   "ex": {
+    "zh": "星期日我在家。",
+    "py": "xīng qī rì wǒ zài jiā",
+    "vi": "Chủ nhật tôi ở nhà."
+   }
+  },
+  {
+   "zh": "星期天",
+   "py": "xīng qī tiān",
+   "hv": "tinh kỳ thiên",
+   "vi": "chủ nhật (khi nói)",
+   "ex": {
+    "zh": "星期天见！",
+    "py": "xīng qī tiān jiàn",
+    "vi": "Chủ nhật gặp nhé!"
+   }
+  },
+  {
+   "zh": "天",
+   "py": "tiān",
+   "hv": "thiên",
+   "vi": "ngày; trời",
+   "ex": {
+    "zh": "三天",
+    "py": "sān tiān",
+    "vi": "ba ngày"
+   }
+  },
+  {
+   "zh": "昨天",
+   "py": "zuó tiān",
+   "hv": "tạc thiên",
+   "vi": "hôm qua",
+   "ex": {
+    "zh": "昨天是星期几？",
+    "py": "zuó tiān shì xīng qī jǐ",
+    "vi": "Hôm qua là thứ mấy?"
+   }
+  },
+  {
+   "zh": "今年",
+   "py": "jīn nián",
+   "hv": "kim niên",
+   "vi": "năm nay",
+   "ex": {
+    "zh": "我今年三十岁。",
+    "py": "wǒ jīn nián sān shí suì",
+    "vi": "Năm nay tôi ba mươi tuổi."
+   }
+  },
+  {
+   "zh": "明年",
+   "py": "míng nián",
+   "hv": "minh niên",
+   "vi": "năm sau",
+   "ex": {
+    "zh": "明年我去中国。",
+    "py": "míng nián wǒ qù zhōng guó",
+    "vi": "Năm sau tôi đi Trung Quốc."
+   }
+  },
+  {
+   "zh": "去年",
+   "py": "qù nián",
+   "hv": "khứ niên",
+   "vi": "năm ngoái",
+   "ex": {
+    "zh": "他是去年来的。",
+    "py": "tā shì qù nián lái de",
+    "vi": "Anh ấy đến từ năm ngoái."
+   }
+  },
+  {
+   "zh": "第",
+   "py": "dì",
+   "hv": "đệ",
+   "vi": "thứ (số thứ tự)",
+   "ex": {
+    "zh": "第一天",
+    "py": "dì yī tiān",
+    "vi": "ngày đầu tiên"
+   }
+  },
+  {
+   "zh": "在",
+   "py": "zài",
+   "hv": "tại",
+   "vi": "ở; đang ở",
+   "ex": {
+    "zh": "妈妈在家。",
+    "py": "mā ma zài jiā",
+    "vi": "Mẹ ở nhà."
+   }
+  },
+  {
+   "zh": "家人",
+   "py": "jiā rén",
+   "hv": "gia nhân",
+   "vi": "người nhà",
+   "ex": {
+    "zh": "我的家人都在越南。",
+    "py": "wǒ de jiā rén dōu zài yuè nán",
+    "vi": "Người nhà tôi đều ở Việt Nam."
+   },
+   "note": "Bẫy: là \"người nhà\", không phải người giúp việc."
+  },
+  {
+   "zh": "大家",
+   "py": "dà jiā",
+   "hv": "đại gia",
+   "vi": "mọi người",
+   "ex": {
+    "zh": "大家好！",
+    "py": "dà jiā hǎo",
+    "vi": "Chào mọi người!"
+   },
+   "note": "Bẫy: không phải \"đại gia\" giàu có."
+  }
+ ],
+ "grammar": {
+  "title": "Ngày tháng từ lớn đến nhỏ",
+  "body": [
+   "Người Trung nói **năm → tháng → ngày → thứ**: 九月八号星期三. Ngược hẳn tiếng Việt.",
+   "Thứ hai là 星期**一**, lệch một số so với tiếng Việt: thứ tư = 星期三, thứ bảy = 星期六."
+  ],
+  "examples": [
+   {
+    "zh": "今天是二月十四号。",
+    "py": "jīn tiān shì èr yuè shí sì hào",
+    "vi": "Hôm nay là ngày 14 tháng 2."
+   },
+   {
+    "zh": "明天星期五。",
+    "py": "míng tiān xīng qī wǔ",
+    "vi": "Mai là thứ sáu."
+   },
+   {
+    "zh": "今年是哪一年？",
+    "py": "jīn nián shì nǎ yì nián",
+    "vi": "Năm nay là năm nào?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Thứ hai là:",
+    "options": [
+     "星期一",
+     "星期二",
+     "星期天"
+    ],
+    "answer": "星期一",
+    "plain": true
+   },
+   {
+    "q": "今天八月二十___。",
+    "options": [
+     "号",
+     "年",
+     "天"
+    ],
+    "answer": "号",
+    "vi": "Hôm nay ngày 20 tháng 8."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "今天",
+    "几",
+    "月",
+    "几",
+    "号"
+   ],
+   "end": "？",
+   "vi": "Hôm nay ngày mấy tháng mấy?"
+  },
+  {
+   "parts": [
+    "明天",
+    "星期",
+    "六"
+   ],
+   "end": "。",
+   "vi": "Mai là thứ bảy."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天几月几号？",
+   "py": "jīn tiān jǐ yuè jǐ hào",
+   "vi": "Hôm nay ngày mấy tháng mấy?"
+  },
+  {
+   "zh": "今天星期几？",
+   "py": "jīn tiān xīng qī jǐ",
+   "vi": "Hôm nay thứ mấy?"
+  },
+  {
+   "zh": "星期天你有时间吗？",
+   "py": "xīng qī tiān nǐ yǒu shí jiān ma",
+   "vi": "Chủ nhật bạn có thời gian không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "年",
+   "hint": "Sáu nét, nét sổ dài viết cuối."
+  },
+  {
+   "zh": "月",
+   "hint": "Vầng trăng khuyết, hai vạch bên trong."
+  },
+  {
+   "zh": "日",
+   "hint": "Mặt trời: khung trước, gạch giữa, đóng đáy."
+  }
+ ]
+}

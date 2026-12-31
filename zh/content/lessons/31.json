@@ -1,0 +1,356 @@
+{
+ "id": "31",
+ "level": 2,
+ "title": "你喝咖啡还是奶茶？",
+ "titlePy": "nǐ hē kā fēi hái shi nǎi chá",
+ "titleVi": "Quán cà phê, quán ăn",
+ "goal": "Gọi đồ uống, gọi món và nhờ nhân viên.",
+ "scene": "Lan và Tiểu Mỹ ở quán.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你喝咖啡还是奶茶？",
+   "py": "nǐ hē kā fēi hái shi nǎi chá",
+   "vi": "Bạn uống cà phê hay trà sữa?"
+  },
+  {
+   "who": "B",
+   "zh": "奶茶太甜了，我要绿茶。",
+   "py": "nǎi chá tài tián le wǒ yào lǜ chá",
+   "vi": "Trà sữa ngọt quá, tôi lấy trà xanh."
+  },
+  {
+   "who": "A",
+   "zh": "这家饭馆的鱼很好，肉也不错。",
+   "py": "zhè jiā fàn guǎn de yú hěn hǎo ròu yě bú cuò",
+   "vi": "Cá ở quán này rất ngon, thịt cũng khá."
+  },
+  {
+   "who": "B",
+   "zh": "那我要一条鱼，还有一碗面。",
+   "py": "nà wǒ yào yì tiáo yú hái yǒu yì wǎn miàn",
+   "vi": "Vậy tôi lấy một con cá, thêm một bát mì."
+  },
+  {
+   "who": "A",
+   "zh": "我去拿杯子，你坐这里。",
+   "py": "wǒ qù ná bēi zi nǐ zuò zhè lǐ",
+   "vi": "Tôi đi lấy cốc, bạn ngồi đây."
+  },
+  {
+   "who": "B",
+   "zh": "好，让我来付钱吧！",
+   "py": "hǎo ràng wǒ lái fù qián ba",
+   "vi": "Được, để tôi trả tiền nhé!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "咖啡",
+   "py": "kā fēi",
+   "hv": "ca phê",
+   "vi": "cà phê",
+   "ex": {
+    "zh": "越南咖啡很有名。",
+    "py": "yuè nán kā fēi hěn yǒu míng",
+    "vi": "Cà phê Việt Nam rất nổi tiếng."
+   }
+  },
+  {
+   "zh": "奶茶",
+   "py": "nǎi chá",
+   "hv": "nãi trà",
+   "vi": "trà sữa",
+   "ex": {
+    "zh": "她每天喝奶茶。",
+    "py": "tā měi tiān hē nǎi chá",
+    "vi": "Ngày nào cô ấy cũng uống trà sữa."
+   }
+  },
+  {
+   "zh": "红茶",
+   "py": "hóng chá",
+   "hv": "hồng trà",
+   "vi": "hồng trà, trà đen",
+   "ex": {
+    "zh": "我要一杯红茶。",
+    "py": "wǒ yào yì bēi hóng chá",
+    "vi": "Cho tôi một cốc hồng trà."
+   }
+  },
+  {
+   "zh": "绿茶",
+   "py": "lǜ chá",
+   "hv": "lục trà",
+   "vi": "trà xanh",
+   "ex": {
+    "zh": "爷爷喜欢喝绿茶。",
+    "py": "yé ye xǐ huan hē lǜ chá",
+    "vi": "Ông thích uống trà xanh."
+   }
+  },
+  {
+   "zh": "饭馆",
+   "py": "fàn guǎn",
+   "hv": "phạn quán",
+   "vi": "quán ăn",
+   "ex": {
+    "zh": "这个饭馆不贵。",
+    "py": "zhè gè fàn guǎn bú guì",
+    "vi": "Quán ăn này không đắt."
+   }
+  },
+  {
+   "zh": "面",
+   "py": "miàn",
+   "hv": "diện",
+   "vi": "mì; mặt",
+   "ex": {
+    "zh": "我想吃面。",
+    "py": "wǒ xiǎng chī miàn",
+    "vi": "Tôi muốn ăn mì."
+   }
+  },
+  {
+   "zh": "肉",
+   "py": "ròu",
+   "hv": "nhục",
+   "vi": "thịt",
+   "ex": {
+    "zh": "他不吃肉。",
+    "py": "tā bù chī ròu",
+    "vi": "Anh ấy không ăn thịt."
+   },
+   "note": "Nói 肉 không thôi thường là thịt lợn."
+  },
+  {
+   "zh": "鱼",
+   "py": "yú",
+   "hv": "ngư",
+   "vi": "cá",
+   "ex": {
+    "zh": "这条鱼很大。",
+    "py": "zhè tiáo yú hěn dà",
+    "vi": "Con cá này rất to."
+   }
+  },
+  {
+   "zh": "拿",
+   "py": "ná",
+   "hv": "nã",
+   "vi": "cầm, lấy",
+   "ex": {
+    "zh": "你拿的是什么？",
+    "py": "nǐ ná de shì shén me",
+    "vi": "Bạn cầm cái gì thế?"
+   }
+  },
+  {
+   "zh": "让",
+   "py": "ràng",
+   "hv": "nhượng",
+   "vi": "để cho, bảo (ai làm gì)",
+   "ex": {
+    "zh": "妈妈让我回家。",
+    "py": "mā ma ràng wǒ huí jiā",
+    "vi": "Mẹ bảo tôi về nhà."
+   }
+  },
+  {
+   "zh": "名",
+   "py": "míng",
+   "hv": "danh",
+   "vi": "người (lượng từ, trang trọng); tên",
+   "ex": {
+    "zh": "我们班有二十名学生。",
+    "py": "wǒ men bān yǒu èr shí míng xué sheng",
+    "vi": "Lớp chúng tôi có hai mươi học sinh."
+   }
+  },
+  {
+   "zh": "跟",
+   "py": "gēn",
+   "hv": "cân",
+   "vi": "với, cùng",
+   "ex": {
+    "zh": "我跟你一起去。",
+    "py": "wǒ gēn nǐ yì qǐ qù",
+    "vi": "Tôi đi cùng bạn."
+   }
+  },
+  {
+   "zh": "这样",
+   "py": "zhè yàng",
+   "vi": "như thế này",
+   "ex": {
+    "zh": "这样写对吗？",
+    "py": "zhè yàng xiě duì ma",
+    "vi": "Viết thế này đúng không?"
+   }
+  },
+  {
+   "zh": "那样",
+   "py": "nà yàng",
+   "vi": "như thế kia",
+   "ex": {
+    "zh": "别那样说。",
+    "py": "bié nà yàng shuō",
+    "vi": "Đừng nói như thế."
+   }
+  },
+  {
+   "zh": "别",
+   "py": "bié",
+   "hv": "biệt",
+   "vi": "đừng",
+   "ex": {
+    "zh": "别走！",
+    "py": "bié zǒu",
+    "vi": "Đừng đi!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "甜",
+   "py": "tián",
+   "hv": "điềm",
+   "vi": "ngọt"
+  },
+  {
+   "zh": "碗",
+   "py": "wǎn",
+   "hv": "oản",
+   "vi": "bát"
+  },
+  {
+   "zh": "杯",
+   "py": "bēi",
+   "hv": "bôi",
+   "vi": "cốc (lượng từ)"
+  },
+  {
+   "zh": "付",
+   "py": "fù",
+   "hv": "phó",
+   "vi": "trả (tiền)"
+  },
+  {
+   "zh": "有名",
+   "py": "yǒu míng",
+   "hv": "hữu danh",
+   "vi": "nổi tiếng"
+  }
+ ],
+ "grammar": {
+  "title": "让 và 别",
+  "body": [
+   "**A 让 B + động từ** = A bảo / để B làm gì: 妈妈**让**我洗手. 让我来 = để tôi.",
+   "**别 + động từ** = đừng: 别说话. Cùng nghĩa với 不要, nói gọn hơn."
+  ],
+  "examples": [
+   {
+    "zh": "老师让我们写汉字。",
+    "py": "lǎo shī ràng wǒ men xiě hàn zì",
+    "vi": "Thầy bảo chúng tôi viết chữ Hán."
+   },
+   {
+    "zh": "别喝那么多咖啡。",
+    "py": "bié hē nà me duō kā fēi",
+    "vi": "Đừng uống nhiều cà phê thế."
+   },
+   {
+    "zh": "我跟朋友一起吃饭。",
+    "py": "wǒ gēn péng you yì qǐ chī fàn",
+    "vi": "Tôi ăn cơm cùng bạn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "妈妈___我早点儿睡觉。",
+    "options": [
+     "让",
+     "别",
+     "拿"
+    ],
+    "answer": "让",
+    "vi": "Mẹ bảo tôi ngủ sớm một chút."
+   },
+   {
+    "q": "上课了，___说话！",
+    "options": [
+     "别",
+     "让",
+     "没"
+    ],
+    "answer": "别",
+    "vi": "Vào học rồi, đừng nói chuyện!"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "跟",
+    "你",
+    "一起",
+    "去"
+   ],
+   "end": "。",
+   "vi": "Tôi đi cùng bạn."
+  },
+  {
+   "parts": [
+    "妈妈",
+    "让",
+    "我",
+    "回",
+    "家"
+   ],
+   "end": "。",
+   "vi": "Mẹ bảo tôi về nhà."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你喝咖啡还是奶茶？",
+   "py": "nǐ hē kā fēi hái shi nǎi chá",
+   "vi": "Bạn uống cà phê hay trà sữa?"
+  },
+  {
+   "zh": "奶茶太甜了，我要绿茶。",
+   "py": "nǎi chá tài tián le wǒ yào lǜ chá",
+   "vi": "Trà sữa ngọt quá, tôi lấy trà xanh."
+  },
+  {
+   "zh": "那我要一条鱼，还有一碗面。",
+   "py": "nà wǒ yào yì tiáo yú hái yǒu yì wǎn miàn",
+   "vi": "Vậy tôi lấy một con cá, thêm một bát mì."
+  }
+ ],
+ "write": [
+  {
+   "zh": "肉",
+   "hint": "Sáu nét, hai chữ 人 nằm trong khung."
+  },
+  {
+   "zh": "鱼",
+   "hint": "Tám nét: đầu, mình và đuôi cá."
+  },
+  {
+   "zh": "面",
+   "hint": "Chín nét, trông như khuôn mặt."
+  }
+ ]
+}

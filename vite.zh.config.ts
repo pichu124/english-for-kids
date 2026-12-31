@@ -15,13 +15,17 @@ const publicFiles = (d = PUBLIC): string[] =>
     return statSync(p).isDirectory() ? publicFiles(p) : [relative(PUBLIC, p).split('\\').join('/')];
   });
 
-/** Emits sw.js: the app opens and plays offline after the first visit (recordings included: they are few). */
+/**
+ * Emits sw.js: the app opens offline after the first visit. Recordings are kept when first fetched (opening a lesson
+ * fetches all of its own; the settings page can fetch every one), in a store that survives new versions of the app:
+ * their addresses carry a hash of the sound (…mp3?v=…), so a new recording is a new address.
+ */
 function serviceWorker(): Plugin {
   return {
     name: 'zh-service-worker',
     apply: 'build',
     generateBundle(_o, bundle) {
-      const files = ['./', ...Object.keys(bundle).filter((f) => f !== 'index.html'), ...publicFiles()];
+      const files = ['./', ...Object.keys(bundle).filter((f) => f !== 'index.html'), ...publicFiles().filter((f) => !f.endsWith('.mp3'))];
       const hash = createHash('sha256');
       for (const [name, c] of Object.entries(bundle)) hash.update(name).update(c.type === 'chunk' ? c.code : c.source);
       for (const f of publicFiles()) hash.update(f).update(readFileSync(join(PUBLIC, f)));
@@ -36,17 +40,36 @@ function serviceWorker(): Plugin {
 const SW = `/* Generated at build time. */
 const CACHE = 'tiengtrung-__VERSION__';
 const FILES = __FILES__;
+const AUDIO = 'tiengtrung-audio';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('tiengtrung-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('tiengtrung-') && k !== CACHE && k !== AUDIO).map((k) => caches.delete(k)))).then(tidy).catch(() => undefined).then(() => self.clients.claim()));
 });
 
+/** Forget recordings the app no longer uses. */
+async function tidy() {
+  const m = await (await (await caches.open(CACHE)).match(new URL('./audio/manifest.json', self.location.href).href)).json();
+  const used = new Set(Object.values(m.lines).map((f) => new URL('./audio/' + f, self.location.href).href));
+  const c = await caches.open(AUDIO);
+  await Promise.all((await c.keys()).filter((r) => !used.has(r.url)).map((r) => c.delete(r)));
+}
+/** A recording: from the store, else whole from the network and into the store. */
+async function audio(req) {
+  const c = await caches.open(AUDIO);
+  const hit = await c.match(req.url);
+  if (hit) return ranged(req, hit);
+  const res = await fetch(req.url);
+  if (res.status !== 200) return res;
+  await c.put(req.url, res.clone()).catch(() => undefined);
+  return ranged(req, res);
+}
 ${SW_RANGED}
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  if (req.url.includes('.mp3')) return e.respondWith(audio(req));
   const key = req.mode === 'navigate' ? new URL('./', self.location.href).href : req.url;
   e.respondWith(caches.open(CACHE).then((c) => c.match(key, { ignoreVary: true })).then((hit) => (hit ? ranged(req, hit) : fetch(req))));
 });

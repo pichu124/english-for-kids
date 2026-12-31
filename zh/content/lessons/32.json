@@ -1,0 +1,332 @@
+{
+ "id": "32",
+ "level": 2,
+ "title": "祝你生日快乐！",
+ "titlePy": "zhù nǐ shēng rì kuài lè",
+ "titleVi": "Sinh nhật",
+ "goal": "Mời, chúc mừng và tặng quà sinh nhật.",
+ "scene": "Mọi người đến nhà Lan.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "祝你生日快乐！这是送给你的。",
+   "py": "zhù nǐ shēng rì kuài lè zhè shì sòng gěi nǐ de",
+   "vi": "Chúc bạn sinh nhật vui vẻ! Cái này tặng bạn."
+  },
+  {
+   "who": "B",
+   "zh": "谢谢！我可以打开吗？",
+   "py": "xiè xie wǒ kě yǐ dǎ kāi ma",
+   "vi": "Cảm ơn! Tôi mở được không?"
+  },
+  {
+   "who": "A",
+   "zh": "可以，你自己打开看看吧。",
+   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kàn ba",
+   "vi": "Được, bạn tự mở ra xem đi."
+  },
+  {
+   "who": "B",
+   "zh": "是花！还有一张画，画的是一只鸟。",
+   "py": "shì huā hái yǒu yì zhāng huà huà de shì yì zhī niǎo",
+   "vi": "Là hoa! Còn một bức tranh, vẽ một con chim."
+  },
+  {
+   "who": "A",
+   "zh": "你喜欢啊？那太好了！",
+   "py": "nǐ xǐ huan a nà tài hǎo le",
+   "vi": "Bạn thích à? Vậy tốt quá!"
+  },
+  {
+   "who": "B",
+   "zh": "大家上来坐吧，楼上还有很多吃的。",
+   "py": "dà jiā shàng lái zuò ba lóu shàng hái yǒu hěn duō chī de",
+   "vi": "Mọi người lên ngồi đi, trên lầu còn nhiều đồ ăn lắm."
+  }
+ ],
+ "words": [
+  {
+   "zh": "生日",
+   "py": "shēng rì",
+   "hv": "sinh nhật",
+   "vi": "sinh nhật",
+   "ex": {
+    "zh": "你的生日是几号？",
+    "py": "nǐ de shēng rì shì jǐ hào",
+    "vi": "Sinh nhật bạn ngày mấy?"
+   }
+  },
+  {
+   "zh": "快乐",
+   "py": "kuài lè",
+   "hv": "khoái lạc",
+   "vi": "vui vẻ, hạnh phúc",
+   "ex": {
+    "zh": "祝大家新年快乐！",
+    "py": "zhù dà jiā xīn nián kuài lè",
+    "vi": "Chúc mọi người năm mới vui vẻ!"
+   },
+   "note": "Bẫy: hoàn toàn trong sáng, không như \"khoái lạc\" tiếng Việt."
+  },
+  {
+   "zh": "送",
+   "py": "sòng",
+   "hv": "tống",
+   "vi": "tặng; đưa, tiễn",
+   "ex": {
+    "zh": "他送我一本书。",
+    "py": "tā sòng wǒ yì běn shū",
+    "vi": "Anh ấy tặng tôi một quyển sách."
+   },
+   "note": "Bẫy: không phải \"tống đi\", mà là tặng, hoặc tiễn."
+  },
+  {
+   "zh": "花",
+   "py": "huā",
+   "hv": "hoa",
+   "vi": "hoa; tiêu (tiền)",
+   "ex": {
+    "zh": "这些花真漂亮！",
+    "py": "zhè xiē huā zhēn piào liang",
+    "vi": "Những bông hoa này đẹp thật!"
+   }
+  },
+  {
+   "zh": "打开",
+   "py": "dǎ kāi",
+   "hv": "đả khai",
+   "vi": "mở ra",
+   "ex": {
+    "zh": "请打开书。",
+    "py": "qǐng dǎ kāi shū",
+    "vi": "Hãy mở sách ra."
+   }
+  },
+  {
+   "zh": "自己",
+   "py": "zì jǐ",
+   "hv": "tự kỷ",
+   "vi": "tự mình, bản thân",
+   "ex": {
+    "zh": "孩子自己穿衣服。",
+    "py": "hái zi zì jǐ chuān yī fu",
+    "vi": "Đứa trẻ tự mặc quần áo."
+   },
+   "note": "Khác \"tự kỷ\" tiếng Việt: chỉ là \"tự mình\"."
+  },
+  {
+   "zh": "鸟",
+   "py": "niǎo",
+   "hv": "điểu",
+   "vi": "chim",
+   "ex": {
+    "zh": "外面有很多鸟。",
+    "py": "wài miàn yǒu hěn duō niǎo",
+    "vi": "Bên ngoài có rất nhiều chim."
+   }
+  },
+  {
+   "zh": "啊",
+   "py": "a",
+   "vi": "(nhấn giọng) à, nhỉ, đấy",
+   "ex": {
+    "zh": "好啊！",
+    "py": "hǎo a",
+    "vi": "Được đấy!"
+   }
+  },
+  {
+   "zh": "楼",
+   "py": "lóu",
+   "hv": "lâu",
+   "vi": "toà nhà; tầng",
+   "ex": {
+    "zh": "我住在三楼。",
+    "py": "wǒ zhù zài sān lóu",
+    "vi": "Tôi ở tầng ba."
+   },
+   "note": "三楼 là tầng ba, 一楼 là tầng trệt: đếm giống miền Bắc."
+  },
+  {
+   "zh": "上来",
+   "py": "shàng lái",
+   "hv": "thượng lai",
+   "vi": "lên đây",
+   "ex": {
+    "zh": "你快上来！",
+    "py": "nǐ kuài shàng lái",
+    "vi": "Bạn lên đây mau!"
+   }
+  },
+  {
+   "zh": "上去",
+   "py": "shàng qù",
+   "hv": "thượng khứ",
+   "vi": "lên trên đó",
+   "ex": {
+    "zh": "我们走上去吧。",
+    "py": "wǒ men zǒu shàng qù ba",
+    "vi": "Mình đi bộ lên đi."
+   }
+  },
+  {
+   "zh": "下来",
+   "py": "xià lái",
+   "hv": "hạ lai",
+   "vi": "xuống đây",
+   "ex": {
+    "zh": "孩子从楼上下来了。",
+    "py": "hái zi cóng lóu shàng xià lái le",
+    "vi": "Đứa trẻ từ trên lầu xuống rồi."
+   }
+  },
+  {
+   "zh": "下去",
+   "py": "xià qù",
+   "hv": "hạ khứ",
+   "vi": "xuống dưới đó",
+   "ex": {
+    "zh": "我下去买水。",
+    "py": "wǒ xià qù mǎi shuǐ",
+    "vi": "Tôi xuống mua nước."
+   }
+  },
+  {
+   "zh": "起来",
+   "py": "qǐ lái",
+   "hv": "khởi lai",
+   "vi": "dậy, đứng lên",
+   "ex": {
+    "zh": "快起来，八点了！",
+    "py": "kuài qǐ lái bā diǎn le",
+    "vi": "Dậy mau, tám giờ rồi!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "祝",
+   "py": "zhù",
+   "hv": "chúc",
+   "vi": "chúc"
+  },
+  {
+   "zh": "新年",
+   "py": "xīn nián",
+   "hv": "tân niên",
+   "vi": "năm mới"
+  }
+ ],
+ "grammar": {
+  "title": "送 và 给, động từ lặp lại",
+  "body": [
+   "**送 + người + vật** = tặng ai cái gì: 他送我一本书. Cũng nói 送给.",
+   "**Lặp động từ** để nói nhẹ nhàng \"thử… một chút\": 看看, 问问, 想想."
+  ],
+  "examples": [
+   {
+    "zh": "我想送妈妈一些花。",
+    "py": "wǒ xiǎng sòng mā ma yì xiē huā",
+    "vi": "Tôi muốn tặng mẹ ít hoa."
+   },
+   {
+    "zh": "你听听这个歌。",
+    "py": "nǐ tīng tīng zhè gè gē",
+    "vi": "Bạn nghe thử bài này đi."
+   },
+   {
+    "zh": "这是我送给你的。",
+    "py": "zhè shì wǒ sòng gěi nǐ de",
+    "vi": "Cái này tôi tặng bạn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "祝你生日___！",
+    "options": [
+     "快乐",
+     "高兴",
+     "喜欢"
+    ],
+    "answer": "快乐",
+    "vi": "Chúc bạn sinh nhật vui vẻ!"
+   },
+   {
+    "q": "他___我一本书。",
+    "options": [
+     "送",
+     "让",
+     "打"
+    ],
+    "answer": "送",
+    "vi": "Anh ấy tặng tôi một quyển sách."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "送",
+    "我",
+    "一",
+    "本",
+    "书"
+   ],
+   "end": "。",
+   "vi": "Anh ấy tặng tôi một quyển sách."
+  },
+  {
+   "parts": [
+    "我",
+    "住",
+    "在",
+    "三",
+    "楼"
+   ],
+   "end": "。",
+   "vi": "Tôi ở tầng ba."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "祝你生日快乐！这是送给你的。",
+   "py": "zhù nǐ shēng rì kuài lè zhè shì sòng gěi nǐ de",
+   "vi": "Chúc bạn sinh nhật vui vẻ! Cái này tặng bạn."
+  },
+  {
+   "zh": "谢谢！我可以打开吗？",
+   "py": "xiè xie wǒ kě yǐ dǎ kāi ma",
+   "vi": "Cảm ơn! Tôi mở được không?"
+  },
+  {
+   "zh": "可以，你自己打开看看吧。",
+   "py": "kě yǐ nǐ zì jǐ dǎ kāi kàn kàn ba",
+   "vi": "Được, bạn tự mở ra xem đi."
+  }
+ ],
+ "write": [
+  {
+   "zh": "花",
+   "hint": "Bộ cỏ 艹 trên 化: hoa."
+  },
+  {
+   "zh": "鸟",
+   "hint": "Năm nét, chấm ở giữa là mắt chim."
+  },
+  {
+   "zh": "乐",
+   "hint": "Năm nét, nét móc giữa viết thứ ba."
+  }
+ ]
+}

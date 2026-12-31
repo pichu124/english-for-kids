@@ -1,0 +1,356 @@
+{
+ "id": "29",
+ "level": 2,
+ "title": "你的爱好是什么？",
+ "titlePy": "nǐ de ài hào shì shén me",
+ "titleVi": "Sở thích và thể thao",
+ "goal": "Nói về thể thao và mức độ giỏi hay kém.",
+ "scene": "Vương Minh rủ Lan chơi thể thao.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你的爱好是什么？",
+   "py": "nǐ de ài hào shì shén me",
+   "vi": "Sở thích của bạn là gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我喜欢运动，每天早上跑步。",
+   "py": "wǒ xǐ huan yùn dòng měi tiān zǎo shang pǎo bù",
+   "vi": "Tôi thích thể thao, sáng nào cũng chạy bộ."
+  },
+  {
+   "who": "A",
+   "zh": "你会游泳吗？",
+   "py": "nǐ huì yóu yǒng ma",
+   "vi": "Bạn biết bơi không?"
+  },
+  {
+   "who": "B",
+   "zh": "会，但是游得不快。你呢？",
+   "py": "huì dàn shì yóu de bú kuài nǐ ne",
+   "vi": "Biết, nhưng bơi không nhanh. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我喜欢踢足球，也打篮球。",
+   "py": "wǒ xǐ huan tī zú qiú yě dǎ lán qiú",
+   "vi": "Tôi thích đá bóng, cũng chơi bóng rổ."
+  },
+  {
+   "who": "B",
+   "zh": "真有意思！周六我去看你踢球。",
+   "py": "zhēn yǒu yì si zhōu liù wǒ qù kàn nǐ tī qiú",
+   "vi": "Thú vị thật! Thứ bảy tôi đi xem bạn đá bóng."
+  }
+ ],
+ "words": [
+  {
+   "zh": "爱好",
+   "py": "ài hào",
+   "hv": "ái hiếu",
+   "vi": "sở thích",
+   "ex": {
+    "zh": "我的爱好是看书。",
+    "py": "wǒ de ài hào shì kàn shū",
+    "vi": "Sở thích của tôi là đọc sách."
+   },
+   "note": "Ở đây 好 đọc hào, thanh 4, nghĩa là \"ham thích\"."
+  },
+  {
+   "zh": "运动",
+   "py": "yùn dòng",
+   "hv": "vận động",
+   "vi": "thể thao; tập thể dục",
+   "ex": {
+    "zh": "多运动，少生病。",
+    "py": "duō yùn dòng shǎo shēng bìng",
+    "vi": "Tập nhiều, ít ốm."
+   }
+  },
+  {
+   "zh": "跑",
+   "py": "pǎo",
+   "hv": "bào",
+   "vi": "chạy",
+   "ex": {
+    "zh": "他跑得很快。",
+    "py": "tā pǎo de hěn kuài",
+    "vi": "Anh ấy chạy rất nhanh."
+   }
+  },
+  {
+   "zh": "跑步",
+   "py": "pǎo bù",
+   "hv": "bào bộ",
+   "vi": "chạy bộ",
+   "ex": {
+    "zh": "我早上跑步。",
+    "py": "wǒ zǎo shang pǎo bù",
+    "vi": "Buổi sáng tôi chạy bộ."
+   }
+  },
+  {
+   "zh": "球",
+   "py": "qiú",
+   "hv": "cầu",
+   "vi": "quả bóng",
+   "ex": {
+    "zh": "这是谁的球？",
+    "py": "zhè shì shéi de qiú",
+    "vi": "Bóng này của ai?"
+   }
+  },
+  {
+   "zh": "足球",
+   "py": "zú qiú",
+   "hv": "túc cầu",
+   "vi": "bóng đá",
+   "ex": {
+    "zh": "越南人很喜欢足球。",
+    "py": "yuè nán rén hěn xǐ huan zú qiú",
+    "vi": "Người Việt Nam rất thích bóng đá."
+   }
+  },
+  {
+   "zh": "篮球",
+   "py": "lán qiú",
+   "hv": "lam cầu",
+   "vi": "bóng rổ",
+   "ex": {
+    "zh": "我们去打篮球吧。",
+    "py": "wǒ men qù dǎ lán qiú ba",
+    "vi": "Mình đi chơi bóng rổ đi."
+   }
+  },
+  {
+   "zh": "踢",
+   "py": "tī",
+   "hv": "thích",
+   "vi": "đá",
+   "ex": {
+    "zh": "孩子在外面踢球。",
+    "py": "hái zi zài wài miàn tī qiú",
+    "vi": "Bọn trẻ đang đá bóng bên ngoài."
+   }
+  },
+  {
+   "zh": "打",
+   "py": "dǎ",
+   "hv": "đả",
+   "vi": "đánh; chơi (bóng tay)",
+   "ex": {
+    "zh": "他打球打得很好。",
+    "py": "tā dǎ qiú dǎ de hěn hǎo",
+    "vi": "Anh ấy chơi bóng rất giỏi."
+   },
+   "note": "Môn dùng chân thì 踢, dùng tay thì 打."
+  },
+  {
+   "zh": "游",
+   "py": "yóu",
+   "hv": "du",
+   "vi": "bơi",
+   "ex": {
+    "zh": "鱼在水里游。",
+    "py": "yú zài shuǐ lǐ yóu",
+    "vi": "Cá bơi trong nước."
+   }
+  },
+  {
+   "zh": "游泳",
+   "py": "yóu yǒng",
+   "hv": "du vịnh",
+   "vi": "bơi lội",
+   "ex": {
+    "zh": "夏天我们去游泳。",
+    "py": "xià tiān wǒ men qù yóu yǒng",
+    "vi": "Mùa hè chúng tôi đi bơi."
+   }
+  },
+  {
+   "zh": "跳舞",
+   "py": "tiào wǔ",
+   "hv": "khiêu vũ",
+   "vi": "nhảy múa",
+   "ex": {
+    "zh": "她跳舞跳得真好。",
+    "py": "tā tiào wǔ tiào de zhēn hǎo",
+    "vi": "Cô ấy nhảy đẹp thật."
+   }
+  },
+  {
+   "zh": "画",
+   "py": "huà",
+   "hv": "hoạ",
+   "vi": "vẽ; bức tranh",
+   "ex": {
+    "zh": "女儿画了一只猫。",
+    "py": "nǚ ér huà le yì zhī māo",
+    "vi": "Con gái vẽ một con mèo."
+   }
+  },
+  {
+   "zh": "有意思",
+   "py": "yǒu yì si",
+   "hv": "hữu ý tứ",
+   "vi": "thú vị, hay",
+   "ex": {
+    "zh": "这本书很有意思。",
+    "py": "zhè běn shū hěn yǒu yì si",
+    "vi": "Quyển sách này rất hay."
+   }
+  },
+  {
+   "zh": "没意思",
+   "py": "méi yì si",
+   "hv": "một ý tứ",
+   "vi": "chán, nhạt",
+   "ex": {
+    "zh": "那个电影没意思。",
+    "py": "nà gè diàn yǐng méi yì si",
+    "vi": "Phim đó chán lắm."
+   }
+  },
+  {
+   "zh": "动",
+   "py": "dòng",
+   "hv": "động",
+   "vi": "động đậy, cử động",
+   "ex": {
+    "zh": "不要动！",
+    "py": "bú yào dòng",
+    "vi": "Đừng cử động!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "夏天",
+   "py": "xià tiān",
+   "hv": "hạ thiên",
+   "vi": "mùa hè"
+  },
+  {
+   "zh": "鱼",
+   "py": "yú",
+   "hv": "ngư",
+   "vi": "cá"
+  }
+ ],
+ "grammar": {
+  "title": "Vừa có tân ngữ vừa có 得",
+  "body": [
+   "Khi động từ có tân ngữ, phải **nhắc lại động từ** rồi mới thêm 得: 他**打**球**打得**很好.",
+   "Hoặc đưa tân ngữ lên trước: 他球打得很好."
+  ],
+  "examples": [
+   {
+    "zh": "他踢足球踢得很好。",
+    "py": "tā tī zú qiú tī de hěn hǎo",
+    "vi": "Anh ấy đá bóng rất giỏi."
+   },
+   {
+    "zh": "我跑步跑得很慢。",
+    "py": "wǒ pǎo bù pǎo de hěn màn",
+    "vi": "Tôi chạy bộ rất chậm."
+   },
+   {
+    "zh": "你唱歌唱得真好！",
+    "py": "nǐ chàng gē chàng de zhēn hǎo",
+    "vi": "Bạn hát hay thật!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___足球。",
+    "options": [
+     "踢",
+     "打",
+     "跑"
+    ],
+    "answer": "踢",
+    "vi": "Anh ấy đá bóng."
+   },
+   {
+    "q": "他打篮球___得很好。",
+    "options": [
+     "打",
+     "踢",
+     "做"
+    ],
+    "answer": "打",
+    "vi": "Anh ấy chơi bóng rổ rất giỏi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "她",
+    "跳舞",
+    "跳",
+    "得",
+    "很",
+    "好"
+   ],
+   "end": "。",
+   "vi": "Cô ấy nhảy rất đẹp."
+  },
+  {
+   "parts": [
+    "我",
+    "每",
+    "天",
+    "早上",
+    "跑步"
+   ],
+   "end": "。",
+   "vi": "Sáng nào tôi cũng chạy bộ.",
+   "alt": [
+    "每天早上我跑步"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你的爱好是什么？",
+   "py": "nǐ de ài hào shì shén me",
+   "vi": "Sở thích của bạn là gì?"
+  },
+  {
+   "zh": "我喜欢运动，每天早上跑步。",
+   "py": "wǒ xǐ huan yùn dòng měi tiān zǎo shang pǎo bù",
+   "vi": "Tôi thích thể thao, sáng nào cũng chạy bộ."
+  },
+  {
+   "zh": "你会游泳吗？",
+   "py": "nǐ huì yóu yǒng ma",
+   "vi": "Bạn biết bơi không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "运",
+   "hint": "云 (mây) trên bộ 辶: vận chuyển."
+  },
+  {
+   "zh": "动",
+   "hint": "云 và 力 (sức): dùng sức thì chuyển động."
+  },
+  {
+   "zh": "足",
+   "hint": "Bảy nét: cái chân, trên là đầu gối 口."
+  }
+ ]
+}

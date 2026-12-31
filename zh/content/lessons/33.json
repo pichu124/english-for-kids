@@ -1,0 +1,329 @@
+{
+ "id": "33",
+ "level": 2,
+ "title": "你为什么没来？",
+ "titlePy": "nǐ wèi shén me méi lái",
+ "titleVi": "Lý do và giúp đỡ",
+ "goal": "Hỏi vì sao, giải thích, nhờ và nhận giúp đỡ.",
+ "scene": "Hôm sau, hai người gặp nhau.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "昨天你为什么没来？",
+   "py": "zuó tiān nǐ wèi shén me méi lái",
+   "vi": "Hôm qua sao bạn không đến?"
+  },
+  {
+   "who": "B",
+   "zh": "不好意思，因为我的车坏了，所以没去。",
+   "py": "bù hǎo yì si yīn wèi wǒ de chē huài le suǒ yǐ méi qù",
+   "vi": "Ngại quá, vì xe tôi hỏng nên không đi."
+  },
+  {
+   "who": "A",
+   "zh": "你怎么没告诉我？我可以帮忙。",
+   "py": "nǐ zěn me méi gào su wǒ wǒ kě yǐ bāng máng",
+   "vi": "Sao không nói với tôi? Tôi giúp được mà."
+  },
+  {
+   "who": "B",
+   "zh": "虽然车坏了，但是我自己能去。",
+   "py": "suī rán chē huài le dàn shì wǒ zì jǐ néng qù",
+   "vi": "Tuy xe hỏng nhưng tôi tự đi được."
+  },
+  {
+   "who": "A",
+   "zh": "后来呢？事情都好了吗？",
+   "py": "hòu lái ne shì qing dōu hǎo le ma",
+   "vi": "Rồi sao nữa? Việc ổn cả chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "好了。今天天晴，我们出门走走吧！",
+   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zǒu ba",
+   "vi": "Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "为什么",
+   "py": "wèi shén me",
+   "hv": "vị thậm ma",
+   "vi": "tại sao",
+   "ex": {
+    "zh": "你为什么学汉语？",
+    "py": "nǐ wèi shén me xué hàn yǔ",
+    "vi": "Vì sao bạn học tiếng Trung?"
+   }
+  },
+  {
+   "zh": "因为",
+   "py": "yīn wèi",
+   "hv": "nhân vị",
+   "vi": "vì, bởi vì",
+   "ex": {
+    "zh": "因为下雨，我没去。",
+    "py": "yīn wèi xià yǔ wǒ méi qù",
+    "vi": "Vì trời mưa, tôi không đi."
+   }
+  },
+  {
+   "zh": "所以",
+   "py": "suǒ yǐ",
+   "hv": "sở dĩ",
+   "vi": "nên, cho nên",
+   "ex": {
+    "zh": "我病了，所以没上班。",
+    "py": "wǒ bìng le suǒ yǐ méi shàng bān",
+    "vi": "Tôi ốm nên không đi làm."
+   },
+   "note": "Bẫy: \"sở dĩ\" tiếng Việt đứng trước kết quả đã biết, 所以 chỉ đơn giản là \"nên\"."
+  },
+  {
+   "zh": "虽然",
+   "py": "suī rán",
+   "hv": "tuy nhiên",
+   "vi": "tuy, mặc dù",
+   "ex": {
+    "zh": "虽然很累，但是我很高兴。",
+    "py": "suī rán hěn lèi dàn shì wǒ hěn gāo xìng",
+    "vi": "Tuy rất mệt nhưng tôi rất vui."
+   },
+   "note": "Bẫy: 虽然 là \"tuy\", không phải \"tuy nhiên\" (là 但是)."
+  },
+  {
+   "zh": "帮",
+   "py": "bāng",
+   "hv": "bang",
+   "vi": "giúp",
+   "ex": {
+    "zh": "你能帮我吗？",
+    "py": "nǐ néng bāng wǒ ma",
+    "vi": "Bạn giúp tôi được không?"
+   }
+  },
+  {
+   "zh": "帮忙",
+   "py": "bāng máng",
+   "hv": "bang mang",
+   "vi": "giúp một tay",
+   "ex": {
+    "zh": "谢谢你来帮忙。",
+    "py": "xiè xie nǐ lái bāng máng",
+    "vi": "Cảm ơn bạn đến giúp."
+   },
+   "note": "Không nói 帮忙我: nói 帮我, hoặc 帮我的忙."
+  },
+  {
+   "zh": "不好意思",
+   "py": "bù hǎo yì si",
+   "hv": "bất hảo ý tứ",
+   "vi": "ngại quá, xin lỗi (nhẹ)",
+   "ex": {
+    "zh": "不好意思，我来晚了。",
+    "py": "bù hǎo yì si wǒ lái wǎn le",
+    "vi": "Ngại quá, tôi đến muộn."
+   },
+   "note": "Lỗi nhỏ thì 不好意思, lỗi thật sự thì 对不起."
+  },
+  {
+   "zh": "坏",
+   "py": "huài",
+   "hv": "hoại",
+   "vi": "hỏng; xấu",
+   "ex": {
+    "zh": "我的手机坏了。",
+    "py": "wǒ de shǒu jī huài le",
+    "vi": "Điện thoại tôi hỏng rồi."
+   }
+  },
+  {
+   "zh": "告诉",
+   "py": "gào su",
+   "hv": "cáo tố",
+   "vi": "nói cho biết",
+   "ex": {
+    "zh": "请告诉我你的名字。",
+    "py": "qǐng gào su wǒ nǐ de míng zi",
+    "vi": "Hãy cho tôi biết tên bạn."
+   },
+   "note": "Bẫy: không phải \"tố cáo\", chỉ là \"nói cho biết\"."
+  },
+  {
+   "zh": "事情",
+   "py": "shì qing",
+   "hv": "sự tình",
+   "vi": "sự việc, chuyện",
+   "ex": {
+    "zh": "这件事情我不知道。",
+    "py": "zhè jiàn shì qing wǒ bù zhī dào",
+    "vi": "Chuyện này tôi không biết."
+   }
+  },
+  {
+   "zh": "晴",
+   "py": "qíng",
+   "hv": "tình",
+   "vi": "(trời) nắng, quang",
+   "ex": {
+    "zh": "明天是晴天。",
+    "py": "míng tiān shì qíng tiān",
+    "vi": "Mai trời nắng."
+   }
+  },
+  {
+   "zh": "阴",
+   "py": "yīn",
+   "hv": "âm",
+   "vi": "(trời) âm u",
+   "ex": {
+    "zh": "今天天阴，可能会下雨。",
+    "py": "jīn tiān tiān yīn kě néng huì xià yǔ",
+    "vi": "Hôm nay trời âm u, có thể sẽ mưa."
+   }
+  },
+  {
+   "zh": "出门",
+   "py": "chū mén",
+   "hv": "xuất môn",
+   "vi": "ra khỏi nhà",
+   "ex": {
+    "zh": "他八点出门。",
+    "py": "tā bā diǎn chū mén",
+    "vi": "Tám giờ anh ấy ra khỏi nhà."
+   }
+  },
+  {
+   "zh": "门口",
+   "py": "mén kǒu",
+   "hv": "môn khẩu",
+   "vi": "cửa, trước cửa",
+   "ex": {
+    "zh": "我在门口等你。",
+    "py": "wǒ zài mén kǒu děng nǐ",
+    "vi": "Tôi đợi bạn ở cửa."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "后来",
+   "py": "hòu lái",
+   "hv": "hậu lai",
+   "vi": "sau đó, về sau"
+  }
+ ],
+ "grammar": {
+  "title": "因为…所以, 虽然…但是",
+  "body": [
+   "**因为** lý do，**所以** kết quả. Có thể bỏ một trong hai.",
+   "**虽然**…，**但是**… = tuy… nhưng…. Tiếng Trung hầu như luôn giữ 但是."
+  ],
+  "examples": [
+   {
+    "zh": "因为太贵，所以我没买。",
+    "py": "yīn wèi tài guì suǒ yǐ wǒ méi mǎi",
+    "vi": "Vì đắt quá nên tôi không mua."
+   },
+   {
+    "zh": "虽然今天很冷，但是没下雪。",
+    "py": "suī rán jīn tiān hěn lěng dàn shì méi xià xuě",
+    "vi": "Tuy hôm nay rất lạnh nhưng không có tuyết."
+   },
+   {
+    "zh": "你为什么不高兴？",
+    "py": "nǐ wèi shén me bù gāo xìng",
+    "vi": "Sao bạn không vui?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "因为下雨，___我没去。",
+    "options": [
+     "所以",
+     "但是",
+     "虽然"
+    ],
+    "answer": "所以",
+    "vi": "Vì mưa nên tôi không đi."
+   },
+   {
+    "q": "虽然很累，___我很高兴。",
+    "options": [
+     "但是",
+     "所以",
+     "因为"
+    ],
+    "answer": "但是",
+    "vi": "Tuy mệt nhưng tôi rất vui."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "为什么",
+    "学",
+    "汉语"
+   ],
+   "end": "？",
+   "vi": "Vì sao bạn học tiếng Trung?",
+   "alt": [
+    "为什么你学汉语"
+   ]
+  },
+  {
+   "parts": [
+    "我",
+    "在",
+    "门口",
+    "等",
+    "你"
+   ],
+   "end": "。",
+   "vi": "Tôi đợi bạn ở cửa."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "昨天你为什么没来？",
+   "py": "zuó tiān nǐ wèi shén me méi lái",
+   "vi": "Hôm qua sao bạn không đến?"
+  },
+  {
+   "zh": "你怎么没告诉我？我可以帮忙。",
+   "py": "nǐ zěn me méi gào su wǒ wǒ kě yǐ bāng máng",
+   "vi": "Sao không nói với tôi? Tôi giúp được mà."
+  },
+  {
+   "zh": "好了。今天天晴，我们出门走走吧！",
+   "py": "hǎo le jīn tiān tiān qíng wǒ men chū mén zǒu zǒu ba",
+   "vi": "Ổn rồi. Hôm nay trời nắng, mình ra ngoài đi dạo đi!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "因",
+   "hint": "Sáu nét: người 大 nằm trong khung."
+  },
+  {
+   "zh": "为",
+   "hint": "Bốn nét, hai chấm không viết liền nhau."
+  },
+  {
+   "zh": "坏",
+   "hint": "土 (đất) và 不 (không): đất không tốt là hỏng."
+  }
+ ]
+}

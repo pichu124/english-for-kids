@@ -1,7 +1,7 @@
 /** Pronunciation lessons: one scrolling page of explanations, sounds to tap, listening quizzes and the tone lab. */
 import { h, shuffle } from '../../src/lib/dom';
 import { sounds, toneOf, toneSets, withTone, type Block, type Sound, type Syl } from './content';
-import { say } from './audio';
+import { fetchLines, say } from './audio';
 import { finish } from './store';
 import { btn, contour, han, hanzi, iconBtn, listenBtns, para, pinyin, quiz, type Question } from './ui';
 import { toneLab } from './tonelab';
@@ -60,6 +60,7 @@ function pyFor(zh: string, all: Block[]): string {
 }
 
 export function soundScreen(s: Sound, app: HTMLElement): void {
+  void fetchLines([...Object.values(toneSets).flatMap((x) => [...x]), ...s.blocks.flatMap((b) => (b.type === 'tones' || b.type === 'words' ? b.items : b.type === 'pairs' ? b.pairs.flat() : []).map((x) => x.zh))]);
   const nx = sounds[sounds.indexOf(s) + 1];
   const end = (href: string) => () => { finish(`am-${s.id}`); location.hash = href; };
   app.replaceChildren(

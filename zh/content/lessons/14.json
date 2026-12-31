@@ -1,0 +1,336 @@
+{
+ "id": "14",
+ "level": 1,
+ "title": "你在哪儿工作？",
+ "titlePy": "nǐ zài nǎ r gōng zuò",
+ "titleVi": "Công việc",
+ "goal": "Hỏi nghề nghiệp, nơi làm việc và nơi ở.",
+ "scene": "Lan làm quen với hàng xóm.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您在哪儿工作？",
+   "py": "nín zài nǎ r gōng zuò",
+   "vi": "Anh làm việc ở đâu ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "我在医院工作，我是医生。",
+   "py": "wǒ zài yī yuàn gōng zuò wǒ shì yī shēng",
+   "vi": "Tôi làm ở bệnh viện, tôi là bác sĩ."
+  },
+  {
+   "who": "A",
+   "zh": "您几点上班？",
+   "py": "nín jǐ diǎn shàng bān",
+   "vi": "Mấy giờ anh đi làm?"
+  },
+  {
+   "who": "B",
+   "zh": "早上八点上班，下午五点下班。",
+   "py": "zǎo shang bā diǎn shàng bān xià wǔ wǔ diǎn xià bān",
+   "vi": "Tám giờ sáng vào làm, năm giờ chiều tan làm."
+  },
+  {
+   "who": "A",
+   "zh": "您住在这儿吗？",
+   "py": "nín zhù zài zhè r ma",
+   "vi": "Anh sống ở đây à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，我住在这里。你是大学生吗？",
+   "py": "duì wǒ zhù zài zhè lǐ nǐ shì dà xué shēng ma",
+   "vi": "Đúng, tôi sống ở đây. Bạn là sinh viên à?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "工作",
+   "py": "gōng zuò",
+   "hv": "công tác",
+   "vi": "công việc; làm việc",
+   "ex": {
+    "zh": "我喜欢我的工作。",
+    "py": "wǒ xǐ huan wǒ de gōng zuò",
+    "vi": "Tôi thích công việc của mình."
+   },
+   "note": "Khác tiếng Việt: 工作 là đi làm hằng ngày, không phải \"đi công tác\" xa."
+  },
+  {
+   "zh": "公司",
+   "py": "gōng sī",
+   "hv": "công ty",
+   "vi": "công ty",
+   "ex": {
+    "zh": "他的公司很大。",
+    "py": "tā de gōng sī hěn dà",
+    "vi": "Công ty anh ấy rất lớn."
+   }
+  },
+  {
+   "zh": "医生",
+   "py": "yī shēng",
+   "hv": "y sinh",
+   "vi": "bác sĩ",
+   "ex": {
+    "zh": "医生来了。",
+    "py": "yī shēng lái le",
+    "vi": "Bác sĩ đến rồi."
+   }
+  },
+  {
+   "zh": "医院",
+   "py": "yī yuàn",
+   "hv": "y viện",
+   "vi": "bệnh viện",
+   "ex": {
+    "zh": "医院在哪儿？",
+    "py": "yī yuàn zài nǎ r",
+    "vi": "Bệnh viện ở đâu?"
+   }
+  },
+  {
+   "zh": "您",
+   "py": "nín",
+   "hv": "nâm",
+   "vi": "ông, bà, anh, chị (lịch sự)",
+   "ex": {
+    "zh": "您是哪国人？",
+    "py": "nín shì nǎ guó rén",
+    "vi": "Ông là người nước nào?"
+   },
+   "note": "Không có dạng số nhiều 您们: với nhiều người, nói 你们 hoặc 大家."
+  },
+  {
+   "zh": "上班",
+   "py": "shàng bān",
+   "hv": "thượng ban",
+   "vi": "đi làm, vào ca",
+   "ex": {
+    "zh": "我九点上班。",
+    "py": "wǒ jiǔ diǎn shàng bān",
+    "vi": "Chín giờ tôi vào làm."
+   }
+  },
+  {
+   "zh": "下班",
+   "py": "xià bān",
+   "hv": "hạ ban",
+   "vi": "tan làm",
+   "ex": {
+    "zh": "你几点下班？",
+    "py": "nǐ jǐ diǎn xià bān",
+    "vi": "Mấy giờ bạn tan làm?"
+   }
+  },
+  {
+   "zh": "大学",
+   "py": "dà xué",
+   "hv": "đại học",
+   "vi": "đại học",
+   "ex": {
+    "zh": "我儿子上大学了。",
+    "py": "wǒ ér zi shàng dà xué le",
+    "vi": "Con trai tôi vào đại học rồi."
+   }
+  },
+  {
+   "zh": "大学生",
+   "py": "dà xué shēng",
+   "hv": "đại học sinh",
+   "vi": "sinh viên",
+   "ex": {
+    "zh": "她是大学生。",
+    "py": "tā shì dà xué shēng",
+    "vi": "Cô ấy là sinh viên."
+   }
+  },
+  {
+   "zh": "上",
+   "py": "shàng",
+   "hv": "thượng",
+   "vi": "trên; lên; đi (học, làm)",
+   "ex": {
+    "zh": "手机在桌子上。",
+    "py": "shǒu jī zài zhuō zi shàng",
+    "vi": "Điện thoại ở trên bàn."
+   }
+  },
+  {
+   "zh": "下",
+   "py": "xià",
+   "hv": "hạ",
+   "vi": "dưới; xuống",
+   "ex": {
+    "zh": "书在椅子下。",
+    "py": "shū zài yǐ zi xià",
+    "vi": "Sách ở dưới ghế."
+   }
+  },
+  {
+   "zh": "里",
+   "py": "lǐ",
+   "hv": "lý",
+   "vi": "trong",
+   "ex": {
+    "zh": "家里没有人。",
+    "py": "jiā lǐ méi yǒu rén",
+    "vi": "Trong nhà không có ai."
+   }
+  },
+  {
+   "zh": "住",
+   "py": "zhù",
+   "hv": "trú",
+   "vi": "sống, ở",
+   "ex": {
+    "zh": "你住哪儿？",
+    "py": "nǐ zhù nǎ r",
+    "vi": "Bạn sống ở đâu?"
+   }
+  },
+  {
+   "zh": "这里",
+   "py": "zhè lǐ",
+   "vi": "ở đây",
+   "ex": {
+    "zh": "这里很漂亮。",
+    "py": "zhè lǐ hěn piào liang",
+    "vi": "Ở đây rất đẹp."
+   },
+   "note": "Trên, trong, đây, kia đều đứng **sau** danh từ: 桌子上, 家里."
+  },
+  {
+   "zh": "对",
+   "py": "duì",
+   "hv": "đối",
+   "vi": "đúng",
+   "ex": {
+    "zh": "你说得对。",
+    "py": "nǐ shuō de duì",
+    "vi": "Bạn nói đúng."
+   }
+  },
+  {
+   "zh": "说",
+   "py": "shuō",
+   "hv": "thuyết",
+   "vi": "nói",
+   "ex": {
+    "zh": "他说什么？",
+    "py": "tā shuō shén me",
+    "vi": "Anh ấy nói gì?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "在 + nơi chốn + động từ",
+  "body": [
+   "Tiếng Việt: \"làm việc **ở bệnh viện**\". Tiếng Trung đảo lại: **在医院**工作. Nơi chốn đứng trước việc làm.",
+   "Riêng 住 và 坐 thì nơi chốn có thể đứng sau: 我住**在**越南."
+  ],
+  "examples": [
+   {
+    "zh": "妈妈在家做饭。",
+    "py": "mā ma zài jiā zuò fàn",
+    "vi": "Mẹ nấu ăn ở nhà."
+   },
+   {
+    "zh": "我在公司吃午饭。",
+    "py": "wǒ zài gōng sī chī wǔ fàn",
+    "vi": "Tôi ăn trưa ở công ty."
+   },
+   {
+    "zh": "他住在学校里。",
+    "py": "tā zhù zài xué xiào lǐ",
+    "vi": "Anh ấy ở trong trường."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___医院工作。",
+    "options": [
+     "在",
+     "是",
+     "有"
+    ],
+    "answer": "在",
+    "vi": "Tôi làm việc ở bệnh viện."
+   },
+   {
+    "q": "手机在桌子___。",
+    "options": [
+     "上",
+     "里",
+     "下"
+    ],
+    "answer": "上",
+    "vi": "Điện thoại ở trên bàn."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "在",
+    "医院",
+    "工作"
+   ],
+   "end": "。",
+   "vi": "Anh ấy làm việc ở bệnh viện."
+  },
+  {
+   "parts": [
+    "你",
+    "几",
+    "点",
+    "下班"
+   ],
+   "end": "？",
+   "vi": "Mấy giờ bạn tan làm?"
+  }
+ ],
+ "speak": [
+  {
+   "zh": "您在哪儿工作？",
+   "py": "nín zài nǎ r gōng zuò",
+   "vi": "Anh làm việc ở đâu ạ?"
+  },
+  {
+   "zh": "我在医院工作，我是医生。",
+   "py": "wǒ zài yī yuàn gōng zuò wǒ shì yī shēng",
+   "vi": "Tôi làm ở bệnh viện, tôi là bác sĩ."
+  },
+  {
+   "zh": "您住在这儿吗？",
+   "py": "nín zhù zài zhè r ma",
+   "vi": "Anh sống ở đây à?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "工",
+   "hint": "Ba nét: ngang, sổ, ngang."
+  },
+  {
+   "zh": "上",
+   "hint": "Nét sổ, ngang ngắn, rồi ngang dài."
+  },
+  {
+   "zh": "下",
+   "hint": "Ngang, sổ, rồi chấm."
+  }
+ ]
+}
