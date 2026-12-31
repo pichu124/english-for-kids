@@ -265,7 +265,7 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   ok((await p.locator('.seg').count()) === 6, 'tắt phần viết thì bài còn 6 bước');
   for (const w of [320, 390, 768]) {
     await p.setViewportSize({ width: w, height: w === 320 ? 568 : 844 });
-    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/nghe', '#/thi', '#/trinh-do', '#/cai-dat']) {
+    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/nghe', '#/thi', '#/trinh-do', '#/cai-dat', '#/ranh', '#/quen']) {
       await go(p, h);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w} ${h}`);
@@ -277,6 +277,51 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   }
   ok(true, 'không màn hình nào tràn ngang ở 320, 390, 768');
   await p.context().close();
+}
+
+// hands-free listening, forgotten words, theme, moving to another device
+if (part === 1) {
+  const p = await open({ acceptDownloads: true });
+  await p.addInitScript(() => { if (location.protocol !== 'about:' && !localStorage.getItem('tiengtrung.v1')) localStorage.setItem('tiengtrung.v1', JSON.stringify({ done: { 'bai-1': 1, 'bai-2': 1 }, cards: { 你: { box: 2, due: '2099-01-01' }, 是: { box: 2, due: '2099-01-01' } }, slips: { 你: 4, 是: 3 } })); });
+  const st = () => p.evaluate(() => JSON.parse(localStorage.getItem('tiengtrung.v1')));
+  await go(p, '');
+  await p.click('text=Nghe rảnh tay');
+  for (const m of ['Từ và câu', 'Hội thoại', 'Truyện']) {
+    await p.getByRole('radio', { name: m }).check();
+    const was = await p.locator('.playing').innerText();
+    if (await p.locator('.round[aria-label="Phát"]').count()) await p.click('.round');
+    await p.waitForFunction((t) => document.querySelector('.playing').innerText !== t, was);
+    if (!(await p.evaluate(() => window.__played.length))) throw new Error('không phát: ' + m);
+  }
+  await p.click('.round');
+  const n = await p.evaluate(() => window.__played.length);
+  await p.waitForTimeout(1500);
+  ok((await p.evaluate(() => window.__played.length)) === n, 'nghe rảnh tay: ba kiểu tự chạy sang câu sau, bấm dừng là dừng');
+  await p.click('.round');
+  await p.click('.top .ibtn');
+  await p.locator('.home').waitFor();
+  const k = await p.evaluate(() => window.__played.length);
+  await p.waitForTimeout(1500);
+  ok((await p.evaluate(() => window.__played.length)) === k, 'nghe rảnh tay: rời trang thì im');
+  await p.click('text=Từ hay quên');
+  await p.click('text=Luyện 2 từ');
+  await answer(p, 'h1:has-text("Đúng ngay 6/6")');
+  ok((await st()).slips['是'] === 2 && (await st()).slips['你'] === 3 && (await st()).cards['你'].due === '2099-01-01', 'từ hay quên: luyện đúng thì bớt dần, lịch ôn giữ nguyên');
+  await go(p, '#/cai-dat');
+  await p.getByRole('radio', { name: 'Tối' }).check();
+  await go(p, '');
+  ok((await p.evaluate(() => getComputedStyle(document.documentElement).backgroundColor)) === 'rgb(20, 25, 37)', 'màu nền tối được nhớ');
+  await go(p, '#/cai-dat');
+  const [dl] = await Promise.all([p.waitForEvent('download'), p.click('text=Lưu ra tệp')]);
+  const file = await dl.path(), q = await open();
+  await go(q, '#/cai-dat');
+  await q.setInputFiles('input[type=file]', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"app":"bix-english"}') });
+  await q.locator('text=không phải tệp tiến độ').waitFor();
+  await q.setInputFiles('input[type=file]', file);
+  await q.locator('text=Giờ có 2 bài đã học, 2 từ').waitFor();
+  ok(/^tieng-trung-\d{4}-\d\d-\d\d\.json$/.test(dl.suggestedFilename()) && !p.errors.length && !q.errors.length, `chuyển máy: lưu ra tệp, mở ở máy khác, tệp lạ bị từ chối ${p.errors}${q.errors}`);
+  await p.context().close();
+  await q.context().close();
 }
 
 // dictionary, and the placement test

@@ -4,7 +4,7 @@ import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/shared/listen-core';
 import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, talks, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
-import { due, finish, get, grade, learn, save } from './store';
+import { due, finish, get, grade, learn, note, save } from './store';
 import { face, groundOf } from './art';
 import { btn, cover, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, poster, quiz, type Question } from './ui';
 
@@ -160,7 +160,8 @@ const practiceStep = (l: Lesson): Step => ({
     const line = shuffle(l.dialogue.filter((d) => hanOf(d.zh).length > 3))[0];
     qs.push({ audio: line.zh, answer: line.vi, prompt: () => h('p', { class: 'ask' }, 'Câu này nói gì?'), options: shuffle([line.vi, ...others(line.vi, l.dialogue.map((d) => d.vi), 2)]).map((v) => ({ value: v, label: () => v })), why: () => hanzi(line.zh, line.py) });
     const total = qs.length + l.order.length;
-    quiz(host, qs, () => {
+    quiz(host, qs, (r) => {
+      for (const [k, ok] of Object.entries(r.byKey)) note(k, ok);
       const go = (i: number) => { part((qs.length + i) / total); if (i < l.order.length) orderTask(host, l.order[i], () => go(i + 1)); else next(); };
       go(0);
     }, (p) => part((p * qs.length) / total));
@@ -236,7 +237,8 @@ const writeStep = (l: Lesson): Step => ({
       try {
         const data = await (await fetch(`./strokes/${w.zh.codePointAt(0)!.toString(16)}.json`)).json();
         const size = Math.min(300, pad.clientWidth || 300);
-        writer = HanziWriter.create(pad, w.zh, { width: size, height: size, padding: 14, showCharacter: false, showOutline: true, strokeColor: '#1d2438', outlineColor: '#d9dce3', drawingColor: '#1d2438', highlightColor: '#d98a7b', drawingWidth: 26, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 180, charDataLoader: () => data });
+        const css = getComputedStyle(document.documentElement), ink = css.getPropertyValue('--ink').trim();
+        writer = HanziWriter.create(pad, w.zh, { width: size, height: size, padding: 14, showCharacter: false, showOutline: true, strokeColor: ink, outlineColor: css.getPropertyValue('--line').trim(), drawingColor: ink, highlightColor: '#d98a7b', drawingWidth: 26, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 180, charDataLoader: () => data });
       } catch { msg.textContent = 'Chưa tải được nét chữ. Bạn có thể bỏ qua.'; return; }
       const test = () => {
         msg.textContent = 'Viết từng nét theo đúng thứ tự.';

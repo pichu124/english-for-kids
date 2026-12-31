@@ -9,7 +9,8 @@ import { candidates, codeOf } from '../zh/src/typing';
 import { pick } from '../zh/src/lesson';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
 import { drawn, motifs } from '../zh/src/art';
-import { addDays, get, known, reset, sanitize } from '../zh/src/store';
+import { tracks } from '../zh/src/free';
+import { addDays, backup, finish, get, grade, hard, known, note, reset, restore, sanitize } from '../zh/src/store';
 // @ts-expect-error a plain script without types
 import { address, fileFor, wanted } from '../scripts/zh-voice.mjs';
 
@@ -178,6 +179,49 @@ describe('progress', () => {
     const s = sanitize({ done: { 'bai-1': 2, x: 'no' }, cards: { 你: { box: 99, due: '2026-01-02' }, 好: { box: 1, due: 'later' } }, settings: { rate: 50, pinyin: false } });
     expect(s).toMatchObject({ done: { 'bai-1': 2 }, cards: { 你: { box: 7, due: '2026-01-02' } }, settings: { rate: 1, pinyin: false } });
     expect(s.cards['好']).toBeUndefined();
+  });
+});
+
+describe('forgotten words', () => {
+  it('collects words missed more than once, and lets them go when they are known', () => {
+    reset();
+    grade('你', false);
+    expect(hard()).toEqual([]);
+    grade('你', true); grade('你', false); note('好', false); note('好', false);
+    expect(hard()).toEqual(['好', '你']);
+    note('你', true); note('好', true); note('好', true);
+    expect(hard()).toEqual([]);
+    expect(get().cards['好']).toBeUndefined();
+    reset();
+  });
+});
+
+describe('moving to another device', () => {
+  it('joins the progress of two devices and loses nothing', () => {
+    reset();
+    finish('bai-1'); finish('bai-2'); grade('你', true); grade('你', true); grade('是', true);
+    const file = backup();
+    reset();
+    finish('bai-3'); grade('你', true); grade('是', true); grade('是', true); grade('是', true);
+    expect(restore(file)).toEqual({ lessons: 3, words: 2 });
+    expect([get().cards['你'].box, get().cards['是'].box]).toEqual([2, 3]);
+    const before = JSON.stringify(get());
+    for (const bad of ['', '{', '[]', '{"app":"bix-english","state":{}}', '{"app":"tieng-trung-moi-ngay"}']) expect(restore(bad)).toBeNull();
+    expect(JSON.stringify(get())).toBe(before);
+    reset();
+  });
+});
+
+describe('hands-free listening', () => {
+  it('plays only what was learnt, forgotten words first, and every line has a recording', () => {
+    reset();
+    for (const m of ['tu', 'thoai', 'truyen'] as const) expect(tracks(m).length, m).toBeGreaterThan(3);
+    finish('bai-7'); finish('d1'); grade('猫', true); grade('你', true); note('猫', false); note('猫', false);
+    expect(tracks('tu').map((t) => t.zh)).toEqual(['猫', '你']);
+    expect(tracks('thoai').every((t) => t.from.startsWith('Bài 7.'))).toBe(true);
+    const have = new Set(Object.keys(JSON.parse(readFileSync('zh/public/audio/manifest.json', 'utf8')).lines));
+    for (const m of ['tu', 'thoai', 'truyen'] as const) for (const t of tracks(m)) for (const x of t.says) expect(have.has(x.v === 'm' ? `${x.zh}|m` : x.zh), x.zh).toBe(true);
+    reset();
   });
 });
 

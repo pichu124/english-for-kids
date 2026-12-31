@@ -5,7 +5,9 @@ import { lessons, levels, readings, situations, sounds, talks, type Lesson } fro
 import { fetchLines, hush, saved, say } from './audio';
 import { dictScreen } from './dict';
 import { levelScreen } from './level';
-import { addDays, dayKey, due, get, grade, reset, save } from './store';
+import { freeScreen, hardScreen } from './free';
+import { paintTheme } from './theme';
+import { addDays, backup, dayKey, due, get, grade, hard, reset, restore, save, type Theme } from './store';
 import { btn, cover, han, icon, iconBtn, melody, poster, quiz } from './ui';
 import { groundOf, picture } from './art';
 import { examList, examScreen } from './exam';
@@ -52,7 +54,8 @@ function home(): void {
       : h('ul', { class: 'covers' }, all.map(lesson));
   };
   const lab = sounds.find((x) => x.blocks.some((b) => b.type === 'tonelab')) ?? sounds[0];
-  const tools: [string, string, string][] = [['#/nghe', 'music', 'Nghe tốc độ thật'], ['#/doc', 'book', 'Đọc truyện ngắn'], ['#/noi', 'hello', 'Tình huống'], ['#/go', 'keys', 'Gõ pinyin'], ['#/thi', 'exam', 'Thi thử'], [`#/am/${lab.id}`, 'mic', 'Soi giọng']];
+  const tools: [string, string, string][] = [['#/nghe', 'music', 'Nghe tốc độ thật'], ['#/doc', 'book', 'Đọc truyện ngắn'], ['#/noi', 'hello', 'Tình huống'], ['#/go', 'keys', 'Gõ pinyin'], ['#/thi', 'exam', 'Thi thử'], [`#/am/${lab.id}`, 'mic', 'Soi giọng'], ['#/ranh', 'tea', 'Nghe rảnh tay'], ['#/quen', 'key', 'Từ hay quên'], ['#/tu', 'books', 'Sổ từ']];
+  const forgot = hard().length;
   app.replaceChildren(
     h('main', { class: 'home' },
       h('header', { class: 'brand' }, h('span', {}, 'Tiếng Trung mỗi ngày'), h('a', { class: 'ibtn', href: '#/tu', 'aria-label': 'Tra từ, sổ từ' }, icon('search')), h('a', { class: 'ibtn', href: '#/cai-dat', 'aria-label': 'Cài đặt' }, icon('gear'))),
@@ -61,7 +64,7 @@ function home(): void {
         start ? h('p', { class: 'already' }, 'Đã học tiếng Trung rồi? ', h('a', { href: '#/trinh-do' }, 'Kiểm tra trình độ')) : week(s.days)),
       h('div', { class: 'rest' },
         h('h2', {}, 'Luyện thêm'),
-        h('nav', { class: 'tools', 'aria-label': 'Luyện thêm' }, tools.map(([href, c, t]) => h('a', { href, style: `--g:${groundOf(c)}` }, picture(c), h('span', {}, t)))),
+        h('nav', { class: 'tools', 'aria-label': 'Luyện thêm' }, tools.map(([href, c, t]) => h('a', { href, style: `--g:${groundOf(c)}` }, h('span', { class: 'art' }, picture(c), href === '#/quen' && forgot ? h('span', { class: 'badge' }, `${forgot} từ`) : null), h('span', {}, t)))),
         h('h2', {}, 'Bài học'),
         fold('Phát âm', heard, sounds.length, heard < sounds.length && !s.done['bai-5'], h('ul', { class: 'covers' }, sounds.map((x, i) => cover(`#/am/${x.id}`, ['music', 'call', 'mic', 'bell', 'opera'][i % 5], x.title, x.sub, s.done[`am-${x.id}`] ? ' done' : '', s.done[`am-${x.id}`] ? tick() : undefined)))),
         levels.map((v) => fold(`HSK ${v.n}`, v.lessons.filter((l) => s.done[`bai-${l.id}`]).length, v.lessons.length, next ? v.lessons.includes(next) : false, list(v.lessons))),
@@ -88,7 +91,7 @@ function settings(): void {
   const box = (k: 'pinyin' | 'vi' | 'write', t: string) => h('label', { class: 'set' }, h('input', { type: 'checkbox', checked: s[k], onchange: (e: Event) => save((x) => { x.settings[k] = (e.target as HTMLInputElement).checked; }) }), t);
   const rates: [number, string][] = [[0.8, 'Chậm'], [1, 'Vừa'], [1.15, 'Nhanh']];
   let sure = false;
-  const wipe = btn('Xoá tiến độ trên máy này', () => { if (!sure) { sure = true; wipe.textContent = 'Bấm lần nữa để xoá hẳn'; return; } reset(); location.hash = '#/'; }, 'ghost');
+  const wipe = btn('Xoá tiến độ trên máy này', () => { if (!sure) { sure = true; wipe.textContent = 'Bấm lần nữa để xoá hẳn'; return; } reset(); paintTheme(); location.hash = '#/'; }, 'ghost');
   const dl = btn('Tải hết giọng đọc về máy', async () => {
     dl.disabled = true;
     const bad = await fetchLines(null, (p) => { note.textContent = `Đang tải ${Math.round(p * 100)}%. Giữ trang này mở.`; });
@@ -99,9 +102,31 @@ function settings(): void {
   const note = h('p', { class: 'small', 'aria-live': 'polite' });
   const count = async () => { const [n, all] = await saved(); note.textContent = n >= all && all ? 'Đã có đủ giọng đọc trên máy, học được khi mất mạng.' : `Trên máy có ${n}/${all} câu.`; dl.hidden = !!all && n >= all; };
   void count();
+  const themes: [Theme, string][] = [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']];
+  const told = h('p', { class: 'small', 'aria-live': 'polite' });
+  const file = () => new File([backup()], `tieng-trung-${dayKey()}.json`, { type: 'application/json' });
+  const keep = btn('Lưu ra tệp', () => {
+    const f = file(), url = URL.createObjectURL(f);
+    h('a', { href: url, download: f.name }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    told.textContent = `Đã tạo tệp ${f.name}, thường nằm trong thư mục Tải xuống.`;
+  }, 'ghost');
+  let canShare = false;
+  try { canShare = !!navigator.canShare?.({ files: [file()] }); } catch { /* not on this browser */ }
+  const send = canShare ? btn('Gửi tệp qua app khác', () => { navigator.share({ files: [file()] }).then(() => { told.textContent = 'Đã gửi tệp.'; }, () => undefined); }, 'ghost') : null;
+  const input = h('input', { type: 'file', accept: '.json,application/json', class: 'sr', tabindex: -1, 'aria-label': 'Chọn tệp tiến độ', onchange: async () => {
+    const f = input.files?.[0];
+    input.value = '';
+    if (!f) return;
+    const r = f.size < 5e6 ? restore(await f.text()) : null;
+    told.textContent = r ? `Đã gộp vào máy này. Giờ có ${r.lessons} bài đã học, ${r.words} từ trong sổ.` : 'Đây không phải tệp tiến độ của app này. Chọn tệp tên bắt đầu bằng "tieng-trung-".';
+  } });
   app.replaceChildren(bare(), h('main', { class: 'step page' }, h('header', { class: 'steph' }, h('h1', {}, 'Cài đặt')),
     h('fieldset', {}, h('legend', {}, 'Tốc độ đọc'), h('div', { class: 'seg3' }, rates.map(([v, t]) => h('label', {}, h('input', { type: 'radio', name: 'rate', checked: Math.abs(s.rate - v) < 0.01, onchange: () => { save((x) => { x.settings.rate = v; }); void say('很高兴认识你。'); } }), h('span', {}, t))))),
     h('fieldset', {}, h('legend', {}, 'Bài học'), box('pinyin', 'Hiện pinyin trong hội thoại'), box('vi', 'Hiện nghĩa tiếng Việt trong hội thoại'), box('write', 'Có phần viết chữ')),
+    h('fieldset', {}, h('legend', {}, 'Màu nền'), h('div', { class: 'seg3' }, themes.map(([v, t]) => h('label', {}, h('input', { type: 'radio', name: 'theme', checked: s.theme === v, onchange: () => { save((x) => { x.settings.theme = v; }); paintTheme(); } }), h('span', {}, t))))),
+    h('h2', {}, 'Chuyển tiến độ sang máy khác'),
+    h('div', { class: 'prose' }, h('p', {}, 'Lưu tiến độ ra một tệp, gửi tệp sang máy mới, rồi mở ở đó. Tiến độ hai máy được gộp lại, không mất bài nào.'), keep, send, btn('Mở tệp đã lưu', () => input.click(), 'ghost'), input, told),
     h('h2', {}, 'Học khi mất mạng'),
     h('div', { class: 'prose' }, h('p', {}, 'Mở bài nào thì giọng đọc của bài đó tự lưu về máy. Sắp đi xa thì tải hết một lần (khoảng 75 MB, nên dùng Wi-Fi).'), dl, note),
     h('h2', {}, 'Riêng tư'),
@@ -129,6 +154,8 @@ function route(): void {
   else if (a === 'doc' || a === 'noi' || a === 'nghe') app.replaceChildren(bare(), listScreen(a));
   else if (a === 'go') typingScreen(app);
   else if (a === 'on') review();
+  else if (a === 'ranh') freeScreen(app);
+  else if (a === 'quen') hardScreen(app);
   else if (a === 'tu') app.replaceChildren(bare(), dictScreen());
   else if (a === 'trinh-do') levelScreen(app);
   else if (a === 'cai-dat') settings();
@@ -136,6 +163,7 @@ function route(): void {
   scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
+paintTheme();
 route();
 
 if ('serviceWorker' in navigator && import.meta.env.PROD) addEventListener('load', () => void navigator.serviceWorker.register('./sw.js').catch(() => undefined));
