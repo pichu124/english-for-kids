@@ -2,7 +2,7 @@
 import HanziWriter from 'hanzi-writer';
 import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported, recognizeOnce } from '../../src/shared/listen-core';
-import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
+import { bestMatch, confusable, hanOf, isHan, lessons, plainPy, readings, situations, talks, toneOf, withTone, words, wordOf, type Lesson, type Line, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { due, finish, get, grade, learn, save } from './store';
 import { btn, han, hanzi, icon, iconBtn, listenBtns, others, para, pinyin, quiz, type Question } from './ui';
@@ -256,7 +256,7 @@ const summaryStep = (l: Lesson): Step => ({
     learn(l.words.map((w) => w.zh));
     finish(`bai-${l.id}`);
     const nx = lessons[lessons.indexOf(l) + 1];
-    const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ href: `#/doc/${r.id}`, t: `Đọc: ${r.titleVi}` })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/noi/${s.id}`, t: `Tình huống: ${s.titleVi}` }))];
+    const more = [...readings.filter((r) => String(r.after) === l.id).map((r) => ({ href: `#/doc/${r.id}`, t: `Đọc: ${r.titleVi}` })), ...situations.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/noi/${s.id}`, t: `Tình huống: ${s.titleVi}` })), ...talks.filter((s) => String(s.after) === l.id).map((s) => ({ href: `#/nghe/${s.id}`, t: `Nghe: ${s.titleVi}` }))];
     host.replaceChildren(head(`Xong bài ${l.id}`, l.goal), h('p', {}, `${l.words.length} từ của bài này đã vào sổ. Ngày mai quay lại ôn vài phút là nhớ lâu.`),
       more.length ? h('div', { class: 'also' }, h('p', {}, 'Bạn vừa đủ từ cho:'), more.map((m) => h('a', { class: 'btn', href: m.href }, m.t))) : '',
       h('ul', { class: 'wordlist' }, l.words.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi), iconBtn('play', `Nghe ${w.zh}`, () => void say(w.zh))))),

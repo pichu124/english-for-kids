@@ -4,7 +4,9 @@ import { get } from './store';
 let files: Record<string, string> = {};
 export const ready = fetch('./audio/manifest.json').then((r) => (r.ok ? r.json() : {})).then((m) => { files = (m as { lines?: Record<string, string> }).lines ?? {}; }).catch(() => undefined);
 /** 'm' = the man's voice in dialogues; the woman's voice reads everything else. */
-export const fileOf = (zh: string, v: 'm' | 'f' = 'f') => { const f = files[v === 'm' ? `${zh}|m` : zh] ?? files[zh]; return f ? `./audio/${f}` : null; };
+export const keyOf = (zh: string, v: 'm' | 'f' = 'f', fast = false) => (fast ? `${zh}|${v === 'm' ? 'mn' : 'n'}` : v === 'm' ? `${zh}|m` : zh);
+/** `fast` = recorded at the speed people really talk. */
+export const fileOf = (zh: string, v: 'm' | 'f' = 'f', fast = false) => { const f = files[keyOf(zh, v, fast)] ?? files[keyOf(zh, v)] ?? files[zh]; return f ? `./audio/${f}` : null; };
 
 const inApp = () => !!navigator.serviceWorker?.controller;
 /** Fetch recordings ahead, so they play at once and without a connection (the service worker keeps them). Returns how many failed. */
@@ -39,11 +41,11 @@ export function hush(): void {
   s?.();
 }
 /** Says a line; resolves when it ends (or is cut off by another line). Never rejects. */
-export async function say(zh: string, o: { v?: 'm' | 'f'; slow?: boolean } = {}): Promise<void> {
+export async function say(zh: string, o: { v?: 'm' | 'f'; slow?: boolean; fast?: boolean } = {}): Promise<void> {
   hush();
   await ready;
   const rate = get().settings.rate * (o.slow ? 0.65 : 1);
-  const src = fileOf(zh, o.v);
+  const src = fileOf(zh, o.v, o.fast);
   return new Promise((resolve) => {
     let over = false;
     const done = () => { if (over) return; over = true; clearTimeout(cap); if (stopNow === done) stopNow = null; resolve(); };

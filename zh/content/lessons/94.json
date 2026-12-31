@@ -1,0 +1,339 @@
+{
+ "id": "94",
+ "level": 4,
+ "title": "到底哪个是真的？",
+ "titlePy": "dào dǐ nǎ gè shì zhēn de",
+ "titleVi": "Phân biệt thật giả",
+ "goal": "So sánh, hỏi cho ra lẽ và can ngăn.",
+ "scene": "Tiểu Mỹ suýt mua phải túi giả.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这两个包看起来相同，到底哪个是真的？",
+   "py": "zhè liǎng gè bāo kàn qǐ lái xiāng tóng dào dǐ nǎ gè shì zhēn de",
+   "vi": "Hai cái túi này trông giống nhau, rốt cuộc cái nào là thật?"
+  },
+  {
+   "who": "B",
+   "zh": "跟真的相比，这个颜色不对，恐怕是假的。",
+   "py": "gēn zhēn de xiāng bǐ zhè gè yán sè bú duì kǒng pà shì jiǎ de",
+   "vi": "So với hàng thật, màu cái này không đúng, e là giả."
+  },
+  {
+   "who": "A",
+   "zh": "可惜！同样的包，这儿便宜一半呢。",
+   "py": "kě xī tóng yàng de bāo zhè r pián yi yí bàn ne",
+   "vi": "Tiếc quá! Cùng cái túi mà ở đây rẻ một nửa."
+  },
+  {
+   "who": "B",
+   "zh": "千万别买！任何牌子都不会卖这么便宜。",
+   "py": "qiān wàn bié mǎi rèn hé pái zi dōu bú huì mài zhè me pián yi",
+   "vi": "Tuyệt đối đừng mua! Chẳng hiệu nào bán rẻ thế."
+  },
+  {
+   "who": "A",
+   "zh": "那真的和假的究竟有什么区别？",
+   "py": "nà zhēn de hé jiǎ de jiū jìng yǒu shén me qū bié",
+   "vi": "Vậy thật và giả rốt cuộc khác nhau chỗ nào?"
+  },
+  {
+   "who": "B",
+   "zh": "看质量。买假的不如不买。",
+   "py": "kàn zhì liàng mǎi jiǎ de bù rú bù mǎi",
+   "vi": "Nhìn chất lượng. Mua đồ giả chẳng thà không mua."
+  }
+ ],
+ "words": [
+  {
+   "zh": "到底",
+   "py": "dào dǐ",
+   "hv": "đáo để",
+   "vi": "rốt cuộc",
+   "ex": {
+    "zh": "你到底去不去？",
+    "py": "nǐ dào dǐ qù bú qù",
+    "vi": "Rốt cuộc bạn có đi không?"
+   }
+  },
+  {
+   "zh": "究竟",
+   "py": "jiū jìng",
+   "hv": "cứu cánh",
+   "vi": "rốt cuộc (trang trọng)",
+   "ex": {
+    "zh": "究竟是谁的错？",
+    "py": "jiū jìng shì shéi de cuò",
+    "vi": "Rốt cuộc là lỗi của ai?"
+   }
+  },
+  {
+   "zh": "恐怕",
+   "py": "kǒng pà",
+   "hv": "khủng phạ",
+   "vi": "e rằng",
+   "ex": {
+    "zh": "恐怕要下雨了。",
+    "py": "kǒng pà yào xià yǔ le",
+    "vi": "E là sắp mưa."
+   }
+  },
+  {
+   "zh": "千万",
+   "py": "qiān wàn",
+   "hv": "thiên vạn",
+   "vi": "nhất định, tuyệt đối (khuyên)",
+   "ex": {
+    "zh": "开车千万要小心！",
+    "py": "kāi chē qiān wàn yào xiǎo xīn",
+    "vi": "Lái xe nhất định phải cẩn thận!"
+   }
+  },
+  {
+   "zh": "可惜",
+   "py": "kě xī",
+   "hv": "khả tích",
+   "vi": "đáng tiếc",
+   "ex": {
+    "zh": "可惜你没来。",
+    "py": "kě xī nǐ méi lái",
+    "vi": "Tiếc là bạn không đến."
+   }
+  },
+  {
+   "zh": "任何",
+   "py": "rèn hé",
+   "hv": "nhậm hà",
+   "vi": "bất cứ",
+   "ex": {
+    "zh": "任何人都可以参加。",
+    "py": "rèn hé rén dōu kě yǐ cān jiā",
+    "vi": "Bất cứ ai cũng tham gia được."
+   }
+  },
+  {
+   "zh": "假",
+   "py": "jiǎ",
+   "hv": "giả",
+   "vi": "giả",
+   "ex": {
+    "zh": "这张照片是假的。",
+    "py": "zhè zhāng zhào piàn shì jiǎ de",
+    "vi": "Bức ảnh này là giả."
+   },
+   "note": "Nghĩa \"giả\" đọc jiǎ, nghĩa \"ngày nghỉ\" đọc jià."
+  },
+  {
+   "zh": "区别",
+   "py": "qū bié",
+   "hv": "khu biệt",
+   "vi": "khác biệt; phân biệt",
+   "ex": {
+    "zh": "这两个词有什么区别？",
+    "py": "zhè liǎng gè cí yǒu shén me qū bié",
+    "vi": "Hai từ này khác nhau thế nào?"
+   }
+  },
+  {
+   "zh": "同样",
+   "py": "tóng yàng",
+   "hv": "đồng dạng",
+   "vi": "như nhau, cũng",
+   "ex": {
+    "zh": "我们遇到了同样的问题。",
+    "py": "wǒ men yù dào le tóng yàng de wèn tí",
+    "vi": "Chúng tôi gặp cùng một vấn đề."
+   }
+  },
+  {
+   "zh": "相比",
+   "py": "xiāng bǐ",
+   "hv": "tương tỉ",
+   "vi": "so với",
+   "ex": {
+    "zh": "跟去年相比，今年更热。",
+    "py": "gēn qù nián xiāng bǐ jīn nián gèng rè",
+    "vi": "So với năm ngoái, năm nay nóng hơn."
+   }
+  },
+  {
+   "zh": "不如",
+   "py": "bù rú",
+   "hv": "bất như",
+   "vi": "không bằng; chi bằng",
+   "ex": {
+    "zh": "我的汉语不如他。",
+    "py": "wǒ de hàn yǔ bù rú tā",
+    "vi": "Tiếng Trung của tôi không bằng anh ấy."
+   }
+  },
+  {
+   "zh": "不满",
+   "py": "bù mǎn",
+   "hv": "bất mãn",
+   "vi": "không hài lòng",
+   "ex": {
+    "zh": "顾客对服务很不满。",
+    "py": "gù kè duì fú wù hěn bù mǎn",
+    "vi": "Khách rất không hài lòng với dịch vụ."
+   }
+  },
+  {
+   "zh": "就是",
+   "py": "jiù shì",
+   "hv": "tựu thị",
+   "vi": "chính là; đúng thế",
+   "ex": {
+    "zh": "这就是我的家。",
+    "py": "zhè jiù shì wǒ de jiā",
+    "vi": "Đây chính là nhà tôi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "不必",
+   "py": "bú bì",
+   "hv": "bất tất",
+   "vi": "không cần"
+  },
+  {
+   "zh": "底下",
+   "py": "dǐ xia",
+   "hv": "để hạ",
+   "vi": "bên dưới"
+  },
+  {
+   "zh": "与其",
+   "py": "yǔ qí",
+   "hv": "dữ kỳ",
+   "vi": "thay vì"
+  }
+ ],
+ "grammar": {
+  "title": "到底 / 究竟, 不如, 千万",
+  "body": [
+   "**到底 / 究竟 + câu hỏi** = rốt cuộc…? Câu phải là câu hỏi có từ hỏi hoặc A 不 A, không dùng 吗: 你**到底**去**不去**?",
+   "**A 不如 B (+ tính từ)** = A không bằng B. **与其 A，不如 B** = thay vì A, chi bằng B. **千万 + 要 / 别** = nhất định phải / tuyệt đối đừng."
+  ],
+  "examples": [
+   {
+    "zh": "你到底想说什么？",
+    "py": "nǐ dào dǐ xiǎng shuō shén me",
+    "vi": "Rốt cuộc bạn muốn nói gì?"
+   },
+   {
+    "zh": "坐车不如走路快。",
+    "py": "zuò chē bù rú zǒu lù kuài",
+    "vi": "Đi xe không nhanh bằng đi bộ."
+   },
+   {
+    "zh": "千万别忘了带护照。",
+    "py": "qiān wàn bié wàng le dài hù zhào",
+    "vi": "Tuyệt đối đừng quên hộ chiếu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你___喜不喜欢他？",
+    "options": [
+     "到底",
+     "到处",
+     "底下"
+    ],
+    "answer": "到底",
+    "vi": "Rốt cuộc bạn có thích anh ấy không?"
+   },
+   {
+    "q": "我做的菜___妈妈做的。",
+    "options": [
+     "不如",
+     "不必",
+     "不仅"
+    ],
+    "answer": "不如",
+    "vi": "Món tôi nấu không bằng mẹ nấu."
+   },
+   {
+    "q": "过马路___要小心！",
+    "options": [
+     "千万",
+     "十分",
+     "究竟"
+    ],
+    "answer": "千万",
+    "vi": "Qua đường nhất định phải cẩn thận!"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "到底",
+    "想",
+    "买",
+    "哪",
+    "一",
+    "个"
+   ],
+   "end": "？",
+   "vi": "Rốt cuộc bạn muốn mua cái nào?",
+   "alt": [
+    "到底你想买哪一个"
+   ]
+  },
+  {
+   "parts": [
+    "今年",
+    "的",
+    "生意",
+    "不如",
+    "去年"
+   ],
+   "end": "。",
+   "vi": "Làm ăn năm nay không bằng năm ngoái."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这两个包看起来相同，到底哪个是真的？",
+   "py": "zhè liǎng gè bāo kàn qǐ lái xiāng tóng dào dǐ nǎ gè shì zhēn de",
+   "vi": "Hai cái túi này trông giống nhau, rốt cuộc cái nào là thật?"
+  },
+  {
+   "zh": "千万别买！任何牌子都不会卖这么便宜。",
+   "py": "qiān wàn bié mǎi rèn hé pái zi dōu bú huì mài zhè me pián yi",
+   "vi": "Tuyệt đối đừng mua! Chẳng hiệu nào bán rẻ thế."
+  },
+  {
+   "zh": "看质量。买假的不如不买。",
+   "py": "kàn zhì liàng mǎi jiǎ de bù rú bù mǎi",
+   "vi": "Nhìn chất lượng. Mua đồ giả chẳng thà không mua."
+  }
+ ],
+ "write": [
+  {
+   "zh": "何",
+   "hint": "Bộ người 亻 và 可."
+  },
+  {
+   "zh": "如",
+   "hint": "女 và 口."
+  },
+  {
+   "zh": "真",
+   "hint": "Mười nét, giữa có ba nét ngang."
+  }
+ ]
+}

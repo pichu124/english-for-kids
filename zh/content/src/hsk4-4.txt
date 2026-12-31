@@ -1,0 +1,388 @@
+# 91|周末有什么活动？|Tổ chức sự kiện|Rủ tham gia hội nhóm, sắp xếp thứ tự và chỗ đứng.|Tiểu Mỹ mời Vương Minh vào nhóm chạy bộ.|Tiểu Mỹ,f|Vương Minh,m
+D A|我们跑步小组周末要举办活动，你想加入吗？|Nhóm chạy bộ bọn mình cuối tuần tổ chức hoạt động, cậu muốn tham gia không?
+D B|想啊！需要先成为会员吗？|Có chứ! Có phải làm hội viên trước không?
+D A|不用。活动八点在公园举行，我们提供水和早餐。|Không cần. Hoạt động diễn ra tám giờ ở công viên, bọn mình có nước và bữa sáng.
+D B|到时候怎么安排？|Lúc đó sắp xếp thế nào?
+D A|先排队拿号码，再按顺序出发，五个人一组。|Xếp hàng lấy số trước, rồi xuất phát theo thứ tự, năm người một nhóm.
+D B|好，希望一切顺利，别下雨！|Được, mong mọi việc suôn sẻ, đừng mưa!
+W 活动|huó dòng|hoạt động|hoạt động; vận động|学校有很多活动。|Trường có nhiều hoạt động.
+W 活|huó|hoạt|sống; việc (干活儿)|这条鱼还活着。|Con cá này vẫn còn sống.
+W 举办|jǔ bàn|cử biện|tổ chức|我们公司要举办晚会。|Công ty chúng tôi sắp tổ chức dạ hội.
+W 举行|jǔ xíng|cử hành|diễn ra, tổ chức|婚礼在酒店举行。|Đám cưới diễn ra ở khách sạn.
+W 进行|jìn xíng|tiến hành|tiến hành|比赛正在进行。|Trận đấu đang diễn ra.
+W 加入|jiā rù|gia nhập|gia nhập, tham gia|欢迎你加入我们！|Chào mừng bạn gia nhập với chúng tôi!
+W 会员|huì yuán|hội viên|hội viên|会员可以打八折。|Hội viên được giảm hai mươi phần trăm.
+W 小组|xiǎo zǔ|tiểu tổ|nhóm|老师把我们分成三个小组。|Thầy chia chúng tôi thành ba nhóm.
+W 组|zǔ|tổ|nhóm, tổ|你在哪一组？|Bạn ở nhóm nào?
+W 排队|pái duì|bài đội|xếp hàng|请大家排队上车。|Mời mọi người xếp hàng lên xe.
+W 列|liè|liệt|hàng, đoàn (tàu); liệt kê|一列火车开过来了。|Một đoàn tàu chạy tới.
+W 顺序|shùn xù|thuận tự|thứ tự|请按顺序上车。|Xin lên xe theo thứ tự.
+W 顺利|shùn lì|thuận lợi|suôn sẻ|祝你工作顺利！|Chúc bạn công việc suôn sẻ!
+W 提供|tí gōng|đề cung|cung cấp|酒店提供免费早餐。|Khách sạn có bữa sáng miễn phí.
+W 按|àn|án|theo; ấn|请按这里。|Xin ấn vào đây.
+X 婚礼|hūn lǐ|hôn lễ|đám cưới
+G 举办, 举行, 进行 và 按 + tiêu chuẩn
+B **Ai + 举办 + sự kiện** (nhấn bên đứng ra lo). **Sự kiện + 在… + 举行** (nhấn thời gian, nơi chốn). **进行** = đang diễn ra, hoặc 进行 + 讨论 / 调查.
+B **按 + thứ tự / quy định + động từ**: **按**顺序上车, **按**时间安排.
+E 学校举办了一次比赛。|Trường tổ chức một cuộc thi.
+E 比赛在操场举行。|Cuộc thi diễn ra ở sân trường.
+E 我们按顺序回答问题。|Chúng tôi trả lời theo thứ tự.
+Q 晚会将在明天晚上___。|Dạ hội sẽ diễn ra tối mai.|举行,举例,举手
+Q 请___顺序排队。|Xin xếp hàng theo thứ tự.|按,把,由
+Q 祝你面试___！|Chúc bạn phỏng vấn suôn sẻ!|顺利,顺序,顺便
+O 会议 在 三 层 举行。|Cuộc họp diễn ra ở tầng ba.
+O 请 大家 按 顺序 上 车。|Mời mọi người lên xe theo thứ tự.
+S 1,3,5
+H 组|Bộ tơ 纟 và 且.
+H 列|Sáu nét, bên phải là 刂.
+H 活|Bộ nước 氵 và 舌.
+# 92|这个主意真不错|Nêu ý kiến|Đề nghị, đồng ý, phản đối mà vẫn lịch sự.|Cuộc họp nhỏ về sản phẩm mới.|Giám đốc,f|Anh Lý,m
+D A|对于新产品，大家有什么看法？|Về sản phẩm mới, mọi người có ý kiến gì?
+D B|我提个建议：把颜色改成绿色，看起来更环保。|Tôi có một đề nghị: đổi màu thành xanh lá, trông thân thiện môi trường hơn.
+D A|这个主意真不错！有人反对吗？|Ý này hay đấy! Có ai phản đối không?
+D B|大家都点头了。刚才小王还提到价格的问题。|Mọi người đều gật rồi. Vừa nãy Tiểu Vương còn nhắc đến chuyện giá.
+D A|他指出的问题很重要，我们再谈谈。|Vấn đề cậu ấy chỉ ra rất quan trọng, ta bàn thêm.
+D B|他表示可以再低一点儿。那下周正式推出吧！|Cậu ấy cho biết có thể thấp hơn chút nữa. Vậy tuần sau chính thức ra mắt nhé!
+W 提|tí|đề|xách; nêu ra|我帮你提箱子吧。|Để tôi xách va li giúp bạn.
+W 提出|tí chū|đề xuất|đưa ra, nêu ra|他提出了一个问题。|Anh ấy nêu ra một vấn đề.
+W 提到|tí dào|đề đáo|nhắc đến|他常常提到你。|Anh ấy hay nhắc đến bạn.
+W 建议|jiàn yì|kiến nghị|đề nghị, khuyên|医生建议我多休息。|Bác sĩ khuyên tôi nghỉ ngơi nhiều.|Nhẹ hơn "kiến nghị" tiếng Việt, dùng cả khi khuyên bạn bè.
+W 主意|zhǔ yi|chủ ý|ý tưởng, cách|好主意！|Ý hay đấy!
+W 看法|kàn fǎ|khán pháp|quan điểm, cách nhìn|我们的看法相同。|Quan điểm của chúng tôi giống nhau.
+W 相同|xiāng tóng|tương đồng|giống nhau|这两个字的发音相同。|Hai chữ này phát âm giống nhau.
+W 表示|biǎo shì|biểu thị|bày tỏ, tỏ ý|他表示同意。|Anh ấy tỏ ý đồng ý.
+W 点头|diǎn tóu|điểm đầu|gật đầu|他点了点头。|Anh ấy gật gật đầu.
+W 反对|fǎn duì|phản đối|phản đối|父母反对他出国。|Bố mẹ phản đối anh ấy ra nước ngoài.
+W 谈|tán|đàm|nói chuyện, bàn|我想跟你谈一谈。|Tôi muốn nói chuyện với bạn.
+W 正式|zhèng shì|chính thức|chính thức; trang trọng|今天穿得正式一点儿。|Hôm nay ăn mặc trang trọng một chút.
+W 对于|duì yú|đối vu|về, đối với|对于这个问题，我没有意见。|Về vấn đề này tôi không có ý kiến.
+W 指|zhǐ|chỉ|chỉ; ý nói|他指着地图说话。|Anh ấy chỉ vào bản đồ mà nói.
+W 指出|zhǐ chū|chỉ xuất|chỉ ra|老师指出了我的错误。|Thầy chỉ ra lỗi của tôi.
+W 改|gǎi|cải|sửa, đổi|这个字写错了，改一下吧。|Chữ này viết sai rồi, sửa đi.
+X 产品|chǎn pǐn|sản phẩm|sản phẩm
+X 发音|fā yīn|phát âm|phát âm
+G 对于 và 建议, 改成
+B **对于 + chủ đề，…** = về việc…, đứng đầu câu, nêu thái độ với chủ đề ấy. 关于 thì nêu nội dung: 一本**关于**历史的书.
+B **建议 + ai + làm gì**: 我**建议**你坐地铁. **把 A 改成 B** = đổi A thành B.
+E 对于年轻人，经验很重要。|Với người trẻ, kinh nghiệm rất quan trọng.
+E 我建议你先休息一下。|Tôi khuyên bạn nghỉ một lát đã.
+E 他把时间改成下午了。|Anh ấy đổi giờ sang chiều rồi.
+Q 医生___我少喝咖啡。|Bác sĩ khuyên tôi uống ít cà phê.|建议,意见,主意
+Q ___这件事，你怎么看？|Về việc này bạn nghĩ sao?|对于,由于,于是
+Q 我想把"明天"改___"后天"。|Tôi muốn đổi "ngày mai" thành "ngày kia".|成,给,到底
+X 到底|dào dǐ|đáo để|rốt cuộc
+X 于是|yú shì|vu thị|thế là
+O 我 建议 你 坐 地铁 去。|Tôi khuyên bạn đi tàu điện ngầm.|我建议你去坐地铁
+O 他 指出 了 我 的 错误。|Anh ấy chỉ ra lỗi của tôi.
+S 2,3,5
+H 主|Năm nét: 王 thêm một chấm.
+H 反|Bốn nét, bên trong là 又.
+H 议|Bộ lời nói 讠 và 义.
+# 93|不管多难，我都要试试|Vượt khó|Nói "dù… vẫn…", "đã… thì…" cho trôi chảy.|Vương Minh sắp leo núi dù trời xấu.|Lan,f|Vương Minh,m
+D A|天气这么差，你仍然要去爬山？|Thời tiết xấu thế mà cậu vẫn đi leo núi à?
+D B|对，不管多难，我都要试试。|Ừ, dù khó đến mấy tôi cũng phải thử.
+D A|尽管你身体好，可是一个人去还是危险。|Mặc dù cậu khoẻ, nhưng đi một mình vẫn nguy hiểm.
+D B|既然你担心，就跟我一起去吧！|Đã lo thì đi cùng tôi luôn đi!
+D A|我？我是个怕累的人，却有你这样的朋友！|Tôi á? Tôi là người ngại mệt, thế mà lại có đứa bạn như cậu!
+D B|即使爬不到山顶，路上的风景也值得看。|Cho dù không lên tới đỉnh thì phong cảnh dọc đường cũng đáng xem.
+W 即使|jí shǐ|tức sử|cho dù|即使下雨，我也去。|Cho dù mưa tôi cũng đi.
+W 既然|jì rán|ký nhiên|đã… thì|既然来了，就多玩几天。|Đã đến rồi thì chơi thêm mấy hôm.
+W 尽管|jǐn guǎn|tận quản|mặc dù; cứ việc|尽管很累，他还是来了。|Mặc dù rất mệt, anh ấy vẫn đến.
+W 不管|bù guǎn|bất quản|bất kể|不管谁来，我都欢迎。|Bất kể ai đến tôi cũng hoan nghênh.
+W 无论|wú lùn|vô luận|bất kể (trang trọng)|无论多忙，他都锻炼。|Dù bận đến mấy anh ấy vẫn tập.
+W 不论|bú lùn|bất luận|bất luận|不论男女都可以报名。|Bất luận nam nữ đều đăng ký được.
+W 不得不|bù dé bù|bất đắc bất|buộc phải|我不得不取消旅行。|Tôi buộc phải huỷ chuyến đi.
+W 然而|rán ér|nhiên nhi|thế nhưng (văn viết)|他很努力，然而还是失败了。|Anh ấy rất cố gắng, thế nhưng vẫn thất bại.
+W 而|ér|nhi|mà, còn|我喜欢茶，而他喜欢咖啡。|Tôi thích trà, còn anh ấy thích cà phê.
+W 却|què|khước|lại, thế mà|外面很冷，屋子里却很暖和。|Ngoài trời lạnh mà trong nhà lại ấm.
+W 仍然|réng rán|nhưng nhiên|vẫn|十年了，她仍然那么漂亮。|Mười năm rồi, cô ấy vẫn đẹp như thế.
+W 仍|réng|nhưng|vẫn (văn viết)|雨仍在下。|Mưa vẫn đang rơi.
+X 山顶|shān dǐng|sơn đỉnh|đỉnh núi
+G Bốn cặp nối của HSK 4
+B **即使 A 也 B**: cho dù A (chưa chắc xảy ra) vẫn B. **尽管 A 可是 / 还是 B**: mặc dù A (chuyện có thật).
+B **不管 / 无论 + câu hỏi (谁, 多, 怎么, A 还是 B)，都 B**: bất kể. **既然 A 就 B**: đã A thì B. **却** đứng sau chủ ngữ: 他**却**没来.
+E 即使失败，我也不后悔。|Cho dù thất bại tôi cũng không hối hận.
+E 无论怎么说，他都不同意。|Nói thế nào anh ấy cũng không đồng ý.
+E 既然你不舒服，就回家休息吧。|Đã không khoẻ thì về nghỉ đi.
+Q ___多贵，我都要买。|Dù đắt đến mấy tôi cũng mua.|不管,虽然,既然
+Q ___你知道了，我就不说了。|Bạn đã biết rồi thì tôi không nói nữa.|既然,即使,无论
+Q ___明天下雪，我也要去。|Cho dù mai tuyết rơi tôi cũng đi.|即使,既然,由于
+Q 大家都到了，他___没来。|Mọi người đến cả, anh ấy lại không đến.|却,就,才
+O 无论 多 忙， 他 都 每天 跑步。|Dù bận mấy, ngày nào anh ấy cũng chạy bộ.|无论多忙，他每天都跑步|无论多忙，每天他都跑步|他无论多忙，每天都跑步|他无论多忙，都每天跑步
+O 既然 来 了， 就 坐 一会儿 吧。|Đã đến rồi thì ngồi một lát đi.
+S 2,4,6
+H 而|Sáu nét, giống cái lược.
+H 却|去 và 卩.
+H 即|艮 và 卩.
+# 94|到底哪个是真的？|Phân biệt thật giả|So sánh, hỏi cho ra lẽ và can ngăn.|Tiểu Mỹ suýt mua phải túi giả.|Tiểu Mỹ,f|Vương Minh,m
+D A|这两个包看起来相同，到底哪个是真的？|Hai cái túi này trông giống nhau, rốt cuộc cái nào là thật?
+D B|跟真的相比，这个颜色不对，恐怕是假{jiǎ}的。|So với hàng thật, màu cái này không đúng, e là giả.
+D A|可惜！同样的包，这儿便宜一半呢。|Tiếc quá! Cùng cái túi mà ở đây rẻ một nửa.
+D B|千万别买！任何牌子都不会卖这么便宜。|Tuyệt đối đừng mua! Chẳng hiệu nào bán rẻ thế.
+D A|那真的和假{jiǎ}的究竟有什么区别？|Vậy thật và giả rốt cuộc khác nhau chỗ nào?
+D B|看质量。买假{jiǎ}的不如不买。|Nhìn chất lượng. Mua đồ giả chẳng thà không mua.
+W 到底|dào dǐ|đáo để|rốt cuộc|你到底去不去？|Rốt cuộc bạn có đi không?
+W 究竟|jiū jìng|cứu cánh|rốt cuộc (trang trọng)|究竟是谁的错？|Rốt cuộc là lỗi của ai?
+W 恐怕|kǒng pà|khủng phạ|e rằng|恐怕要下雨了。|E là sắp mưa.
+W 千万|qiān wàn|thiên vạn|nhất định, tuyệt đối (khuyên)|开车千万要小心！|Lái xe nhất định phải cẩn thận!
+W 可惜|kě xī|khả tích|đáng tiếc|可惜你没来。|Tiếc là bạn không đến.
+W 任何|rèn hé|nhậm hà|bất cứ|任何人都可以参加。|Bất cứ ai cũng tham gia được.
+W 假|jiǎ|giả|giả|这张照片是假{jiǎ}的。|Bức ảnh này là giả.|Nghĩa "giả" đọc jiǎ, nghĩa "ngày nghỉ" đọc jià.
+W 区别|qū bié|khu biệt|khác biệt; phân biệt|这两个词有什么区别？|Hai từ này khác nhau thế nào?
+W 同样|tóng yàng|đồng dạng|như nhau, cũng|我们遇到了同样的问题。|Chúng tôi gặp cùng một vấn đề.
+W 相比|xiāng bǐ|tương tỉ|so với|跟去年相比，今年更热。|So với năm ngoái, năm nay nóng hơn.
+W 不如|bù rú|bất như|không bằng; chi bằng|我的汉语不如他。|Tiếng Trung của tôi không bằng anh ấy.
+W 不满|bù mǎn|bất mãn|không hài lòng|顾客对服务很不满。|Khách rất không hài lòng với dịch vụ.
+W 就是|jiù shì|tựu thị|chính là; đúng thế|这就是我的家。|Đây chính là nhà tôi.
+G 到底 / 究竟, 不如, 千万
+B **到底 / 究竟 + câu hỏi** = rốt cuộc…? Câu phải là câu hỏi có từ hỏi hoặc A 不 A, không dùng 吗: 你**到底**去**不去**?
+B **A 不如 B (+ tính từ)** = A không bằng B. **与其 A，不如 B** = thay vì A, chi bằng B. **千万 + 要 / 别** = nhất định phải / tuyệt đối đừng.
+E 你到底想说什么？|Rốt cuộc bạn muốn nói gì?
+E 坐车不如走路快。|Đi xe không nhanh bằng đi bộ.
+E 千万别忘了带护照。|Tuyệt đối đừng quên hộ chiếu.
+Q 你___喜不喜欢他？|Rốt cuộc bạn có thích anh ấy không?|到底,到处,底下
+Q 我做的菜___妈妈做的。|Món tôi nấu không bằng mẹ nấu.|不如,不必,不仅
+Q 过马路___要小心！|Qua đường nhất định phải cẩn thận!|千万,十分,究竟
+X 不必|bú bì|bất tất|không cần
+X 底下|dǐ xia|để hạ|bên dưới
+X 与其|yǔ qí|dữ kỳ|thay vì
+O 你 到底 想 买 哪 一 个？|Rốt cuộc bạn muốn mua cái nào?|到底你想买哪一个
+O 今年 的 生意 不如 去年。|Làm ăn năm nay không bằng năm ngoái.
+S 1,4,6
+H 何|Bộ người 亻 và 可.
+H 如|女 và 口.
+H 真|Mười nét, giữa có ba nét ngang.
+# 95|把外套穿上，外面风很大|Đi dã ngoại|Tả hành động, quần áo và khoảng cách.|Lan và Vương Minh đi bộ đường dài trong núi.|Vương Minh,m|Lan,f
+D A|风刮得真大，把外套穿上吧，别脱了。|Gió thổi mạnh thật, mặc áo khoác vào đi, đừng cởi nữa.
+D B|我穿得够厚了。距离山下的村子还有多远？|Tôi mặc đủ dày rồi. Còn cách làng dưới núi bao xa?
+D A|前方两公里。你的背包重不重？我帮你背。|Hai cây số phía trước. Ba lô cậu nặng không? Để tôi đeo giúp.
+D B|不用。你抬头看，大树底下有一只小鸟！|Không cần. Cậu ngẩng lên nhìn kìa, dưới gốc cây to có con chim nhỏ!
+D A|真的！你闻，周围都是花香。|Thật kìa! Ngửi xem, xung quanh toàn mùi hoa.
+D B|远离城市真舒服。再走几步就休息吧。|Xa thành phố dễ chịu thật. Đi thêm vài bước rồi nghỉ nhé.
+W 外套|wài tào|ngoại sáo|áo khoác|这件外套很厚。|Cái áo khoác này rất dày.
+W 脱|tuō|thoát|cởi|进门请脱鞋。|Vào nhà xin cởi giày.
+W 厚|hòu|hậu|dày|这本书真厚。|Quyển sách này dày thật.
+W 吹|chuī|xuy|thổi|风把帽子吹走了。|Gió thổi bay mũ rồi.
+W 背|bēi|bối|đeo, cõng|他背着书包上学。|Cậu ấy đeo cặp đi học.|Đọc bēi là đeo; đọc bèi là "lưng" hoặc "học thuộc".
+W 背包|bēi bāo|bối bao|ba lô|我的背包里有水。|Trong ba lô tôi có nước.
+W 闻|wén|văn|ngửi|你闻闻，真香！|Ngửi mà xem, thơm quá!|Bẫy: 闻 bây giờ là ngửi bằng mũi, không phải nghe.
+W 抬|tái|đài|nhấc, khiêng|我们一起抬桌子。|Mình cùng khiêng bàn.
+W 抬头|tái tóu|đài đầu|ngẩng đầu|抬头看，星星真多！|Ngẩng lên nhìn, nhiều sao quá!
+W 步|bù|bộ|bước|我累得一步也走不动了。|Tôi mệt không bước nổi bước nào nữa.
+W 周围|zhōu wéi|chu vi|xung quanh|学校周围有很多饭馆。|Xung quanh trường có nhiều quán ăn.
+W 远离|yuǎn lí|viễn ly|tránh xa|请远离火。|Xin tránh xa lửa.
+W 路过|lù guò|lộ quá|đi ngang qua|我路过你家。|Tôi đi ngang qua nhà bạn.
+W 距离|jù lí|cự ly|khoảng cách, cách|两个城市的距离是五十公里。|Khoảng cách hai thành phố là năm mươi cây số.
+W 前方|qián fāng|tiền phương|phía trước|请注意前方车辆。|Chú ý xe phía trước.
+W 前后|qián hòu|tiền hậu|trước sau; khoảng (thời điểm)|春节前后火车票很难买。|Quanh dịp Tết vé tàu rất khó mua.
+W 底下|dǐ xia|để hạ|bên dưới|猫在桌子底下。|Con mèo ở dưới gầm bàn.
+W 底|dǐ|để|đáy; cuối|海底有很多鱼。|Đáy biển có nhiều cá.
+W 外出|wài chū|ngoại xuất|ra ngoài|外出请关灯。|Ra ngoài xin tắt đèn.
+W 棵|kē|khoả|cây (lượng từ)|门前有两棵树。|Trước cửa có hai cái cây.
+X 春节|chūn jié|xuân tiết|Tết Nguyên đán
+X 车辆|chē liàng|xa lượng|xe cộ
+G Động từ + 上 / 下 / 走 và 前后, 左右
+B **穿上, 戴上, 关上** (khít vào, dính vào) ↔ **脱下** (bỏ ra). **吹走, 拿走, 带走** = đi mất.
+B **前后** ước chừng cho thời điểm: 春节**前后**. **左右** cho cả thời điểm lẫn số lượng: 五点**左右**, 五个**左右**.
+E 把帽子戴上，外面很冷。|Đội mũ vào, ngoài trời lạnh lắm.
+E 他脱下外套坐了下来。|Anh ấy cởi áo khoác rồi ngồi xuống.
+E 我家距离学校三公里。|Nhà tôi cách trường ba cây số.
+Q 天冷，把外套穿___。|Trời lạnh, mặc áo khoác vào.|上,下,出
+Q 春节___，票很贵。|Quanh dịp Tết vé rất đắt.|前后,左右,前方
+Q "Ngửi" là từ nào?||闻,听,问|plain
+O 风 把 我 的 帽子 吹 走 了。|Gió thổi bay mũ của tôi rồi.
+O 猫 在 桌子 底下 睡觉。|Con mèo ngủ dưới gầm bàn.
+S 1,3,6
+H 步|止 trên, dưới gần giống 少.
+H 闻|耳 trong 门.
+H 背|北 trên 月.
+# 96|这幅画多么美啊！|Tranh ảnh và cảm thán|Khen ngợi, tả điều đang thấy trước mắt.|Thầy Trương và Lan xem triển lãm.|Lan,f|Thầy Trương,m
+D A|这幅画多么美啊！就像真的在眼前一样。|Bức tranh này đẹp biết bao! Cứ như có thật trước mắt vậy.
+D B|画家用了许多年才完成。你看孩子们的样子，多可爱！|Hoạ sĩ mất nhiều năm mới xong. Em nhìn dáng vẻ bọn trẻ xem, đáng yêu quá!
+D A|是啊，好像能听见他们大声喊。可以拍下来吗？|Vâng, như nghe được chúng nó hét to. Chụp lại được không ạ?
+D B|这里不能拍，不过网上有图片。|Ở đây không được chụp, nhưng trên mạng có ảnh.
+D A|真巧！我手机里正好有这幅图，原来是它。|Khéo thật! Trong máy em có đúng bức này, hoá ra là nó.
+D B|这个画家真棒，他的动作画得特别自然。|Hoạ sĩ này giỏi thật, động tác vẽ rất tự nhiên.
+W 幅|fú|bức|bức (lượng từ cho tranh)|墙上有一幅画。|Trên tường có một bức tranh.
+W 图|tú|đồ|hình, tranh, bản đồ|请看这张图。|Xin xem hình này.
+W 图片|tú piàn|đồ phiến|hình ảnh|网上有很多图片。|Trên mạng có nhiều hình ảnh.
+W 拍|pāi|phách|chụp; vỗ|这张照片拍得很好。|Bức ảnh này chụp rất đẹp.
+W 样子|yàng zi|dạng tử|dáng vẻ; mẫu mã|他生气的样子很可爱。|Dáng anh ấy lúc giận rất đáng yêu.
+W 眼前|yǎn qián|nhãn tiền|trước mắt|眼前是一片大海。|Trước mắt là biển rộng.
+W 多么|duō me|đa ma|biết bao|今天天气多么好啊！|Hôm nay trời đẹp biết bao!
+W 巧|qiǎo|xảo|khéo, trùng hợp|真巧，你也在这儿！|Khéo thật, bạn cũng ở đây!
+W 棒|bàng|bổng|giỏi, tuyệt|你做得太棒了！|Bạn làm tuyệt lắm!
+W 喊|hǎn|hảm|gọi to, hét|妈妈在喊你。|Mẹ đang gọi bạn đấy.
+W 许多|xǔ duō|hứa đa|rất nhiều|我有许多朋友。|Tôi có rất nhiều bạn.
+W 动作|dòng zuò|động tác|động tác|这个动作很难。|Động tác này rất khó.
+W 表现|biǎo xiàn|biểu hiện|thể hiện, biểu hiện|他今天表现得很好。|Hôm nay cậu ấy thể hiện rất tốt.
+W 嗯|èn|ân|ừ|嗯，我知道了。|Ừ, tôi biết rồi.
+X 墙|qiáng|tường|tường
+G 多么…啊! và 像…一样
+B **多么 / 多 + tính từ + 啊!** = … biết bao! Trang trọng hơn 真 và 太…了.
+B **(就)像…一样** = giống như…: 像真的**一样**, 跑得**像**风**一样**快.
+E 这儿的风景多么美啊！|Phong cảnh ở đây đẹp biết bao!
+E 她笑起来像花一样。|Cô ấy cười lên như hoa.
+E 你汉语说得真棒！|Bạn nói tiếng Trung giỏi thật!
+Q 孩子们玩得___高兴啊！|Bọn trẻ chơi vui biết bao!|多么,这么多,怎么
+Q 他跑得像风___快。|Anh ấy chạy nhanh như gió.|一样,一般说,一起
+Q Tranh đếm bằng gì?||幅,副,份|plain
+X 副|fù|phó|cặp, bộ
+O 你 看， 天 上 的 云 多么 美 啊！|Nhìn kìa, mây trên trời đẹp biết bao!
+O 他 说 汉语 像 中国人 一样。|Anh ấy nói tiếng Trung như người Trung Quốc.
+S 1,2,6
+H 巧|工 và 丂.
+H 图|冬 trong khung 囗.
+H 米|Sáu nét.
+# 97|按照计划做就轻松了|Thói quen làm việc|Nói lợi và hại, sửa cách làm, hứa hẹn.|Lan than với anh Lý vì làm hoài không xong việc.|Lan,f|Anh Lý,m
+D A|我老是干活儿干到半夜，全身都痛。|Em cứ làm việc đến nửa đêm, đau hết cả người.
+D B|你得{děi}改变一下做法了。先写计划，再按照计划做。|Em phải đổi cách làm thôi. Viết kế hoạch trước, rồi làm theo.
+D A|这样做有什么好处？|Làm thế có lợi gì?
+D B|过程清楚了，工作就轻松多了，不必每天加班。|Quá trình rõ ràng rồi thì việc nhẹ đi nhiều, không cần tăng ca hằng ngày.
+D A|好，我保证从今天起按时下班！|Vâng, em hứa từ hôm nay tan làm đúng giờ!
+D B|回去好好睡一觉吧，睡不好坏处可多了。|Về ngủ một giấc cho ngon đi, ngủ không ngon hại lắm.
+W 按照|àn zhào|án chiếu|theo, dựa theo|请按照说明书使用。|Xin dùng theo hướng dẫn.
+W 老是|lǎo shì|lão thị|cứ, lúc nào cũng (chê)|他老是迟到。|Anh ấy cứ đến muộn suốt.
+W 干活儿|gàn huó r|cán hoạt nhi|làm việc (chân tay)|爸爸在院子里干活儿。|Bố đang làm việc ngoài sân.
+W 过程|guò chéng|quá trình|quá trình|学习是一个过程。|Học là một quá trình.
+W 做法|zuò fǎ|tố pháp|cách làm|这个菜的做法很简单。|Cách làm món này rất đơn giản.
+W 好处|hǎo chù|hảo xứ|lợi ích|运动对身体有好处。|Vận động có lợi cho cơ thể.
+W 坏处|huài chù|hoại xứ|tác hại|吸烟有很多坏处。|Hút thuốc có nhiều tác hại.
+W 改变|gǎi biàn|cải biến|thay đổi (chủ động)|你应该改变这个习惯。|Bạn nên thay đổi thói quen này.
+W 保证|bǎo zhèng|bảo chứng|bảo đảm, cam đoan|我保证不迟到。|Tôi cam đoan không đến muộn.
+W 不必|bú bì|bất tất|không cần|你不必担心。|Bạn không cần lo.
+W 轻松|qīng sōng|khinh tùng|nhẹ nhàng, thoải mái|考完试很轻松。|Thi xong thấy nhẹ cả người.
+W 好好|hǎo hǎo|hảo hảo|cho tử tế, đàng hoàng|你要好好学习。|Con phải học cho tử tế.
+W 痛|tòng|thống|đau|我头很痛。|Tôi đau đầu lắm.
+W 全身|quán shēn|toàn thân|toàn thân|雨很大，他全身都湿了。|Mưa to, anh ấy ướt hết cả người.
+X 觉|jiào|giác|giấc (ngủ)
+X 半夜|bàn yè|bán dạ|nửa đêm
+X 湿|shī|thấp|ướt
+G 按照, 老是, và 对…有好处
+B **按照 + kế hoạch / yêu cầu / quy định + động từ** = theo đúng…: 按照老师的要求做.
+B **老是** = cứ… mãi, có ý phàn nàn. **对 + … + 有好处 / 有坏处** = có lợi, có hại cho….
+E 我们按照计划出发。|Chúng tôi xuất phát theo kế hoạch.
+E 你怎么老是忘带钥匙？|Sao bạn cứ quên mang chìa khoá thế?
+E 早睡早起对身体有好处。|Ngủ sớm dậy sớm có lợi cho sức khoẻ.
+Q 请___老师的要求做。|Hãy làm theo yêu cầu của thầy.|按照,按时,照顾
+Q 吸烟对身体没有___。|Hút thuốc không có lợi gì cho cơ thể.|好处,坏处,到处
+Q 时间还早，你___着急。|Còn sớm, bạn không cần vội.|不必,不如,必须
+O 多 运动 对 身体 有 好处。|Vận động nhiều có lợi cho cơ thể.
+O 他 上课 老是 迟到。|Anh ấy đi học cứ đến muộn suốt.|他老是上课迟到|上课他老是迟到
+S 2,4,5
+H 必|Năm nét: 心 thêm một phẩy cắt ngang.
+H 改|己 và 攵.
+H 坏|Bộ đất 土 và 不.
+# 98|所有房间都订满了|Khách sạn và đặt chỗ|Đặt phòng, đặt bàn, hỏi rõ mọi thứ.|Lan gọi đặt phòng ở một khách sạn.|Lan,f|Lễ tân,m
+D A|您好，我想订两个房间，周五入住。|Xin chào, tôi muốn đặt hai phòng, thứ sáu nhận phòng.
+D B|很抱歉，周五所有房间都订满了。|Rất xin lỗi, thứ sáu tất cả phòng đều kín rồi.
+D A|整个酒店一间也没有了？|Cả khách sạn không còn phòng nào ạ?
+D B|现在仅仅剩一个大间了，专门给家庭用的，能住四个人。|Hiện chỉ còn một phòng lớn, dành riêng cho gia đình, ở được bốn người.
+D A|那好，就定这个吧。价格包括早餐吗？|Vậy được, chốt phòng này. Giá có gồm bữa sáng không?
+D B|包括。早餐在一层大厅，行李也可以存在那儿。|Có ạ. Bữa sáng ở sảnh tầng một, hành lý cũng gửi ở đó được.
+W 订|dìng|đính|đặt (phòng, vé, hàng)|我在网上订了票。|Tôi đặt vé trên mạng rồi.
+W 定|dìng|định|quyết, chốt|时间定了吗？|Chốt giờ chưa?|订 là đặt trước với ai; 定 là quyết định xong.
+W 大厅|dà tīng|đại sảnh|sảnh lớn|我在大厅等你。|Tôi đợi bạn ở sảnh.
+W 所有|suǒ yǒu|sở hữu|tất cả|所有人都来了。|Tất cả mọi người đều đến.|Bẫy: 所有 là "tất cả", đứng trước danh từ và có 都 theo sau.
+W 全部|quán bù|toàn bộ|toàn bộ|作业全部做完了。|Bài tập làm xong toàn bộ rồi.
+W 全都|quán dōu|toàn đô|đều hết cả|他们全都走了。|Họ đi hết cả rồi.
+W 整个|zhěng gè|chỉnh cá|cả, toàn bộ (một khối)|我等了整个上午。|Tôi đợi cả buổi sáng.
+W 现有|xiàn yǒu|hiện hữu|hiện có|现有的材料不够。|Tài liệu hiện có không đủ.
+W 仅仅|jǐn jǐn|cận cận|chỉ, vẻn vẹn|仅仅三天就完成了。|Chỉ ba ngày đã xong.
+W 仅|jǐn|cận|chỉ (văn viết)|仅剩两张票。|Chỉ còn hai vé.
+W 专门|zhuān mén|chuyên môn|chuyên, riêng cho; cố ý|我是专门来看你的。|Tôi đến riêng để thăm bạn.
+W 出租|chū zū|xuất tô|cho thuê|这个房子出租吗？|Nhà này có cho thuê không?
+W 千克|qiān kè|thiên khắc|ki-lô-gam|这个箱子二十千克。|Va li này hai mươi ki-lô-gam.
+W 克|kè|khắc|gam|放五克盐。|Cho năm gam muối.
+W 顿|dùn|đốn|bữa; trận (lượng từ)|我请你吃一顿饭。|Tôi mời bạn một bữa cơm.
+W 用来|yòng lái|dụng lai|dùng để|这个杯子是用来喝茶的。|Cái cốc này dùng để uống trà.
+W 用于|yòng yú|dụng vu|dùng cho, dùng vào|这些钱用于买书。|Số tiền này dùng để mua sách.
+W 便于|biàn yú|tiện vu|tiện cho việc|小箱子便于旅行。|Va li nhỏ tiện cho việc đi lại.
+W 不便|bú biàn|bất tiện|bất tiện|给您带来不便，非常抱歉。|Gây bất tiện cho ông bà, vô cùng xin lỗi.
+X 包括|bāo kuò|bao quát|bao gồm
+G 所有, 全部, 整个
+B **所有 + (的) + danh từ + 都**: đếm từng cái trong nhóm: 所有学生都来了. **全部** đứng được trước động từ: 全部做完了.
+B **整个 + danh từ** = trọn một khối: 整个城市, 整个晚上. Không nói 所有晚上 cho nghĩa "cả buổi tối".
+E 所有的票都卖完了。|Tất cả vé đều bán hết rồi.
+E 整个城市都很安静。|Cả thành phố đều yên tĩnh.
+E 这个房间是专门给客人用的。|Phòng này dành riêng cho khách.
+Q ___学生都参加了比赛。|Tất cả học sinh đều tham gia thi đấu.|所有,所以,整个
+Q 他___晚上都在看书。|Cả buổi tối anh ấy đọc sách.|整个,所有,各个
+Q 我想___两张电影票。|Tôi muốn đặt hai vé xem phim.|订,停,顿
+O 所有 的 房间 都 订 满 了。|Tất cả phòng đều kín rồi.
+O 我 请 你 吃 一 顿 饭。|Tôi mời bạn một bữa cơm.
+S 1,3,5
+H 订|Bộ lời nói 讠 và 丁: nói trước một tiếng.
+H 厅|厂 và 丁.
+H 所|Tám nét, bên phải là 斤.
+# 99|暂时休息，不是放弃|Kể lại một chặng đường|Nối các câu thành câu chuyện: thế là, sau cùng, hơn nữa.|Lan kể với thầy Trương vì sao suýt nghỉ học.|Thầy Trương,m|Lan,f
+D A|听说你暂停学习了一段时间，现在怎么样？|Nghe nói em tạm dừng học một thời gian, giờ thế nào rồi?
+D B|当时我病了，加上工作忙，于是暂时休息了两个月。|Hồi đó em ốm, cộng thêm việc bận, thế là tạm nghỉ hai tháng.
+D A|后来怎么又开始了？|Sau sao lại bắt đầu lại?
+D B|等到身体好了，我再次打开课本，并且每天只{zhǐ}学十分钟。|Đợi khoẻ rồi em lại mở sách, hơn nữa mỗi ngày chỉ học mười phút.
+D A|慢慢进入状态，最终就学好了。这种习惯给了你很大的帮助。|Dần dần vào guồng, rốt cuộc cũng học giỏi. Thói quen ấy giúp em nhiều lắm.
+D B|是啊，我的水平大大提高了。考试的事，以后再说！|Vâng, trình độ em tăng hẳn. Còn chuyện thi cử, để sau hẵng hay!
+W 暂时|zàn shí|tạm thời|tạm thời|这个问题暂时没有办法解决。|Vấn đề này tạm thời chưa có cách giải quyết.
+W 暂停|zàn tíng|tạm đình|tạm dừng|比赛暂停五分钟。|Trận đấu tạm dừng năm phút.
+W 加上|jiā shàng|gia thượng|cộng thêm|房租加上水电，一共三千。|Tiền nhà cộng điện nước tổng cộng ba nghìn.
+W 于是|yú shì|vu thị|thế là|没有车了，于是我们走回家。|Hết xe, thế là chúng tôi đi bộ về nhà.
+W 等到|děng dào|đẳng đáo|đợi đến khi|等到放假，我们就去旅行。|Đợi đến lúc nghỉ, mình đi du lịch.
+W 再次|zài cì|tái thứ|lần nữa|欢迎再次来北京！|Chào mừng lại đến Bắc Kinh!
+W 再说|zài shuō|tái thuyết|để sau hẵng hay; vả lại|吃完饭再说吧。|Ăn xong rồi tính.
+W 并且|bìng qiě|tịnh thả|hơn nữa, đồng thời|他会说汉语，并且说得很好。|Anh ấy biết tiếng Trung, hơn nữa còn nói rất giỏi.
+W 并|bìng|tịnh|và (nối động từ); hoàn toàn (không)|事情并不简单。|Sự việc hoàn toàn không đơn giản.
+W 进入|jìn rù|tiến nhập|đi vào, bước vào|我们进入了大学。|Chúng tôi bước vào đại học.
+W 最终|zuì zhōng|tối chung|cuối cùng|他最终同意了。|Cuối cùng anh ấy đồng ý.
+W 大大|dà dà|đại đại|(tăng, giảm) mạnh, nhiều|价格大大降低了。|Giá giảm mạnh.
+W 到来|dào lái|đáo lai|đến, tới (thời khắc)|欢迎大家的到来！|Chào mừng mọi người đã đến!
+X 状态|zhuàng tài|trạng thái|trạng thái
+X 水电|shuǐ diàn|thuỷ điện|điện nước
+G 于是, 并且, 并不
+B **A，于是 B** = A, thế là B: việc sau nảy ra từ việc trước, dùng khi kể chuyện. 所以 chỉ quan hệ nhân quả.
+B **并 + 不 / 没** = hoàn toàn không như người ta tưởng: 他**并没**生气. **并且** nối hai việc cùng tầng, như 而且.
+E 雨停了，于是我们出去散步。|Mưa tạnh, thế là chúng tôi ra ngoài đi dạo.
+E 他并不讨厌你。|Anh ấy hoàn toàn không ghét bạn.
+E 我暂时住在朋友家。|Tôi tạm ở nhà bạn.
+Q 大家都累了，___我们停下来休息。|Mọi người đều mệt, thế là chúng tôi dừng lại nghỉ.|于是,由于,否则
+Q 你误会了，我___没生气。|Bạn hiểu lầm rồi, tôi đâu có giận.|并,太,最
+Q 这件事不急，明天___。|Việc này không vội, mai hẵng hay.|再说,再次,再见
+O 等到 春天， 花 就 开 了。|Đợi đến mùa xuân là hoa nở.
+O 这 件 事 并 不 复杂。|Việc này hoàn toàn không phức tạp.
+S 2,4,6
+H 并|Sáu nét, hai chấm trên, dưới giống 开.
+H 于|Ba nét.
+H 再|Sáu nét, nét ngang dưới dài nhất.
+# 100|一百课以后|Ôn: nhìn lại một trăm bài|Gom các cặp nối của HSK 4 để kể một chặng dài.|Lan và Vương Minh ăn mừng bài học thứ một trăm.|Vương Minh,m|Lan,f
+D A|祝贺你，一百课都学完了！你有什么感受？|Chúc mừng cậu, học hết một trăm bài rồi! Cảm nghĩ thế nào?
+D B|刚开始时，我连“你好”都不敢说，现在竟然能跟中国人开玩笑了。|Hồi đầu đến "xin chào" tôi cũng không dám nói, giờ lại đùa được với người Trung Quốc.
+D A|难道你没想过放弃吗？|Chẳng lẽ cậu chưa từng nghĩ đến bỏ cuộc?
+D B|当然想过{guo}。不过既然开始了，我就不想后悔。|Tất nhiên có. Nhưng đã bắt đầu thì tôi không muốn hối hận.
+D A|不管多忙，你都坚持学习，这才是关键。|Dù bận thế nào cậu vẫn kiên trì học, đó mới là mấu chốt.
+D B|随着学会的词语越来越多，看电影、交朋友都轻松了。|Biết càng nhiều từ, xem phim, kết bạn đều nhẹ nhàng hơn.
+D A|说得真好！学习与生活是分不开的。走，我请你吃顿好的！|Nói hay lắm! Học với cuộc sống không tách rời nhau. Đi, tôi mời cậu một bữa ngon!
+W 与|yǔ|dữ|và, với (văn viết)|工作与生活同样重要。|Công việc và cuộc sống quan trọng như nhau.
+W 自|zì|tự|từ (văn viết); tự|他来自河内。|Anh ấy đến từ Hà Nội.
+W 已|yǐ|dĩ|đã (văn viết)|会议已结束。|Cuộc họp đã kết thúc.
+W 待|dāi|đãi|ở lại, nán lại|我在家待了一天。|Tôi ở nhà cả ngày.|Đọc dāi là ở lại, đọc dài là chờ, đối đãi.
+W 开心果|kāi xīn guǒ|khai tâm quả|hạt dẻ cười; cây hài|她是我们家的开心果。|Con bé là cây hài của nhà tôi.
+W 交朋友|jiāo péng you|giao bằng hữu|kết bạn|他很会交朋友。|Anh ấy rất biết kết bạn.
+W 分不开|fēn bu kāi|phân bất khai|không tách rời|他们俩分不开。|Hai người họ không rời nhau được.
+G Ôn các cặp nối của HSK 4
+B Dù: **即使…也** (giả định) · **尽管…可是** (có thật) · **不管 / 无论…都** (mọi trường hợp).
+B Vì: **由于…因此** · **既然…就** (đã… thì) · **随着…越来越**. Không thì: **否则**. Thế là: **于是**.
+B Ngạc nhiên: **竟然, 原来, 难道…吗**. Nhấn: **连…都, 甚至, 尤其, 千万**.
+E 我已在这儿待了三年。|Tôi đã ở đây ba năm.
+E 你要多练习，否则会忘的。|Phải luyện nhiều, không là quên.
+E 学习汉语改变了我的生活。|Học tiếng Trung đã thay đổi cuộc sống của tôi.
+Q ___遇到困难，我也不会放弃。|Cho dù gặp khó khăn tôi cũng không bỏ.|即使,既然,由于
+Q ___你喜欢，就买吧。|Đã thích thì mua đi.|既然,尽管,无论
+Q 快点儿，___赶不上车了。|Nhanh lên, không thì lỡ xe.|否则,于是,甚至
+Q 他___自己的地址都写错了。|Đến địa chỉ nhà mình anh ấy cũng viết sai.|连,随着,由
+Q ___你忘了我们的约会吗？|Chẳng lẽ bạn quên cuộc hẹn của chúng ta?|难道,究竟,原来
+O 不管 多 忙， 我 都 坚持 学习。|Dù bận thế nào tôi cũng kiên trì học.|我不管多忙，都坚持学习
+O 他 竟然 连 自己 的 生日 都 忘 了。|Anh ấy lại quên cả sinh nhật mình.|他连自己的生日竟然都忘了
+O 既然 开始 了， 就 不 要 放弃。|Đã bắt đầu thì đừng bỏ cuộc.
+S 2,4,6
+H 已|Ba nét, đừng lẫn với 己: nét của 已 khép nửa chừng.
+H 百|一 trên 白.
+H 开|Bốn nét.

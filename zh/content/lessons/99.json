@@ -1,0 +1,329 @@
+{
+ "id": "99",
+ "level": 4,
+ "title": "暂时休息，不是放弃",
+ "titlePy": "zàn shí xiū xi bú shì fàng qì",
+ "titleVi": "Kể lại một chặng đường",
+ "goal": "Nối các câu thành câu chuyện: thế là, sau cùng, hơn nữa.",
+ "scene": "Lan kể với thầy Trương vì sao suýt nghỉ học.",
+ "cast": {
+  "A": {
+   "name": "Thầy Trương",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "听说你暂停学习了一段时间，现在怎么样？",
+   "py": "tīng shuō nǐ zàn tíng xué xí le yí duàn shí jiān xiàn zài zěn me yàng",
+   "vi": "Nghe nói em tạm dừng học một thời gian, giờ thế nào rồi?"
+  },
+  {
+   "who": "B",
+   "zh": "当时我病了，加上工作忙，于是暂时休息了两个月。",
+   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng gè yuè",
+   "vi": "Hồi đó em ốm, cộng thêm việc bận, thế là tạm nghỉ hai tháng."
+  },
+  {
+   "who": "A",
+   "zh": "后来怎么又开始了？",
+   "py": "hòu lái zěn me yòu kāi shǐ le",
+   "vi": "Sau sao lại bắt đầu lại?"
+  },
+  {
+   "who": "B",
+   "zh": "等到身体好了，我再次打开课本，并且每天只学十分钟。",
+   "py": "děng dào shēn tǐ hǎo le wǒ zài cì dǎ kāi kè běn bìng qiě měi tiān zhǐ xué shí fēn zhōng",
+   "vi": "Đợi khoẻ rồi em lại mở sách, hơn nữa mỗi ngày chỉ học mười phút."
+  },
+  {
+   "who": "A",
+   "zh": "慢慢进入状态，最终就学好了。这种习惯给了你很大的帮助。",
+   "py": "màn màn jìn rù zhuàng tài zuì zhōng jiù xué hǎo le zhè zhǒng xí guàn gěi le nǐ hěn dà de bāng zhù",
+   "vi": "Dần dần vào guồng, rốt cuộc cũng học giỏi. Thói quen ấy giúp em nhiều lắm."
+  },
+  {
+   "who": "B",
+   "zh": "是啊，我的水平大大提高了。考试的事，以后再说！",
+   "py": "shì a wǒ de shuǐ píng dà dà tí gāo le kǎo shì de shì yǐ hòu zài shuō",
+   "vi": "Vâng, trình độ em tăng hẳn. Còn chuyện thi cử, để sau hẵng hay!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "暂时",
+   "py": "zàn shí",
+   "hv": "tạm thời",
+   "vi": "tạm thời",
+   "ex": {
+    "zh": "这个问题暂时没有办法解决。",
+    "py": "zhè gè wèn tí zàn shí méi yǒu bàn fǎ jiě jué",
+    "vi": "Vấn đề này tạm thời chưa có cách giải quyết."
+   }
+  },
+  {
+   "zh": "暂停",
+   "py": "zàn tíng",
+   "hv": "tạm đình",
+   "vi": "tạm dừng",
+   "ex": {
+    "zh": "比赛暂停五分钟。",
+    "py": "bǐ sài zàn tíng wǔ fēn zhōng",
+    "vi": "Trận đấu tạm dừng năm phút."
+   }
+  },
+  {
+   "zh": "加上",
+   "py": "jiā shàng",
+   "hv": "gia thượng",
+   "vi": "cộng thêm",
+   "ex": {
+    "zh": "房租加上水电，一共三千。",
+    "py": "fáng zū jiā shàng shuǐ diàn yí gòng sān qiān",
+    "vi": "Tiền nhà cộng điện nước tổng cộng ba nghìn."
+   }
+  },
+  {
+   "zh": "于是",
+   "py": "yú shì",
+   "hv": "vu thị",
+   "vi": "thế là",
+   "ex": {
+    "zh": "没有车了，于是我们走回家。",
+    "py": "méi yǒu chē le yú shì wǒ men zǒu huí jiā",
+    "vi": "Hết xe, thế là chúng tôi đi bộ về nhà."
+   }
+  },
+  {
+   "zh": "等到",
+   "py": "děng dào",
+   "hv": "đẳng đáo",
+   "vi": "đợi đến khi",
+   "ex": {
+    "zh": "等到放假，我们就去旅行。",
+    "py": "děng dào fàng jià wǒ men jiù qù lǚ xíng",
+    "vi": "Đợi đến lúc nghỉ, mình đi du lịch."
+   }
+  },
+  {
+   "zh": "再次",
+   "py": "zài cì",
+   "hv": "tái thứ",
+   "vi": "lần nữa",
+   "ex": {
+    "zh": "欢迎再次来北京！",
+    "py": "huān yíng zài cì lái běi jīng",
+    "vi": "Chào mừng lại đến Bắc Kinh!"
+   }
+  },
+  {
+   "zh": "再说",
+   "py": "zài shuō",
+   "hv": "tái thuyết",
+   "vi": "để sau hẵng hay; vả lại",
+   "ex": {
+    "zh": "吃完饭再说吧。",
+    "py": "chī wán fàn zài shuō ba",
+    "vi": "Ăn xong rồi tính."
+   }
+  },
+  {
+   "zh": "并且",
+   "py": "bìng qiě",
+   "hv": "tịnh thả",
+   "vi": "hơn nữa, đồng thời",
+   "ex": {
+    "zh": "他会说汉语，并且说得很好。",
+    "py": "tā huì shuō hàn yǔ bìng qiě shuō de hěn hǎo",
+    "vi": "Anh ấy biết tiếng Trung, hơn nữa còn nói rất giỏi."
+   }
+  },
+  {
+   "zh": "并",
+   "py": "bìng",
+   "hv": "tịnh",
+   "vi": "và (nối động từ); hoàn toàn (không)",
+   "ex": {
+    "zh": "事情并不简单。",
+    "py": "shì qing bìng bù jiǎn dān",
+    "vi": "Sự việc hoàn toàn không đơn giản."
+   }
+  },
+  {
+   "zh": "进入",
+   "py": "jìn rù",
+   "hv": "tiến nhập",
+   "vi": "đi vào, bước vào",
+   "ex": {
+    "zh": "我们进入了大学。",
+    "py": "wǒ men jìn rù le dà xué",
+    "vi": "Chúng tôi bước vào đại học."
+   }
+  },
+  {
+   "zh": "最终",
+   "py": "zuì zhōng",
+   "hv": "tối chung",
+   "vi": "cuối cùng",
+   "ex": {
+    "zh": "他最终同意了。",
+    "py": "tā zuì zhōng tóng yì le",
+    "vi": "Cuối cùng anh ấy đồng ý."
+   }
+  },
+  {
+   "zh": "大大",
+   "py": "dà dà",
+   "hv": "đại đại",
+   "vi": "(tăng, giảm) mạnh, nhiều",
+   "ex": {
+    "zh": "价格大大降低了。",
+    "py": "jià gé dà dà jiàng dī le",
+    "vi": "Giá giảm mạnh."
+   }
+  },
+  {
+   "zh": "到来",
+   "py": "dào lái",
+   "hv": "đáo lai",
+   "vi": "đến, tới (thời khắc)",
+   "ex": {
+    "zh": "欢迎大家的到来！",
+    "py": "huān yíng dà jiā de dào lái",
+    "vi": "Chào mừng mọi người đã đến!"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "状态",
+   "py": "zhuàng tài",
+   "hv": "trạng thái",
+   "vi": "trạng thái"
+  },
+  {
+   "zh": "水电",
+   "py": "shuǐ diàn",
+   "hv": "thuỷ điện",
+   "vi": "điện nước"
+  }
+ ],
+ "grammar": {
+  "title": "于是, 并且, 并不",
+  "body": [
+   "**A，于是 B** = A, thế là B: việc sau nảy ra từ việc trước, dùng khi kể chuyện. 所以 chỉ quan hệ nhân quả.",
+   "**并 + 不 / 没** = hoàn toàn không như người ta tưởng: 他**并没**生气. **并且** nối hai việc cùng tầng, như 而且."
+  ],
+  "examples": [
+   {
+    "zh": "雨停了，于是我们出去散步。",
+    "py": "yǔ tíng le yú shì wǒ men chū qù sàn bù",
+    "vi": "Mưa tạnh, thế là chúng tôi ra ngoài đi dạo."
+   },
+   {
+    "zh": "他并不讨厌你。",
+    "py": "tā bìng bù tǎo yàn nǐ",
+    "vi": "Anh ấy hoàn toàn không ghét bạn."
+   },
+   {
+    "zh": "我暂时住在朋友家。",
+    "py": "wǒ zàn shí zhù zài péng you jiā",
+    "vi": "Tôi tạm ở nhà bạn."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "大家都累了，___我们停下来休息。",
+    "options": [
+     "于是",
+     "由于",
+     "否则"
+    ],
+    "answer": "于是",
+    "vi": "Mọi người đều mệt, thế là chúng tôi dừng lại nghỉ."
+   },
+   {
+    "q": "你误会了，我___没生气。",
+    "options": [
+     "并",
+     "太",
+     "最"
+    ],
+    "answer": "并",
+    "vi": "Bạn hiểu lầm rồi, tôi đâu có giận."
+   },
+   {
+    "q": "这件事不急，明天___。",
+    "options": [
+     "再说",
+     "再次",
+     "再见"
+    ],
+    "answer": "再说",
+    "vi": "Việc này không vội, mai hẵng hay."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "等到",
+    "春天，",
+    "花",
+    "就",
+    "开",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Đợi đến mùa xuân là hoa nở."
+  },
+  {
+   "parts": [
+    "这",
+    "件",
+    "事",
+    "并",
+    "不",
+    "复杂"
+   ],
+   "end": "。",
+   "vi": "Việc này hoàn toàn không phức tạp."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "当时我病了，加上工作忙，于是暂时休息了两个月。",
+   "py": "dāng shí wǒ bìng le jiā shàng gōng zuò máng yú shì zàn shí xiū xi le liǎng gè yuè",
+   "vi": "Hồi đó em ốm, cộng thêm việc bận, thế là tạm nghỉ hai tháng."
+  },
+  {
+   "zh": "等到身体好了，我再次打开课本，并且每天只学十分钟。",
+   "py": "děng dào shēn tǐ hǎo le wǒ zài cì dǎ kāi kè běn bìng qiě měi tiān zhǐ xué shí fēn zhōng",
+   "vi": "Đợi khoẻ rồi em lại mở sách, hơn nữa mỗi ngày chỉ học mười phút."
+  },
+  {
+   "zh": "是啊，我的水平大大提高了。考试的事，以后再说！",
+   "py": "shì a wǒ de shuǐ píng dà dà tí gāo le kǎo shì de shì yǐ hòu zài shuō",
+   "vi": "Vâng, trình độ em tăng hẳn. Còn chuyện thi cử, để sau hẵng hay!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "并",
+   "hint": "Sáu nét, hai chấm trên, dưới giống 开."
+  },
+  {
+   "zh": "于",
+   "hint": "Ba nét."
+  },
+  {
+   "zh": "再",
+   "hint": "Sáu nét, nét ngang dưới dài nhất."
+  }
+ ]
+}

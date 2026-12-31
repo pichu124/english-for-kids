@@ -1,0 +1,508 @@
+{
+ "id": "68",
+ "level": 4,
+ "title": "这个任务能按时完成吗？",
+ "titlePy": "zhè gè rèn wu néng àn shí wán chéng ma",
+ "titleVi": "Việc văn phòng",
+ "goal": "Giao việc, nhắc hạn và báo hoãn.",
+ "scene": "Giám đốc giao việc cho Lan trước chuyến công tác.",
+ "cast": {
+  "A": {
+   "name": "Giám đốc",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我明天要出差，这些材料请你整理一下。",
+   "py": "wǒ míng tiān yào chū chāi zhè xiē cái liào qǐng nǐ zhěng lǐ yí xià",
+   "vi": "Mai anh đi công tác, chỗ tài liệu này em sắp xếp giúp anh."
+  },
+  {
+   "who": "B",
+   "zh": "好的。要打印几份？",
+   "py": "hǎo de yào dǎ yìn jǐ fèn",
+   "vi": "Vâng. Cần in mấy bản ạ?"
+  },
+  {
+   "who": "A",
+   "zh": "打印十份，再复印一下这份文件。",
+   "py": "dǎ yìn shí fèn zài fù yìn yí xià zhè fèn wén jiàn",
+   "vi": "In mười bản, rồi photo tập này nữa."
+  },
+  {
+   "who": "B",
+   "zh": "星期五以前能不能按时完成，我有点儿担心。",
+   "py": "xīng qī wǔ yǐ qián néng bù néng àn shí wán chéng wǒ yǒu diǎn r dān xīn",
+   "vi": "Trước thứ sáu có kịp hạn không, em hơi lo."
+  },
+  {
+   "who": "A",
+   "zh": "别急，我已经通知各部门，会议推迟到下周一了。",
+   "py": "bié jí wǒ yǐ jīng tōng zhī gè bù mén huì yì tuī chí dào xià zhōu yì le",
+   "vi": "Đừng vội, anh đã báo các phòng, họp lùi sang thứ hai tuần sau rồi."
+  },
+  {
+   "who": "B",
+   "zh": "太好了，不用加班了！到时候我会提醒大家准时参加。",
+   "py": "tài hǎo le bú yòng jiā bān le dào shí hou wǒ huì tí xǐng dà jiā zhǔn shí cān jiā",
+   "vi": "Tốt quá, khỏi phải tăng ca! Đến hôm đó em sẽ nhắc mọi người dự đúng giờ."
+  }
+ ],
+ "words": [
+  {
+   "zh": "加班",
+   "py": "jiā bān",
+   "hv": "gia ban",
+   "vi": "tăng ca, làm thêm giờ",
+   "ex": {
+    "zh": "他昨天加班到十点。",
+    "py": "tā zuó tiān jiā bān dào shí diǎn",
+    "vi": "Hôm qua anh ấy tăng ca đến mười giờ."
+   }
+  },
+  {
+   "zh": "出差",
+   "py": "chū chāi",
+   "hv": "xuất sai",
+   "vi": "đi công tác",
+   "ex": {
+    "zh": "经理去北京出差了。",
+    "py": "jīng lǐ qù běi jīng chū chāi le",
+    "vi": "Giám đốc đi Bắc Kinh công tác rồi."
+   }
+  },
+  {
+   "zh": "打印",
+   "py": "dǎ yìn",
+   "hv": "đả ấn",
+   "vi": "in",
+   "ex": {
+    "zh": "帮我打印一下。",
+    "py": "bāng wǒ dǎ yìn yí xià",
+    "vi": "In giúp tôi với."
+   }
+  },
+  {
+   "zh": "打印机",
+   "py": "dǎ yìn jī",
+   "hv": "đả ấn cơ",
+   "vi": "máy in",
+   "ex": {
+    "zh": "打印机没纸了。",
+    "py": "dǎ yìn jī méi zhǐ le",
+    "vi": "Máy in hết giấy rồi."
+   }
+  },
+  {
+   "zh": "复印",
+   "py": "fù yìn",
+   "hv": "phục ấn",
+   "vi": "photocopy",
+   "ex": {
+    "zh": "请复印两份。",
+    "py": "qǐng fù yìn liǎng fèn",
+    "vi": "Xin photo hai bản."
+   }
+  },
+  {
+   "zh": "材料",
+   "py": "cái liào",
+   "hv": "tài liệu",
+   "vi": "tài liệu; vật liệu",
+   "ex": {
+    "zh": "会议材料准备好了。",
+    "py": "huì yì cái liào zhǔn bèi hǎo le",
+    "vi": "Tài liệu họp chuẩn bị xong rồi."
+   }
+  },
+  {
+   "zh": "资料",
+   "py": "zī liào",
+   "hv": "tư liệu",
+   "vi": "tư liệu",
+   "ex": {
+    "zh": "我在网上查资料。",
+    "py": "wǒ zài wǎng shàng chá zī liào",
+    "vi": "Tôi tra tư liệu trên mạng."
+   }
+  },
+  {
+   "zh": "文件",
+   "py": "wén jiàn",
+   "hv": "văn kiện",
+   "vi": "văn bản, tệp",
+   "ex": {
+    "zh": "我把文件发给你了。",
+    "py": "wǒ bǎ wén jiàn fā gěi nǐ le",
+    "vi": "Tôi gửi tệp cho bạn rồi."
+   }
+  },
+  {
+   "zh": "整理",
+   "py": "zhěng lǐ",
+   "hv": "chỉnh lý",
+   "vi": "sắp xếp, thu dọn",
+   "ex": {
+    "zh": "我在整理房间。",
+    "py": "wǒ zài zhěng lǐ fáng jiān",
+    "vi": "Tôi đang thu dọn phòng."
+   }
+  },
+  {
+   "zh": "任务",
+   "py": "rèn wu",
+   "hv": "nhiệm vụ",
+   "vi": "nhiệm vụ",
+   "ex": {
+    "zh": "今天的任务完成了。",
+    "py": "jīn tiān de rèn wu wán chéng le",
+    "vi": "Nhiệm vụ hôm nay xong rồi."
+   }
+  },
+  {
+   "zh": "计划",
+   "py": "jì huà",
+   "hv": "kế hoạch",
+   "vi": "kế hoạch",
+   "ex": {
+    "zh": "你周末有什么计划？",
+    "py": "nǐ zhōu mò yǒu shén me jì huà",
+    "vi": "Cuối tuần bạn có kế hoạch gì?"
+   }
+  },
+  {
+   "zh": "安排",
+   "py": "ān pái",
+   "hv": "an bài",
+   "vi": "sắp xếp (lịch, người)",
+   "ex": {
+    "zh": "时间我来安排。",
+    "py": "shí jiān wǒ lái ān pái",
+    "vi": "Thời gian để tôi sắp xếp."
+   }
+  },
+  {
+   "zh": "按时",
+   "py": "àn shí",
+   "hv": "án thời",
+   "vi": "đúng hạn",
+   "ex": {
+    "zh": "请按时吃药。",
+    "py": "qǐng àn shí chī yào",
+    "vi": "Hãy uống thuốc đúng giờ."
+   }
+  },
+  {
+   "zh": "准时",
+   "py": "zhǔn shí",
+   "hv": "chuẩn thời",
+   "vi": "đúng giờ",
+   "ex": {
+    "zh": "火车准时出发了。",
+    "py": "huǒ chē zhǔn shí chū fā le",
+    "vi": "Tàu khởi hành đúng giờ."
+   }
+  },
+  {
+   "zh": "及时",
+   "py": "jí shí",
+   "hv": "cập thời",
+   "vi": "kịp thời",
+   "ex": {
+    "zh": "你来得很及时。",
+    "py": "nǐ lái de hěn jí shí",
+    "vi": "Bạn đến rất kịp thời."
+   }
+  },
+  {
+   "zh": "推迟",
+   "py": "tuī chí",
+   "hv": "suy trì",
+   "vi": "lùi lại, hoãn",
+   "ex": {
+    "zh": "比赛推迟了一天。",
+    "py": "bǐ sài tuī chí le yì tiān",
+    "vi": "Trận đấu lùi lại một ngày."
+   }
+  },
+  {
+   "zh": "推",
+   "py": "tuī",
+   "hv": "thôi",
+   "vi": "đẩy",
+   "ex": {
+    "zh": "请推门。",
+    "py": "qǐng tuī mén",
+    "vi": "Xin đẩy cửa."
+   }
+  },
+  {
+   "zh": "提醒",
+   "py": "tí xǐng",
+   "hv": "đề tỉnh",
+   "vi": "nhắc nhở",
+   "ex": {
+    "zh": "谢谢你提醒我。",
+    "py": "xiè xie nǐ tí xǐng wǒ",
+    "vi": "Cảm ơn bạn đã nhắc tôi."
+   }
+  },
+  {
+   "zh": "办公",
+   "py": "bàn gōng",
+   "hv": "biện công",
+   "vi": "làm việc văn phòng",
+   "ex": {
+    "zh": "他在家办公。",
+    "py": "tā zài jiā bàn gōng",
+    "vi": "Anh ấy làm việc ở nhà."
+   }
+  },
+  {
+   "zh": "办理",
+   "py": "bàn lǐ",
+   "hv": "biện lý",
+   "vi": "làm (thủ tục)",
+   "ex": {
+    "zh": "在这儿办理入住。",
+    "py": "zài zhè r bàn lǐ rù zhù",
+    "vi": "Làm thủ tục nhận phòng ở đây."
+   }
+  },
+  {
+   "zh": "办事",
+   "py": "bàn shì",
+   "hv": "biện sự",
+   "vi": "giải quyết việc",
+   "ex": {
+    "zh": "他去银行办事了。",
+    "py": "tā qù yín háng bàn shì le",
+    "vi": "Anh ấy ra ngân hàng có việc."
+   }
+  },
+  {
+   "zh": "讨论",
+   "py": "tǎo lùn",
+   "hv": "thảo luận",
+   "vi": "thảo luận",
+   "ex": {
+    "zh": "我们讨论一下这个问题。",
+    "py": "wǒ men tǎo lùn yí xià zhè gè wèn tí",
+    "vi": "Chúng ta thảo luận vấn đề này một chút."
+   }
+  },
+  {
+   "zh": "意见",
+   "py": "yì jiàn",
+   "hv": "ý kiến",
+   "vi": "ý kiến",
+   "ex": {
+    "zh": "你有什么意见？",
+    "py": "nǐ yǒu shén me yì jiàn",
+    "vi": "Bạn có ý kiến gì?"
+   },
+   "note": "对…有意见 = không hài lòng với ai, chứ không chỉ là \"có ý kiến\"."
+  },
+  {
+   "zh": "通知",
+   "py": "tōng zhī",
+   "hv": "thông tri",
+   "vi": "thông báo",
+   "ex": {
+    "zh": "学校通知明天放假。",
+    "py": "xué xiào tōng zhī míng tiān fàng jià",
+    "vi": "Trường báo mai nghỉ."
+   }
+  },
+  {
+   "zh": "同时",
+   "py": "tóng shí",
+   "hv": "đồng thời",
+   "vi": "đồng thời, cùng lúc",
+   "ex": {
+    "zh": "他们同时到了。",
+    "py": "tā men tóng shí dào le",
+    "vi": "Họ đến cùng lúc."
+   }
+  },
+  {
+   "zh": "单位",
+   "py": "dān wèi",
+   "hv": "đơn vị",
+   "vi": "cơ quan; đơn vị",
+   "ex": {
+    "zh": "你在哪个单位工作？",
+    "py": "nǐ zài nǎ gè dān wèi gōng zuò",
+    "vi": "Bạn làm ở cơ quan nào?"
+   }
+  },
+  {
+   "zh": "部门",
+   "py": "bù mén",
+   "hv": "bộ môn",
+   "vi": "phòng ban",
+   "ex": {
+    "zh": "你在哪个部门？",
+    "py": "nǐ zài nǎ gè bù mén",
+    "vi": "Bạn ở phòng ban nào?"
+   }
+  },
+  {
+   "zh": "部",
+   "py": "bù",
+   "hv": "bộ",
+   "vi": "bộ, phần; bộ (phim)",
+   "ex": {
+    "zh": "这部电影很好看。",
+    "py": "zhè bù diàn yǐng hěn hǎo kàn",
+    "vi": "Bộ phim này rất hay."
+   }
+  },
+  {
+   "zh": "各",
+   "py": "gè",
+   "hv": "các",
+   "vi": "các, mỗi",
+   "ex": {
+    "zh": "各部门都来了。",
+    "py": "gè bù mén dōu lái le",
+    "vi": "Các phòng ban đều đến."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "交",
+   "py": "jiāo",
+   "hv": "giao",
+   "vi": "nộp"
+  },
+  {
+   "zh": "入住",
+   "py": "rù zhù",
+   "hv": "nhập trú",
+   "vi": "nhận phòng"
+  }
+ ],
+ "grammar": {
+  "title": "Ba kiểu \"đúng giờ\": 按时, 准时, 及时",
+  "body": [
+   "**按时**: làm trong hạn đã định, 按时吃药, 按时完成. **准时**: đúng từng phút, 飞机准时起飞.",
+   "**及时**: kịp lúc cần, không có giờ hẹn trước, 医生来得很及时. **推迟 + 到 + lúc nào** = lùi đến lúc nào."
+  ],
+  "examples": [
+   {
+    "zh": "作业要按时交给老师。",
+    "py": "zuò yè yào àn shí jiāo gěi lǎo shī",
+    "vi": "Bài tập phải nộp thầy đúng hạn."
+   },
+   {
+    "zh": "会议九点准时开始。",
+    "py": "huì yì jiǔ diǎn zhǔn shí kāi shǐ",
+    "vi": "Cuộc họp bắt đầu đúng chín giờ."
+   },
+   {
+    "zh": "医生及时到了。",
+    "py": "yī shēng jí shí dào le",
+    "vi": "Bác sĩ đã đến kịp thời."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "医生说要___吃药。",
+    "options": [
+     "按时",
+     "及时",
+     "同时"
+    ],
+    "answer": "按时",
+    "vi": "Bác sĩ bảo phải uống thuốc đúng giờ."
+   },
+   {
+    "q": "会议___到明天上午了。",
+    "options": [
+     "推迟",
+     "迟到",
+     "提前"
+    ],
+    "answer": "推迟",
+    "vi": "Cuộc họp lùi đến sáng mai."
+   },
+   {
+    "q": "\"Cơ quan bạn làm\" là từ nào?",
+    "options": [
+     "单位",
+     "材料",
+     "意见"
+    ],
+    "answer": "单位",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "请",
+    "你",
+    "把",
+    "文件",
+    "打印",
+    "两",
+    "份"
+   ],
+   "end": "。",
+   "vi": "Bạn in tập này hai bản nhé."
+  },
+  {
+   "parts": [
+    "比赛",
+    "推迟",
+    "到",
+    "下",
+    "个",
+    "星期",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Trận đấu lùi sang tuần sau rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我明天要出差，这些材料请你整理一下。",
+   "py": "wǒ míng tiān yào chū chāi zhè xiē cái liào qǐng nǐ zhěng lǐ yí xià",
+   "vi": "Mai anh đi công tác, chỗ tài liệu này em sắp xếp giúp anh."
+  },
+  {
+   "zh": "星期五以前能不能按时完成，我有点儿担心。",
+   "py": "xīng qī wǔ yǐ qián néng bù néng àn shí wán chéng wǒ yǒu diǎn r dān xīn",
+   "vi": "Trước thứ sáu có kịp hạn không, em hơi lo."
+  },
+  {
+   "zh": "太好了，不用加班了！到时候我会提醒大家准时参加。",
+   "py": "tài hǎo le bú yòng jiā bān le dào shí hou wǒ huì tí xǐng dà jiā zhǔn shí cān jiā",
+   "vi": "Tốt quá, khỏi phải tăng ca! Đến hôm đó em sẽ nhắc mọi người dự đúng giờ."
+  }
+ ],
+ "write": [
+  {
+   "zh": "各",
+   "hint": "夂 trên 口."
+  },
+  {
+   "zh": "印",
+   "hint": "Năm nét, bên phải là 卩."
+  },
+  {
+   "zh": "计",
+   "hint": "Bộ lời nói 讠 và 十: đếm thành tiếng."
+  }
+ ]
+}

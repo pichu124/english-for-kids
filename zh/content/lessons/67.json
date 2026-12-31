@@ -1,0 +1,542 @@
+{
+ "id": "67",
+ "level": 4,
+ "title": "你有什么工作经验？",
+ "titlePy": "nǐ yǒu shén me gōng zuò jīng yàn",
+ "titleVi": "Phỏng vấn xin việc",
+ "goal": "Giới thiệu bằng cấp, kinh nghiệm và hỏi lương.",
+ "scene": "Lan đi phỏng vấn ở một công ty.",
+ "cast": {
+  "A": {
+   "name": "Giám đốc",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好，请先填写这张表格。你为什么来应聘？",
+   "py": "nǐ hǎo qǐng xiān tián xiě zhè zhāng biǎo gé nǐ wèi shén me lái yìng pìn",
+   "vi": "Chào em, em điền vào mẫu này trước nhé. Vì sao em đến ứng tuyển?"
+  },
+  {
+   "who": "B",
+   "zh": "我看到了招聘信息，觉得自己的专业很适合。",
+   "py": "wǒ kàn dào le zhāo pìn xìn xī jué de zì jǐ de zhuān yè hěn shì hé",
+   "vi": "Em thấy tin tuyển dụng, thấy chuyên ngành của mình rất hợp ạ."
+  },
+  {
+   "who": "A",
+   "zh": "你的专业不错，条件符合。有工作经验吗？",
+   "py": "nǐ de zhuān yè bú cuò tiáo jiàn fú hé yǒu gōng zuò jīng yàn ma",
+   "vi": "Chuyên ngành của em tốt đấy, đủ điều kiện. Em có kinh nghiệm chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "有，我在一家旅游公司负责介绍路线，做了两年。",
+   "py": "yǒu wǒ zài yì jiā lǚ yóu gōng sī fù zé jiè shào lù xiàn zuò le liǎng nián",
+   "vi": "Có ạ, em phụ trách giới thiệu tuyến ở một công ty du lịch, làm hai năm."
+  },
+  {
+   "who": "A",
+   "zh": "我们的工作压力很大，你能适应吗？",
+   "py": "wǒ men de gōng zuò yā lì hěn dà nǐ néng shì yìng ma",
+   "vi": "Công việc bên anh áp lực lắm, em thích nghi được không?"
+  },
+  {
+   "who": "B",
+   "zh": "没问题。请问工资是多少？有奖金吗？",
+   "py": "méi wèn tí qǐng wèn gōng zī shì duō shao yǒu jiǎng jīn ma",
+   "vi": "Không vấn đề gì ạ. Cho em hỏi lương bao nhiêu? Có thưởng không ạ?"
+  },
+  {
+   "who": "A",
+   "zh": "第一年八千。要是做得好，年底有奖金。",
+   "py": "dì yī nián bā qiān yào shi zuò de hǎo nián dǐ yǒu jiǎng jīn",
+   "vi": "Năm đầu tám nghìn. Nếu làm tốt, cuối năm có thưởng."
+  }
+ ],
+ "words": [
+  {
+   "zh": "招聘",
+   "py": "zhāo pìn",
+   "hv": "chiêu sính",
+   "vi": "tuyển dụng",
+   "ex": {
+    "zh": "我们公司正在招聘。",
+    "py": "wǒ men gōng sī zhèng zài zhāo pìn",
+    "vi": "Công ty chúng tôi đang tuyển người."
+   }
+  },
+  {
+   "zh": "应聘",
+   "py": "yìng pìn",
+   "hv": "ứng sính",
+   "vi": "ứng tuyển",
+   "ex": {
+    "zh": "来应聘的人很多。",
+    "py": "lái yìng pìn de rén hěn duō",
+    "vi": "Người đến ứng tuyển rất đông."
+   }
+  },
+  {
+   "zh": "面试",
+   "py": "miàn shì",
+   "hv": "diện thí",
+   "vi": "phỏng vấn",
+   "ex": {
+    "zh": "明天我有一个面试。",
+    "py": "míng tiān wǒ yǒu yí gè miàn shì",
+    "vi": "Mai tôi có buổi phỏng vấn."
+   }
+  },
+  {
+   "zh": "面对",
+   "py": "miàn duì",
+   "hv": "diện đối",
+   "vi": "đối mặt",
+   "ex": {
+    "zh": "我们要面对问题。",
+    "py": "wǒ men yào miàn duì wèn tí",
+    "vi": "Chúng ta phải đối mặt với vấn đề."
+   }
+  },
+  {
+   "zh": "专业",
+   "py": "zhuān yè",
+   "hv": "chuyên nghiệp",
+   "vi": "chuyên ngành; chuyên nghiệp",
+   "ex": {
+    "zh": "你是什么专业的？",
+    "py": "nǐ shì shén me zhuān yè de",
+    "vi": "Bạn học ngành gì?"
+   }
+  },
+  {
+   "zh": "经验",
+   "py": "jīng yàn",
+   "hv": "kinh nghiệm",
+   "vi": "kinh nghiệm",
+   "ex": {
+    "zh": "他很有经验。",
+    "py": "tā hěn yǒu jīng yàn",
+    "vi": "Anh ấy rất có kinh nghiệm."
+   }
+  },
+  {
+   "zh": "经历",
+   "py": "jīng lì",
+   "hv": "kinh lịch",
+   "vi": "trải nghiệm, trải qua",
+   "ex": {
+    "zh": "这是一次难忘的经历。",
+    "py": "zhè shì yí cì nán wàng de jīng lì",
+    "vi": "Đó là một trải nghiệm khó quên."
+   }
+  },
+  {
+   "zh": "工资",
+   "py": "gōng zī",
+   "hv": "công tư",
+   "vi": "tiền lương",
+   "ex": {
+    "zh": "今天发工资！",
+    "py": "jīn tiān fā gōng zī",
+    "vi": "Hôm nay phát lương!"
+   }
+  },
+  {
+   "zh": "收入",
+   "py": "shōu rù",
+   "hv": "thu nhập",
+   "vi": "thu nhập",
+   "ex": {
+    "zh": "他的收入不低。",
+    "py": "tā de shōu rù bù dī",
+    "vi": "Thu nhập của anh ấy không thấp."
+   }
+  },
+  {
+   "zh": "奖金",
+   "py": "jiǎng jīn",
+   "hv": "tưởng kim",
+   "vi": "tiền thưởng",
+   "ex": {
+    "zh": "你拿到奖金了吗？",
+    "py": "nǐ ná dào jiǎng jīn le ma",
+    "vi": "Bạn lĩnh thưởng chưa?"
+   }
+  },
+  {
+   "zh": "条件",
+   "py": "tiáo jiàn",
+   "hv": "điều kiện",
+   "vi": "điều kiện",
+   "ex": {
+    "zh": "那儿的生活条件很好。",
+    "py": "nà r de shēng huó tiáo jiàn hěn hǎo",
+    "vi": "Điều kiện sống ở đó rất tốt."
+   }
+  },
+  {
+   "zh": "符合",
+   "py": "fú hé",
+   "hv": "phù hợp",
+   "vi": "đúng với, đáp ứng",
+   "ex": {
+    "zh": "他符合我们的要求。",
+    "py": "tā fú hé wǒ men de yāo qiú",
+    "vi": "Anh ấy đáp ứng yêu cầu của chúng tôi."
+   }
+  },
+  {
+   "zh": "要是",
+   "py": "yào shi",
+   "hv": "yếu thị",
+   "vi": "nếu",
+   "ex": {
+    "zh": "要是下雨，我就不去。",
+    "py": "yào shi xià yǔ wǒ jiù bú qù",
+    "vi": "Nếu mưa thì tôi không đi."
+   }
+  },
+  {
+   "zh": "负责",
+   "py": "fù zé",
+   "hv": "phụ trách",
+   "vi": "phụ trách; có trách nhiệm",
+   "ex": {
+    "zh": "谁负责这件事？",
+    "py": "shéi fù zé zhè jiàn shì",
+    "vi": "Ai phụ trách việc này?"
+   }
+  },
+  {
+   "zh": "负责人",
+   "py": "fù zé rén",
+   "hv": "phụ trách nhân",
+   "vi": "người phụ trách"
+  },
+  {
+   "zh": "能力",
+   "py": "néng lì",
+   "hv": "năng lực",
+   "vi": "năng lực",
+   "ex": {
+    "zh": "他的工作能力很强。",
+    "py": "tā de gōng zuò néng lì hěn qiáng",
+    "vi": "Năng lực làm việc của anh ấy rất tốt."
+   }
+  },
+  {
+   "zh": "强",
+   "py": "qiáng",
+   "hv": "cường",
+   "vi": "mạnh, giỏi",
+   "ex": {
+    "zh": "风很强。",
+    "py": "fēng hěn qiáng",
+    "vi": "Gió rất mạnh."
+   }
+  },
+  {
+   "zh": "职业",
+   "py": "zhí yè",
+   "hv": "chức nghiệp",
+   "vi": "nghề nghiệp",
+   "ex": {
+    "zh": "你的职业是什么？",
+    "py": "nǐ de zhí yè shì shén me",
+    "vi": "Nghề của bạn là gì?"
+   }
+  },
+  {
+   "zh": "适合",
+   "py": "shì hé",
+   "hv": "thích hợp",
+   "vi": "hợp với",
+   "ex": {
+    "zh": "红色很适合你。",
+    "py": "hóng sè hěn shì hé nǐ",
+    "vi": "Màu đỏ rất hợp với bạn."
+   },
+   "note": "适合 là động từ, có tân ngữ: 适合你. 合适 là tính từ: 对你很合适."
+  },
+  {
+   "zh": "适应",
+   "py": "shì yìng",
+   "hv": "thích ứng",
+   "vi": "thích nghi",
+   "ex": {
+    "zh": "我适应了这里的天气。",
+    "py": "wǒ shì yìng le zhè lǐ de tiān qì",
+    "vi": "Tôi quen với thời tiết ở đây rồi."
+   }
+  },
+  {
+   "zh": "竞争",
+   "py": "jìng zhēng",
+   "hv": "cạnh tranh",
+   "vi": "cạnh tranh",
+   "ex": {
+    "zh": "现在竞争很大。",
+    "py": "xiàn zài jìng zhēng hěn dà",
+    "vi": "Bây giờ cạnh tranh lớn lắm."
+   }
+  },
+  {
+   "zh": "压力",
+   "py": "yā lì",
+   "hv": "áp lực",
+   "vi": "áp lực",
+   "ex": {
+    "zh": "他工作压力很大。",
+    "py": "tā gōng zuò yā lì hěn dà",
+    "vi": "Anh ấy áp lực công việc rất lớn."
+   }
+  },
+  {
+   "zh": "压",
+   "py": "yā",
+   "hv": "áp",
+   "vi": "đè, ép",
+   "ex": {
+    "zh": "书压在箱子下面。",
+    "py": "shū yā zài xiāng zi xià miàn",
+    "vi": "Sách bị đè dưới cái thùng."
+   }
+  },
+  {
+   "zh": "本科",
+   "py": "běn kē",
+   "hv": "bản khoa",
+   "vi": "bậc đại học",
+   "ex": {
+    "zh": "他本科学的是历史。",
+    "py": "tā běn kē xué de shì lì shǐ",
+    "vi": "Bậc đại học anh ấy học lịch sử."
+   }
+  },
+  {
+   "zh": "硕士",
+   "py": "shuò shì",
+   "hv": "thạc sĩ",
+   "vi": "thạc sĩ"
+  },
+  {
+   "zh": "博士",
+   "py": "bó shì",
+   "hv": "bác sĩ",
+   "vi": "tiến sĩ",
+   "ex": {
+    "zh": "她是数学博士。",
+    "py": "tā shì shù xué bó shì",
+    "vi": "Cô ấy là tiến sĩ toán."
+   },
+   "note": "Bẫy: 博士 đọc Hán Việt là \"bác sĩ\" nhưng nghĩa là tiến sĩ. Bác sĩ khám bệnh là 医生."
+  },
+  {
+   "zh": "填写",
+   "py": "tián xiě",
+   "hv": "điền tả",
+   "vi": "điền (vào mẫu)",
+   "ex": {
+    "zh": "请填写您的姓名。",
+    "py": "qǐng tián xiě nín de xìng míng",
+    "vi": "Xin điền họ tên."
+   }
+  },
+  {
+   "zh": "表格",
+   "py": "biǎo gé",
+   "hv": "biểu cách",
+   "vi": "biểu mẫu, bảng",
+   "ex": {
+    "zh": "这张表格怎么填？",
+    "py": "zhè zhāng biǎo gé zěn me tián",
+    "vi": "Mẫu này điền thế nào?"
+   }
+  },
+  {
+   "zh": "表",
+   "py": "biǎo",
+   "hv": "biểu",
+   "vi": "bảng, mẫu; đồng hồ",
+   "ex": {
+    "zh": "请先看这张表。",
+    "py": "qǐng xiān kàn zhè zhāng biǎo",
+    "vi": "Xin xem bảng này trước."
+   }
+  },
+  {
+   "zh": "成功",
+   "py": "chéng gōng",
+   "hv": "thành công",
+   "vi": "thành công",
+   "ex": {
+    "zh": "我们成功了！",
+    "py": "wǒ men chéng gōng le",
+    "vi": "Chúng ta thành công rồi!"
+   }
+  },
+  {
+   "zh": "年底",
+   "py": "nián dǐ",
+   "hv": "niên để",
+   "vi": "cuối năm",
+   "ex": {
+    "zh": "年底大家都很忙。",
+    "py": "nián dǐ dà jiā dōu hěn máng",
+    "vi": "Cuối năm ai cũng bận."
+   }
+  },
+  {
+   "zh": "信息",
+   "py": "xìn xī",
+   "hv": "tín tức",
+   "vi": "thông tin",
+   "ex": {
+    "zh": "网上有很多信息。",
+    "py": "wǎng shàng yǒu hěn duō xìn xī",
+    "vi": "Trên mạng có nhiều thông tin."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "路线",
+   "py": "lù xiàn",
+   "hv": "lộ tuyến",
+   "vi": "tuyến đường"
+  },
+  {
+   "zh": "填",
+   "py": "tián",
+   "hv": "điền",
+   "vi": "điền"
+  },
+  {
+   "zh": "难忘",
+   "py": "nán wàng",
+   "hv": "nan vong",
+   "vi": "khó quên"
+  }
+ ],
+ "grammar": {
+  "title": "要是…就…, và 适合 khác 合适",
+  "body": [
+   "**要是 A，(ai) 就 B** = nếu A thì B, giống 如果 nhưng khẩu ngữ hơn. 就 đứng sau chủ ngữ: 要是你忙，**我就**自己去.",
+   "**适合 + người/việc**: 这个工作**适合**我. **对 + người + 合适**: 这个工作**对**我很**合适**."
+  ],
+  "examples": [
+   {
+    "zh": "要是你忙，我就自己去。",
+    "py": "yào shi nǐ máng wǒ jiù zì jǐ qù",
+    "vi": "Nếu bạn bận thì tôi tự đi."
+   },
+   {
+    "zh": "这个专业很适合他。",
+    "py": "zhè gè zhuān yè hěn shì hé tā",
+    "vi": "Ngành này rất hợp với anh ấy."
+   },
+   {
+    "zh": "你对这份工作满意吗？",
+    "py": "nǐ duì zhè fèn gōng zuò mǎn yì ma",
+    "vi": "Bạn có hài lòng với công việc này không?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这件衣服很___你。",
+    "options": [
+     "适合",
+     "合适",
+     "符合"
+    ],
+    "answer": "适合",
+    "vi": "Cái áo này rất hợp với bạn."
+   },
+   {
+    "q": "___你不舒服，就早点儿回家。",
+    "options": [
+     "要是",
+     "虽然",
+     "因为"
+    ],
+    "answer": "要是",
+    "vi": "Nếu bạn khó chịu thì về sớm đi."
+   },
+   {
+    "q": "Muốn nói \"tiến sĩ\" thì dùng từ nào?",
+    "options": [
+     "博士",
+     "硕士",
+     "医生"
+    ],
+    "answer": "博士",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这个",
+    "工作",
+    "很",
+    "适合",
+    "你"
+   ],
+   "end": "。",
+   "vi": "Công việc này rất hợp với bạn."
+  },
+  {
+   "parts": [
+    "要是",
+    "下雨，",
+    "我们",
+    "就",
+    "不",
+    "去",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Nếu mưa thì chúng tôi không đi nữa."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我看到了招聘信息，觉得自己的专业很适合。",
+   "py": "wǒ kàn dào le zhāo pìn xìn xī jué de zì jǐ de zhuān yè hěn shì hé",
+   "vi": "Em thấy tin tuyển dụng, thấy chuyên ngành của mình rất hợp ạ."
+  },
+  {
+   "zh": "有，我在一家旅游公司负责介绍路线，做了两年。",
+   "py": "yǒu wǒ zài yì jiā lǚ yóu gōng sī fù zé jiè shào lù xiàn zuò le liǎng nián",
+   "vi": "Có ạ, em phụ trách giới thiệu tuyến ở một công ty du lịch, làm hai năm."
+  },
+  {
+   "zh": "没问题。请问工资是多少？有奖金吗？",
+   "py": "méi wèn tí qǐng wèn gōng zī shì duō shao yǒu jiǎng jīn ma",
+   "vi": "Không vấn đề gì ạ. Cho em hỏi lương bao nhiêu? Có thưởng không ạ?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "业",
+   "hint": "Năm nét, nét ngang dưới dài nhất."
+  },
+  {
+   "zh": "责",
+   "hint": "Phần trên giống 青, dưới là 贝."
+  },
+  {
+   "zh": "表",
+   "hint": "Tám nét, phần dưới lấy từ 衣."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "id": "93",
+ "level": 4,
+ "title": "不管多难，我都要试试",
+ "titlePy": "bù guǎn duō nán wǒ dōu yào shì shì",
+ "titleVi": "Vượt khó",
+ "goal": "Nói \"dù… vẫn…\", \"đã… thì…\" cho trôi chảy.",
+ "scene": "Vương Minh sắp leo núi dù trời xấu.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "天气这么差，你仍然要去爬山？",
+   "py": "tiān qì zhè me chà nǐ réng rán yào qù pá shān",
+   "vi": "Thời tiết xấu thế mà cậu vẫn đi leo núi à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，不管多难，我都要试试。",
+   "py": "duì bù guǎn duō nán wǒ dōu yào shì shì",
+   "vi": "Ừ, dù khó đến mấy tôi cũng phải thử."
+  },
+  {
+   "who": "A",
+   "zh": "尽管你身体好，可是一个人去还是危险。",
+   "py": "jǐn guǎn nǐ shēn tǐ hǎo kě shì yí gè rén qù hái shi wēi xiǎn",
+   "vi": "Mặc dù cậu khoẻ, nhưng đi một mình vẫn nguy hiểm."
+  },
+  {
+   "who": "B",
+   "zh": "既然你担心，就跟我一起去吧！",
+   "py": "jì rán nǐ dān xīn jiù gēn wǒ yì qǐ qù ba",
+   "vi": "Đã lo thì đi cùng tôi luôn đi!"
+  },
+  {
+   "who": "A",
+   "zh": "我？我是个怕累的人，却有你这样的朋友！",
+   "py": "wǒ wǒ shì gè pà lèi de rén què yǒu nǐ zhè yàng de péng you",
+   "vi": "Tôi á? Tôi là người ngại mệt, thế mà lại có đứa bạn như cậu!"
+  },
+  {
+   "who": "B",
+   "zh": "即使爬不到山顶，路上的风景也值得看。",
+   "py": "jí shǐ pá bú dào shān dǐng lù shang de fēng jǐng yě zhí de kàn",
+   "vi": "Cho dù không lên tới đỉnh thì phong cảnh dọc đường cũng đáng xem."
+  }
+ ],
+ "words": [
+  {
+   "zh": "即使",
+   "py": "jí shǐ",
+   "hv": "tức sử",
+   "vi": "cho dù",
+   "ex": {
+    "zh": "即使下雨，我也去。",
+    "py": "jí shǐ xià yǔ wǒ yě qù",
+    "vi": "Cho dù mưa tôi cũng đi."
+   }
+  },
+  {
+   "zh": "既然",
+   "py": "jì rán",
+   "hv": "ký nhiên",
+   "vi": "đã… thì",
+   "ex": {
+    "zh": "既然来了，就多玩几天。",
+    "py": "jì rán lái le jiù duō wán jǐ tiān",
+    "vi": "Đã đến rồi thì chơi thêm mấy hôm."
+   }
+  },
+  {
+   "zh": "尽管",
+   "py": "jǐn guǎn",
+   "hv": "tận quản",
+   "vi": "mặc dù; cứ việc",
+   "ex": {
+    "zh": "尽管很累，他还是来了。",
+    "py": "jǐn guǎn hěn lèi tā hái shi lái le",
+    "vi": "Mặc dù rất mệt, anh ấy vẫn đến."
+   }
+  },
+  {
+   "zh": "不管",
+   "py": "bù guǎn",
+   "hv": "bất quản",
+   "vi": "bất kể",
+   "ex": {
+    "zh": "不管谁来，我都欢迎。",
+    "py": "bù guǎn shéi lái wǒ dōu huān yíng",
+    "vi": "Bất kể ai đến tôi cũng hoan nghênh."
+   }
+  },
+  {
+   "zh": "无论",
+   "py": "wú lùn",
+   "hv": "vô luận",
+   "vi": "bất kể (trang trọng)",
+   "ex": {
+    "zh": "无论多忙，他都锻炼。",
+    "py": "wú lùn duō máng tā dōu duàn liàn",
+    "vi": "Dù bận đến mấy anh ấy vẫn tập."
+   }
+  },
+  {
+   "zh": "不论",
+   "py": "bú lùn",
+   "hv": "bất luận",
+   "vi": "bất luận",
+   "ex": {
+    "zh": "不论男女都可以报名。",
+    "py": "bú lùn nán nǚ dōu kě yǐ bào míng",
+    "vi": "Bất luận nam nữ đều đăng ký được."
+   }
+  },
+  {
+   "zh": "不得不",
+   "py": "bù dé bù",
+   "hv": "bất đắc bất",
+   "vi": "buộc phải",
+   "ex": {
+    "zh": "我不得不取消旅行。",
+    "py": "wǒ bù dé bù qǔ xiāo lǚ xíng",
+    "vi": "Tôi buộc phải huỷ chuyến đi."
+   }
+  },
+  {
+   "zh": "然而",
+   "py": "rán ér",
+   "hv": "nhiên nhi",
+   "vi": "thế nhưng (văn viết)",
+   "ex": {
+    "zh": "他很努力，然而还是失败了。",
+    "py": "tā hěn nǔ lì rán ér hái shi shī bài le",
+    "vi": "Anh ấy rất cố gắng, thế nhưng vẫn thất bại."
+   }
+  },
+  {
+   "zh": "而",
+   "py": "ér",
+   "hv": "nhi",
+   "vi": "mà, còn",
+   "ex": {
+    "zh": "我喜欢茶，而他喜欢咖啡。",
+    "py": "wǒ xǐ huan chá ér tā xǐ huan kā fēi",
+    "vi": "Tôi thích trà, còn anh ấy thích cà phê."
+   }
+  },
+  {
+   "zh": "却",
+   "py": "què",
+   "hv": "khước",
+   "vi": "lại, thế mà",
+   "ex": {
+    "zh": "外面很冷，屋子里却很暖和。",
+    "py": "wài miàn hěn lěng wū zi lǐ què hěn nuǎn huo",
+    "vi": "Ngoài trời lạnh mà trong nhà lại ấm."
+   }
+  },
+  {
+   "zh": "仍然",
+   "py": "réng rán",
+   "hv": "nhưng nhiên",
+   "vi": "vẫn",
+   "ex": {
+    "zh": "十年了，她仍然那么漂亮。",
+    "py": "shí nián le tā réng rán nà me piào liang",
+    "vi": "Mười năm rồi, cô ấy vẫn đẹp như thế."
+   }
+  },
+  {
+   "zh": "仍",
+   "py": "réng",
+   "hv": "nhưng",
+   "vi": "vẫn (văn viết)",
+   "ex": {
+    "zh": "雨仍在下。",
+    "py": "yǔ réng zài xià",
+    "vi": "Mưa vẫn đang rơi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "山顶",
+   "py": "shān dǐng",
+   "hv": "sơn đỉnh",
+   "vi": "đỉnh núi"
+  }
+ ],
+ "grammar": {
+  "title": "Bốn cặp nối của HSK 4",
+  "body": [
+   "**即使 A 也 B**: cho dù A (chưa chắc xảy ra) vẫn B. **尽管 A 可是 / 还是 B**: mặc dù A (chuyện có thật).",
+   "**不管 / 无论 + câu hỏi (谁, 多, 怎么, A 还是 B)，都 B**: bất kể. **既然 A 就 B**: đã A thì B. **却** đứng sau chủ ngữ: 他**却**没来."
+  ],
+  "examples": [
+   {
+    "zh": "即使失败，我也不后悔。",
+    "py": "jí shǐ shī bài wǒ yě bú hòu huǐ",
+    "vi": "Cho dù thất bại tôi cũng không hối hận."
+   },
+   {
+    "zh": "无论怎么说，他都不同意。",
+    "py": "wú lùn zěn me shuō tā dōu bù tóng yì",
+    "vi": "Nói thế nào anh ấy cũng không đồng ý."
+   },
+   {
+    "zh": "既然你不舒服，就回家休息吧。",
+    "py": "jì rán nǐ bù shū fu jiù huí jiā xiū xi ba",
+    "vi": "Đã không khoẻ thì về nghỉ đi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___多贵，我都要买。",
+    "options": [
+     "不管",
+     "虽然",
+     "既然"
+    ],
+    "answer": "不管",
+    "vi": "Dù đắt đến mấy tôi cũng mua."
+   },
+   {
+    "q": "___你知道了，我就不说了。",
+    "options": [
+     "既然",
+     "即使",
+     "无论"
+    ],
+    "answer": "既然",
+    "vi": "Bạn đã biết rồi thì tôi không nói nữa."
+   },
+   {
+    "q": "___明天下雪，我也要去。",
+    "options": [
+     "即使",
+     "既然",
+     "由于"
+    ],
+    "answer": "即使",
+    "vi": "Cho dù mai tuyết rơi tôi cũng đi."
+   },
+   {
+    "q": "大家都到了，他___没来。",
+    "options": [
+     "却",
+     "就",
+     "才"
+    ],
+    "answer": "却",
+    "vi": "Mọi người đến cả, anh ấy lại không đến."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "无论",
+    "多",
+    "忙，",
+    "他",
+    "都",
+    "每天",
+    "跑步"
+   ],
+   "end": "。",
+   "vi": "Dù bận mấy, ngày nào anh ấy cũng chạy bộ.",
+   "alt": [
+    "无论多忙，他每天都跑步",
+    "无论多忙，每天他都跑步",
+    "他无论多忙，每天都跑步",
+    "他无论多忙，都每天跑步"
+   ]
+  },
+  {
+   "parts": [
+    "既然",
+    "来",
+    "了，",
+    "就",
+    "坐",
+    "一会儿",
+    "吧"
+   ],
+   "end": "。",
+   "vi": "Đã đến rồi thì ngồi một lát đi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "对，不管多难，我都要试试。",
+   "py": "duì bù guǎn duō nán wǒ dōu yào shì shì",
+   "vi": "Ừ, dù khó đến mấy tôi cũng phải thử."
+  },
+  {
+   "zh": "既然你担心，就跟我一起去吧！",
+   "py": "jì rán nǐ dān xīn jiù gēn wǒ yì qǐ qù ba",
+   "vi": "Đã lo thì đi cùng tôi luôn đi!"
+  },
+  {
+   "zh": "即使爬不到山顶，路上的风景也值得看。",
+   "py": "jí shǐ pá bú dào shān dǐng lù shang de fēng jǐng yě zhí de kàn",
+   "vi": "Cho dù không lên tới đỉnh thì phong cảnh dọc đường cũng đáng xem."
+  }
+ ],
+ "write": [
+  {
+   "zh": "而",
+   "hint": "Sáu nét, giống cái lược."
+  },
+  {
+   "zh": "却",
+   "hint": "去 và 卩."
+  },
+  {
+   "zh": "即",
+   "hint": "艮 và 卩."
+  }
+ ]
+}

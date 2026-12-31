@@ -1,26 +1,26 @@
 /** Beside the lessons: short readings, role plays and typing. */
 import { h, shuffle, wait } from '../../src/lib/dom';
 import { cancelListening, recognitionSupported } from '../../src/shared/listen-core';
-import { readings as docs, situations, words, wordOf, type Reading, type Situation, type Word } from './content';
+import { readings as docs, situations, talks, words, wordOf, type Reading, type Situation, type Talk, type Word } from './content';
 import { fetchLines, hush, say } from './audio';
 import { speaker } from './lesson';
 import { finish, get } from './store';
 import { btn, han, hanzi, icon, iconBtn, listenBtns, quiz } from './ui';
 import { candidates, codeOf } from './typing';
 
-const frame = (app: HTMLElement, back: string, name: string) => {
-  const host = h('main', { class: 'step' }), bar = h('i', {});
-  app.replaceChildren(h('div', { class: 'top' }, h('a', { class: 'ibtn', href: back, 'aria-label': 'Thoát' }, icon('close')), h('div', { class: 'segs' }, h('span', { class: 'seg now' }, bar)), h('span', { class: 'stepname' }, name)), host);
-  return { host, part: (p: number) => bar.style.setProperty('--p', String(p)) };
+export const frame = (app: HTMLElement, back: string, name: string) => {
+  const host = h('main', { class: 'step' }), bar = h('i', {}), tag = h('span', { class: 'stepname' }, name);
+  app.replaceChildren(h('div', { class: 'top' }, h('a', { class: 'ibtn', href: back, 'aria-label': 'Thoát' }, icon('close')), h('div', { class: 'segs' }, h('span', { class: 'seg now' }, bar)), tag), host);
+  return { host, bar: tag, part: (p: number) => bar.style.setProperty('--p', String(p)) };
 };
-const head = (t: string, sub?: string) => h('header', { class: 'steph' }, h('h1', {}, t), sub ? h('p', {}, sub) : null);
-const helpers = (x: { extra?: Word[] }) => (x.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, x.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '');
+export const head = (t: string, sub?: string) => h('header', { class: 'steph' }, h('h1', {}, t), sub ? h('p', {}, sub) : null);
+export const helpers = (x: { extra?: Word[] }) => (x.extra ? h('details', { class: 'extra' }, h('summary', {}, 'Từ phụ trong bài'), h('ul', {}, x.extra.map((w) => h('li', {}, hanzi(w.zh, w.py), h('span', { class: 'vi' }, w.vi))))) : '');
 
-/** The list of readings (`doc`) or role plays (`noi`). */
-export function listScreen(kind: 'doc' | 'noi'): HTMLElement {
+/** The list of readings (`doc`), role plays (`noi`) or talks at natural speed (`nghe`). */
+export function listScreen(kind: 'doc' | 'noi' | 'nghe'): HTMLElement {
   const s = get();
-  const item = (x: Reading | Situation) => h('li', {}, h('a', { href: `#/${kind}/${x.id}`, class: 'item' }, h('span', { class: 'txt' }, han(x.title, 'mid'), h('strong', {}, x.titleVi), h('span', { class: 'sub' }, s.done[`bai-${x.after}`] ? 'Bạn đã học đủ từ' : `Đủ từ sau bài ${x.after}`)), s.done[x.id] ? h('span', { class: 'tick' }, 'Đã làm') : null));
-  return h('main', { class: 'step page' }, kind === 'doc' ? head('Đọc truyện ngắn', 'Từ bài tự giới thiệu vài câu đến truyện của người học HSK 3.') : head('Tình huống', 'Bạn đóng một vai, chọn câu hợp ý rồi nói thành tiếng.'), h('ul', { class: 'list' }, (kind === 'doc' ? docs : situations).map(item)));
+  const item = (x: Reading | Situation | Talk) => h('li', {}, h('a', { href: `#/${kind}/${x.id}`, class: 'item' }, h('span', { class: 'txt' }, 'title' in x ? han(x.title, 'mid') : null, h('strong', {}, x.titleVi), h('span', { class: 'sub' }, s.done[`bai-${x.after}`] ? 'Bạn đã học đủ từ' : `Đủ từ sau bài ${x.after}`)), s.done[x.id] ? h('span', { class: 'tick' }, 'Đã làm') : null));
+  return h('main', { class: 'step page' }, kind === 'doc' ? head('Đọc truyện ngắn', 'Từ bài tự giới thiệu vài câu đến truyện dài của người học HSK 4.') : kind === 'nghe' ? head('Nghe tốc độ thật', 'Những cuộc nói chuyện nhanh như ngoài đời. Nghe trước, xem lời sau.') : head('Tình huống', 'Bạn đóng một vai, chọn câu hợp ý rồi nói thành tiếng.'), h('ul', { class: 'list' }, (kind === 'doc' ? docs : kind === 'nghe' ? talks : situations).map(item)));
 }
 
 export function readingScreen(r: Reading, app: HTMLElement): void {

@@ -1,0 +1,498 @@
+{
+ "id": "90",
+ "level": 4,
+ "title": "洗衣机又不响了",
+ "titlePy": "xǐ yī jī yòu bù xiǎng le",
+ "titleVi": "Sửa đồ trong nhà",
+ "goal": "Tả đồ hỏng, nhờ thợ và cảm ơn.",
+ "scene": "Lan gọi thợ đến sửa máy giặt.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Thợ sửa",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "师傅，您总算来了！这台洗衣机出问题了，麻烦您看看。",
+   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kàn",
+   "vi": "Bác thợ, cuối cùng bác cũng đến! Cái máy giặt này có vấn đề, phiền bác xem giúp."
+  },
+  {
+   "who": "B",
+   "zh": "别急。灯亮不亮？转不转？",
+   "py": "bié jí dēng liàng bú liàng zhuàn bú zhuàn",
+   "vi": "Đừng vội. Đèn có sáng không? Có quay không?"
+  },
+  {
+   "who": "A",
+   "zh": "灯亮，但是不转，敲一敲才响一下。",
+   "py": "dēng liàng dàn shì bú zhuàn qiāo yì qiāo cái xiǎng yí xià",
+   "vi": "Đèn sáng nhưng không quay, gõ gõ mới kêu một cái."
+  },
+  {
+   "who": "B",
+   "zh": "哎呀，里面掉进了一把钥匙！我把它取出来。",
+   "py": "āi yā lǐ miàn diào jìn le yì bǎ yào shi wǒ bǎ tā qǔ chū lái",
+   "vi": "Ôi, bên trong rơi vào một cái chìa khoá! Để tôi lấy ra."
+  },
+  {
+   "who": "A",
+   "zh": "原来在这儿！我找了三天。需要换什么吗？",
+   "py": "yuán lái zài zhè r wǒ zhǎo le sān tiān xū yào huàn shén me ma",
+   "vi": "Hoá ra ở đây! Cháu tìm ba ngày rồi. Có phải thay gì không ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "不用，直接用吧。这儿有点儿乱，我帮你收拾一下。",
+   "py": "bú yòng zhí jiē yòng ba zhè r yǒu diǎn r luàn wǒ bāng nǐ shōu shi yí xià",
+   "vi": "Không, dùng luôn đi. Chỗ này hơi bừa, để tôi dọn giúp."
+  },
+  {
+   "who": "A",
+   "zh": "不用不用，我自己弄。辛苦您了！",
+   "py": "bú yòng bú yòng wǒ zì jǐ nòng xīn kǔ nín le",
+   "vi": "Thôi thôi ạ, để cháu tự làm. Bác vất vả quá!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "修",
+   "py": "xiū",
+   "hv": "tu",
+   "vi": "sửa",
+   "ex": {
+    "zh": "他会修电脑。",
+    "py": "tā huì xiū diàn nǎo",
+    "vi": "Anh ấy biết sửa máy tính."
+   }
+  },
+  {
+   "zh": "修理",
+   "py": "xiū lǐ",
+   "hv": "tu lý",
+   "vi": "sửa chữa",
+   "ex": {
+    "zh": "车需要修理。",
+    "py": "chē xū yào xiū lǐ",
+    "vi": "Xe cần sửa."
+   }
+  },
+  {
+   "zh": "转",
+   "py": "zhuǎn",
+   "hv": "chuyển",
+   "vi": "rẽ, chuyển",
+   "ex": {
+    "zh": "到路口往右转。",
+    "py": "dào lù kǒu wǎng yòu zhuǎn",
+    "vi": "Đến ngã rẽ thì rẽ phải."
+   },
+   "note": "Đọc zhuǎn là rẽ, chuyển hướng; đọc zhuàn là quay tròn, như máy giặt."
+  },
+  {
+   "zh": "亮",
+   "py": "liàng",
+   "hv": "lượng",
+   "vi": "sáng",
+   "ex": {
+    "zh": "天亮了。",
+    "py": "tiān liàng le",
+    "vi": "Trời sáng rồi."
+   }
+  },
+  {
+   "zh": "敲",
+   "py": "qiāo",
+   "hv": "xao",
+   "vi": "gõ",
+   "ex": {
+    "zh": "有人敲门。",
+    "py": "yǒu rén qiāo mén",
+    "vi": "Có người gõ cửa."
+   }
+  },
+  {
+   "zh": "掉",
+   "py": "diào",
+   "hv": "điệu",
+   "vi": "rơi; mất, hết",
+   "ex": {
+    "zh": "手机掉在地上了。",
+    "py": "shǒu jī diào zài dì shàng le",
+    "vi": "Điện thoại rơi xuống đất."
+   }
+  },
+  {
+   "zh": "落",
+   "py": "luò",
+   "hv": "lạc",
+   "vi": "rơi, rụng; lặn",
+   "ex": {
+    "zh": "太阳落山了。",
+    "py": "tài yang luò shān le",
+    "vi": "Mặt trời lặn rồi."
+   }
+  },
+  {
+   "zh": "降落",
+   "py": "jiàng luò",
+   "hv": "giáng lạc",
+   "vi": "hạ cánh",
+   "ex": {
+    "zh": "飞机安全降落了。",
+    "py": "fēi jī ān quán jiàng luò le",
+    "vi": "Máy bay hạ cánh an toàn."
+   }
+  },
+  {
+   "zh": "乱",
+   "py": "luàn",
+   "hv": "loạn",
+   "vi": "bừa bộn, lộn xộn",
+   "ex": {
+    "zh": "房间太乱了。",
+    "py": "fáng jiān tài luàn le",
+    "vi": "Phòng bừa bộn quá."
+   }
+  },
+  {
+   "zh": "收拾",
+   "py": "shōu shi",
+   "hv": "thu thập",
+   "vi": "dọn dẹp, thu xếp",
+   "ex": {
+    "zh": "我在收拾行李。",
+    "py": "wǒ zài shōu shi xíng li",
+    "vi": "Tôi đang thu xếp hành lý."
+   }
+  },
+  {
+   "zh": "弄",
+   "py": "nòng",
+   "hv": "lộng",
+   "vi": "làm (chung chung)",
+   "ex": {
+    "zh": "谁把杯子弄坏了？",
+    "py": "shéi bǎ bēi zi nòng huài le",
+    "vi": "Ai làm hỏng cái cốc?"
+   }
+  },
+  {
+   "zh": "装",
+   "py": "zhuāng",
+   "hv": "trang",
+   "vi": "lắp; đựng; giả vờ",
+   "ex": {
+    "zh": "箱子里装满了书。",
+    "py": "xiāng zi lǐ zhuāng mǎn le shū",
+    "vi": "Trong thùng đựng đầy sách."
+   }
+  },
+  {
+   "zh": "满",
+   "py": "mǎn",
+   "hv": "mãn",
+   "vi": "đầy",
+   "ex": {
+    "zh": "杯子满了。",
+    "py": "bēi zi mǎn le",
+    "vi": "Cốc đầy rồi."
+   }
+  },
+  {
+   "zh": "镜子",
+   "py": "jìng zi",
+   "hv": "kính tử",
+   "vi": "gương",
+   "ex": {
+    "zh": "她在照镜子。",
+    "py": "tā zài zhào jìng zi",
+    "vi": "Cô ấy đang soi gương."
+   }
+  },
+  {
+   "zh": "直接",
+   "py": "zhí jiē",
+   "hv": "trực tiếp",
+   "vi": "trực tiếp, thẳng",
+   "ex": {
+    "zh": "有事直接找我。",
+    "py": "yǒu shì zhí jiē zhǎo wǒ",
+    "vi": "Có việc cứ tìm thẳng tôi."
+   }
+  },
+  {
+   "zh": "顺便",
+   "py": "shùn biàn",
+   "hv": "thuận tiện",
+   "vi": "tiện thể",
+   "ex": {
+    "zh": "你去超市，顺便买点儿牛奶。",
+    "py": "nǐ qù chāo shì shùn biàn mǎi diǎn r niú nǎi",
+    "vi": "Bạn đi siêu thị tiện thể mua ít sữa."
+   },
+   "note": "Bẫy: 顺便 là \"tiện thể\", còn \"thuận tiện\" là 方便."
+  },
+  {
+   "zh": "挂",
+   "py": "guà",
+   "hv": "quải",
+   "vi": "treo; cúp (điện thoại)",
+   "ex": {
+    "zh": "墙上挂着一张画。",
+    "py": "qiáng shàng guà zhe yì zhāng huà",
+    "vi": "Trên tường treo một bức tranh."
+   }
+  },
+  {
+   "zh": "拉",
+   "py": "lā",
+   "hv": "lạp",
+   "vi": "kéo",
+   "ex": {
+    "zh": "请帮我拉一下箱子。",
+    "py": "qǐng bāng wǒ lā yí xià xiāng zi",
+    "vi": "Kéo giúp tôi cái va li."
+   }
+  },
+  {
+   "zh": "片",
+   "py": "piàn",
+   "hv": "phiến",
+   "vi": "miếng, viên (lượng từ)",
+   "ex": {
+    "zh": "一次吃两片药。",
+    "py": "yí cì chī liǎng piàn yào",
+    "vi": "Mỗi lần uống hai viên."
+   }
+  },
+  {
+   "zh": "破",
+   "py": "pò",
+   "hv": "phá",
+   "vi": "rách, vỡ",
+   "ex": {
+    "zh": "我的袜子破了。",
+    "py": "wǒ de wà zi pò le",
+    "vi": "Tất của tôi rách rồi."
+   }
+  },
+  {
+   "zh": "停止",
+   "py": "tíng zhǐ",
+   "hv": "đình chỉ",
+   "vi": "dừng lại",
+   "ex": {
+    "zh": "比赛停止了。",
+    "py": "bǐ sài tíng zhǐ le",
+    "vi": "Trận đấu dừng lại rồi."
+   }
+  },
+  {
+   "zh": "吃惊",
+   "py": "chī jīng",
+   "hv": "ngật kinh",
+   "vi": "giật mình, ngạc nhiên",
+   "ex": {
+    "zh": "他的话让我很吃惊。",
+    "py": "tā de huà ràng wǒ hěn chī jīng",
+    "vi": "Lời anh ấy khiến tôi rất ngạc nhiên."
+   }
+  },
+  {
+   "zh": "十分",
+   "py": "shí fēn",
+   "hv": "thập phần",
+   "vi": "rất, vô cùng",
+   "ex": {
+    "zh": "他十分高兴。",
+    "py": "tā shí fēn gāo xìng",
+    "vi": "Anh ấy vô cùng vui."
+   }
+  },
+  {
+   "zh": "只好",
+   "py": "zhǐ hǎo",
+   "hv": "chỉ hảo",
+   "vi": "đành phải",
+   "ex": {
+    "zh": "没有车了，我只好走路。",
+    "py": "méi yǒu chē le wǒ zhǐ hǎo zǒu lù",
+    "vi": "Hết xe rồi, tôi đành đi bộ."
+   }
+  },
+  {
+   "zh": "重",
+   "py": "zhòng",
+   "hv": "trọng",
+   "vi": "nặng",
+   "ex": {
+    "zh": "这个箱子太重了。",
+    "py": "zhè gè xiāng zi tài zhòng le",
+    "vi": "Cái thùng này nặng quá."
+   }
+  },
+  {
+   "zh": "整",
+   "py": "zhěng",
+   "hv": "chỉnh",
+   "vi": "cả, tròn; chỉnh",
+   "ex": {
+    "zh": "我等了整整一个小时。",
+    "py": "wǒ děng le zhěng zhěng yí gè xiǎo shí",
+    "vi": "Tôi đợi tròn một tiếng."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "总算",
+   "py": "zǒng suàn",
+   "hv": "tổng toán",
+   "vi": "cuối cùng cũng"
+  },
+  {
+   "zh": "墙",
+   "py": "qiáng",
+   "hv": "tường",
+   "vi": "tường"
+  },
+  {
+   "zh": "哎呀",
+   "py": "āi yā",
+   "hv": "ai nha",
+   "vi": "ôi trời"
+  },
+  {
+   "zh": "邮局",
+   "py": "yóu jú",
+   "hv": "bưu cục",
+   "vi": "bưu điện"
+  }
+ ],
+ "grammar": {
+  "title": "顺便, 只好, và 弄 + kết quả",
+  "body": [
+   "**顺便 + động từ** = tiện thể làm thêm: 我去银行，**顺便**寄信. **只好** = đành phải, vì không còn cách khác.",
+   "**弄 + kết quả**: 弄坏 (làm hỏng), 弄脏 (làm bẩn), 弄丢 (làm mất), 弄好 (làm xong). Dùng khi không cần nói rõ làm bằng cách nào."
+  ],
+  "examples": [
+   {
+    "zh": "下班顺便买点儿水果。",
+    "py": "xià bān shùn biàn mǎi diǎn r shuǐ guǒ",
+    "vi": "Tan làm tiện mua ít hoa quả nhé."
+   },
+   {
+    "zh": "他没来，我们只好先走。",
+    "py": "tā méi lái wǒ men zhǐ hǎo xiān zǒu",
+    "vi": "Anh ấy không đến, chúng tôi đành đi trước."
+   },
+   {
+    "zh": "我把衣服弄脏了。",
+    "py": "wǒ bǎ yī fu nòng zāng le",
+    "vi": "Tôi làm bẩn áo rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你去邮局，___帮我寄封信。",
+    "options": [
+     "顺便",
+     "随便",
+     "方便"
+    ],
+    "answer": "顺便",
+    "vi": "Bạn ra bưu điện thì tiện gửi giúp tôi lá thư."
+   },
+   {
+    "q": "下大雨，我们___在家看电视。",
+    "options": [
+     "只好",
+     "只要",
+     "正好"
+    ],
+    "answer": "只好",
+    "vi": "Mưa to, chúng tôi đành ở nhà xem tivi."
+   },
+   {
+    "q": "谁把我的眼镜___坏了？",
+    "options": [
+     "弄",
+     "变",
+     "放"
+    ],
+    "answer": "弄",
+    "vi": "Ai làm hỏng kính của tôi?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "不",
+    "小心",
+    "把",
+    "杯子",
+    "弄",
+    "坏",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Tôi lỡ tay làm hỏng cái cốc.",
+   "alt": [
+    "我把杯子不小心弄坏了",
+    "不小心我把杯子弄坏了"
+   ]
+  },
+  {
+   "parts": [
+    "师傅",
+    "把",
+    "洗衣机",
+    "修",
+    "好",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Bác thợ sửa xong máy giặt rồi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "师傅，您总算来了！这台洗衣机出问题了，麻烦您看看。",
+   "py": "shī fu nín zǒng suàn lái le zhè tái xǐ yī jī chū wèn tí le má fan nín kàn kàn",
+   "vi": "Bác thợ, cuối cùng bác cũng đến! Cái máy giặt này có vấn đề, phiền bác xem giúp."
+  },
+  {
+   "zh": "原来在这儿！我找了三天。需要换什么吗？",
+   "py": "yuán lái zài zhè r wǒ zhǎo le sān tiān xū yào huàn shén me ma",
+   "vi": "Hoá ra ở đây! Cháu tìm ba ngày rồi. Có phải thay gì không ạ?"
+  },
+  {
+   "zh": "不用不用，我自己弄。辛苦您了！",
+   "py": "bú yòng bú yòng wǒ zì jǐ nòng xīn kǔ nín le",
+   "vi": "Thôi thôi ạ, để cháu tự làm. Bác vất vả quá!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "片",
+   "hint": "Bốn nét, nửa bên phải của chữ 木."
+  },
+  {
+   "zh": "乱",
+   "hint": "舌 và 乚."
+  },
+  {
+   "zh": "只",
+   "hint": "口 trên hai chân 八."
+  }
+ ]
+}

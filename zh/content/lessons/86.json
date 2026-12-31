@@ -1,0 +1,499 @@
+{
+ "id": "86",
+ "level": 4,
+ "title": "人数增加了一倍",
+ "titlePy": "rén shù zēng jiā le yí bèi",
+ "titleVi": "Số liệu và khảo sát",
+ "goal": "Đọc số liệu: tăng, giảm, gấp đôi, đa số.",
+ "scene": "Anh Lý báo cáo kết quả khảo sát khách hàng.",
+ "cast": {
+  "A": {
+   "name": "Giám đốc",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "调查结果怎么样？",
+   "py": "diào chá jié guǒ zěn me yàng",
+   "vi": "Kết quả khảo sát thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "今年的顾客人数达到两万，比去年增加了一倍！",
+   "py": "jīn nián de gù kè rén shù dá dào liǎng wàn bǐ qù nián zēng jiā le yí bèi",
+   "vi": "Năm nay số khách đạt hai vạn, tăng gấp đôi năm ngoái!"
+  },
+  {
+   "who": "A",
+   "zh": "太好了！其中女性多还是男性多？",
+   "py": "tài hǎo le qí zhōng nǚ xìng duō hái shi nán xìng duō",
+   "vi": "Tốt quá! Trong đó nữ nhiều hay nam nhiều?"
+  },
+  {
+   "who": "B",
+   "zh": "女性大约六成，多数是中年人，少数是老年人。",
+   "py": "nǚ xìng dà yuē liù chéng duō shù shì zhōng nián rén shǎo shù shì lǎo nián rén",
+   "vi": "Nữ khoảng sáu mươi phần trăm, đa số là trung niên, số ít là người già."
+  },
+  {
+   "who": "A",
+   "zh": "网上的数量呢？",
+   "py": "wǎng shàng de shù liàng ne",
+   "vi": "Còn số lượng trên mạng?"
+  },
+  {
+   "who": "B",
+   "zh": "增长很快，估计明年能超过商店。",
+   "py": "zēng zhǎng hěn kuài gū jì míng nián néng chāo guò shāng diàn",
+   "vi": "Tăng rất nhanh, ước tính sang năm vượt cửa hàng."
+  },
+  {
+   "who": "A",
+   "zh": "很好。不过外地的顾客下降了，要再调查一下原因。",
+   "py": "hěn hǎo bú guò wài dì de gù kè xià jiàng le yào zài diào chá yí xià yuán yīn",
+   "vi": "Tốt lắm. Nhưng khách ngoại tỉnh giảm, phải tìm hiểu thêm nguyên nhân."
+  }
+ ],
+ "words": [
+  {
+   "zh": "调查",
+   "py": "diào chá",
+   "hv": "điều tra",
+   "vi": "khảo sát, điều tra",
+   "ex": {
+    "zh": "我们做了一个调查。",
+    "py": "wǒ men zuò le yí gè diào chá",
+    "vi": "Chúng tôi làm một cuộc khảo sát."
+   },
+   "note": "Ở từ này 调 đọc diào."
+  },
+  {
+   "zh": "结果",
+   "py": "jié guǒ",
+   "hv": "kết quả",
+   "vi": "kết quả",
+   "ex": {
+    "zh": "考试结果出来了。",
+    "py": "kǎo shì jié guǒ chū lái le",
+    "vi": "Có kết quả thi rồi."
+   }
+  },
+  {
+   "zh": "人数",
+   "py": "rén shù",
+   "hv": "nhân số",
+   "vi": "số người",
+   "ex": {
+    "zh": "参加的人数很多。",
+    "py": "cān jiā de rén shù hěn duō",
+    "vi": "Số người tham gia rất đông."
+   }
+  },
+  {
+   "zh": "人员",
+   "py": "rén yuán",
+   "hv": "nhân viên",
+   "vi": "nhân sự, người (làm việc)",
+   "ex": {
+    "zh": "工作人员在那边。",
+    "py": "gōng zuò rén yuán zài nà biān",
+    "vi": "Nhân viên ở đằng kia."
+   }
+  },
+  {
+   "zh": "多数",
+   "py": "duō shù",
+   "hv": "đa số",
+   "vi": "đa số",
+   "ex": {
+    "zh": "多数人同意。",
+    "py": "duō shù rén tóng yì",
+    "vi": "Đa số đồng ý."
+   }
+  },
+  {
+   "zh": "少数",
+   "py": "shǎo shù",
+   "hv": "thiểu số",
+   "vi": "số ít",
+   "ex": {
+    "zh": "只有少数人反对。",
+    "py": "zhǐ yǒu shǎo shù rén fǎn duì",
+    "vi": "Chỉ có số ít phản đối."
+   }
+  },
+  {
+   "zh": "大量",
+   "py": "dà liàng",
+   "hv": "đại lượng",
+   "vi": "số lượng lớn",
+   "ex": {
+    "zh": "公司需要大量的钱。",
+    "py": "gōng sī xū yào dà liàng de qián",
+    "vi": "Công ty cần rất nhiều tiền."
+   }
+  },
+  {
+   "zh": "少量",
+   "py": "shǎo liàng",
+   "hv": "thiểu lượng",
+   "vi": "lượng nhỏ",
+   "ex": {
+    "zh": "放少量的盐。",
+    "py": "fàng shǎo liàng de yán",
+    "vi": "Cho một lượng muối nhỏ."
+   }
+  },
+  {
+   "zh": "大约",
+   "py": "dà yuē",
+   "hv": "đại ước",
+   "vi": "khoảng, chừng",
+   "ex": {
+    "zh": "大约有五百人。",
+    "py": "dà yuē yǒu wǔ bǎi rén",
+    "vi": "Có khoảng năm trăm người."
+   }
+  },
+  {
+   "zh": "倍",
+   "py": "bèi",
+   "hv": "bội",
+   "vi": "lần (gấp)",
+   "ex": {
+    "zh": "价格是去年的两倍。",
+    "py": "jià gé shì qù nián de liǎng bèi",
+    "vi": "Giá gấp đôi năm ngoái."
+   },
+   "note": "增加了一倍 = gấp đôi, vì tăng thêm bằng chính nó."
+  },
+  {
+   "zh": "增加",
+   "py": "zēng jiā",
+   "hv": "tăng gia",
+   "vi": "tăng thêm",
+   "ex": {
+    "zh": "工资增加了五百块。",
+    "py": "gōng zī zēng jiā le wǔ bǎi kuài",
+    "vi": "Lương tăng năm trăm tệ."
+   }
+  },
+  {
+   "zh": "增长",
+   "py": "zēng zhǎng",
+   "hv": "tăng trưởng",
+   "vi": "tăng trưởng",
+   "ex": {
+    "zh": "经济增长很快。",
+    "py": "jīng jì zēng zhǎng hěn kuài",
+    "vi": "Kinh tế tăng trưởng nhanh."
+   }
+  },
+  {
+   "zh": "下降",
+   "py": "xià jiàng",
+   "hv": "hạ giáng",
+   "vi": "giảm xuống",
+   "ex": {
+    "zh": "气温下降了。",
+    "py": "qì wēn xià jiàng le",
+    "vi": "Nhiệt độ giảm xuống."
+   }
+  },
+  {
+   "zh": "降低",
+   "py": "jiàng dī",
+   "hv": "giáng đê",
+   "vi": "hạ thấp",
+   "ex": {
+    "zh": "我们要降低价格。",
+    "py": "wǒ men yào jiàng dī jià gé",
+    "vi": "Chúng ta phải hạ giá."
+   }
+  },
+  {
+   "zh": "达到",
+   "py": "dá dào",
+   "hv": "đạt đáo",
+   "vi": "đạt tới",
+   "ex": {
+    "zh": "他的水平达到了要求。",
+    "py": "tā de shuǐ píng dá dào le yāo qiú",
+    "vi": "Trình độ của anh ấy đạt yêu cầu."
+   }
+  },
+  {
+   "zh": "其中",
+   "py": "qí zhōng",
+   "hv": "kỳ trung",
+   "vi": "trong đó",
+   "ex": {
+    "zh": "班里有二十个人，其中五个是男生。",
+    "py": "bān lǐ yǒu èr shí gè rén qí zhōng wǔ gè shì nán shēng",
+    "vi": "Lớp có hai mươi người, trong đó năm bạn nam."
+   }
+  },
+  {
+   "zh": "分为",
+   "py": "fēn wéi",
+   "hv": "phân vi",
+   "vi": "chia thành",
+   "ex": {
+    "zh": "考试分为三个部分。",
+    "py": "kǎo shì fēn wéi sān gè bù fen",
+    "vi": "Bài thi chia thành ba phần."
+   }
+  },
+  {
+   "zh": "部分",
+   "py": "bù fen",
+   "hv": "bộ phận",
+   "vi": "phần, một phần",
+   "ex": {
+    "zh": "这部分最难。",
+    "py": "zhè bù fen zuì nán",
+    "vi": "Phần này khó nhất."
+   }
+  },
+  {
+   "zh": "估计",
+   "py": "gū jì",
+   "hv": "cổ kế",
+   "vi": "ước tính, đoán chừng",
+   "ex": {
+    "zh": "我估计他不来了。",
+    "py": "wǒ gū jì tā bù lái le",
+    "vi": "Tôi đoán anh ấy không đến nữa."
+   }
+  },
+  {
+   "zh": "男士",
+   "py": "nán shì",
+   "hv": "nam sĩ",
+   "vi": "quý ông",
+   "ex": {
+    "zh": "男士衣服在三层。",
+    "py": "nán shì yī fu zài sān céng",
+    "vi": "Quần áo nam ở tầng ba."
+   }
+  },
+  {
+   "zh": "男性",
+   "py": "nán xìng",
+   "hv": "nam tính",
+   "vi": "nam giới",
+   "note": "Bẫy: 男性 là giới nam, không phải \"nam tính\" mạnh mẽ."
+  },
+  {
+   "zh": "女性",
+   "py": "nǚ xìng",
+   "hv": "nữ tính",
+   "vi": "nữ giới"
+  },
+  {
+   "zh": "性别",
+   "py": "xìng bié",
+   "hv": "tính biệt",
+   "vi": "giới tính",
+   "ex": {
+    "zh": "请填写您的性别。",
+    "py": "qǐng tián xiě nín de xìng bié",
+    "vi": "Xin điền giới tính."
+   }
+  },
+  {
+   "zh": "老年",
+   "py": "lǎo nián",
+   "hv": "lão niên",
+   "vi": "tuổi già",
+   "ex": {
+    "zh": "老年人要多休息。",
+    "py": "lǎo nián rén yào duō xiū xi",
+    "vi": "Người già cần nghỉ ngơi nhiều."
+   }
+  },
+  {
+   "zh": "中年",
+   "py": "zhōng nián",
+   "hv": "trung niên",
+   "vi": "trung niên",
+   "ex": {
+    "zh": "他是一个中年人。",
+    "py": "tā shì yí gè zhōng nián rén",
+    "vi": "Ông ấy là người trung niên."
+   }
+  },
+  {
+   "zh": "少年",
+   "py": "shào nián",
+   "hv": "thiếu niên",
+   "vi": "thiếu niên",
+   "ex": {
+    "zh": "那个少年很勇敢。",
+    "py": "nà gè shào nián hěn yǒng gǎn",
+    "vi": "Cậu thiếu niên đó rất dũng cảm."
+   }
+  },
+  {
+   "zh": "少见",
+   "py": "shǎo jiàn",
+   "hv": "thiểu kiến",
+   "vi": "hiếm thấy",
+   "ex": {
+    "zh": "这种花很少见。",
+    "py": "zhè zhǒng huā hěn shǎo jiàn",
+    "vi": "Loại hoa này hiếm thấy."
+   }
+  },
+  {
+   "zh": "项",
+   "py": "xiàng",
+   "hv": "hạng",
+   "vi": "mục, hạng mục (lượng từ)",
+   "ex": {
+    "zh": "这是一项重要的工作。",
+    "py": "zhè shì yí xiàng zhòng yào de gōng zuò",
+    "vi": "Đây là một việc quan trọng."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "成",
+   "py": "chéng",
+   "hv": "thành",
+   "vi": "một phần mười (六成 = 60%)"
+  },
+  {
+   "zh": "反对",
+   "py": "fǎn duì",
+   "hv": "phản đối",
+   "vi": "phản đối"
+  },
+  {
+   "zh": "经济",
+   "py": "jīng jì",
+   "hv": "kinh tế",
+   "vi": "kinh tế"
+  }
+ ],
+ "grammar": {
+  "title": "Tăng, giảm và gấp mấy lần",
+  "body": [
+   "**增加了 + số** = tăng THÊM bấy nhiêu; **增加到 + số** = tăng ĐẾN mức đó: 从五百增加**到**八百 = 增加**了**三百.",
+   "**A 是 B 的两倍** = A gấp đôi B = A 比 B **多一倍**. **其中** = trong số đó."
+  ],
+  "examples": [
+   {
+    "zh": "学生从三十人增加到五十人。",
+    "py": "xué sheng cóng sān shí rén zēng jiā dào wǔ shí rén",
+    "vi": "Học sinh tăng từ ba mươi lên năm mươi người."
+   },
+   {
+    "zh": "这个箱子是那个的三倍大。",
+    "py": "zhè gè xiāng zi shì nà gè de sān bèi dà",
+    "vi": "Cái thùng này to gấp ba cái kia."
+   },
+   {
+    "zh": "我有五本词典，其中两本是汉语的。",
+    "py": "wǒ yǒu wǔ běn cí diǎn qí zhōng liǎng běn shì hàn yǔ de",
+    "vi": "Tôi có năm quyển từ điển, trong đó hai quyển tiếng Trung."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "从十个增加___二十个。",
+    "options": [
+     "到",
+     "了",
+     "过"
+    ],
+    "answer": "到",
+    "vi": "Tăng từ mười lên hai mươi."
+   },
+   {
+    "q": "去年一百，今年两百，增加了___。",
+    "options": [
+     "一倍",
+     "两倍",
+     "三倍"
+    ],
+    "answer": "一倍",
+    "plain": true
+   },
+   {
+    "q": "班里三十人，___十个是越南人。",
+    "options": [
+     "其中",
+     "其他",
+     "其次"
+    ],
+    "answer": "其中",
+    "vi": "Lớp ba mươi người, trong đó mười người Việt."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "今年",
+    "的",
+    "人数",
+    "增加",
+    "了",
+    "一",
+    "倍"
+   ],
+   "end": "。",
+   "vi": "Số người năm nay tăng gấp đôi."
+  },
+  {
+   "parts": [
+    "考试",
+    "分为",
+    "三",
+    "个",
+    "部分"
+   ],
+   "end": "。",
+   "vi": "Bài thi chia thành ba phần."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今年的顾客人数达到两万，比去年增加了一倍！",
+   "py": "jīn nián de gù kè rén shù dá dào liǎng wàn bǐ qù nián zēng jiā le yí bèi",
+   "vi": "Năm nay số khách đạt hai vạn, tăng gấp đôi năm ngoái!"
+  },
+  {
+   "zh": "女性大约六成，多数是中年人，少数是老年人。",
+   "py": "nǚ xìng dà yuē liù chéng duō shù shì zhōng nián rén shǎo shù shì lǎo nián rén",
+   "vi": "Nữ khoảng sáu mươi phần trăm, đa số là trung niên, số ít là người già."
+  },
+  {
+   "zh": "增长很快，估计明年能超过商店。",
+   "py": "zēng zhǎng hěn kuài gū jì míng nián néng chāo guò shāng diàn",
+   "vi": "Tăng rất nhanh, ước tính sang năm vượt cửa hàng."
+  }
+ ],
+ "write": [
+  {
+   "zh": "士",
+   "hint": "Ba nét, nét trên dài hơn nét dưới."
+  },
+  {
+   "zh": "性",
+   "hint": "Bộ tâm đứng 忄 và 生."
+  },
+  {
+   "zh": "达",
+   "hint": "大 trên bộ 辶."
+  }
+ ]
+}

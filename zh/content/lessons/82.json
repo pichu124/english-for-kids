@@ -1,0 +1,487 @@
+{
+ "id": "82",
+ "level": 4,
+ "title": "难道你忘了我们的友谊？",
+ "titlePy": "nán dào nǐ wàng le wǒ men de yǒu yì",
+ "titleVi": "Tình bạn",
+ "goal": "Trêu đùa, dỗ dành và nói chuyện không vui với bạn.",
+ "scene": "Vương Minh giận vì tưởng Tiểu Mỹ quên sinh nhật mình.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你怎么了？谁惹你烦了？打招呼你都不理我。",
+   "py": "nǐ zěn me le shéi rě nǐ fán le dǎ zhāo hu nǐ dōu bù lǐ wǒ",
+   "vi": "Cậu sao thế? Ai chọc giận cậu à? Tôi chào mà cậu chẳng thèm đáp."
+  },
+  {
+   "who": "B",
+   "zh": "今天是什么日子，难道你忘了？我太失望了。",
+   "py": "jīn tiān shì shén me rì zi nán dào nǐ wàng le wǒ tài shī wàng le",
+   "vi": "Hôm nay là ngày gì, chẳng lẽ cậu quên rồi? Tôi thất vọng quá."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，我是故意的，跟你开玩笑呢！",
+   "py": "hā hā wǒ shì gù yì de gēn nǐ kāi wán xiào ne",
+   "vi": "Ha ha, tôi cố tình đấy, đùa cậu thôi!"
+  },
+  {
+   "who": "B",
+   "zh": "一点儿也不好笑！我真的很伤心。",
+   "py": "yì diǎn r yě bù hǎo xiào wǒ zhēn de hěn shāng xīn",
+   "vi": "Chẳng buồn cười chút nào! Tôi buồn thật đấy."
+  },
+  {
+   "who": "A",
+   "zh": "别生气！你看，大家都在外面等着给你过生日呢。",
+   "py": "bié shēng qì nǐ kàn dà jiā dōu zài wài miàn děng zhe gěi nǐ guò shēng rì ne",
+   "vi": "Đừng giận! Nhìn kìa, mọi người đang đợi bên ngoài để mừng sinh nhật cậu."
+  },
+  {
+   "who": "B",
+   "zh": "天哪！感谢你们，这是最难忘的生日！",
+   "py": "tiān na gǎn xiè nǐ men zhè shì zuì nán wàng de shēng rì",
+   "vi": "Trời ơi! Cảm ơn mọi người, đây là sinh nhật khó quên nhất!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "友谊",
+   "py": "yǒu yì",
+   "hv": "hữu nghị",
+   "vi": "tình bạn",
+   "ex": {
+    "zh": "我们的友谊很深。",
+    "py": "wǒ men de yǒu yì hěn shēn",
+    "vi": "Tình bạn của chúng tôi rất sâu đậm."
+   }
+  },
+  {
+   "zh": "友情",
+   "py": "yǒu qíng",
+   "hv": "hữu tình",
+   "vi": "tình bạn",
+   "ex": {
+    "zh": "友情比钱重要。",
+    "py": "yǒu qíng bǐ qián zhòng yào",
+    "vi": "Tình bạn quan trọng hơn tiền."
+   }
+  },
+  {
+   "zh": "友好",
+   "py": "yǒu hǎo",
+   "hv": "hữu hảo",
+   "vi": "thân thiện",
+   "ex": {
+    "zh": "这里的人很友好。",
+    "py": "zhè lǐ de rén hěn yǒu hǎo",
+    "vi": "Người ở đây rất thân thiện."
+   }
+  },
+  {
+   "zh": "深",
+   "py": "shēn",
+   "hv": "thâm",
+   "vi": "sâu; đậm",
+   "ex": {
+    "zh": "河水很深。",
+    "py": "hé shuǐ hěn shēn",
+    "vi": "Nước sông rất sâu."
+   }
+  },
+  {
+   "zh": "感谢",
+   "py": "gǎn xiè",
+   "hv": "cảm tạ",
+   "vi": "cảm ơn, biết ơn",
+   "ex": {
+    "zh": "感谢你的帮助。",
+    "py": "gǎn xiè nǐ de bāng zhù",
+    "vi": "Cảm ơn sự giúp đỡ của bạn."
+   }
+  },
+  {
+   "zh": "共同",
+   "py": "gòng tóng",
+   "hv": "cộng đồng",
+   "vi": "chung, cùng nhau",
+   "ex": {
+    "zh": "我们有共同的爱好。",
+    "py": "wǒ men yǒu gòng tóng de ài hào",
+    "vi": "Chúng tôi có sở thích chung."
+   }
+  },
+  {
+   "zh": "共",
+   "py": "gòng",
+   "hv": "cộng",
+   "vi": "cùng, tổng cộng",
+   "ex": {
+    "zh": "全班共三十人。",
+    "py": "quán bān gòng sān shí rén",
+    "vi": "Cả lớp tổng cộng ba mươi người."
+   }
+  },
+  {
+   "zh": "鼓励",
+   "py": "gǔ lì",
+   "hv": "cổ lệ",
+   "vi": "khích lệ",
+   "ex": {
+    "zh": "老师常常鼓励我们。",
+    "py": "lǎo shī cháng cháng gǔ lì wǒ men",
+    "vi": "Thầy hay khích lệ chúng tôi."
+   }
+  },
+  {
+   "zh": "开玩笑",
+   "py": "kāi wán xiào",
+   "hv": "khai ngoạn tiếu",
+   "vi": "nói đùa",
+   "ex": {
+    "zh": "别开玩笑了！",
+    "py": "bié kāi wán xiào le",
+    "vi": "Đừng đùa nữa!"
+   }
+  },
+  {
+   "zh": "笑话",
+   "py": "xiào hua",
+   "hv": "tiếu thoại",
+   "vi": "chuyện cười; chê cười",
+   "ex": {
+    "zh": "他讲了一个笑话。",
+    "py": "tā jiǎng le yí gè xiào hua",
+    "vi": "Anh ấy kể một chuyện cười."
+   }
+  },
+  {
+   "zh": "好笑",
+   "py": "hǎo xiào",
+   "hv": "hảo tiếu",
+   "vi": "buồn cười",
+   "ex": {
+    "zh": "这个故事很好笑。",
+    "py": "zhè gè gù shi hěn hǎo xiào",
+    "vi": "Chuyện này rất buồn cười."
+   }
+  },
+  {
+   "zh": "讨厌",
+   "py": "tǎo yàn",
+   "hv": "thảo yếm",
+   "vi": "ghét; đáng ghét",
+   "ex": {
+    "zh": "我讨厌下雨天。",
+    "py": "wǒ tǎo yàn xià yǔ tiān",
+    "vi": "Tôi ghét ngày mưa."
+   }
+  },
+  {
+   "zh": "烦",
+   "py": "fán",
+   "hv": "phiền",
+   "vi": "bực, phiền",
+   "ex": {
+    "zh": "我今天很烦。",
+    "py": "wǒ jīn tiān hěn fán",
+    "vi": "Hôm nay tôi rất bực."
+   }
+  },
+  {
+   "zh": "烦恼",
+   "py": "fán nǎo",
+   "hv": "phiền não",
+   "vi": "phiền muộn",
+   "ex": {
+    "zh": "每个人都有烦恼。",
+    "py": "měi gè rén dōu yǒu fán nǎo",
+    "vi": "Ai cũng có nỗi phiền muộn."
+   }
+  },
+  {
+   "zh": "伤心",
+   "py": "shāng xīn",
+   "hv": "thương tâm",
+   "vi": "đau lòng, buồn",
+   "ex": {
+    "zh": "她伤心地哭了。",
+    "py": "tā shāng xīn de kū le",
+    "vi": "Cô ấy buồn bã khóc."
+   }
+  },
+  {
+   "zh": "失望",
+   "py": "shī wàng",
+   "hv": "thất vọng",
+   "vi": "thất vọng",
+   "ex": {
+    "zh": "别让父母失望。",
+    "py": "bié ràng fù mǔ shī wàng",
+    "vi": "Đừng làm bố mẹ thất vọng."
+   }
+  },
+  {
+   "zh": "难道",
+   "py": "nán dào",
+   "hv": "nan đạo",
+   "vi": "chẳng lẽ",
+   "ex": {
+    "zh": "难道你不知道吗？",
+    "py": "nán dào nǐ bù zhī dào ma",
+    "vi": "Chẳng lẽ bạn không biết?"
+   }
+  },
+  {
+   "zh": "故意",
+   "py": "gù yì",
+   "hv": "cố ý",
+   "vi": "cố ý",
+   "ex": {
+    "zh": "对不起，我不是故意的。",
+    "py": "duì bu qǐ wǒ bú shì gù yì de",
+    "vi": "Xin lỗi, tôi không cố ý."
+   }
+  },
+  {
+   "zh": "打招呼",
+   "py": "dǎ zhāo hu",
+   "hv": "đả chiêu hô",
+   "vi": "chào hỏi",
+   "ex": {
+    "zh": "他笑着跟我打招呼。",
+    "py": "tā xiào zhe gēn wǒ dǎ zhāo hu",
+    "vi": "Anh ấy cười chào tôi."
+   }
+  },
+  {
+   "zh": "姑娘",
+   "py": "gū niang",
+   "hv": "cô nương",
+   "vi": "cô gái",
+   "ex": {
+    "zh": "那个姑娘是谁？",
+    "py": "nà gè gū niang shì shéi",
+    "vi": "Cô gái kia là ai?"
+   }
+  },
+  {
+   "zh": "小伙子",
+   "py": "xiǎo huǒ zi",
+   "hv": "tiểu hoả tử",
+   "vi": "chàng trai",
+   "ex": {
+    "zh": "这个小伙子很帅。",
+    "py": "zhè gè xiǎo huǒ zi hěn shuài",
+    "vi": "Chàng trai này rất đẹp trai."
+   }
+  },
+  {
+   "zh": "青年",
+   "py": "qīng nián",
+   "hv": "thanh niên",
+   "vi": "thanh niên",
+   "ex": {
+    "zh": "青年人要有理想。",
+    "py": "qīng nián rén yào yǒu lǐ xiǎng",
+    "vi": "Thanh niên phải có lý tưởng."
+   }
+  },
+  {
+   "zh": "抱",
+   "py": "bào",
+   "hv": "bão",
+   "vi": "ôm, bế",
+   "ex": {
+    "zh": "妈妈抱着孩子。",
+    "py": "mā ma bào zhe hái zi",
+    "vi": "Mẹ bế con."
+   }
+  },
+  {
+   "zh": "兴奋",
+   "py": "xīng fèn",
+   "hv": "hưng phấn",
+   "vi": "phấn khích",
+   "ex": {
+    "zh": "孩子们兴奋得睡不着。",
+    "py": "hái zi men xīng fèn de shuì bù zháo",
+    "vi": "Bọn trẻ phấn khích không ngủ được."
+   }
+  },
+  {
+   "zh": "愉快",
+   "py": "yú kuài",
+   "hv": "du khoái",
+   "vi": "vui vẻ",
+   "ex": {
+    "zh": "祝你周末愉快！",
+    "py": "zhù nǐ zhōu mò yú kuài",
+    "vi": "Chúc cuối tuần vui vẻ!"
+   }
+  },
+  {
+   "zh": "难忘",
+   "py": "nán wàng",
+   "hv": "nan vong",
+   "vi": "khó quên",
+   "ex": {
+    "zh": "那是难忘的一天。",
+    "py": "nà shì nán wàng de yì tiān",
+    "vi": "Đó là một ngày khó quên."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "理想",
+   "py": "lǐ xiǎng",
+   "hv": "lý tưởng",
+   "vi": "lý tưởng"
+  },
+  {
+   "zh": "惹",
+   "py": "rě",
+   "hv": "nhạ",
+   "vi": "chọc, gây"
+  },
+  {
+   "zh": "理",
+   "py": "lǐ",
+   "hv": "lý",
+   "vi": "để ý, đáp lại"
+  },
+  {
+   "zh": "天哪",
+   "py": "tiān na",
+   "hv": "thiên na",
+   "vi": "trời ơi"
+  }
+ ],
+ "grammar": {
+  "title": "Câu hỏi vặn: 难道…吗? và 跟…开玩笑",
+  "body": [
+   "**难道…(吗)?** = chẳng lẽ…? Người nói đã nghĩ là không phải vậy: 难道你忘了吗? = lẽ nào bạn quên.",
+   "**跟 + ai + 开玩笑** = đùa với ai. **跟 + ai + 打招呼** = chào ai. Cả hai không có tân ngữ trực tiếp."
+  ],
+  "examples": [
+   {
+    "zh": "难道他不来了吗？",
+    "py": "nán dào tā bù lái le ma",
+    "vi": "Chẳng lẽ anh ấy không đến nữa?"
+   },
+   {
+    "zh": "他喜欢跟同学开玩笑。",
+    "py": "tā xǐ huan gēn tóng xué kāi wán xiào",
+    "vi": "Cậu ấy thích đùa với bạn học."
+   },
+   {
+    "zh": "早上我跟邻居打招呼。",
+    "py": "zǎo shang wǒ gēn lín jū dǎ zhāo hu",
+    "vi": "Buổi sáng tôi chào hàng xóm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___你不想家吗？",
+    "options": [
+     "难道",
+     "道歉",
+     "难忘"
+    ],
+    "answer": "难道",
+    "vi": "Chẳng lẽ bạn không nhớ nhà?"
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "我跟他打招呼",
+     "我打招呼他",
+     "我他打招呼"
+    ],
+    "answer": "我跟他打招呼",
+    "plain": true
+   },
+   {
+    "q": "对不起，我不是___的。",
+    "options": [
+     "故意",
+     "愿意",
+     "同意"
+    ],
+    "answer": "故意",
+    "vi": "Xin lỗi, tôi không cố ý."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "难道",
+    "你",
+    "不",
+    "认识",
+    "我",
+    "了",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Chẳng lẽ bạn không nhận ra tôi nữa?",
+   "alt": [
+    "你难道不认识我了吗"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "常常",
+    "跟",
+    "我",
+    "开玩笑"
+   ],
+   "end": "。",
+   "vi": "Anh ấy hay đùa với tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天是什么日子，难道你忘了？我太失望了。",
+   "py": "jīn tiān shì shén me rì zi nán dào nǐ wàng le wǒ tài shī wàng le",
+   "vi": "Hôm nay là ngày gì, chẳng lẽ cậu quên rồi? Tôi thất vọng quá."
+  },
+  {
+   "zh": "哈哈，我是故意的，跟你开玩笑呢！",
+   "py": "hā hā wǒ shì gù yì de gēn nǐ kāi wán xiào ne",
+   "vi": "Ha ha, tôi cố tình đấy, đùa cậu thôi!"
+  },
+  {
+   "zh": "天哪！感谢你们，这是最难忘的生日！",
+   "py": "tiān na gǎn xiè nǐ men zhè shì zuì nán wàng de shēng rì",
+   "vi": "Trời ơi! Cảm ơn mọi người, đây là sinh nhật khó quên nhất!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "共",
+   "hint": "Sáu nét, hai chân ở dưới."
+  },
+  {
+   "zh": "伤",
+   "hint": "Bộ người 亻, bên phải có 力."
+  },
+  {
+   "zh": "青",
+   "hint": "Tám nét, dưới giống 月."
+  }
+ ]
+}

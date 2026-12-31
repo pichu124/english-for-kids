@@ -1,0 +1,549 @@
+{
+ "id": "69",
+ "level": 4,
+ "title": "堵车了，来不及了！",
+ "titlePy": "dǔ chē le lái bu jí le",
+ "titleVi": "Trên đường",
+ "goal": "Nói về tắc đường, tốc độ và có kịp hay không.",
+ "scene": "Lan ngồi taxi ra ga, đường tắc.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Tài xế",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "师傅，前面怎么又堵车了？我十点的火车！",
+   "py": "shī fu qián miàn zěn me yòu dǔ chē le wǒ shí diǎn de huǒ chē",
+   "vi": "Bác tài ơi, phía trước sao lại tắc nữa rồi? Tàu cháu mười giờ!"
+  },
+  {
+   "who": "B",
+   "zh": "十字路口的信号灯坏了，交警正在那儿。",
+   "py": "shí zì lù kǒu de xìn hào dēng huài le jiāo jǐng zhèng zài nà r",
+   "vi": "Đèn tín hiệu ở ngã tư hỏng, cảnh sát giao thông đang ở đó."
+  },
+  {
+   "who": "A",
+   "zh": "还来得及吗？我得赶上这趟车。",
+   "py": "hái lái de jí ma wǒ děi gǎn shàng zhè tàng chē",
+   "vi": "Còn kịp không ạ? Cháu phải đuổi kịp chuyến này."
+  },
+  {
+   "who": "B",
+   "zh": "别急，过了这座桥就上高速公路了。",
+   "py": "bié jí guò le zhè zuò qiáo jiù shàng gāo sù gōng lù le",
+   "vi": "Đừng vội, qua cây cầu này là lên đường cao tốc."
+  },
+  {
+   "who": "A",
+   "zh": "那您能开快一点儿吗？",
+   "py": "nà nín néng kāi kuài yì diǎn r ma",
+   "vi": "Thế bác chạy nhanh hơn chút được không?"
+  },
+  {
+   "who": "B",
+   "zh": "速度不能超过八十，太快很危险。",
+   "py": "sù dù bù néng chāo guò bā shí tài kuài hěn wēi xiǎn",
+   "vi": "Tốc độ không được quá tám mươi, nhanh quá nguy hiểm."
+  },
+  {
+   "who": "A",
+   "zh": "对，安全最重要。要是来不及，我就坐下一趟。",
+   "py": "duì ān quán zuì zhòng yào yào shi lái bu jí wǒ jiù zuò xià yí tàng",
+   "vi": "Vâng, an toàn là nhất. Không kịp thì cháu đi chuyến sau."
+  }
+ ],
+ "words": [
+  {
+   "zh": "师傅",
+   "py": "shī fu",
+   "hv": "sư phụ",
+   "vi": "bác tài, bác thợ (cách gọi)",
+   "ex": {
+    "zh": "师傅，请停一下。",
+    "py": "shī fu qǐng tíng yí xià",
+    "vi": "Bác tài ơi, dừng một chút."
+   }
+  },
+  {
+   "zh": "堵车",
+   "py": "dǔ chē",
+   "hv": "đổ xa",
+   "vi": "tắc đường",
+   "ex": {
+    "zh": "早上常常堵车。",
+    "py": "zǎo shang cháng cháng dǔ chē",
+    "vi": "Buổi sáng hay tắc đường."
+   }
+  },
+  {
+   "zh": "交通",
+   "py": "jiāo tōng",
+   "hv": "giao thông",
+   "vi": "giao thông",
+   "ex": {
+    "zh": "这儿的交通很方便。",
+    "py": "zhè r de jiāo tōng hěn fāng biàn",
+    "vi": "Giao thông ở đây rất tiện."
+   }
+  },
+  {
+   "zh": "交警",
+   "py": "jiāo jǐng",
+   "hv": "giao cảnh",
+   "vi": "cảnh sát giao thông"
+  },
+  {
+   "zh": "警察",
+   "py": "jǐng chá",
+   "hv": "cảnh sát",
+   "vi": "cảnh sát",
+   "ex": {
+    "zh": "有问题可以找警察。",
+    "py": "yǒu wèn tí kě yǐ zhǎo jǐng chá",
+    "vi": "Có vấn đề thì tìm cảnh sát."
+   }
+  },
+  {
+   "zh": "公路",
+   "py": "gōng lù",
+   "hv": "công lộ",
+   "vi": "đường quốc lộ",
+   "ex": {
+    "zh": "这条公路很长。",
+    "py": "zhè tiáo gōng lù hěn cháng",
+    "vi": "Con đường này rất dài."
+   }
+  },
+  {
+   "zh": "道路",
+   "py": "dào lù",
+   "hv": "đạo lộ",
+   "vi": "đường sá",
+   "ex": {
+    "zh": "下雪以后道路很滑。",
+    "py": "xià xuě yǐ hòu dào lù hěn huá",
+    "vi": "Sau khi tuyết rơi đường rất trơn."
+   }
+  },
+  {
+   "zh": "道",
+   "py": "dào",
+   "hv": "đạo",
+   "vi": "đường; câu (đề bài), món",
+   "ex": {
+    "zh": "这道题很难。",
+    "py": "zhè dào tí hěn nán",
+    "vi": "Câu này rất khó."
+   }
+  },
+  {
+   "zh": "街道",
+   "py": "jiē dào",
+   "hv": "nhai đạo",
+   "vi": "đường phố",
+   "ex": {
+    "zh": "街道很干净。",
+    "py": "jiē dào hěn gān jìng",
+    "vi": "Đường phố rất sạch."
+   }
+  },
+  {
+   "zh": "十字路口",
+   "py": "shí zì lù kǒu",
+   "hv": "thập tự lộ khẩu",
+   "vi": "ngã tư",
+   "ex": {
+    "zh": "在十字路口往左走。",
+    "py": "zài shí zì lù kǒu wǎng zuǒ zǒu",
+    "vi": "Đến ngã tư rẽ trái."
+   }
+  },
+  {
+   "zh": "信号",
+   "py": "xìn hào",
+   "hv": "tín hiệu",
+   "vi": "tín hiệu, sóng",
+   "ex": {
+    "zh": "这儿没有手机信号。",
+    "py": "zhè r méi yǒu shǒu jī xìn hào",
+    "vi": "Ở đây không có sóng điện thoại."
+   }
+  },
+  {
+   "zh": "桥",
+   "py": "qiáo",
+   "hv": "kiều",
+   "vi": "cầu",
+   "ex": {
+    "zh": "河上有一座桥。",
+    "py": "hé shàng yǒu yí zuò qiáo",
+    "vi": "Trên sông có một cây cầu."
+   }
+  },
+  {
+   "zh": "座",
+   "py": "zuò",
+   "hv": "toạ",
+   "vi": "(lượng từ cho núi, cầu, toà nhà)",
+   "ex": {
+    "zh": "那座山很高。",
+    "py": "nà zuò shān hěn gāo",
+    "vi": "Ngọn núi kia rất cao."
+   }
+  },
+  {
+   "zh": "乘",
+   "py": "chéng",
+   "hv": "thừa",
+   "vi": "đi (xe, tàu)",
+   "ex": {
+    "zh": "我乘地铁上班。",
+    "py": "wǒ chéng dì tiě shàng bān",
+    "vi": "Tôi đi tàu điện ngầm đi làm."
+   }
+  },
+  {
+   "zh": "乘坐",
+   "py": "chéng zuò",
+   "hv": "thừa toạ",
+   "vi": "đi (xe, tàu), trang trọng",
+   "ex": {
+    "zh": "欢迎乘坐一号线。",
+    "py": "huān yíng chéng zuò yī hào xiàn",
+    "vi": "Chào mừng đi tuyến số một."
+   }
+  },
+  {
+   "zh": "乘客",
+   "py": "chéng kè",
+   "hv": "thừa khách",
+   "vi": "hành khách",
+   "ex": {
+    "zh": "车上有三十个乘客。",
+    "py": "chē shàng yǒu sān shí gè chéng kè",
+    "vi": "Trên xe có ba mươi hành khách."
+   }
+  },
+  {
+   "zh": "大巴",
+   "py": "dà bā",
+   "hv": "đại ba",
+   "vi": "xe khách",
+   "ex": {
+    "zh": "我们坐大巴去海边。",
+    "py": "wǒ men zuò dà bā qù hǎi biān",
+    "vi": "Chúng tôi đi xe khách ra biển."
+   }
+  },
+  {
+   "zh": "电动车",
+   "py": "diàn dòng chē",
+   "hv": "điện động xa",
+   "vi": "xe điện",
+   "ex": {
+    "zh": "他骑电动车上班。",
+    "py": "tā qí diàn dòng chē shàng bān",
+    "vi": "Anh ấy đi xe điện đi làm."
+   }
+  },
+  {
+   "zh": "加油站",
+   "py": "jiā yóu zhàn",
+   "hv": "gia du trạm",
+   "vi": "trạm xăng",
+   "ex": {
+    "zh": "前面有加油站吗？",
+    "py": "qián miàn yǒu jiā yóu zhàn ma",
+    "vi": "Phía trước có trạm xăng không?"
+   }
+  },
+  {
+   "zh": "速度",
+   "py": "sù dù",
+   "hv": "tốc độ",
+   "vi": "tốc độ",
+   "ex": {
+    "zh": "高铁的速度很快。",
+    "py": "gāo tiě de sù dù hěn kuài",
+    "vi": "Tốc độ tàu cao tốc rất nhanh."
+   }
+  },
+  {
+   "zh": "高速",
+   "py": "gāo sù",
+   "hv": "cao tốc",
+   "vi": "tốc độ cao; đường cao tốc",
+   "ex": {
+    "zh": "上高速要多长时间？",
+    "py": "shàng gāo sù yào duō cháng shí jiān",
+    "vi": "Lên cao tốc mất bao lâu?"
+   }
+  },
+  {
+   "zh": "超过",
+   "py": "chāo guò",
+   "hv": "siêu quá",
+   "vi": "vượt quá",
+   "ex": {
+    "zh": "超过五个人就要等。",
+    "py": "chāo guò wǔ gè rén jiù yào děng",
+    "vi": "Quá năm người thì phải đợi."
+   }
+  },
+  {
+   "zh": "出行",
+   "py": "chū xíng",
+   "hv": "xuất hành",
+   "vi": "đi lại",
+   "ex": {
+    "zh": "雨天出行要小心。",
+    "py": "yǔ tiān chū xíng yào xiǎo xīn",
+    "vi": "Trời mưa đi lại phải cẩn thận."
+   }
+  },
+  {
+   "zh": "迟",
+   "py": "chí",
+   "hv": "trì",
+   "vi": "muộn",
+   "ex": {
+    "zh": "对不起，我来迟了。",
+    "py": "duì bu qǐ wǒ lái chí le",
+    "vi": "Xin lỗi, tôi đến muộn."
+   }
+  },
+  {
+   "zh": "赶",
+   "py": "gǎn",
+   "hv": "cản",
+   "vi": "vội; đuổi cho kịp",
+   "ex": {
+    "zh": "我赶时间。",
+    "py": "wǒ gǎn shí jiān",
+    "vi": "Tôi đang vội."
+   }
+  },
+  {
+   "zh": "赶上",
+   "py": "gǎn shàng",
+   "hv": "cản thượng",
+   "vi": "kịp, đuổi kịp",
+   "ex": {
+    "zh": "我们赶上火车了。",
+    "py": "wǒ men gǎn shàng huǒ chē le",
+    "vi": "Chúng tôi kịp tàu rồi."
+   }
+  },
+  {
+   "zh": "赶紧",
+   "py": "gǎn jǐn",
+   "hv": "cản khẩn",
+   "vi": "mau, tranh thủ ngay",
+   "ex": {
+    "zh": "下雨了，赶紧回家！",
+    "py": "xià yǔ le gǎn jǐn huí jiā",
+    "vi": "Mưa rồi, mau về nhà!"
+   }
+  },
+  {
+   "zh": "赶快",
+   "py": "gǎn kuài",
+   "hv": "cản khoái",
+   "vi": "mau, nhanh lên",
+   "ex": {
+    "zh": "赶快走吧！",
+    "py": "gǎn kuài zǒu ba",
+    "vi": "Đi nhanh lên!"
+   }
+  },
+  {
+   "zh": "来得及",
+   "py": "lái de jí",
+   "hv": "lai đắc cập",
+   "vi": "còn kịp",
+   "ex": {
+    "zh": "别急，还来得及。",
+    "py": "bié jí hái lái de jí",
+    "vi": "Đừng vội, còn kịp."
+   }
+  },
+  {
+   "zh": "来不及",
+   "py": "lái bu jí",
+   "hv": "lai bất cập",
+   "vi": "không kịp",
+   "ex": {
+    "zh": "来不及吃早饭了。",
+    "py": "lái bu jí chī zǎo fàn le",
+    "vi": "Không kịp ăn sáng nữa."
+   }
+  },
+  {
+   "zh": "公共",
+   "py": "gōng gòng",
+   "hv": "công cộng",
+   "vi": "công cộng",
+   "ex": {
+    "zh": "公共地方不能吸烟。",
+    "py": "gōng gòng dì fang bù néng xī yān",
+    "vi": "Nơi công cộng không được hút thuốc."
+   }
+  },
+  {
+   "zh": "危险",
+   "py": "wēi xiǎn",
+   "hv": "nguy hiểm",
+   "vi": "nguy hiểm",
+   "ex": {
+    "zh": "一个人爬山很危险。",
+    "py": "yí gè rén pá shān hěn wēi xiǎn",
+    "vi": "Leo núi một mình rất nguy hiểm."
+   }
+  },
+  {
+   "zh": "趟",
+   "py": "tàng",
+   "hv": "thảng",
+   "vi": "chuyến, lượt",
+   "ex": {
+    "zh": "我要去一趟银行。",
+    "py": "wǒ yào qù yí tàng yín háng",
+    "vi": "Tôi phải ra ngân hàng một chuyến."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "滑",
+   "py": "huá",
+   "hv": "hoạt",
+   "vi": "trơn"
+  },
+  {
+   "zh": "线",
+   "py": "xiàn",
+   "hv": "tuyến",
+   "vi": "tuyến; sợi"
+  }
+ ],
+ "grammar": {
+  "title": "来得及, 来不及 và 赶",
+  "body": [
+   "**来得及 / 来不及 + động từ** = kịp / không kịp làm gì: 来不及吃饭了 = không kịp ăn nữa.",
+   "**赶上** = đuổi kịp, kịp chuyến. **没赶上** = lỡ chuyến. **趟** đếm lượt đi về: 去一趟, 坐下一趟车."
+  ],
+  "examples": [
+   {
+    "zh": "现在去还来得及。",
+    "py": "xiàn zài qù hái lái de jí",
+    "vi": "Bây giờ đi vẫn kịp."
+   },
+   {
+    "zh": "我没赶上飞机。",
+    "py": "wǒ méi gǎn shàng fēi jī",
+    "vi": "Tôi lỡ chuyến bay."
+   },
+   {
+    "zh": "他昨天来了一趟。",
+    "py": "tā zuó tiān lái le yí tàng",
+    "vi": "Hôm qua anh ấy có đến một chuyến."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "八点了，___吃早饭了。",
+    "options": [
+     "来不及",
+     "来得及",
+     "赶上"
+    ],
+    "answer": "来不及",
+    "vi": "Tám giờ rồi, không kịp ăn sáng nữa."
+   },
+   {
+    "q": "我想回一___老家。",
+    "options": [
+     "趟",
+     "座",
+     "份"
+    ],
+    "answer": "趟",
+    "vi": "Tôi muốn về quê một chuyến."
+   },
+   {
+    "q": "Cầu, núi, toà nhà đếm bằng gì?",
+    "options": [
+     "座",
+     "辆",
+     "趟"
+    ],
+    "answer": "座",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "现在",
+    "出发",
+    "还",
+    "来得及",
+    "吗"
+   ],
+   "end": "？",
+   "vi": "Bây giờ xuất phát còn kịp không?"
+  },
+  {
+   "parts": [
+    "我",
+    "要",
+    "去",
+    "一",
+    "趟",
+    "超市"
+   ],
+   "end": "。",
+   "vi": "Tôi phải đi siêu thị một chuyến."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "师傅，前面怎么又堵车了？我十点的火车！",
+   "py": "shī fu qián miàn zěn me yòu dǔ chē le wǒ shí diǎn de huǒ chē",
+   "vi": "Bác tài ơi, phía trước sao lại tắc nữa rồi? Tàu cháu mười giờ!"
+  },
+  {
+   "zh": "还来得及吗？我得赶上这趟车。",
+   "py": "hái lái de jí ma wǒ děi gǎn shàng zhè tàng chē",
+   "vi": "Còn kịp không ạ? Cháu phải đuổi kịp chuyến này."
+  },
+  {
+   "zh": "对，安全最重要。要是来不及，我就坐下一趟。",
+   "py": "duì ān quán zuì zhòng yào yào shi lái bu jí wǒ jiù zuò xià yí tàng",
+   "vi": "Vâng, an toàn là nhất. Không kịp thì cháu đi chuyến sau."
+  }
+ ],
+ "write": [
+  {
+   "zh": "交",
+   "hint": "Sáu nét, trên là 亠, dưới là 父."
+  },
+  {
+   "zh": "危",
+   "hint": "Sáu nét, trên là ⺈."
+  },
+  {
+   "zh": "赶",
+   "hint": "走 bên dưới đỡ lấy 干."
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "id": "71",
+ "level": 4,
+ "title": "明天气温会降到零下五度",
+ "titlePy": "míng tiān qì wēn huì jiàng dào líng xià wǔ dù",
+ "titleVi": "Dự báo thời tiết",
+ "goal": "Đọc nhiệt độ, tả thiên nhiên và khí hậu.",
+ "scene": "Vương Minh xem dự báo thời tiết trước khi đi rừng.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "天气预报说，明天要降温，气温会低于零度。",
+   "py": "tiān qì yù bào shuō míng tiān yào jiàng wēn qì wēn huì dī yú líng dù",
+   "vi": "Dự báo nói mai trời trở lạnh, nhiệt độ sẽ dưới không độ."
+  },
+  {
+   "who": "B",
+   "zh": "零下几度？我最怕寒冷的天气了。",
+   "py": "líng xià jǐ dù wǒ zuì pà hán lěng de tiān qì le",
+   "vi": "Âm mấy độ? Tôi sợ nhất là trời rét."
+  },
+  {
+   "who": "A",
+   "zh": "零下五度。不过白天有阳光，还算暖和。",
+   "py": "líng xià wǔ dù bú guò bái tiān yǒu yáng guāng hái suàn nuǎn huo",
+   "vi": "Âm năm độ. Nhưng ban ngày có nắng, cũng tạm gọi là ấm."
+  },
+  {
+   "who": "B",
+   "zh": "那森林里的景色一定很美，树叶都黄了。",
+   "py": "nà sēn lín lǐ de jǐng sè yí dìng hěn měi shù yè dōu huáng le",
+   "vi": "Thế cảnh trong rừng chắc đẹp lắm, lá cây vàng cả rồi."
+  },
+  {
+   "who": "A",
+   "zh": "晚上没有云的话，还能看到很多星星。",
+   "py": "wǎn shang méi yǒu yún de huà hái néng kàn dào hěn duō xīng xing",
+   "vi": "Tối mà không có mây thì còn thấy được nhiều sao."
+  },
+  {
+   "who": "B",
+   "zh": "大自然真美丽！我们多穿点儿衣服，出发吧！",
+   "py": "dà zì rán zhēn měi lì wǒ men duō chuān diǎn r yī fu chū fā ba",
+   "vi": "Thiên nhiên đẹp thật! Mình mặc thêm áo rồi lên đường thôi!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "气候",
+   "py": "qì hòu",
+   "hv": "khí hậu",
+   "vi": "khí hậu",
+   "ex": {
+    "zh": "这里的气候很舒服。",
+    "py": "zhè lǐ de qì hòu hěn shū fu",
+    "vi": "Khí hậu ở đây rất dễ chịu."
+   },
+   "note": "气候 là khí hậu lâu dài, 天气 là thời tiết hôm nay."
+  },
+  {
+   "zh": "气温",
+   "py": "qì wēn",
+   "hv": "khí ôn",
+   "vi": "nhiệt độ (ngoài trời)",
+   "ex": {
+    "zh": "今天的气温很高。",
+    "py": "jīn tiān de qì wēn hěn gāo",
+    "vi": "Nhiệt độ hôm nay rất cao."
+   }
+  },
+  {
+   "zh": "温度",
+   "py": "wēn dù",
+   "hv": "ôn độ",
+   "vi": "nhiệt độ",
+   "ex": {
+    "zh": "房间里的温度正好。",
+    "py": "fáng jiān lǐ de wēn dù zhèng hǎo",
+    "vi": "Nhiệt độ trong phòng vừa đẹp."
+   }
+  },
+  {
+   "zh": "高温",
+   "py": "gāo wēn",
+   "hv": "cao ôn",
+   "vi": "nhiệt độ cao, nắng nóng"
+  },
+  {
+   "zh": "低温",
+   "py": "dī wēn",
+   "hv": "đê ôn",
+   "vi": "nhiệt độ thấp"
+  },
+  {
+   "zh": "降温",
+   "py": "jiàng wēn",
+   "hv": "giáng ôn",
+   "vi": "trở lạnh, hạ nhiệt",
+   "ex": {
+    "zh": "明天要降温了。",
+    "py": "míng tiān yào jiàng wēn le",
+    "vi": "Mai trời trở lạnh."
+   }
+  },
+  {
+   "zh": "零下",
+   "py": "líng xià",
+   "hv": "linh hạ",
+   "vi": "dưới không độ, âm",
+   "ex": {
+    "zh": "北京冬天常常零下。",
+    "py": "běi jīng dōng tiān cháng cháng líng xià",
+    "vi": "Mùa đông Bắc Kinh hay xuống dưới không độ."
+   }
+  },
+  {
+   "zh": "摄氏度",
+   "py": "shè shì dù",
+   "hv": "nhiếp thị độ",
+   "vi": "độ C",
+   "ex": {
+    "zh": "水到一百摄氏度就开了。",
+    "py": "shuǐ dào yì bǎi shè shì dù jiù kāi le",
+    "vi": "Nước đến một trăm độ C là sôi."
+   }
+  },
+  {
+   "zh": "高于",
+   "py": "gāo yú",
+   "hv": "cao vu",
+   "vi": "cao hơn",
+   "ex": {
+    "zh": "体温高于三十八度就是发烧。",
+    "py": "tǐ wēn gāo yú sān shí bā dù jiù shì fā shāo",
+    "vi": "Thân nhiệt trên ba mươi tám độ là sốt."
+   }
+  },
+  {
+   "zh": "低于",
+   "py": "dī yú",
+   "hv": "đê vu",
+   "vi": "thấp hơn",
+   "ex": {
+    "zh": "价格低于一百块。",
+    "py": "jià gé dī yú yì bǎi kuài",
+    "vi": "Giá dưới một trăm tệ."
+   }
+  },
+  {
+   "zh": "寒冷",
+   "py": "hán lěng",
+   "hv": "hàn lãnh",
+   "vi": "rét, lạnh giá",
+   "ex": {
+    "zh": "北方的冬天很寒冷。",
+    "py": "běi fāng de dōng tiān hěn hán lěng",
+    "vi": "Mùa đông miền Bắc rất rét."
+   }
+  },
+  {
+   "zh": "凉",
+   "py": "liáng",
+   "hv": "lương",
+   "vi": "mát, nguội",
+   "ex": {
+    "zh": "饭凉了，快吃吧。",
+    "py": "fàn liáng le kuài chī ba",
+    "vi": "Cơm nguội rồi, ăn nhanh đi."
+   }
+  },
+  {
+   "zh": "暖和",
+   "py": "nuǎn huo",
+   "hv": "noãn hoà",
+   "vi": "ấm áp",
+   "ex": {
+    "zh": "今天很暖和。",
+    "py": "jīn tiān hěn nuǎn huo",
+    "vi": "Hôm nay rất ấm."
+   }
+  },
+  {
+   "zh": "阳光",
+   "py": "yáng guāng",
+   "hv": "dương quang",
+   "vi": "ánh nắng",
+   "ex": {
+    "zh": "我喜欢早上的阳光。",
+    "py": "wǒ xǐ huan zǎo shang de yáng guāng",
+    "vi": "Tôi thích nắng sớm."
+   }
+  },
+  {
+   "zh": "光",
+   "py": "guāng",
+   "hv": "quang",
+   "vi": "ánh sáng; hết sạch; chỉ",
+   "ex": {
+    "zh": "钱用光了。",
+    "py": "qián yòng guāng le",
+    "vi": "Tiền tiêu hết sạch rồi."
+   }
+  },
+  {
+   "zh": "云",
+   "py": "yún",
+   "hv": "vân",
+   "vi": "mây",
+   "ex": {
+    "zh": "天上没有云。",
+    "py": "tiān shàng méi yǒu yún",
+    "vi": "Trên trời không có mây."
+   }
+  },
+  {
+   "zh": "星星",
+   "py": "xīng xing",
+   "hv": "tinh tinh",
+   "vi": "ngôi sao",
+   "ex": {
+    "zh": "晚上能看见星星。",
+    "py": "wǎn shang néng kàn jiàn xīng xing",
+    "vi": "Buổi tối nhìn thấy sao."
+   }
+  },
+  {
+   "zh": "海洋",
+   "py": "hǎi yáng",
+   "hv": "hải dương",
+   "vi": "đại dương",
+   "ex": {
+    "zh": "海洋里有很多鱼。",
+    "py": "hǎi yáng lǐ yǒu hěn duō yú",
+    "vi": "Trong đại dương có rất nhiều cá."
+   }
+  },
+  {
+   "zh": "江",
+   "py": "jiāng",
+   "hv": "giang",
+   "vi": "sông lớn",
+   "ex": {
+    "zh": "我们坐船游江。",
+    "py": "wǒ men zuò chuán yóu jiāng",
+    "vi": "Chúng tôi đi thuyền dạo sông."
+   }
+  },
+  {
+   "zh": "森林",
+   "py": "sēn lín",
+   "hv": "sâm lâm",
+   "vi": "rừng",
+   "ex": {
+    "zh": "森林里很安静。",
+    "py": "sēn lín lǐ hěn ān jìng",
+    "vi": "Trong rừng rất yên tĩnh."
+   }
+  },
+  {
+   "zh": "树林",
+   "py": "shù lín",
+   "hv": "thụ lâm",
+   "vi": "rừng cây (nhỏ)",
+   "ex": {
+    "zh": "村子后面有一片树林。",
+    "py": "cūn zi hòu miàn yǒu yí piàn shù lín",
+    "vi": "Sau làng có một khoảng rừng."
+   }
+  },
+  {
+   "zh": "植物",
+   "py": "zhí wù",
+   "hv": "thực vật",
+   "vi": "thực vật, cây cối",
+   "ex": {
+    "zh": "这种植物不喜欢阳光。",
+    "py": "zhè zhǒng zhí wù bù xǐ huan yáng guāng",
+    "vi": "Loại cây này không ưa nắng."
+   }
+  },
+  {
+   "zh": "叶子",
+   "py": "yè zi",
+   "hv": "diệp tử",
+   "vi": "lá cây",
+   "ex": {
+    "zh": "秋天叶子黄了。",
+    "py": "qiū tiān yè zi huáng le",
+    "vi": "Mùa thu lá vàng."
+   }
+  },
+  {
+   "zh": "土",
+   "py": "tǔ",
+   "hv": "thổ",
+   "vi": "đất; quê mùa",
+   "ex": {
+    "zh": "花要种在土里。",
+    "py": "huā yào zhǒng zài tǔ lǐ",
+    "vi": "Hoa phải trồng trong đất."
+   }
+  },
+  {
+   "zh": "大自然",
+   "py": "dà zì rán",
+   "hv": "đại tự nhiên",
+   "vi": "thiên nhiên",
+   "ex": {
+    "zh": "孩子要多去大自然里玩。",
+    "py": "hái zi yào duō qù dà zì rán lǐ wán",
+    "vi": "Trẻ con nên ra thiên nhiên chơi nhiều."
+   }
+  },
+  {
+   "zh": "自然",
+   "py": "zì rán",
+   "hv": "tự nhiên",
+   "vi": "tự nhiên",
+   "ex": {
+    "zh": "她笑得很自然。",
+    "py": "tā xiào de hěn zì rán",
+    "vi": "Cô ấy cười rất tự nhiên."
+   }
+  },
+  {
+   "zh": "地球",
+   "py": "dì qiú",
+   "hv": "địa cầu",
+   "vi": "Trái Đất",
+   "ex": {
+    "zh": "地球是我们的家。",
+    "py": "dì qiú shì wǒ men de jiā",
+    "vi": "Trái Đất là nhà của chúng ta."
+   }
+  },
+  {
+   "zh": "美丽",
+   "py": "měi lì",
+   "hv": "mỹ lệ",
+   "vi": "xinh đẹp (văn viết)",
+   "ex": {
+    "zh": "这是一座美丽的城市。",
+    "py": "zhè shì yí zuò měi lì de chéng shì",
+    "vi": "Đây là một thành phố xinh đẹp."
+   }
+  },
+  {
+   "zh": "美景",
+   "py": "měi jǐng",
+   "hv": "mỹ cảnh",
+   "vi": "cảnh đẹp"
+  },
+  {
+   "zh": "算",
+   "py": "suàn",
+   "hv": "toán",
+   "vi": "tính; coi như",
+   "ex": {
+    "zh": "这个不算贵。",
+    "py": "zhè gè bú suàn guì",
+    "vi": "Cái này không coi là đắt."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "预报",
+   "py": "yù bào",
+   "hv": "dự báo",
+   "vi": "dự báo"
+  },
+  {
+   "zh": "度",
+   "py": "dù",
+   "hv": "độ",
+   "vi": "độ"
+  },
+  {
+   "zh": "树叶",
+   "py": "shù yè",
+   "hv": "thụ diệp",
+   "vi": "lá cây"
+  },
+  {
+   "zh": "黄",
+   "py": "huáng",
+   "hv": "hoàng",
+   "vi": "vàng"
+  },
+  {
+   "zh": "体温",
+   "py": "tǐ wēn",
+   "hv": "thể ôn",
+   "vi": "thân nhiệt"
+  },
+  {
+   "zh": "片",
+   "py": "piàn",
+   "hv": "phiến",
+   "vi": "(lượng từ cho vùng, lát mỏng)"
+  },
+  {
+   "zh": "村子",
+   "py": "cūn zi",
+   "hv": "thôn tử",
+   "vi": "làng"
+  }
+ ],
+ "grammar": {
+  "title": "Nhiệt độ và 高于 / 低于 / 降到",
+  "body": [
+   "**零下五度** = âm năm độ, **三十八度五** = 38,5 độ. **降到 / 升到 + số** = xuống đến, lên đến.",
+   "**高于 / 低于 + mức** = cao hơn, thấp hơn mức nào. 于 đứng sau tính từ, văn viết của 比: 低于零度 = 比零度低."
+  ],
+  "examples": [
+   {
+    "zh": "今天最低气温是零下三度。",
+    "py": "jīn tiān zuì dī qì wēn shì líng xià sān dù",
+    "vi": "Nhiệt độ thấp nhất hôm nay là âm ba độ."
+   },
+   {
+    "zh": "他的体温高于三十九度。",
+    "py": "tā de tǐ wēn gāo yú sān shí jiǔ dù",
+    "vi": "Thân nhiệt cậu ấy trên ba mươi chín độ."
+   },
+   {
+    "zh": "明天会降到十度。",
+    "py": "míng tiān huì jiàng dào shí dù",
+    "vi": "Mai sẽ xuống còn mười độ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "体温___三十八度，就要看医生。",
+    "options": [
+     "高于",
+     "低于",
+     "比"
+    ],
+    "answer": "高于",
+    "vi": "Thân nhiệt trên 38 độ thì phải đi khám."
+   },
+   {
+    "q": "\"Âm mười độ\" nói thế nào?",
+    "options": [
+     "零下十度",
+     "下十度",
+     "十度零"
+    ],
+    "answer": "零下十度",
+    "plain": true
+   },
+   {
+    "q": "冬天出太阳，觉得很___。",
+    "options": [
+     "暖和",
+     "寒冷",
+     "凉"
+    ],
+    "answer": "暖和",
+    "vi": "Mùa đông có nắng, thấy rất ấm."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "明天",
+    "的",
+    "气温",
+    "低于",
+    "零",
+    "度"
+   ],
+   "end": "。",
+   "vi": "Nhiệt độ ngày mai dưới không độ."
+  },
+  {
+   "parts": [
+    "晚上",
+    "能",
+    "看见",
+    "很",
+    "多",
+    "星星"
+   ],
+   "end": "。",
+   "vi": "Buổi tối thấy được rất nhiều sao."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "天气预报说，明天要降温，气温会低于零度。",
+   "py": "tiān qì yù bào shuō míng tiān yào jiàng wēn qì wēn huì dī yú líng dù",
+   "vi": "Dự báo nói mai trời trở lạnh, nhiệt độ sẽ dưới không độ."
+  },
+  {
+   "zh": "晚上没有云的话，还能看到很多星星。",
+   "py": "wǎn shang méi yǒu yún de huà hái néng kàn dào hěn duō xīng xing",
+   "vi": "Tối mà không có mây thì còn thấy được nhiều sao."
+  },
+  {
+   "zh": "大自然真美丽！我们多穿点儿衣服，出发吧！",
+   "py": "dà zì rán zhēn měi lì wǒ men duō chuān diǎn r yī fu chū fā ba",
+   "vi": "Thiên nhiên đẹp thật! Mình mặc thêm áo rồi lên đường thôi!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "云",
+   "hint": "Bốn nét, hai nét ngang trên 厶."
+  },
+  {
+   "zh": "光",
+   "hint": "Sáu nét, giống ngọn lửa trên hai chân."
+  },
+  {
+   "zh": "土",
+   "hint": "Ba nét, nét dưới dài hơn. Nét trên dài hơn thì thành 士."
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "id": "88",
+ "level": 4,
+ "title": "将来的世界会怎么样？",
+ "titlePy": "jiāng lái de shì jiè huì zěn me yàng",
+ "titleVi": "Khoa học và tương lai",
+ "goal": "Dự đoán, nghi ngờ và nói về mục tiêu.",
+ "scene": "Vương Minh và Lan bàn về tương lai.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你说，将来人能不能住在别的星球上？",
+   "py": "nǐ shuō jiāng lái rén néng bù néng zhù zài bié de xīng qiú shàng",
+   "vi": "Cậu nói xem, tương lai con người sống trên hành tinh khác được không?"
+  },
+  {
+   "who": "B",
+   "zh": "目前还无法实现，不过今后也许可以。",
+   "py": "mù qián hái wú fǎ shí xiàn bú guò jīn hòu yě xǔ kě yǐ",
+   "vi": "Hiện nay chưa thể, nhưng sau này có lẽ được."
+  },
+  {
+   "who": "A",
+   "zh": "科学家甚至说，三十年内就能成功！",
+   "py": "kē xué jiā shèn zhì shuō sān shí nián nèi jiù néng chéng gōng",
+   "vi": "Các nhà khoa học thậm chí nói trong ba mươi năm là thành công!"
+  },
+  {
+   "who": "B",
+   "zh": "我有点儿怀疑。实际上，去那里要花很多钱。",
+   "py": "wǒ yǒu diǎn r huái yí shí jì shàng qù nà lǐ yào huā hěn duō qián",
+   "vi": "Tôi hơi nghi ngờ. Thực ra lên đó tốn rất nhiều tiền."
+  },
+  {
+   "who": "A",
+   "zh": "另外，那儿没有水，也没有空气，怎么生活？",
+   "py": "lìng wài nà r méi yǒu shuǐ yě méi yǒu kōng qì zěn me shēng huó",
+   "vi": "Ngoài ra, ở đó không có nước, cũng không có không khí, sống sao được?"
+  },
+  {
+   "who": "B",
+   "zh": "所以我的目标很简单：将地球保护好！",
+   "py": "suǒ yǐ wǒ de mù biāo hěn jiǎn dān jiāng dì qiú bǎo hù hǎo",
+   "vi": "Nên mục tiêu của tôi rất đơn giản: bảo vệ Trái Đất cho tốt!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "将来",
+   "py": "jiāng lái",
+   "hv": "tương lai",
+   "vi": "tương lai",
+   "ex": {
+    "zh": "将来你想做什么？",
+    "py": "jiāng lái nǐ xiǎng zuò shén me",
+    "vi": "Tương lai bạn muốn làm gì?"
+   }
+  },
+  {
+   "zh": "将",
+   "py": "jiāng",
+   "hv": "tương",
+   "vi": "sẽ; (= 把, văn viết)",
+   "ex": {
+    "zh": "会议将在九点开始。",
+    "py": "huì yì jiāng zài jiǔ diǎn kāi shǐ",
+    "vi": "Cuộc họp sẽ bắt đầu lúc chín giờ."
+   }
+  },
+  {
+   "zh": "将要",
+   "py": "jiāng yào",
+   "hv": "tương yếu",
+   "vi": "sắp, sẽ",
+   "ex": {
+    "zh": "飞机将要起飞了。",
+    "py": "fēi jī jiāng yào qǐ fēi le",
+    "vi": "Máy bay sắp cất cánh."
+   }
+  },
+  {
+   "zh": "今后",
+   "py": "jīn hòu",
+   "hv": "kim hậu",
+   "vi": "từ nay về sau",
+   "ex": {
+    "zh": "今后我会更努力。",
+    "py": "jīn hòu wǒ huì gèng nǔ lì",
+    "vi": "Từ nay tôi sẽ cố hơn."
+   }
+  },
+  {
+   "zh": "目前",
+   "py": "mù qián",
+   "hv": "mục tiền",
+   "vi": "hiện nay",
+   "ex": {
+    "zh": "目前没有问题。",
+    "py": "mù qián méi yǒu wèn tí",
+    "vi": "Hiện tại không có vấn đề gì."
+   }
+  },
+  {
+   "zh": "目标",
+   "py": "mù biāo",
+   "hv": "mục tiêu",
+   "vi": "mục tiêu",
+   "ex": {
+    "zh": "你今年的目标是什么？",
+    "py": "nǐ jīn nián de mù biāo shì shén me",
+    "vi": "Mục tiêu năm nay của bạn là gì?"
+   }
+  },
+  {
+   "zh": "实际",
+   "py": "shí jì",
+   "hv": "thực tế",
+   "vi": "thực tế",
+   "ex": {
+    "zh": "你的计划不太实际。",
+    "py": "nǐ de jì huà bú tài shí jì",
+    "vi": "Kế hoạch của bạn không thực tế lắm."
+   }
+  },
+  {
+   "zh": "实际上",
+   "py": "shí jì shàng",
+   "hv": "thực tế thượng",
+   "vi": "thực ra",
+   "ex": {
+    "zh": "他看着年轻，实际上五十岁了。",
+    "py": "tā kàn zhe nián qīng shí jì shàng wǔ shí suì le",
+    "vi": "Trông anh ấy trẻ, thực ra năm mươi tuổi rồi."
+   }
+  },
+  {
+   "zh": "怀疑",
+   "py": "huái yí",
+   "hv": "hoài nghi",
+   "vi": "nghi ngờ",
+   "ex": {
+    "zh": "我怀疑他没说真话。",
+    "py": "wǒ huái yí tā méi shuō zhēn huà",
+    "vi": "Tôi ngờ là anh ấy không nói thật."
+   }
+  },
+  {
+   "zh": "判断",
+   "py": "pàn duàn",
+   "hv": "phán đoán",
+   "vi": "phán đoán",
+   "ex": {
+    "zh": "请自己判断对错。",
+    "py": "qǐng zì jǐ pàn duàn duì cuò",
+    "vi": "Bạn tự phán đoán đúng sai."
+   }
+  },
+  {
+   "zh": "甚至",
+   "py": "shèn zhì",
+   "hv": "thậm chí",
+   "vi": "thậm chí",
+   "ex": {
+    "zh": "他忙得甚至没时间吃饭。",
+    "py": "tā máng de shèn zhì méi shí jiān chī fàn",
+    "vi": "Anh ấy bận đến mức không có cả thời gian ăn."
+   }
+  },
+  {
+   "zh": "无法",
+   "py": "wú fǎ",
+   "hv": "vô pháp",
+   "vi": "không thể, không có cách nào",
+   "ex": {
+    "zh": "我无法回答这个问题。",
+    "py": "wǒ wú fǎ huí dá zhè gè wèn tí",
+    "vi": "Tôi không thể trả lời câu này."
+   }
+  },
+  {
+   "zh": "无",
+   "py": "wú",
+   "hv": "vô",
+   "vi": "không có (văn viết)",
+   "ex": {
+    "zh": "这里无人居住。",
+    "py": "zhè lǐ wú rén jū zhù",
+    "vi": "Ở đây không có người ở."
+   }
+  },
+  {
+   "zh": "另外",
+   "py": "lìng wài",
+   "hv": "lánh ngoại",
+   "vi": "ngoài ra; khác",
+   "ex": {
+    "zh": "另外，我还要一杯水。",
+    "py": "lìng wài wǒ hái yào yì bēi shuǐ",
+    "vi": "Ngoài ra, cho tôi thêm một cốc nước."
+   }
+  },
+  {
+   "zh": "另",
+   "py": "lìng",
+   "hv": "lánh",
+   "vi": "khác",
+   "ex": {
+    "zh": "我们另找时间吧。",
+    "py": "wǒ men lìng zhǎo shí jiān ba",
+    "vi": "Mình tìm lúc khác nhé."
+   }
+  },
+  {
+   "zh": "是否",
+   "py": "shì fǒu",
+   "hv": "thị phủ",
+   "vi": "có… hay không (văn viết)",
+   "ex": {
+    "zh": "你是否同意？",
+    "py": "nǐ shì fǒu tóng yì",
+    "vi": "Bạn có đồng ý không?"
+   }
+  },
+  {
+   "zh": "能否",
+   "py": "néng fǒu",
+   "hv": "năng phủ",
+   "vi": "có thể… hay không",
+   "ex": {
+    "zh": "能否帮我一下？",
+    "py": "néng fǒu bāng wǒ yí xià",
+    "vi": "Có thể giúp tôi một chút không?"
+   }
+  },
+  {
+   "zh": "能够",
+   "py": "néng gòu",
+   "hv": "năng cấu",
+   "vi": "có thể",
+   "ex": {
+    "zh": "我希望能够再见到你。",
+    "py": "wǒ xī wàng néng gòu zài jiàn dào nǐ",
+    "vi": "Tôi mong có thể gặp lại bạn."
+   }
+  },
+  {
+   "zh": "作为",
+   "py": "zuò wéi",
+   "hv": "tác vi",
+   "vi": "với tư cách là",
+   "ex": {
+    "zh": "作为老师，我要负责。",
+    "py": "zuò wéi lǎo shī wǒ yào fù zé",
+    "vi": "Là giáo viên, tôi phải có trách nhiệm."
+   }
+  },
+  {
+   "zh": "出现",
+   "py": "chū xiàn",
+   "hv": "xuất hiện",
+   "vi": "xuất hiện",
+   "ex": {
+    "zh": "出现了一个新问题。",
+    "py": "chū xiàn le yí gè xīn wèn tí",
+    "vi": "Xuất hiện một vấn đề mới."
+   }
+  },
+  {
+   "zh": "快速",
+   "py": "kuài sù",
+   "hv": "khoái tốc",
+   "vi": "nhanh chóng",
+   "ex": {
+    "zh": "城市在快速发展。",
+    "py": "chéng shì zài kuài sù fā zhǎn",
+    "vi": "Thành phố đang phát triển nhanh."
+   }
+  },
+  {
+   "zh": "全球",
+   "py": "quán qiú",
+   "hv": "toàn cầu",
+   "vi": "toàn cầu",
+   "ex": {
+    "zh": "全球气温在上升。",
+    "py": "quán qiú qì wēn zài shàng shēng",
+    "vi": "Nhiệt độ toàn cầu đang tăng."
+   }
+  },
+  {
+   "zh": "车速",
+   "py": "chē sù",
+   "hv": "xa tốc",
+   "vi": "tốc độ xe",
+   "ex": {
+    "zh": "请降低车速。",
+    "py": "qǐng jiàng dī chē sù",
+    "vi": "Xin giảm tốc độ."
+   }
+  },
+  {
+   "zh": "确实",
+   "py": "què shí",
+   "hv": "xác thực",
+   "vi": "đúng là, quả thật",
+   "ex": {
+    "zh": "这个菜确实好吃。",
+    "py": "zhè gè cài què shí hǎo chī",
+    "vi": "Món này quả thật ngon."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "星球",
+   "py": "xīng qiú",
+   "hv": "tinh cầu",
+   "vi": "hành tinh"
+  },
+  {
+   "zh": "实现",
+   "py": "shí xiàn",
+   "hv": "thực hiện",
+   "vi": "thực hiện được"
+  },
+  {
+   "zh": "科学家",
+   "py": "kē xué jiā",
+   "hv": "khoa học gia",
+   "vi": "nhà khoa học"
+  },
+  {
+   "zh": "居住",
+   "py": "jū zhù",
+   "hv": "cư trú",
+   "vi": "cư trú"
+  },
+  {
+   "zh": "真话",
+   "py": "zhēn huà",
+   "hv": "chân thoại",
+   "vi": "lời nói thật"
+  },
+  {
+   "zh": "上升",
+   "py": "shàng shēng",
+   "hv": "thượng thăng",
+   "vi": "tăng lên"
+  },
+  {
+   "zh": "举行",
+   "py": "jǔ xíng",
+   "hv": "cử hành",
+   "vi": "tổ chức, diễn ra"
+  },
+  {
+   "zh": "法语",
+   "py": "fǎ yǔ",
+   "hv": "Pháp ngữ",
+   "vi": "tiếng Pháp"
+  },
+  {
+   "zh": "至少",
+   "py": "zhì shǎo",
+   "hv": "chí thiểu",
+   "vi": "ít nhất"
+  }
+ ],
+ "grammar": {
+  "title": "甚至, 是否 và 将",
+  "body": [
+   "**甚至** = thậm chí, thêm một mức bất ngờ hơn: 他会英语、汉语，**甚至**会法语. Có thể đi với 都 / 也.",
+   "Văn viết: **是否** = 是不是, **能否** = 能不能, đã có 否 thì không dùng 吗. **将** vừa là \"sẽ\", vừa thay 把: 将门关好."
+  ],
+  "examples": [
+   {
+    "zh": "他甚至忘了自己的生日。",
+    "py": "tā shèn zhì wàng le zì jǐ de shēng rì",
+    "vi": "Anh ấy thậm chí quên cả sinh nhật mình."
+   },
+   {
+    "zh": "请问您是否有时间？",
+    "py": "qǐng wèn nín shì fǒu yǒu shí jiān",
+    "vi": "Xin hỏi ông có thời gian không?"
+   },
+   {
+    "zh": "比赛将在下周举行。",
+    "py": "bǐ sài jiāng zài xià zhōu jǔ xíng",
+    "vi": "Trận đấu sẽ diễn ra tuần sau."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "你___同意我的意见？",
+    "options": [
+     "是否",
+     "吗",
+     "否则"
+    ],
+    "answer": "是否",
+    "vi": "Bạn có đồng ý với ý tôi không?"
+   },
+   {
+    "q": "他很忙，___周末也上班。",
+    "options": [
+     "甚至",
+     "至少",
+     "其实"
+    ],
+    "answer": "甚至",
+    "vi": "Anh ấy rất bận, thậm chí cuối tuần cũng đi làm."
+   },
+   {
+    "q": "___老师，我要对学生负责。",
+    "options": [
+     "作为",
+     "成为",
+     "认为"
+    ],
+    "answer": "作为",
+    "vi": "Là giáo viên, tôi phải có trách nhiệm với học sinh."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "会议",
+    "将",
+    "在",
+    "明天",
+    "上午",
+    "开始"
+   ],
+   "end": "。",
+   "vi": "Cuộc họp sẽ bắt đầu sáng mai."
+  },
+  {
+   "parts": [
+    "他",
+    "忙",
+    "得",
+    "甚至",
+    "没",
+    "时间",
+    "吃饭"
+   ],
+   "end": "。",
+   "vi": "Anh ấy bận đến mức không có cả thời gian ăn."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "目前还无法实现，不过今后也许可以。",
+   "py": "mù qián hái wú fǎ shí xiàn bú guò jīn hòu yě xǔ kě yǐ",
+   "vi": "Hiện nay chưa thể, nhưng sau này có lẽ được."
+  },
+  {
+   "zh": "我有点儿怀疑。实际上，去那里要花很多钱。",
+   "py": "wǒ yǒu diǎn r huái yí shí jì shàng qù nà lǐ yào huā hěn duō qián",
+   "vi": "Tôi hơi nghi ngờ. Thực ra lên đó tốn rất nhiều tiền."
+  },
+  {
+   "zh": "所以我的目标很简单：将地球保护好！",
+   "py": "suǒ yǐ wǒ de mù biāo hěn jiǎn dān jiāng dì qiú bǎo hù hǎo",
+   "vi": "Nên mục tiêu của tôi rất đơn giản: bảo vệ Trái Đất cho tốt!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "无",
+   "hint": "Bốn nét, đừng lẫn với 天."
+  },
+  {
+   "zh": "另",
+   "hint": "口 trên 力."
+  },
+  {
+   "zh": "目",
+   "hint": "Năm nét, giống con mắt dựng đứng."
+  }
+ ]
+}

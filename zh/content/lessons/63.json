@@ -1,0 +1,457 @@
+{
+ "id": "63",
+ "level": 4,
+ "title": "汤里要放一点儿盐",
+ "titlePy": "tāng lǐ yào fàng yì diǎn r yán",
+ "titleVi": "Vào bếp",
+ "goal": "Tả mùi vị và chỉ cho nhau cách nấu.",
+ "scene": "Lan dạy Vương Minh nấu canh cà chua.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天我教你做西红柿鸡蛋汤，又香又鲜。",
+   "py": "jīn tiān wǒ jiāo nǐ zuò xī hóng shì jī dàn tāng yòu xiāng yòu xiān",
+   "vi": "Hôm nay tôi dạy cậu nấu canh cà chua trứng, vừa thơm vừa ngọt nước."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！先做什么？",
+   "py": "tài hǎo le xiān zuò shén me",
+   "vi": "Tuyệt! Làm gì trước?"
+  },
+  {
+   "who": "A",
+   "zh": "小心用刀。先放油，再放西红柿。",
+   "py": "xiǎo xīn yòng dāo xiān fàng yóu zài fàng xī hóng shì",
+   "vi": "Dùng dao cẩn thận nhé. Cho dầu trước, rồi cho cà chua."
+  },
+  {
+   "who": "B",
+   "zh": "现在可以放盐了吗？",
+   "py": "xiàn zài kě yǐ fàng yán le ma",
+   "vi": "Giờ cho muối được chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "稍微放一点儿，别太咸。再等五分钟就熟了。",
+   "py": "shāo wēi fàng yì diǎn r bié tài xián zài děng wǔ fēn zhōng jiù shú le",
+   "vi": "Cho một chút thôi, đừng mặn quá. Đợi năm phút nữa là chín."
+  },
+  {
+   "who": "B",
+   "zh": "我尝尝……味道有点儿酸，但是真好喝！",
+   "py": "wǒ cháng cháng wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
+   "vi": "Để tôi nếm… Vị hơi chua nhưng ngon thật!"
+  },
+  {
+   "who": "A",
+   "zh": "配馒头吃更香。你也可以做烤鱼，那是我最爱的美食。",
+   "py": "pèi mán tou chī gèng xiāng nǐ yě kě yǐ zuò kǎo yú nà shì wǒ zuì ài de měi shí",
+   "vi": "Ăn với bánh bao chay còn thơm hơn. Cậu cũng có thể làm cá nướng, món tôi mê nhất."
+  }
+ ],
+ "words": [
+  {
+   "zh": "味道",
+   "py": "wèi dao",
+   "hv": "vị đạo",
+   "vi": "mùi vị",
+   "ex": {
+    "zh": "这个菜的味道怎么样？",
+    "py": "zhè gè cài de wèi dao zěn me yàng",
+    "vi": "Món này mùi vị thế nào?"
+   }
+  },
+  {
+   "zh": "盐",
+   "py": "yán",
+   "hv": "diêm",
+   "vi": "muối",
+   "ex": {
+    "zh": "汤里没放盐。",
+    "py": "tāng lǐ méi fàng yán",
+    "vi": "Canh chưa cho muối."
+   }
+  },
+  {
+   "zh": "酸",
+   "py": "suān",
+   "hv": "toan",
+   "vi": "chua",
+   "ex": {
+    "zh": "我不喜欢吃酸的。",
+    "py": "wǒ bù xǐ huan chī suān de",
+    "vi": "Tôi không thích ăn chua."
+   }
+  },
+  {
+   "zh": "辣",
+   "py": "là",
+   "hv": "lạt",
+   "vi": "cay",
+   "ex": {
+    "zh": "这个菜太辣了！",
+    "py": "zhè gè cài tài là le",
+    "vi": "Món này cay quá!"
+   }
+  },
+  {
+   "zh": "苦",
+   "py": "kǔ",
+   "hv": "khổ",
+   "vi": "đắng; khổ",
+   "ex": {
+    "zh": "药很苦。",
+    "py": "yào hěn kǔ",
+    "vi": "Thuốc rất đắng."
+   }
+  },
+  {
+   "zh": "咸",
+   "py": "xián",
+   "hv": "hàm",
+   "vi": "mặn",
+   "ex": {
+    "zh": "汤有点儿咸。",
+    "py": "tāng yǒu diǎn r xián",
+    "vi": "Canh hơi mặn."
+   }
+  },
+  {
+   "zh": "香",
+   "py": "xiāng",
+   "hv": "hương",
+   "vi": "thơm",
+   "ex": {
+    "zh": "饭做好了，真香！",
+    "py": "fàn zuò hǎo le zhēn xiāng",
+    "vi": "Cơm chín rồi, thơm quá!"
+   }
+  },
+  {
+   "zh": "鲜",
+   "py": "xiān",
+   "hv": "tiên",
+   "vi": "tươi, ngọt nước",
+   "ex": {
+    "zh": "鱼汤很鲜。",
+    "py": "yú tāng hěn xiān",
+    "vi": "Canh cá rất ngọt."
+   }
+  },
+  {
+   "zh": "汤",
+   "py": "tāng",
+   "hv": "thang",
+   "vi": "canh, súp",
+   "ex": {
+    "zh": "你想喝什么汤？",
+    "py": "nǐ xiǎng hē shén me tāng",
+    "vi": "Bạn muốn ăn canh gì?"
+   },
+   "note": "Tiếng Trung nói \"uống\" canh: 喝汤."
+  },
+  {
+   "zh": "西红柿",
+   "py": "xī hóng shì",
+   "hv": "tây hồng thị",
+   "vi": "cà chua",
+   "ex": {
+    "zh": "我买了两斤西红柿。",
+    "py": "wǒ mǎi le liǎng jīn xī hóng shì",
+    "vi": "Tôi mua một cân cà chua."
+   }
+  },
+  {
+   "zh": "油",
+   "py": "yóu",
+   "hv": "du",
+   "vi": "dầu ăn, mỡ, xăng",
+   "ex": {
+    "zh": "这个菜油太多了。",
+    "py": "zhè gè cài yóu tài duō le",
+    "vi": "Món này nhiều dầu quá."
+   }
+  },
+  {
+   "zh": "刀",
+   "py": "dāo",
+   "hv": "đao",
+   "vi": "dao",
+   "ex": {
+    "zh": "这把刀不好用。",
+    "py": "zhè bǎ dāo bù hǎo yòng",
+    "vi": "Con dao này khó dùng."
+   }
+  },
+  {
+   "zh": "烤",
+   "py": "kǎo",
+   "hv": "khảo",
+   "vi": "nướng",
+   "ex": {
+    "zh": "我们吃烤肉吧。",
+    "py": "wǒ men chī kǎo ròu ba",
+    "vi": "Mình ăn thịt nướng đi."
+   }
+  },
+  {
+   "zh": "熟",
+   "py": "shú",
+   "hv": "thục",
+   "vi": "chín; quen thân",
+   "ex": {
+    "zh": "米饭熟了。",
+    "py": "mǐ fàn shú le",
+    "vi": "Cơm chín rồi."
+   },
+   "note": "熟 còn là quen thân: 我跟他很熟 = tôi với anh ấy rất thân."
+  },
+  {
+   "zh": "葡萄",
+   "py": "pú tao",
+   "hv": "bồ đào",
+   "vi": "nho",
+   "ex": {
+    "zh": "这些葡萄很甜。",
+    "py": "zhè xiē pú tao hěn tián",
+    "vi": "Nho này rất ngọt."
+   }
+  },
+  {
+   "zh": "葡萄酒",
+   "py": "pú tao jiǔ",
+   "hv": "bồ đào tửu",
+   "vi": "rượu vang"
+  },
+  {
+   "zh": "巧克力",
+   "py": "qiǎo kè lì",
+   "hv": "xảo khắc lực",
+   "vi": "sô cô la",
+   "ex": {
+    "zh": "孩子们都爱吃巧克力。",
+    "py": "hái zi men dōu ài chī qiǎo kè lì",
+    "vi": "Trẻ con đứa nào cũng thích sô cô la."
+   }
+  },
+  {
+   "zh": "饼干",
+   "py": "bǐng gān",
+   "hv": "bính can",
+   "vi": "bánh quy",
+   "ex": {
+    "zh": "饿了就吃点儿饼干。",
+    "py": "è le jiù chī diǎn r bǐng gān",
+    "vi": "Đói thì ăn ít bánh quy."
+   }
+  },
+  {
+   "zh": "馒头",
+   "py": "mán tou",
+   "hv": "man đầu",
+   "vi": "bánh bao chay (không nhân)",
+   "ex": {
+    "zh": "北方人爱吃馒头。",
+    "py": "běi fāng rén ài chī mán tou",
+    "vi": "Người miền Bắc thích ăn bánh bao chay."
+   }
+  },
+  {
+   "zh": "食品",
+   "py": "shí pǐn",
+   "hv": "thực phẩm",
+   "vi": "thực phẩm",
+   "ex": {
+    "zh": "食品安全很重要。",
+    "py": "shí pǐn ān quán hěn zhòng yào",
+    "vi": "An toàn thực phẩm rất quan trọng."
+   }
+  },
+  {
+   "zh": "食物",
+   "py": "shí wù",
+   "hv": "thực vật",
+   "vi": "đồ ăn, thức ăn",
+   "ex": {
+    "zh": "冰箱里没有食物了。",
+    "py": "bīng xiāng lǐ méi yǒu shí wù le",
+    "vi": "Tủ lạnh hết đồ ăn rồi."
+   },
+   "note": "Bẫy: âm Hán Việt là \"thực vật\" nhưng nghĩa là đồ ăn. Cây cối là 植物."
+  },
+  {
+   "zh": "美食",
+   "py": "měi shí",
+   "hv": "mỹ thực",
+   "vi": "món ngon",
+   "ex": {
+    "zh": "河内有很多美食。",
+    "py": "hé nèi yǒu hěn duō měi shí",
+    "vi": "Hà Nội có nhiều món ngon."
+   }
+  },
+  {
+   "zh": "小吃",
+   "py": "xiǎo chī",
+   "hv": "tiểu ngật",
+   "vi": "món ăn vặt đường phố",
+   "ex": {
+    "zh": "这条街上都是小吃。",
+    "py": "zhè tiáo jiē shàng dōu shì xiǎo chī",
+    "vi": "Phố này toàn món ăn vặt."
+   }
+  },
+  {
+   "zh": "稍",
+   "py": "shāo",
+   "hv": "sảo",
+   "vi": "hơi, một chút",
+   "ex": {
+    "zh": "请稍等。",
+    "py": "qǐng shāo děng",
+    "vi": "Xin đợi một chút."
+   }
+  },
+  {
+   "zh": "稍微",
+   "py": "shāo wēi",
+   "hv": "sảo vi",
+   "vi": "hơi, một chút",
+   "ex": {
+    "zh": "这件稍微大一点儿。",
+    "py": "zhè jiàn shāo wēi dà yì diǎn r",
+    "vi": "Cái này hơi to một chút."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "配",
+   "py": "pèi",
+   "hv": "phối",
+   "vi": "đi kèm, kết hợp"
+  }
+ ],
+ "grammar": {
+  "title": "稍微 + … + 一点儿 / 一下",
+  "body": [
+   "**稍微 + tính từ + 一点儿**: hơi… hơn một chút, 稍微贵一点儿. **稍微 + động từ + 一下**: làm một lát, 稍微等一下.",
+   "Sau 稍微 luôn cần 一点儿, 一下 hoặc 有点儿. Không nói cụt 稍微贵."
+  ],
+  "examples": [
+   {
+    "zh": "今天稍微有点儿冷。",
+    "py": "jīn tiān shāo wēi yǒu diǎn r lěng",
+    "vi": "Hôm nay hơi lạnh một chút."
+   },
+   {
+    "zh": "请稍微等一下。",
+    "py": "qǐng shāo wēi děng yí xià",
+    "vi": "Xin đợi một lát."
+   },
+   {
+    "zh": "我的菜稍微辣一点儿。",
+    "py": "wǒ de cài shāo wēi là yì diǎn r",
+    "vi": "Món của tôi cay hơn một chút."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这个箱子___重一点儿。",
+    "options": [
+     "稍微",
+     "非常",
+     "太"
+    ],
+    "answer": "稍微",
+    "vi": "Cái thùng này hơi nặng hơn một chút."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "稍微等一下",
+     "稍微等",
+     "等稍微"
+    ],
+    "answer": "稍微等一下",
+    "plain": true
+   },
+   {
+    "q": "Thuốc thường có vị gì?",
+    "options": [
+     "苦",
+     "甜",
+     "香"
+    ],
+    "answer": "苦",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "汤",
+    "稍微",
+    "有点儿",
+    "咸"
+   ],
+   "end": "。",
+   "vi": "Canh hơi mặn một chút."
+  },
+  {
+   "parts": [
+    "先",
+    "放",
+    "油，",
+    "再",
+    "放",
+    "鸡蛋"
+   ],
+   "end": "。",
+   "vi": "Cho dầu trước rồi cho trứng."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天我教你做西红柿鸡蛋汤，又香又鲜。",
+   "py": "jīn tiān wǒ jiāo nǐ zuò xī hóng shì jī dàn tāng yòu xiāng yòu xiān",
+   "vi": "Hôm nay tôi dạy cậu nấu canh cà chua trứng, vừa thơm vừa ngọt nước."
+  },
+  {
+   "zh": "小心用刀。先放油，再放西红柿。",
+   "py": "xiǎo xīn yòng dāo xiān fàng yóu zài fàng xī hóng shì",
+   "vi": "Dùng dao cẩn thận nhé. Cho dầu trước, rồi cho cà chua."
+  },
+  {
+   "zh": "我尝尝……味道有点儿酸，但是真好喝！",
+   "py": "wǒ cháng cháng wèi dao yǒu diǎn r suān dàn shì zhēn hǎo hē",
+   "vi": "Để tôi nếm… Vị hơi chua nhưng ngon thật!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "苦",
+   "hint": "Bộ cỏ 艹 trên 古: rau thời xưa rất đắng."
+  },
+  {
+   "zh": "刀",
+   "hint": "Hai nét."
+  },
+  {
+   "zh": "香",
+   "hint": "禾 (lúa) trên 日."
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "id": "70",
+ "level": 4,
+ "title": "护照和签证都带了吗？",
+ "titlePy": "hù zhào hé qiān zhèng dōu dài le ma",
+ "titleVi": "Đi du lịch nước ngoài",
+ "goal": "Làm thủ tục bay, hỏi cảnh điểm và đổi lịch.",
+ "scene": "Vương Minh và Lan chuẩn bị đi chơi hè.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "暑假咱们去哪儿旅行？",
+   "py": "shǔ jià zán men qù nǎ r lǚ xíng",
+   "vi": "Nghỉ hè mình đi du lịch đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "去海边度假吧，听说那儿风景特别美。",
+   "py": "qù hǎi biān dù jià ba tīng shuō nà r fēng jǐng tè bié měi",
+   "vi": "Đi biển nghỉ đi, nghe nói phong cảnh ở đó đẹp lắm."
+  },
+  {
+   "who": "A",
+   "zh": "好！不过我连签证都没办呢。",
+   "py": "hǎo bú guò wǒ lián qiān zhèng dōu méi bàn ne",
+   "vi": "Được! Nhưng tôi còn chưa làm cả visa nữa."
+  },
+  {
+   "who": "B",
+   "zh": "赶紧办！航班我看好了，要在上海转机。",
+   "py": "gǎn jǐn bàn háng bān wǒ kàn hǎo le yào zài shàng hǎi zhuǎn jī",
+   "vi": "Làm ngay đi! Chuyến bay tôi xem rồi, phải nối chuyến ở Thượng Hải."
+  },
+  {
+   "who": "A",
+   "zh": "到了目的地，要请导游吗？",
+   "py": "dào le mù dì dì yào qǐng dǎo yóu ma",
+   "vi": "Đến nơi có cần thuê hướng dẫn viên không?"
+  },
+  {
+   "who": "B",
+   "zh": "不用，景区入口有免费地图，我们自己参观。",
+   "py": "bú yòng jǐng qū rù kǒu yǒu miǎn fèi dì tú wǒ men zì jǐ cān guān",
+   "vi": "Không cần, lối vào khu du lịch có bản đồ miễn phí, mình tự tham quan."
+  },
+  {
+   "who": "A",
+   "zh": "行。要是航班取消了，咱们就住机场旅馆！",
+   "py": "xíng yào shi háng bān qǔ xiāo le zán men jiù zhù jī chǎng lǚ guǎn",
+   "vi": "Được. Nếu chuyến bay bị huỷ thì mình ngủ nhà nghỉ sân bay!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "旅行",
+   "py": "lǚ xíng",
+   "hv": "lữ hành",
+   "vi": "du lịch, chuyến đi",
+   "ex": {
+    "zh": "我喜欢一个人旅行。",
+    "py": "wǒ xǐ huan yí gè rén lǚ xíng",
+    "vi": "Tôi thích đi du lịch một mình."
+   }
+  },
+  {
+   "zh": "景色",
+   "py": "jǐng sè",
+   "hv": "cảnh sắc",
+   "vi": "cảnh sắc",
+   "ex": {
+    "zh": "山上的景色很美。",
+    "py": "shān shàng de jǐng sè hěn měi",
+    "vi": "Cảnh trên núi rất đẹp."
+   }
+  },
+  {
+   "zh": "风景",
+   "py": "fēng jǐng",
+   "hv": "phong cảnh",
+   "vi": "phong cảnh",
+   "ex": {
+    "zh": "外面的风景很好看。",
+    "py": "wài miàn de fēng jǐng hěn hǎo kàn",
+    "vi": "Phong cảnh bên ngoài rất đẹp."
+   }
+  },
+  {
+   "zh": "景点",
+   "py": "jǐng diǎn",
+   "hv": "cảnh điểm",
+   "vi": "điểm tham quan",
+   "ex": {
+    "zh": "北京有很多景点。",
+    "py": "běi jīng yǒu hěn duō jǐng diǎn",
+    "vi": "Bắc Kinh có nhiều điểm tham quan."
+   }
+  },
+  {
+   "zh": "景区",
+   "py": "jǐng qū",
+   "hv": "cảnh khu",
+   "vi": "khu du lịch",
+   "ex": {
+    "zh": "景区里人太多了。",
+    "py": "jǐng qū lǐ rén tài duō le",
+    "vi": "Trong khu du lịch đông quá."
+   }
+  },
+  {
+   "zh": "导游",
+   "py": "dǎo yóu",
+   "hv": "đạo du",
+   "vi": "hướng dẫn viên",
+   "ex": {
+    "zh": "导游会说越南语。",
+    "py": "dǎo yóu huì shuō yuè nán yǔ",
+    "vi": "Hướng dẫn viên biết tiếng Việt."
+   }
+  },
+  {
+   "zh": "参观",
+   "py": "cān guān",
+   "hv": "tham quan",
+   "vi": "tham quan",
+   "ex": {
+    "zh": "我们参观了一个学校。",
+    "py": "wǒ men cān guān le yí gè xué xiào",
+    "vi": "Chúng tôi tham quan một trường học."
+   }
+  },
+  {
+   "zh": "签证",
+   "py": "qiān zhèng",
+   "hv": "thiêm chứng",
+   "vi": "thị thực, visa",
+   "ex": {
+    "zh": "办签证要一个星期。",
+    "py": "bàn qiān zhèng yào yí gè xīng qī",
+    "vi": "Làm visa mất một tuần."
+   }
+  },
+  {
+   "zh": "航班",
+   "py": "háng bān",
+   "hv": "hàng ban",
+   "vi": "chuyến bay",
+   "ex": {
+    "zh": "航班晚点了。",
+    "py": "háng bān wǎn diǎn le",
+    "vi": "Chuyến bay bị trễ."
+   }
+  },
+  {
+   "zh": "登机",
+   "py": "dēng jī",
+   "hv": "đăng cơ",
+   "vi": "lên máy bay",
+   "ex": {
+    "zh": "请到三号门登机。",
+    "py": "qǐng dào sān hào mén dēng jī",
+    "vi": "Mời lên máy bay ở cửa số ba."
+   }
+  },
+  {
+   "zh": "转机",
+   "py": "zhuǎn jī",
+   "hv": "chuyển cơ",
+   "vi": "nối chuyến bay",
+   "ex": {
+    "zh": "我在北京转机。",
+    "py": "wǒ zài běi jīng zhuǎn jī",
+    "vi": "Tôi nối chuyến ở Bắc Kinh."
+   }
+  },
+  {
+   "zh": "安检",
+   "py": "ān jiǎn",
+   "hv": "an kiểm",
+   "vi": "kiểm tra an ninh",
+   "ex": {
+    "zh": "安检要排很长时间。",
+    "py": "ān jiǎn yào pái hěn cháng shí jiān",
+    "vi": "Kiểm tra an ninh phải xếp hàng rất lâu."
+   }
+  },
+  {
+   "zh": "旅客",
+   "py": "lǚ kè",
+   "hv": "lữ khách",
+   "vi": "hành khách (đi xa)",
+   "ex": {
+    "zh": "旅客们，请注意。",
+    "py": "lǚ kè men qǐng zhù yì",
+    "vi": "Quý khách chú ý."
+   }
+  },
+  {
+   "zh": "旅馆",
+   "py": "lǚ guǎn",
+   "hv": "lữ quán",
+   "vi": "nhà nghỉ, khách sạn nhỏ",
+   "ex": {
+    "zh": "这个旅馆很便宜。",
+    "py": "zhè gè lǚ guǎn hěn pián yi",
+    "vi": "Nhà nghỉ này rất rẻ."
+   }
+  },
+  {
+   "zh": "亚洲",
+   "py": "yà zhōu",
+   "hv": "Á Châu",
+   "vi": "châu Á",
+   "ex": {
+    "zh": "越南在亚洲。",
+    "py": "yuè nán zài yà zhōu",
+    "vi": "Việt Nam ở châu Á."
+   }
+  },
+  {
+   "zh": "国际",
+   "py": "guó jì",
+   "hv": "quốc tế",
+   "vi": "quốc tế",
+   "ex": {
+    "zh": "国际航班在二号楼。",
+    "py": "guó jì háng bān zài èr hào lóu",
+    "vi": "Chuyến bay quốc tế ở nhà ga số hai."
+   }
+  },
+  {
+   "zh": "国籍",
+   "py": "guó jí",
+   "hv": "quốc tịch",
+   "vi": "quốc tịch",
+   "ex": {
+    "zh": "请写上您的国籍。",
+    "py": "qǐng xiě shàng nín de guó jí",
+    "vi": "Xin ghi quốc tịch của ông bà."
+   }
+  },
+  {
+   "zh": "目的",
+   "py": "mù dì",
+   "hv": "mục đích",
+   "vi": "mục đích",
+   "ex": {
+    "zh": "你来中国的目的是什么？",
+    "py": "nǐ lái zhōng guó de mù dì shì shén me",
+    "vi": "Mục đích bạn đến Trung Quốc là gì?"
+   }
+  },
+  {
+   "zh": "目的地",
+   "py": "mù dì dì",
+   "hv": "mục đích địa",
+   "vi": "điểm đến"
+  },
+  {
+   "zh": "取消",
+   "py": "qǔ xiāo",
+   "hv": "thủ tiêu",
+   "vi": "huỷ, huỷ bỏ",
+   "ex": {
+    "zh": "今天的比赛取消了。",
+    "py": "jīn tiān de bǐ sài qǔ xiāo le",
+    "vi": "Trận đấu hôm nay bị huỷ."
+   },
+   "note": "Bẫy: 取消 chỉ là huỷ bỏ kế hoạch, đơn hàng, không nặng như \"thủ tiêu\"."
+  },
+  {
+   "zh": "取",
+   "py": "qǔ",
+   "hv": "thủ",
+   "vi": "lấy, rút",
+   "ex": {
+    "zh": "我去银行取钱。",
+    "py": "wǒ qù yín háng qǔ qián",
+    "vi": "Tôi ra ngân hàng rút tiền."
+   }
+  },
+  {
+   "zh": "暑假",
+   "py": "shǔ jià",
+   "hv": "thử giá",
+   "vi": "nghỉ hè",
+   "ex": {
+    "zh": "暑假有两个月。",
+    "py": "shǔ jià yǒu liǎng gè yuè",
+    "vi": "Nghỉ hè có hai tháng."
+   }
+  },
+  {
+   "zh": "寒假",
+   "py": "hán jià",
+   "hv": "hàn giá",
+   "vi": "nghỉ đông",
+   "ex": {
+    "zh": "寒假我要回家过年。",
+    "py": "hán jià wǒ yào huí jiā guò nián",
+    "vi": "Nghỉ đông tôi về nhà ăn Tết."
+   }
+  },
+  {
+   "zh": "度假",
+   "py": "dù jià",
+   "hv": "độ giá",
+   "vi": "đi nghỉ",
+   "ex": {
+    "zh": "他们去海边度假了。",
+    "py": "tā men qù hǎi biān dù jià le",
+    "vi": "Họ đi biển nghỉ rồi."
+   }
+  },
+  {
+   "zh": "出口",
+   "py": "chū kǒu",
+   "hv": "xuất khẩu",
+   "vi": "lối ra; xuất khẩu",
+   "ex": {
+    "zh": "地铁站有四个出口。",
+    "py": "dì tiě zhàn yǒu sì gè chū kǒu",
+    "vi": "Ga tàu điện có bốn lối ra."
+   }
+  },
+  {
+   "zh": "入口",
+   "py": "rù kǒu",
+   "hv": "nhập khẩu",
+   "vi": "lối vào",
+   "ex": {
+    "zh": "入口在右边。",
+    "py": "rù kǒu zài yòu bian",
+    "vi": "Lối vào ở bên phải."
+   }
+  },
+  {
+   "zh": "入",
+   "py": "rù",
+   "hv": "nhập",
+   "vi": "vào",
+   "ex": {
+    "zh": "请从这里入场。",
+    "py": "qǐng cóng zhè lǐ rù chǎng",
+    "vi": "Xin vào sân từ đây."
+   }
+  },
+  {
+   "zh": "场",
+   "py": "chǎng",
+   "hv": "trường",
+   "vi": "sân, bãi; trận, buổi",
+   "ex": {
+    "zh": "昨天我看了一场比赛。",
+    "py": "zuó tiān wǒ kàn le yì chǎng bǐ sài",
+    "vi": "Hôm qua tôi xem một trận đấu."
+   }
+  },
+  {
+   "zh": "游玩",
+   "py": "yóu wán",
+   "hv": "du ngoạn",
+   "vi": "vui chơi, du ngoạn",
+   "ex": {
+    "zh": "来这儿游玩的人很多。",
+    "py": "lái zhè r yóu wán de rén hěn duō",
+    "vi": "Người đến đây chơi rất đông."
+   }
+  },
+  {
+   "zh": "连",
+   "py": "lián",
+   "hv": "liên",
+   "vi": "đến cả, ngay cả",
+   "ex": {
+    "zh": "他连饭都没吃。",
+    "py": "tā lián fàn dōu méi chī",
+    "vi": "Anh ấy đến cơm cũng chưa ăn."
+   }
+  },
+  {
+   "zh": "排",
+   "py": "pái",
+   "hv": "bài",
+   "vi": "xếp; hàng, dãy",
+   "ex": {
+    "zh": "我坐在第一排。",
+    "py": "wǒ zuò zài dì yī pái",
+    "vi": "Tôi ngồi hàng đầu."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "上海",
+   "py": "shàng hǎi",
+   "hv": "Thượng Hải",
+   "vi": "Thượng Hải"
+  }
+ ],
+ "grammar": {
+  "title": "连…都/也…: đến… cũng",
+  "body": [
+   "**连 + thứ được nhấn + 都/也 + động từ**: đến cả… cũng. 他**连**名字**也**不会写 = đến tên cũng không biết viết.",
+   "Muốn nhấn \"một… cũng không\": **连一 + lượng từ + danh từ + 也没…**: 连一分钱也没有."
+  ],
+  "examples": [
+   {
+    "zh": "他忙得连饭都没吃。",
+    "py": "tā máng de lián fàn dōu méi chī",
+    "vi": "Anh ấy bận đến cơm cũng chưa ăn."
+   },
+   {
+    "zh": "连孩子都知道这件事。",
+    "py": "lián hái zi dōu zhī dào zhè jiàn shì",
+    "vi": "Đến trẻ con cũng biết chuyện này."
+   },
+   {
+    "zh": "我连一个字也没写。",
+    "py": "wǒ lián yí gè zì yě méi xiě",
+    "vi": "Đến một chữ tôi cũng chưa viết."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___自己的生日都忘了。",
+    "options": [
+     "连",
+     "比",
+     "被"
+    ],
+    "answer": "连",
+    "vi": "Đến sinh nhật mình anh ấy cũng quên."
+   },
+   {
+    "q": "这个问题连老师___不知道。",
+    "options": [
+     "也",
+     "才",
+     "就"
+    ],
+    "answer": "也",
+    "vi": "Câu này đến thầy cũng không biết."
+   },
+   {
+    "q": "\"Lối ra\" là từ nào?",
+    "options": [
+     "出口",
+     "入口",
+     "路口"
+    ],
+    "answer": "出口",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "连",
+    "手机",
+    "都",
+    "没",
+    "带"
+   ],
+   "end": "。",
+   "vi": "Đến điện thoại anh ấy cũng không mang.",
+   "alt": [
+    "连手机他都没带"
+   ]
+  },
+  {
+   "parts": [
+    "因为",
+    "下",
+    "大雨，",
+    "航班",
+    "取消",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Vì mưa to, chuyến bay bị huỷ."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "暑假咱们去哪儿旅行？",
+   "py": "shǔ jià zán men qù nǎ r lǚ xíng",
+   "vi": "Nghỉ hè mình đi du lịch đâu?"
+  },
+  {
+   "zh": "好！不过我连签证都没办呢。",
+   "py": "hǎo bú guò wǒ lián qiān zhèng dōu méi bàn ne",
+   "vi": "Được! Nhưng tôi còn chưa làm cả visa nữa."
+  },
+  {
+   "zh": "不用，景区入口有免费地图，我们自己参观。",
+   "py": "bú yòng jǐng qū rù kǒu yǒu miǎn fèi dì tú wǒ men zì jǐ cān guān",
+   "vi": "Không cần, lối vào khu du lịch có bản đồ miễn phí, mình tự tham quan."
+  }
+ ],
+ "write": [
+  {
+   "zh": "入",
+   "hint": "Hai nét, đừng lẫn với 人: nét phải của 入 cao hơn."
+  },
+  {
+   "zh": "取",
+   "hint": "耳 và 又."
+  },
+  {
+   "zh": "连",
+   "hint": "车 trên bộ 辶."
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "id": "75",
+ "level": 4,
+ "title": "我申请到奖学金了！",
+ "titlePy": "wǒ shēn qǐng dào jiǎng xué jīn le",
+ "titleVi": "Du học và học bổng",
+ "goal": "Hỏi thủ tục nhập học, học phí, giấy tờ.",
+ "scene": "Lan báo tin cho thầy Trương.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Thầy Trương",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "老师，好消息！我申请到奖学金了！",
+   "py": "lǎo shī hǎo xiāo xi wǒ shēn qǐng dào jiǎng xué jīn le",
+   "vi": "Thầy ơi, tin vui! Em xin được học bổng rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "祝贺你！是哪个学院的？",
+   "py": "zhù hè nǐ shì nǎ gè xué yuàn de",
+   "vi": "Chúc mừng em! Của học viện nào thế?"
+  },
+  {
+   "who": "A",
+   "zh": "北京大学国际教育学院。我九月入学，读研究生。",
+   "py": "běi jīng dà xué guó jì jiào yù xué yuàn wǒ jiǔ yuè rù xué dú yán jiū shēng",
+   "vi": "Học viện Giáo dục Quốc tế, Đại học Bắc Kinh ạ. Tháng chín em nhập học cao học."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！证件都准备好了吗？",
+   "py": "tài hǎo le zhèng jiàn dōu zhǔn bèi hǎo le ma",
+   "vi": "Tuyệt quá! Giấy tờ chuẩn bị xong hết chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "毕业证和身份证复印件有了，还缺一份收入证明。",
+   "py": "bì yè zhèng hé shēn fèn zhèng fù yìn jiàn yǒu le hái quē yí fèn shōu rù zhèng míng",
+   "vi": "Bằng tốt nghiệp và bản sao căn cước có rồi, còn thiếu một giấy chứng nhận thu nhập."
+  },
+  {
+   "who": "B",
+   "zh": "赶紧办，报名时间快结束了。学费要自己付吗？",
+   "py": "gǎn jǐn bàn bào míng shí jiān kuài jié shù le xué fèi yào zì jǐ fù ma",
+   "vi": "Làm ngay đi, sắp hết hạn đăng ký rồi. Học phí phải tự trả không?"
+  },
+  {
+   "who": "A",
+   "zh": "不用！我取得了第一名，学费全免。",
+   "py": "bú yòng wǒ qǔ dé le dì yī míng xué fèi quán miǎn",
+   "vi": "Không ạ! Em được hạng nhất, miễn toàn bộ học phí."
+  }
+ ],
+ "words": [
+  {
+   "zh": "申请",
+   "py": "shēn qǐng",
+   "hv": "thân thỉnh",
+   "vi": "xin, nộp đơn",
+   "ex": {
+    "zh": "我想申请这个学校。",
+    "py": "wǒ xiǎng shēn qǐng zhè gè xué xiào",
+    "vi": "Tôi muốn nộp đơn vào trường này."
+   }
+  },
+  {
+   "zh": "奖学金",
+   "py": "jiǎng xué jīn",
+   "hv": "tưởng học kim",
+   "vi": "học bổng",
+   "ex": {
+    "zh": "她拿到了奖学金。",
+    "py": "tā ná dào le jiǎng xué jīn",
+    "vi": "Cô ấy được học bổng."
+   }
+  },
+  {
+   "zh": "奖",
+   "py": "jiǎng",
+   "hv": "tưởng",
+   "vi": "giải thưởng; thưởng",
+   "ex": {
+    "zh": "他得了大奖。",
+    "py": "tā dé le dà jiǎng",
+    "vi": "Anh ấy được giải lớn."
+   }
+  },
+  {
+   "zh": "获奖",
+   "py": "huò jiǎng",
+   "hv": "hoạch tưởng",
+   "vi": "đoạt giải",
+   "ex": {
+    "zh": "祝贺你获奖！",
+    "py": "zhù hè nǐ huò jiǎng",
+    "vi": "Chúc mừng bạn đoạt giải!"
+   }
+  },
+  {
+   "zh": "获得",
+   "py": "huò dé",
+   "hv": "hoạch đắc",
+   "vi": "đạt được, giành được",
+   "ex": {
+    "zh": "他获得了一次机会。",
+    "py": "tā huò dé le yí cì jī huì",
+    "vi": "Anh ấy có được một cơ hội."
+   }
+  },
+  {
+   "zh": "获取",
+   "py": "huò qǔ",
+   "hv": "hoạch thủ",
+   "vi": "thu được, lấy được",
+   "ex": {
+    "zh": "在网上获取信息很方便。",
+    "py": "zài wǎng shàng huò qǔ xìn xī hěn fāng biàn",
+    "vi": "Lấy thông tin trên mạng rất tiện."
+   }
+  },
+  {
+   "zh": "取得",
+   "py": "qǔ dé",
+   "hv": "thủ đắc",
+   "vi": "đạt được (thành tích)",
+   "ex": {
+    "zh": "她取得了很好的成绩。",
+    "py": "tā qǔ dé le hěn hǎo de chéng jì",
+    "vi": "Cô ấy đạt thành tích rất tốt."
+   }
+  },
+  {
+   "zh": "学院",
+   "py": "xué yuàn",
+   "hv": "học viện",
+   "vi": "học viện, khoa",
+   "ex": {
+    "zh": "我在外语学院学习。",
+    "py": "wǒ zài wài yǔ xué yuàn xué xí",
+    "vi": "Tôi học ở học viện ngoại ngữ."
+   }
+  },
+  {
+   "zh": "院长",
+   "py": "yuàn zhǎng",
+   "hv": "viện trưởng",
+   "vi": "viện trưởng, trưởng khoa",
+   "ex": {
+    "zh": "院长今天不在。",
+    "py": "yuàn zhǎng jīn tiān bú zài",
+    "vi": "Hôm nay viện trưởng không có ở đây."
+   }
+  },
+  {
+   "zh": "研究",
+   "py": "yán jiū",
+   "hv": "nghiên cứu",
+   "vi": "nghiên cứu",
+   "ex": {
+    "zh": "他研究中国历史。",
+    "py": "tā yán jiū zhōng guó lì shǐ",
+    "vi": "Anh ấy nghiên cứu lịch sử Trung Quốc."
+   }
+  },
+  {
+   "zh": "研究生",
+   "py": "yán jiū shēng",
+   "hv": "nghiên cứu sinh",
+   "vi": "học viên cao học",
+   "ex": {
+    "zh": "她是一年级研究生。",
+    "py": "tā shì yì nián jí yán jiū shēng",
+    "vi": "Cô ấy là học viên cao học năm nhất."
+   },
+   "note": "Rộng hơn \"nghiên cứu sinh\" tiếng Việt: gồm cả học thạc sĩ."
+  },
+  {
+   "zh": "学费",
+   "py": "xué fèi",
+   "hv": "học phí",
+   "vi": "học phí",
+   "ex": {
+    "zh": "这个大学的学费不高。",
+    "py": "zhè gè dà xué de xué fèi bù gāo",
+    "vi": "Học phí trường này không cao."
+   }
+  },
+  {
+   "zh": "毕业",
+   "py": "bì yè",
+   "hv": "tất nghiệp",
+   "vi": "tốt nghiệp",
+   "ex": {
+    "zh": "他去年大学毕业。",
+    "py": "tā qù nián dà xué bì yè",
+    "vi": "Năm ngoái anh ấy tốt nghiệp đại học."
+   },
+   "note": "Không có tân ngữ theo sau: nói 大学毕业, không nói 毕业大学."
+  },
+  {
+   "zh": "毕业生",
+   "py": "bì yè shēng",
+   "hv": "tất nghiệp sinh",
+   "vi": "sinh viên tốt nghiệp"
+  },
+  {
+   "zh": "报名",
+   "py": "bào míng",
+   "hv": "báo danh",
+   "vi": "đăng ký",
+   "ex": {
+    "zh": "我报名参加比赛了。",
+    "py": "wǒ bào míng cān jiā bǐ sài le",
+    "vi": "Tôi đăng ký thi đấu rồi."
+   }
+  },
+  {
+   "zh": "报考",
+   "py": "bào kǎo",
+   "hv": "báo khảo",
+   "vi": "đăng ký thi",
+   "ex": {
+    "zh": "他想报考北京大学。",
+    "py": "tā xiǎng bào kǎo běi jīng dà xué",
+    "vi": "Cậu ấy muốn thi vào Đại học Bắc Kinh."
+   }
+  },
+  {
+   "zh": "证件",
+   "py": "zhèng jiàn",
+   "hv": "chứng kiện",
+   "vi": "giấy tờ tuỳ thân",
+   "ex": {
+    "zh": "请拿出您的证件。",
+    "py": "qǐng ná chū nín de zhèng jiàn",
+    "vi": "Xin đưa giấy tờ của ông bà ra."
+   }
+  },
+  {
+   "zh": "证明",
+   "py": "zhèng míng",
+   "hv": "chứng minh",
+   "vi": "chứng minh; giấy chứng nhận",
+   "ex": {
+    "zh": "你怎么证明？",
+    "py": "nǐ zěn me zhèng míng",
+    "vi": "Bạn chứng minh thế nào?"
+   }
+  },
+  {
+   "zh": "证",
+   "py": "zhèng",
+   "hv": "chứng",
+   "vi": "thẻ, giấy chứng nhận",
+   "ex": {
+    "zh": "他有学生证。",
+    "py": "tā yǒu xué sheng zhèng",
+    "vi": "Cậu ấy có thẻ sinh viên."
+   }
+  },
+  {
+   "zh": "身份证",
+   "py": "shēn fèn zhèng",
+   "hv": "thân phận chứng",
+   "vi": "chứng minh thư, căn cước",
+   "ex": {
+    "zh": "买高铁票要身份证。",
+    "py": "mǎi gāo tiě piào yào shēn fèn zhèng",
+    "vi": "Mua vé tàu cao tốc cần căn cước."
+   }
+  },
+  {
+   "zh": "教授",
+   "py": "jiào shòu",
+   "hv": "giáo thụ",
+   "vi": "giáo sư",
+   "ex": {
+    "zh": "这位教授很有名。",
+    "py": "zhè wèi jiào shòu hěn yǒu míng",
+    "vi": "Vị giáo sư này rất nổi tiếng."
+   }
+  },
+  {
+   "zh": "教师",
+   "py": "jiào shī",
+   "hv": "giáo sư",
+   "vi": "giáo viên",
+   "ex": {
+    "zh": "她的职业是教师。",
+    "py": "tā de zhí yè shì jiào shī",
+    "vi": "Nghề của cô ấy là giáo viên."
+   },
+   "note": "Bẫy: 教师 đọc Hán Việt \"giáo sư\" nhưng là giáo viên. Giáo sư là 教授."
+  },
+  {
+   "zh": "教育",
+   "py": "jiào yù",
+   "hv": "giáo dục",
+   "vi": "giáo dục",
+   "ex": {
+    "zh": "家庭教育很重要。",
+    "py": "jiā tíng jiào yù hěn zhòng yào",
+    "vi": "Giáo dục gia đình rất quan trọng."
+   }
+  },
+  {
+   "zh": "合格",
+   "py": "hé gé",
+   "hv": "hợp cách",
+   "vi": "đạt yêu cầu, đỗ",
+   "ex": {
+    "zh": "你的成绩合格了。",
+    "py": "nǐ de chéng jì hé gé le",
+    "vi": "Điểm của bạn đạt rồi."
+   }
+  },
+  {
+   "zh": "入学",
+   "py": "rù xué",
+   "hv": "nhập học",
+   "vi": "nhập học",
+   "ex": {
+    "zh": "孩子六岁入学。",
+    "py": "hái zi liù suì rù xué",
+    "vi": "Trẻ sáu tuổi vào lớp."
+   }
+  },
+  {
+   "zh": "接受",
+   "py": "jiē shòu",
+   "hv": "tiếp thụ",
+   "vi": "tiếp nhận, chấp nhận",
+   "ex": {
+    "zh": "我接受你的意见。",
+    "py": "wǒ jiē shòu nǐ de yì jiàn",
+    "vi": "Tôi tiếp nhận ý kiến của bạn."
+   }
+  },
+  {
+   "zh": "消息",
+   "py": "xiāo xi",
+   "hv": "tiêu tức",
+   "vi": "tin tức, tin nhắn",
+   "ex": {
+    "zh": "有他的消息吗？",
+    "py": "yǒu tā de xiāo xi ma",
+    "vi": "Có tin gì của anh ấy không?"
+   }
+  },
+  {
+   "zh": "祝贺",
+   "py": "zhù hè",
+   "hv": "chúc hạ",
+   "vi": "chúc mừng",
+   "ex": {
+    "zh": "祝贺你们结婚！",
+    "py": "zhù hè nǐ men jié hūn",
+    "vi": "Chúc mừng hai bạn cưới!"
+   }
+  },
+  {
+   "zh": "缺",
+   "py": "quē",
+   "hv": "khuyết",
+   "vi": "thiếu",
+   "ex": {
+    "zh": "我们缺一个人。",
+    "py": "wǒ men quē yí gè rén",
+    "vi": "Chúng tôi thiếu một người."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "免",
+   "py": "miǎn",
+   "hv": "miễn",
+   "vi": "miễn"
+  },
+  {
+   "zh": "复印件",
+   "py": "fù yìn jiàn",
+   "hv": "phục ấn kiện",
+   "vi": "bản sao"
+  }
+ ],
+ "grammar": {
+  "title": "到 sau động từ, 取得 / 获得 / 收到",
+  "body": [
+   "**Động từ + 到** = làm được, có kết quả: 申请**到** = xin được, 找**到**, 买**到**. Phủ định: 没申请到.",
+   "**取得** đi với thành tích, tiến bộ. **获得** đi với giải, cơ hội, sự tôn trọng. **收到** là nhận đồ được gửi."
+  ],
+  "examples": [
+   {
+    "zh": "我没买到火车票。",
+    "py": "wǒ méi mǎi dào huǒ chē piào",
+    "vi": "Tôi không mua được vé tàu."
+   },
+   {
+    "zh": "他取得了很大的进步。",
+    "py": "tā qǔ dé le hěn dà de jìn bù",
+    "vi": "Anh ấy đạt tiến bộ lớn."
+   },
+   {
+    "zh": "我收到你的邮件了。",
+    "py": "wǒ shōu dào nǐ de yóu jiàn le",
+    "vi": "Tôi nhận được email của bạn rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "她___了很好的成绩。",
+    "options": [
+     "取得",
+     "收到",
+     "取消"
+    ],
+    "answer": "取得",
+    "vi": "Cô ấy đạt thành tích rất tốt."
+   },
+   {
+    "q": "他去年___。",
+    "options": [
+     "大学毕业",
+     "毕业大学",
+     "大学毕"
+    ],
+    "answer": "大学毕业",
+    "vi": "Năm ngoái anh ấy tốt nghiệp đại học."
+   },
+   {
+    "q": "\"Giáo sư\" là từ nào?",
+    "options": [
+     "教授",
+     "教师",
+     "老师"
+    ],
+    "answer": "教授",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "终于",
+    "申请",
+    "到",
+    "奖学金",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Cuối cùng tôi cũng xin được học bổng.",
+   "alt": [
+    "终于我申请到奖学金了"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "去年",
+    "大学",
+    "毕业",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Năm ngoái anh ấy tốt nghiệp đại học.",
+   "alt": [
+    "去年他大学毕业了"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "老师，好消息！我申请到奖学金了！",
+   "py": "lǎo shī hǎo xiāo xi wǒ shēn qǐng dào jiǎng xué jīn le",
+   "vi": "Thầy ơi, tin vui! Em xin được học bổng rồi!"
+  },
+  {
+   "zh": "北京大学国际教育学院。我九月入学，读研究生。",
+   "py": "běi jīng dà xué guó jì jiào yù xué yuàn wǒ jiǔ yuè rù xué dú yán jiū shēng",
+   "vi": "Học viện Giáo dục Quốc tế, Đại học Bắc Kinh ạ. Tháng chín em nhập học cao học."
+  },
+  {
+   "zh": "不用！我取得了第一名，学费全免。",
+   "py": "bú yòng wǒ qǔ dé le dì yī míng xué fèi quán miǎn",
+   "vi": "Không ạ! Em được hạng nhất, miễn toàn bộ học phí."
+  }
+ ],
+ "write": [
+  {
+   "zh": "毕",
+   "hint": "比 trên 十."
+  },
+  {
+   "zh": "证",
+   "hint": "Bộ lời nói 讠 và 正: lời nói đúng."
+  },
+  {
+   "zh": "究",
+   "hint": "穴 và 九."
+  }
+ ]
+}

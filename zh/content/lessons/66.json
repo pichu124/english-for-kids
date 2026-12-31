@@ -1,0 +1,491 @@
+{
+ "id": "66",
+ "level": 4,
+ "title": "每个人都有优点和缺点",
+ "titlePy": "měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+ "titleVi": "Tính cách",
+ "goal": "Nói điểm mạnh, điểm yếu và động viên bạn.",
+ "scene": "Tiểu Mỹ thiếu tự tin, Vương Minh động viên.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我觉得自己又笨又粗心，一点儿也不优秀。",
+   "py": "wǒ jué de zì jǐ yòu bèn yòu cū xīn yì diǎn r yě bù yōu xiù",
+   "vi": "Tôi thấy mình vừa ngốc vừa cẩu thả, chẳng giỏi giang gì."
+  },
+  {
+   "who": "B",
+   "zh": "别这么说，每个人都有优点和缺点。",
+   "py": "bié zhè me shuō měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+   "vi": "Đừng nói thế, ai cũng có ưu điểm và khuyết điểm."
+  },
+  {
+   "who": "A",
+   "zh": "那你说，我的优点是什么？",
+   "py": "nà nǐ shuō wǒ de yōu diǎn shì shén me",
+   "vi": "Thế cậu nói xem ưu điểm của tôi là gì?"
+  },
+  {
+   "who": "B",
+   "zh": "你诚实、有礼貌，做事也很积极。",
+   "py": "nǐ chéng shí yǒu lǐ mào zuò shì yě hěn jī jí",
+   "vi": "Cậu thật thà, lễ phép, làm việc cũng hăng hái."
+  },
+  {
+   "who": "A",
+   "zh": "可是我太害羞了，跟我妹妹正好相反。她很活泼。",
+   "py": "kě shì wǒ tài hài xiū le gēn wǒ mèi mei zhèng hǎo xiāng fǎn tā hěn huó po",
+   "vi": "Nhưng tôi nhút nhát quá, trái ngược với em gái. Nó rất hoạt bát."
+  },
+  {
+   "who": "B",
+   "zh": "你对自己要有信心！勇敢一点儿，先从说“你好”开始。",
+   "py": "nǐ duì zì jǐ yào yǒu xìn xīn yǒng gǎn yì diǎn r xiān cóng shuō nǐ hǎo kāi shǐ",
+   "vi": "Cậu phải tin vào mình! Dũng cảm lên, bắt đầu từ câu \"xin chào\" đã."
+  }
+ ],
+ "words": [
+  {
+   "zh": "活泼",
+   "py": "huó po",
+   "hv": "hoạt bát",
+   "vi": "hoạt bát",
+   "ex": {
+    "zh": "他的女儿很活泼。",
+    "py": "tā de nǚ ér hěn huó po",
+    "vi": "Con gái anh ấy rất hoạt bát."
+   }
+  },
+  {
+   "zh": "害羞",
+   "py": "hài xiū",
+   "hv": "hại tu",
+   "vi": "ngượng, nhút nhát",
+   "ex": {
+    "zh": "别害羞，说吧！",
+    "py": "bié hài xiū shuō ba",
+    "vi": "Đừng ngượng, nói đi!"
+   }
+  },
+  {
+   "zh": "诚实",
+   "py": "chéng shí",
+   "hv": "thành thực",
+   "vi": "thật thà",
+   "ex": {
+    "zh": "他是一个诚实的人。",
+    "py": "tā shì yí gè chéng shí de rén",
+    "vi": "Anh ấy là người thật thà."
+   }
+  },
+  {
+   "zh": "勇敢",
+   "py": "yǒng gǎn",
+   "hv": "dũng cảm",
+   "vi": "dũng cảm",
+   "ex": {
+    "zh": "这个孩子很勇敢。",
+    "py": "zhè gè hái zi hěn yǒng gǎn",
+    "vi": "Đứa trẻ này rất dũng cảm."
+   }
+  },
+  {
+   "zh": "敢",
+   "py": "gǎn",
+   "hv": "cảm",
+   "vi": "dám",
+   "ex": {
+    "zh": "我不敢一个人去。",
+    "py": "wǒ bù gǎn yí gè rén qù",
+    "vi": "Tôi không dám đi một mình."
+   }
+  },
+  {
+   "zh": "懒",
+   "py": "lǎn",
+   "hv": "lãn",
+   "vi": "lười",
+   "ex": {
+    "zh": "他太懒了，不想起床。",
+    "py": "tā tài lǎn le bù xiǎng qǐ chuáng",
+    "vi": "Anh ấy lười quá, không muốn dậy."
+   }
+  },
+  {
+   "zh": "笨",
+   "py": "bèn",
+   "hv": "bản",
+   "vi": "ngốc, vụng",
+   "ex": {
+    "zh": "我不笨，我只是慢。",
+    "py": "wǒ bú bèn wǒ zhǐ shì màn",
+    "vi": "Tôi không ngốc, tôi chỉ chậm thôi."
+   }
+  },
+  {
+   "zh": "粗心",
+   "py": "cū xīn",
+   "hv": "thô tâm",
+   "vi": "cẩu thả",
+   "ex": {
+    "zh": "他很粗心，常常丢东西。",
+    "py": "tā hěn cū xīn cháng cháng diū dōng xi",
+    "vi": "Anh ấy cẩu thả, hay mất đồ."
+   }
+  },
+  {
+   "zh": "粗",
+   "py": "cū",
+   "hv": "thô",
+   "vi": "to, thô (dày)",
+   "ex": {
+    "zh": "这棵树很粗。",
+    "py": "zhè kē shù hěn cū",
+    "vi": "Cái cây này thân to."
+   }
+  },
+  {
+   "zh": "细心",
+   "py": "xì xīn",
+   "hv": "tế tâm",
+   "vi": "cẩn thận, tỉ mỉ",
+   "ex": {
+    "zh": "护士要细心。",
+    "py": "hù shi yào xì xīn",
+    "vi": "Y tá phải tỉ mỉ."
+   }
+  },
+  {
+   "zh": "细",
+   "py": "xì",
+   "hv": "tế",
+   "vi": "mảnh, nhỏ (sợi)",
+   "ex": {
+    "zh": "她的手指很细。",
+    "py": "tā de shǒu zhǐ hěn xì",
+    "vi": "Ngón tay cô ấy thon."
+   }
+  },
+  {
+   "zh": "冷静",
+   "py": "lěng jìng",
+   "hv": "lãnh tĩnh",
+   "vi": "bình tĩnh",
+   "ex": {
+    "zh": "你先冷静一下。",
+    "py": "nǐ xiān lěng jìng yí xià",
+    "vi": "Bạn bình tĩnh đã."
+   }
+  },
+  {
+   "zh": "骄傲",
+   "py": "jiāo ào",
+   "hv": "kiêu ngạo",
+   "vi": "kiêu ngạo; tự hào",
+   "ex": {
+    "zh": "我为你骄傲。",
+    "py": "wǒ wèi nǐ jiāo ào",
+    "vi": "Tôi tự hào về bạn."
+   },
+   "note": "Có cả nghĩa tốt: 为…骄傲 = tự hào về."
+  },
+  {
+   "zh": "优点",
+   "py": "yōu diǎn",
+   "hv": "ưu điểm",
+   "vi": "ưu điểm",
+   "ex": {
+    "zh": "他的优点是努力。",
+    "py": "tā de yōu diǎn shì nǔ lì",
+    "vi": "Ưu điểm của anh ấy là chăm chỉ."
+   }
+  },
+  {
+   "zh": "缺点",
+   "py": "quē diǎn",
+   "hv": "khuyết điểm",
+   "vi": "khuyết điểm",
+   "ex": {
+    "zh": "谁都有缺点。",
+    "py": "shéi dōu yǒu quē diǎn",
+    "vi": "Ai cũng có khuyết điểm."
+   }
+  },
+  {
+   "zh": "优秀",
+   "py": "yōu xiù",
+   "hv": "ưu tú",
+   "vi": "xuất sắc",
+   "ex": {
+    "zh": "她是优秀的学生。",
+    "py": "tā shì yōu xiù de xué sheng",
+    "vi": "Cô ấy là học sinh xuất sắc."
+   }
+  },
+  {
+   "zh": "信心",
+   "py": "xìn xīn",
+   "hv": "tín tâm",
+   "vi": "niềm tin, sự tự tin",
+   "ex": {
+    "zh": "我对你有信心。",
+    "py": "wǒ duì nǐ yǒu xìn xīn",
+    "vi": "Tôi tin ở bạn."
+   }
+  },
+  {
+   "zh": "自信",
+   "py": "zì xìn",
+   "hv": "tự tin",
+   "vi": "tự tin",
+   "ex": {
+    "zh": "他说汉语很自信。",
+    "py": "tā shuō hàn yǔ hěn zì xìn",
+    "vi": "Anh ấy nói tiếng Trung rất tự tin."
+   }
+  },
+  {
+   "zh": "尊重",
+   "py": "zūn zhòng",
+   "hv": "tôn trọng",
+   "vi": "tôn trọng",
+   "ex": {
+    "zh": "我们要尊重老人。",
+    "py": "wǒ men yào zūn zhòng lǎo rén",
+    "vi": "Chúng ta phải tôn trọng người già."
+   }
+  },
+  {
+   "zh": "礼貌",
+   "py": "lǐ mào",
+   "hv": "lễ mạo",
+   "vi": "lễ phép, lịch sự",
+   "ex": {
+    "zh": "他很有礼貌。",
+    "py": "tā hěn yǒu lǐ mào",
+    "vi": "Cậu ấy rất lễ phép."
+   }
+  },
+  {
+   "zh": "积极",
+   "py": "jī jí",
+   "hv": "tích cực",
+   "vi": "tích cực, hăng hái",
+   "ex": {
+    "zh": "上课要积极回答问题。",
+    "py": "shàng kè yào jī jí huí dá wèn tí",
+    "vi": "Trong giờ phải hăng hái trả lời."
+   }
+  },
+  {
+   "zh": "性",
+   "py": "xìng",
+   "hv": "tính",
+   "vi": "tính, tính chất",
+   "ex": {
+    "zh": "安全性很重要。",
+    "py": "ān quán xìng hěn zhòng yào",
+    "vi": "Tính an toàn rất quan trọng."
+   }
+  },
+  {
+   "zh": "特点",
+   "py": "tè diǎn",
+   "hv": "đặc điểm",
+   "vi": "đặc điểm",
+   "ex": {
+    "zh": "这个城市有什么特点？",
+    "py": "zhè gè chéng shì yǒu shén me tè diǎn",
+    "vi": "Thành phố này có đặc điểm gì?"
+   }
+  },
+  {
+   "zh": "相反",
+   "py": "xiāng fǎn",
+   "hv": "tương phản",
+   "vi": "trái ngược",
+   "ex": {
+    "zh": "我的想法跟你相反。",
+    "py": "wǒ de xiǎng fǎ gēn nǐ xiāng fǎn",
+    "vi": "Ý nghĩ của tôi trái với bạn."
+   }
+  },
+  {
+   "zh": "帅",
+   "py": "shuài",
+   "hv": "soái",
+   "vi": "đẹp trai",
+   "ex": {
+    "zh": "你男朋友真帅！",
+    "py": "nǐ nán péng you zhēn shuài",
+    "vi": "Bạn trai cậu đẹp trai thật!"
+   }
+  },
+  {
+   "zh": "美",
+   "py": "měi",
+   "hv": "mỹ",
+   "vi": "đẹp",
+   "ex": {
+    "zh": "这儿的花真美。",
+    "py": "zhè r de huā zhēn měi",
+    "vi": "Hoa ở đây đẹp thật."
+   }
+  },
+  {
+   "zh": "想法",
+   "py": "xiǎng fǎ",
+   "hv": "tưởng pháp",
+   "vi": "ý nghĩ",
+   "ex": {
+    "zh": "说说你的想法。",
+    "py": "shuō shuō nǐ de xiǎng fǎ",
+    "vi": "Nói thử ý nghĩ của bạn xem."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "手指",
+   "py": "shǒu zhǐ",
+   "hv": "thủ chỉ",
+   "vi": "ngón tay"
+  },
+  {
+   "zh": "护士",
+   "py": "hù shi",
+   "hv": "hộ sĩ",
+   "vi": "y tá"
+  },
+  {
+   "zh": "棵",
+   "py": "kē",
+   "hv": "khoả",
+   "vi": "cây (lượng từ)"
+  }
+ ],
+ "grammar": {
+  "title": "一点儿也不, 跟…相反, 对…有信心",
+  "body": [
+   "**一点儿也不 + tính từ** = chẳng… chút nào: 一点儿也不难. Với danh từ thì dùng 没有: 一点儿时间也没有.",
+   "**A 跟 B 相反** = A trái với B. **对 + ai + 有信心** = tin vào ai."
+  ],
+  "examples": [
+   {
+    "zh": "这个题一点儿也不难。",
+    "py": "zhè gè tí yì diǎn r yě bù nán",
+    "vi": "Câu này chẳng khó chút nào."
+   },
+   {
+    "zh": "他的性格跟我相反。",
+    "py": "tā de xìng gé gēn wǒ xiāng fǎn",
+    "vi": "Tính anh ấy trái với tôi."
+   },
+   {
+    "zh": "我们对他有信心。",
+    "py": "wǒ men duì tā yǒu xìn xīn",
+    "vi": "Chúng tôi tin ở anh ấy."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我___也不累。",
+    "options": [
+     "一点儿",
+     "有点儿",
+     "一下"
+    ],
+    "answer": "一点儿",
+    "vi": "Tôi chẳng mệt chút nào."
+   },
+   {
+    "q": "他说的跟你说的___。",
+    "options": [
+     "相反",
+     "一样",
+     "比较"
+    ],
+    "answer": "相反",
+    "vi": "Anh ấy nói trái với bạn."
+   },
+   {
+    "q": "Hay làm mất đồ, viết sai: người đó thế nào?",
+    "options": [
+     "粗心",
+     "细心",
+     "诚实"
+    ],
+    "answer": "粗心",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "对",
+    "你",
+    "很",
+    "有",
+    "信心"
+   ],
+   "end": "。",
+   "vi": "Tôi rất tin ở bạn."
+  },
+  {
+   "parts": [
+    "这",
+    "件",
+    "事",
+    "一点儿",
+    "也",
+    "不",
+    "难"
+   ],
+   "end": "。",
+   "vi": "Việc này chẳng khó chút nào."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "别这么说，每个人都有优点和缺点。",
+   "py": "bié zhè me shuō měi gè rén dōu yǒu yōu diǎn hé quē diǎn",
+   "vi": "Đừng nói thế, ai cũng có ưu điểm và khuyết điểm."
+  },
+  {
+   "zh": "你诚实、有礼貌，做事也很积极。",
+   "py": "nǐ chéng shí yǒu lǐ mào zuò shì yě hěn jī jí",
+   "vi": "Cậu thật thà, lễ phép, làm việc cũng hăng hái."
+  },
+  {
+   "zh": "你对自己要有信心！勇敢一点儿，先从说“你好”开始。",
+   "py": "nǐ duì zì jǐ yào yǒu xìn xīn yǒng gǎn yì diǎn r xiān cóng shuō nǐ hǎo kāi shǐ",
+   "vi": "Cậu phải tin vào mình! Dũng cảm lên, bắt đầu từ câu \"xin chào\" đã."
+  }
+ ],
+ "write": [
+  {
+   "zh": "自",
+   "hint": "Sáu nét, giống 目 thêm một phẩy."
+  },
+  {
+   "zh": "笨",
+   "hint": "Bộ trúc ⺮ trên 本."
+  },
+  {
+   "zh": "美",
+   "hint": "Phần trên là 羊, dưới là 大."
+  }
+ ]
+}

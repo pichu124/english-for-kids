@@ -1,0 +1,495 @@
+{
+ "id": "74",
+ "level": 4,
+ "title": "我们队又赢了！",
+ "titlePy": "wǒ men duì yòu yíng le",
+ "titleVi": "Tập luyện và thi đấu",
+ "goal": "Nói về phòng gym, trận đấu, thắng thua.",
+ "scene": "Ở phòng gym, Anh Lý và Tiểu Mỹ nói về trận bóng hôm qua.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "昨天的比赛太精彩了！你看了吗？",
+   "py": "zuó tiān de bǐ sài tài jīng cǎi le nǐ kàn le ma",
+   "vi": "Trận hôm qua hay quá! Anh xem chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "看了！我是老球迷，激动得一夜没睡。",
+   "py": "kàn le wǒ shì lǎo qiú mí jī dòng de yí yè méi shuì",
+   "vi": "Xem rồi! Anh là fan lâu năm, phấn khích cả đêm không ngủ."
+  },
+  {
+   "who": "A",
+   "zh": "我们队终于打败了对方，三比一赢得了比赛！",
+   "py": "wǒ men duì zhōng yú dǎ bài le duì fāng sān bǐ yì yíng dé le bǐ sài",
+   "vi": "Đội mình cuối cùng cũng hạ được đối phương, thắng ba một!"
+  },
+  {
+   "who": "B",
+   "zh": "队长跑得真快，教练肯定很高兴。",
+   "py": "duì zhǎng pǎo de zhēn kuài jiào liàn kěn dìng hěn gāo xìng",
+   "vi": "Đội trưởng chạy nhanh thật, huấn luyện viên chắc chắn rất vui."
+  },
+  {
+   "who": "A",
+   "zh": "上次输了以后，队员们每天加强练习。",
+   "py": "shàng cì shū le yǐ hòu duì yuán men měi tiān jiā qiáng liàn xí",
+   "vi": "Sau lần thua trước, các cầu thủ ngày nào cũng tập thêm."
+  },
+  {
+   "who": "B",
+   "zh": "看来我也得养成健身的习惯了，现在爬楼都没力气。",
+   "py": "kàn lái wǒ yě děi yǎng chéng jiàn shēn de xí guàn le xiàn zài pá lóu dōu méi lì qi",
+   "vi": "Xem ra anh cũng phải tập thói quen rèn thể lực thôi, giờ leo cầu thang cũng không còn sức."
+  }
+ ],
+ "words": [
+  {
+   "zh": "健身",
+   "py": "jiàn shēn",
+   "hv": "kiện thân",
+   "vi": "tập thể hình, rèn thể lực",
+   "ex": {
+    "zh": "他每周健身三次。",
+    "py": "tā měi zhōu jiàn shēn sān cì",
+    "vi": "Mỗi tuần anh ấy tập ba buổi."
+   }
+  },
+  {
+   "zh": "健身房",
+   "py": "jiàn shēn fáng",
+   "hv": "kiện thân phòng",
+   "vi": "phòng gym",
+   "ex": {
+    "zh": "我家附近有一个健身房。",
+    "py": "wǒ jiā fù jìn yǒu yí gè jiàn shēn fáng",
+    "vi": "Gần nhà tôi có một phòng gym."
+   }
+  },
+  {
+   "zh": "教练",
+   "py": "jiào liàn",
+   "hv": "giáo luyện",
+   "vi": "huấn luyện viên",
+   "ex": {
+    "zh": "教练对我们很严格。",
+    "py": "jiào liàn duì wǒ men hěn yán gé",
+    "vi": "Huấn luyện viên rất nghiêm với chúng tôi."
+   }
+  },
+  {
+   "zh": "力气",
+   "py": "lì qi",
+   "hv": "lực khí",
+   "vi": "sức lực",
+   "ex": {
+    "zh": "他的力气很大。",
+    "py": "tā de lì qi hěn dà",
+    "vi": "Anh ấy rất khoẻ."
+   }
+  },
+  {
+   "zh": "养成",
+   "py": "yǎng chéng",
+   "hv": "dưỡng thành",
+   "vi": "tạo thành (thói quen)",
+   "ex": {
+    "zh": "要养成早睡的习惯。",
+    "py": "yào yǎng chéng zǎo shuì de xí guàn",
+    "vi": "Phải tập thói quen ngủ sớm."
+   }
+  },
+  {
+   "zh": "散步",
+   "py": "sàn bù",
+   "hv": "tán bộ",
+   "vi": "đi dạo",
+   "ex": {
+    "zh": "晚饭后我们去散步。",
+    "py": "wǎn fàn hòu wǒ men qù sàn bù",
+    "vi": "Sau bữa tối chúng tôi đi dạo."
+   }
+  },
+  {
+   "zh": "乒乓球",
+   "py": "pīng pāng qiú",
+   "hv": "binh bang cầu",
+   "vi": "bóng bàn",
+   "ex": {
+    "zh": "中国人喜欢打乒乓球。",
+    "py": "zhōng guó rén xǐ huan dǎ pīng pāng qiú",
+    "vi": "Người Trung Quốc thích chơi bóng bàn."
+   }
+  },
+  {
+   "zh": "排球",
+   "py": "pái qiú",
+   "hv": "bài cầu",
+   "vi": "bóng chuyền",
+   "ex": {
+    "zh": "她是排球运动员。",
+    "py": "tā shì pái qiú yùn dòng yuán",
+    "vi": "Cô ấy là vận động viên bóng chuyền."
+   }
+  },
+  {
+   "zh": "球队",
+   "py": "qiú duì",
+   "hv": "cầu đội",
+   "vi": "đội bóng",
+   "ex": {
+    "zh": "你喜欢哪个球队？",
+    "py": "nǐ xǐ huan nǎ gè qiú duì",
+    "vi": "Bạn thích đội bóng nào?"
+   }
+  },
+  {
+   "zh": "球迷",
+   "py": "qiú mí",
+   "hv": "cầu mê",
+   "vi": "người hâm mộ bóng",
+   "ex": {
+    "zh": "球迷们都站起来了。",
+    "py": "qiú mí men dōu zhàn qǐ lái le",
+    "vi": "Các cổ động viên đều đứng dậy."
+   }
+  },
+  {
+   "zh": "队",
+   "py": "duì",
+   "hv": "đội",
+   "vi": "đội; hàng",
+   "ex": {
+    "zh": "我们队有十一个人。",
+    "py": "wǒ men duì yǒu shí yī gè rén",
+    "vi": "Đội chúng tôi có mười một người."
+   }
+  },
+  {
+   "zh": "队员",
+   "py": "duì yuán",
+   "hv": "đội viên",
+   "vi": "thành viên đội",
+   "ex": {
+    "zh": "队员们都很年轻。",
+    "py": "duì yuán men dōu hěn nián qīng",
+    "vi": "Các thành viên đội đều trẻ."
+   }
+  },
+  {
+   "zh": "队长",
+   "py": "duì zhǎng",
+   "hv": "đội trưởng",
+   "vi": "đội trưởng",
+   "ex": {
+    "zh": "队长受伤了。",
+    "py": "duì zhǎng shòu shāng le",
+    "vi": "Đội trưởng bị thương."
+   }
+  },
+  {
+   "zh": "赢",
+   "py": "yíng",
+   "hv": "doanh",
+   "vi": "thắng",
+   "ex": {
+    "zh": "这次谁赢了？",
+    "py": "zhè cì shéi yíng le",
+    "vi": "Lần này ai thắng?"
+   }
+  },
+  {
+   "zh": "赢得",
+   "py": "yíng dé",
+   "hv": "doanh đắc",
+   "vi": "giành được",
+   "ex": {
+    "zh": "他赢得了大家的尊重。",
+    "py": "tā yíng dé le dà jiā de zūn zhòng",
+    "vi": "Anh ấy giành được sự tôn trọng của mọi người."
+   }
+  },
+  {
+   "zh": "输",
+   "py": "shū",
+   "hv": "thâu",
+   "vi": "thua",
+   "ex": {
+    "zh": "输了也没关系。",
+    "py": "shū le yě méi guān xi",
+    "vi": "Thua cũng không sao."
+   }
+  },
+  {
+   "zh": "打败",
+   "py": "dǎ bài",
+   "hv": "đả bại",
+   "vi": "đánh bại",
+   "ex": {
+    "zh": "我们打败了去年的第一名。",
+    "py": "wǒ men dǎ bài le qù nián de dì yī míng",
+    "vi": "Chúng tôi hạ đội nhất năm ngoái."
+   }
+  },
+  {
+   "zh": "对方",
+   "py": "duì fāng",
+   "hv": "đối phương",
+   "vi": "đối phương, bên kia",
+   "ex": {
+    "zh": "你要听听对方的意见。",
+    "py": "nǐ yào tīng tīng duì fāng de yì jiàn",
+    "vi": "Bạn nên nghe ý kiến bên kia."
+   }
+  },
+  {
+   "zh": "精彩",
+   "py": "jīng cǎi",
+   "hv": "tinh thái",
+   "vi": "đặc sắc, hay",
+   "ex": {
+    "zh": "表演很精彩。",
+    "py": "biǎo yǎn hěn jīng cǎi",
+    "vi": "Buổi diễn rất đặc sắc."
+   }
+  },
+  {
+   "zh": "激动",
+   "py": "jī dòng",
+   "hv": "kích động",
+   "vi": "xúc động, phấn khích",
+   "ex": {
+    "zh": "她激动得哭了。",
+    "py": "tā jī dòng de kū le",
+    "vi": "Cô ấy xúc động đến khóc."
+   },
+   "note": "Bẫy: 激动 thường là xúc động, vui sướng, không phải \"kích động\" gây rối."
+  },
+  {
+   "zh": "肯定",
+   "py": "kěn dìng",
+   "hv": "khẳng định",
+   "vi": "chắc chắn; khẳng định",
+   "ex": {
+    "zh": "他肯定会来。",
+    "py": "tā kěn dìng huì lái",
+    "vi": "Anh ấy chắc chắn sẽ đến."
+   }
+  },
+  {
+   "zh": "加强",
+   "py": "jiā qiáng",
+   "hv": "gia cường",
+   "vi": "tăng cường",
+   "ex": {
+    "zh": "我们要加强合作。",
+    "py": "wǒ men yào jiā qiáng hé zuò",
+    "vi": "Chúng ta cần tăng cường hợp tác."
+   }
+  },
+  {
+   "zh": "加快",
+   "py": "jiā kuài",
+   "hv": "gia khoái",
+   "vi": "tăng tốc",
+   "ex": {
+    "zh": "请加快速度。",
+    "py": "qǐng jiā kuài sù dù",
+    "vi": "Xin tăng tốc độ."
+   }
+  },
+  {
+   "zh": "功夫",
+   "py": "gōng fu",
+   "hv": "công phu",
+   "vi": "võ thuật; công sức",
+   "ex": {
+    "zh": "他会中国功夫。",
+    "py": "tā huì zhōng guó gōng fu",
+    "vi": "Anh ấy biết võ Trung Quốc."
+   }
+  },
+  {
+   "zh": "夜",
+   "py": "yè",
+   "hv": "dạ",
+   "vi": "đêm",
+   "ex": {
+    "zh": "我昨天一夜没睡。",
+    "py": "wǒ zuó tiān yí yè méi shuì",
+    "vi": "Hôm qua tôi cả đêm không ngủ."
+   }
+  },
+  {
+   "zh": "操场",
+   "py": "cāo chǎng",
+   "hv": "thao trường",
+   "vi": "sân tập, sân trường",
+   "ex": {
+    "zh": "学生们在操场上跑步。",
+    "py": "xué sheng men zài cāo chǎng shàng pǎo bù",
+    "vi": "Học sinh chạy bộ trên sân trường."
+   }
+  },
+  {
+   "zh": "参赛",
+   "py": "cān sài",
+   "hv": "tham tái",
+   "vi": "tham gia thi đấu",
+   "ex": {
+    "zh": "有二十个球队参赛。",
+    "py": "yǒu èr shí gè qiú duì cān sài",
+    "vi": "Có hai mươi đội bóng tham gia."
+   }
+  },
+  {
+   "zh": "大赛",
+   "py": "dà sài",
+   "hv": "đại tái",
+   "vi": "giải lớn"
+  }
+ ],
+ "extra": [
+  {
+   "zh": "合作",
+   "py": "hé zuò",
+   "hv": "hợp tác",
+   "vi": "hợp tác"
+  },
+  {
+   "zh": "否定",
+   "py": "fǒu dìng",
+   "hv": "phủ định",
+   "vi": "phủ định"
+  }
+ ],
+ "grammar": {
+  "title": "Nói tỉ số và 肯定",
+  "body": [
+   "Tỉ số dùng **比**: 三**比**一 = ba một, 二**比**二 = hai đều. **赢 / 输 + đối tượng**: 我们赢了他们.",
+   "**肯定** = chắc chắn (người nói tin chắc). **一定** còn dùng để hứa, khuyên: 你一定要来."
+  ],
+  "examples": [
+   {
+    "zh": "我们三比二赢了。",
+    "py": "wǒ men sān bǐ èr yíng le",
+    "vi": "Chúng tôi thắng ba hai."
+   },
+   {
+    "zh": "他肯定忘了今天的比赛。",
+    "py": "tā kěn dìng wàng le jīn tiān de bǐ sài",
+    "vi": "Chắc chắn anh ấy quên trận hôm nay."
+   },
+   {
+    "zh": "我们要养成好习惯。",
+    "py": "wǒ men yào yǎng chéng hǎo xí guàn",
+    "vi": "Chúng ta phải tập thói quen tốt."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "二___一，我们赢了！",
+    "options": [
+     "比",
+     "和",
+     "对"
+    ],
+    "answer": "比",
+    "vi": "Hai một, chúng ta thắng rồi!"
+   },
+   {
+    "q": "他这么努力，___能成功。",
+    "options": [
+     "肯定",
+     "否定",
+     "也许不"
+    ],
+    "answer": "肯定",
+    "vi": "Anh ấy cố gắng thế, chắc chắn thành công."
+   },
+   {
+    "q": "他想___早起的习惯。",
+    "options": [
+     "养成",
+     "完成",
+     "成功"
+    ],
+    "answer": "养成",
+    "vi": "Anh ấy muốn tập thói quen dậy sớm."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我们",
+    "三",
+    "比",
+    "一",
+    "赢",
+    "了",
+    "他们"
+   ],
+   "end": "。",
+   "vi": "Chúng tôi thắng họ ba một."
+  },
+  {
+   "parts": [
+    "他",
+    "每天",
+    "晚上",
+    "去",
+    "公园",
+    "散步"
+   ],
+   "end": "。",
+   "vi": "Tối nào anh ấy cũng ra công viên đi dạo.",
+   "alt": [
+    "每天晚上他去公园散步",
+    "晚上他每天去公园散步"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "昨天的比赛太精彩了！你看了吗？",
+   "py": "zuó tiān de bǐ sài tài jīng cǎi le nǐ kàn le ma",
+   "vi": "Trận hôm qua hay quá! Anh xem chưa?"
+  },
+  {
+   "zh": "我们队终于打败了对方，三比一赢得了比赛！",
+   "py": "wǒ men duì zhōng yú dǎ bài le duì fāng sān bǐ yì yíng dé le bǐ sài",
+   "vi": "Đội mình cuối cùng cũng hạ được đối phương, thắng ba một!"
+  },
+  {
+   "zh": "看来我也得养成健身的习惯了，现在爬楼都没力气。",
+   "py": "kàn lái wǒ yě děi yǎng chéng jiàn shēn de xí guàn le xiàn zài pá lóu dōu méi lì qi",
+   "vi": "Xem ra anh cũng phải tập thói quen rèn thể lực thôi, giờ leo cầu thang cũng không còn sức."
+  }
+ ],
+ "write": [
+  {
+   "zh": "力",
+   "hint": "Hai nét."
+  },
+  {
+   "zh": "队",
+   "hint": "Bộ 阝 bên trái, 人 bên phải: người đứng thành hàng."
+  },
+  {
+   "zh": "比",
+   "hint": "Hai người 匕 đứng cạnh nhau."
+  }
+ ]
+}

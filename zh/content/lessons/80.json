@@ -1,0 +1,477 @@
+{
+ "id": "80",
+ "level": 4,
+ "title": "原来是个梦",
+ "titlePy": "yuán lái shì gè mèng",
+ "titleVi": "Ôn: một ngày kỳ lạ",
+ "goal": "Gom 原来, 竟然, 差点儿, 否则, 连…都 vào một câu chuyện.",
+ "scene": "Tiểu Mỹ kể giấc mơ của mình.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "昨天夜里我做梦了，梦见自己竟然成了大明星！",
+   "py": "zuó tiān yè lǐ wǒ zuò mèng le mèng jiàn zì jǐ jìng rán chéng le dà míng xīng",
+   "vi": "Đêm qua tôi mơ, mơ thấy mình lại thành ngôi sao lớn!"
+  },
+  {
+   "who": "B",
+   "zh": "哈哈，然后呢？",
+   "py": "hā hā rán hòu ne",
+   "vi": "Ha ha, rồi sao?"
+  },
+  {
+   "who": "A",
+   "zh": "当时我正准备上台，忽然发现连鞋都没穿。",
+   "py": "dāng shí wǒ zhèng zhǔn bèi shàng tái hū rán fā xiàn lián xié dōu méi chuān",
+   "vi": "Lúc đó tôi sắp lên sân khấu, bỗng phát hiện đến giày cũng chưa đi."
+  },
+  {
+   "who": "B",
+   "zh": "我偶尔也做这样的梦，往往是压力太大的时候。",
+   "py": "wǒ ǒu ěr yě zuò zhè yàng de mèng wǎng wǎng shì yā lì tài dà de shí hou",
+   "vi": "Thỉnh thoảng tôi cũng mơ kiểu ấy, thường là lúc áp lực quá."
+  },
+  {
+   "who": "A",
+   "zh": "后来手机响了，我才醒。原来是个梦，差点儿迟到！",
+   "py": "hòu lái shǒu jī xiǎng le wǒ cái xǐng yuán lái shì gè mèng chà diǎn r chí dào",
+   "vi": "Sau đó điện thoại reo, tôi mới tỉnh. Hoá ra là mơ, suýt thì muộn làm!"
+  },
+  {
+   "who": "B",
+   "zh": "平常早点儿睡，否则会越来越累。晚安！",
+   "py": "píng cháng zǎo diǎn r shuì fǒu zé huì yuè lái yuè lèi wǎn ān",
+   "vi": "Ngày thường ngủ sớm đi, không thì ngày càng mệt. Ngủ ngon nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "现在才早晨九点，你就说晚安？",
+   "py": "xiàn zài cái zǎo chén jiǔ diǎn nǐ jiù shuō wǎn ān",
+   "vi": "Mới chín giờ sáng mà cậu đã chúc ngủ ngon?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "梦",
+   "py": "mèng",
+   "hv": "mộng",
+   "vi": "giấc mơ",
+   "ex": {
+    "zh": "我做了一个好梦。",
+    "py": "wǒ zuò le yí gè hǎo mèng",
+    "vi": "Tôi có một giấc mơ đẹp."
+   }
+  },
+  {
+   "zh": "做梦",
+   "py": "zuò mèng",
+   "hv": "tố mộng",
+   "vi": "nằm mơ",
+   "ex": {
+    "zh": "孩子在做梦。",
+    "py": "hái zi zài zuò mèng",
+    "vi": "Đứa bé đang nằm mơ."
+   }
+  },
+  {
+   "zh": "醒",
+   "py": "xǐng",
+   "hv": "tỉnh",
+   "vi": "tỉnh, thức dậy",
+   "ex": {
+    "zh": "我六点就醒了。",
+    "py": "wǒ liù diǎn jiù xǐng le",
+    "vi": "Sáu giờ tôi đã tỉnh."
+   }
+  },
+  {
+   "zh": "夜晚",
+   "py": "yè wǎn",
+   "hv": "dạ vãn",
+   "vi": "ban đêm",
+   "ex": {
+    "zh": "城市的夜晚很美。",
+    "py": "chéng shì de yè wǎn hěn měi",
+    "vi": "Thành phố về đêm rất đẹp."
+   }
+  },
+  {
+   "zh": "晚安",
+   "py": "wǎn ān",
+   "hv": "vãn an",
+   "vi": "chúc ngủ ngon",
+   "ex": {
+    "zh": "晚安，明天见！",
+    "py": "wǎn ān míng tiān jiàn",
+    "vi": "Ngủ ngon, mai gặp!"
+   }
+  },
+  {
+   "zh": "早晨",
+   "py": "zǎo chén",
+   "hv": "tảo thần",
+   "vi": "sáng sớm",
+   "ex": {
+    "zh": "早晨的空气最好。",
+    "py": "zǎo chén de kōng qì zuì hǎo",
+    "vi": "Không khí sáng sớm là trong lành nhất."
+   }
+  },
+  {
+   "zh": "忽然",
+   "py": "hū rán",
+   "hv": "hốt nhiên",
+   "vi": "bỗng nhiên",
+   "ex": {
+    "zh": "忽然下雨了。",
+    "py": "hū rán xià yǔ le",
+    "vi": "Bỗng nhiên đổ mưa."
+   }
+  },
+  {
+   "zh": "偶尔",
+   "py": "ǒu ěr",
+   "hv": "ngẫu nhĩ",
+   "vi": "thỉnh thoảng (ít)",
+   "ex": {
+    "zh": "我偶尔喝一点儿酒。",
+    "py": "wǒ ǒu ěr hē yì diǎn r jiǔ",
+    "vi": "Thỉnh thoảng tôi uống chút rượu."
+   }
+  },
+  {
+   "zh": "往往",
+   "py": "wǎng wǎng",
+   "hv": "vãng vãng",
+   "vi": "thường (có quy luật)",
+   "ex": {
+    "zh": "太累的时候往往会生病。",
+    "py": "tài lèi de shí hou wǎng wǎng huì shēng bìng",
+    "vi": "Lúc mệt quá thường hay ốm."
+   }
+  },
+  {
+   "zh": "平常",
+   "py": "píng cháng",
+   "hv": "bình thường",
+   "vi": "ngày thường; bình thường",
+   "ex": {
+    "zh": "我平常七点起床。",
+    "py": "wǒ píng cháng qī diǎn qǐ chuáng",
+    "vi": "Ngày thường tôi dậy lúc bảy giờ."
+   }
+  },
+  {
+   "zh": "当时",
+   "py": "dāng shí",
+   "hv": "đương thời",
+   "vi": "lúc đó",
+   "ex": {
+    "zh": "当时我还小。",
+    "py": "dāng shí wǒ hái xiǎo",
+    "vi": "Lúc đó tôi còn nhỏ."
+   }
+  },
+  {
+   "zh": "本来",
+   "py": "běn lái",
+   "hv": "bản lai",
+   "vi": "vốn dĩ, lẽ ra",
+   "ex": {
+    "zh": "我本来想去，后来没去。",
+    "py": "wǒ běn lái xiǎng qù hòu lái méi qù",
+    "vi": "Tôi vốn định đi, sau lại không đi."
+   }
+  },
+  {
+   "zh": "从来",
+   "py": "cóng lái",
+   "hv": "tòng lai",
+   "vi": "từ trước đến nay",
+   "ex": {
+    "zh": "我从来没吃过。",
+    "py": "wǒ cóng lái méi chī guo",
+    "vi": "Tôi chưa từng ăn."
+   }
+  },
+  {
+   "zh": "日子",
+   "py": "rì zi",
+   "hv": "nhật tử",
+   "vi": "ngày tháng, cuộc sống",
+   "ex": {
+    "zh": "日子过得真快。",
+    "py": "rì zi guò de zhēn kuài",
+    "vi": "Ngày tháng trôi nhanh thật."
+   }
+  },
+  {
+   "zh": "日期",
+   "py": "rì qī",
+   "hv": "nhật kỳ",
+   "vi": "ngày (ghi trên giấy)",
+   "ex": {
+    "zh": "请写上日期。",
+    "py": "qǐng xiě shàng rì qī",
+    "vi": "Xin ghi ngày tháng."
+   }
+  },
+  {
+   "zh": "日记",
+   "py": "rì jì",
+   "hv": "nhật ký",
+   "vi": "nhật ký",
+   "ex": {
+    "zh": "她每天写日记。",
+    "py": "tā měi tiān xiě rì jì",
+    "vi": "Ngày nào cô ấy cũng viết nhật ký."
+   }
+  },
+  {
+   "zh": "日常",
+   "py": "rì cháng",
+   "hv": "nhật thường",
+   "vi": "hằng ngày",
+   "ex": {
+    "zh": "这是我的日常生活。",
+    "py": "zhè shì wǒ de rì cháng shēng huó",
+    "vi": "Đây là cuộc sống hằng ngày của tôi."
+   }
+  },
+  {
+   "zh": "月份",
+   "py": "yuè fèn",
+   "hv": "nguyệt phần",
+   "vi": "tháng (trong năm)",
+   "ex": {
+    "zh": "七月份最热。",
+    "py": "qī yuè fèn zuì rè",
+    "vi": "Tháng bảy nóng nhất."
+   }
+  },
+  {
+   "zh": "假日",
+   "py": "jià rì",
+   "hv": "giá nhật",
+   "vi": "ngày nghỉ",
+   "ex": {
+    "zh": "假日里公园人很多。",
+    "py": "jià rì lǐ gōng yuán rén hěn duō",
+    "vi": "Ngày nghỉ công viên đông người."
+   }
+  },
+  {
+   "zh": "节假日",
+   "py": "jié jià rì",
+   "hv": "tiết giá nhật",
+   "vi": "ngày lễ và ngày nghỉ",
+   "ex": {
+    "zh": "节假日不上班。",
+    "py": "jié jià rì bú shàng bān",
+    "vi": "Ngày lễ và ngày nghỉ không đi làm."
+   }
+  },
+  {
+   "zh": "响",
+   "py": "xiǎng",
+   "hv": "hưởng",
+   "vi": "kêu, reo; to (tiếng)",
+   "ex": {
+    "zh": "电话响了。",
+    "py": "diàn huà xiǎng le",
+    "vi": "Điện thoại reo."
+   }
+  },
+  {
+   "zh": "当",
+   "py": "dāng",
+   "hv": "đương",
+   "vi": "làm (nghề, vai trò)",
+   "ex": {
+    "zh": "我想当老师。",
+    "py": "wǒ xiǎng dāng lǎo shī",
+    "vi": "Tôi muốn làm giáo viên."
+   }
+  },
+  {
+   "zh": "台",
+   "py": "tái",
+   "hv": "đài",
+   "vi": "sân khấu, bục; cái (máy)",
+   "ex": {
+    "zh": "他买了一台电脑。",
+    "py": "tā mǎi le yì tái diàn nǎo",
+    "vi": "Anh ấy mua một cái máy tính."
+   }
+  },
+  {
+   "zh": "困",
+   "py": "kùn",
+   "hv": "khốn",
+   "vi": "buồn ngủ",
+   "ex": {
+    "zh": "我很困，想睡觉。",
+    "py": "wǒ hěn kùn xiǎng shuì jiào",
+    "vi": "Tôi buồn ngủ quá, muốn đi ngủ."
+   }
+  },
+  {
+   "zh": "叫作",
+   "py": "jiào zuò",
+   "hv": "khiếu tác",
+   "vi": "gọi là",
+   "ex": {
+    "zh": "这种花叫作什么？",
+    "py": "zhè zhǒng huā jiào zuò shén me",
+    "vi": "Loại hoa này gọi là gì?"
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "明星",
+   "py": "míng xīng",
+   "hv": "minh tinh",
+   "vi": "ngôi sao (người nổi tiếng)"
+  }
+ ],
+ "grammar": {
+  "title": "Các từ chỉ \"bao lâu một lần\" và 从来",
+  "body": [
+   "**往往**: thường, có quy luật và điều kiện (太累的时候往往生病). **常常**: hay, kể cả sau này. **偶尔**: thỉnh thoảng.",
+   "**从来不 + động từ** = không bao giờ (thói quen). **从来没 + động từ + 过** = chưa từng. 本来 = vốn định, thường kéo theo 后来 / 但是."
+  ],
+  "examples": [
+   {
+    "zh": "他从来不迟到。",
+    "py": "tā cóng lái bù chí dào",
+    "vi": "Anh ấy không bao giờ đến muộn."
+   },
+   {
+    "zh": "我从来没去过北京。",
+    "py": "wǒ cóng lái méi qù guo běi jīng",
+    "vi": "Tôi chưa từng đến Bắc Kinh."
+   },
+   {
+    "zh": "我本来想买，但是太贵了。",
+    "py": "wǒ běn lái xiǎng mǎi dàn shì tài guì le",
+    "vi": "Tôi vốn định mua, nhưng đắt quá."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我从来___看过这个电影。",
+    "options": [
+     "没",
+     "不",
+     "别"
+    ],
+    "answer": "没",
+    "vi": "Tôi chưa từng xem phim này."
+   },
+   {
+    "q": "他不常喝酒，只是___喝一杯。",
+    "options": [
+     "偶尔",
+     "往往",
+     "从来"
+    ],
+    "answer": "偶尔",
+    "vi": "Anh ấy không hay uống, chỉ thỉnh thoảng một ly."
+   },
+   {
+    "q": "快起床，___会迟到！",
+    "options": [
+     "否则",
+     "竟然",
+     "原来"
+    ],
+    "answer": "否则",
+    "vi": "Dậy mau, không thì muộn!"
+   },
+   {
+    "q": "他忙得___饭都没吃。",
+    "options": [
+     "连",
+     "把",
+     "对"
+    ],
+    "answer": "连",
+    "vi": "Anh ấy bận đến cơm cũng chưa ăn."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "从来",
+    "没",
+    "去",
+    "过",
+    "那个",
+    "地方"
+   ],
+   "end": "。",
+   "vi": "Tôi chưa từng đến nơi đó.",
+   "alt": [
+    "那个地方我从来没去过"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "本来",
+    "想",
+    "当",
+    "医生"
+   ],
+   "end": "。",
+   "vi": "Anh ấy vốn muốn làm bác sĩ.",
+   "alt": [
+    "本来他想当医生"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "昨天夜里我做梦了，梦见自己竟然成了大明星！",
+   "py": "zuó tiān yè lǐ wǒ zuò mèng le mèng jiàn zì jǐ jìng rán chéng le dà míng xīng",
+   "vi": "Đêm qua tôi mơ, mơ thấy mình lại thành ngôi sao lớn!"
+  },
+  {
+   "zh": "当时我正准备上台，忽然发现连鞋都没穿。",
+   "py": "dāng shí wǒ zhèng zhǔn bèi shàng tái hū rán fā xiàn lián xié dōu méi chuān",
+   "vi": "Lúc đó tôi sắp lên sân khấu, bỗng phát hiện đến giày cũng chưa đi."
+  },
+  {
+   "zh": "后来手机响了，我才醒。原来是个梦，差点儿迟到！",
+   "py": "hòu lái shǒu jī xiǎng le wǒ cái xǐng yuán lái shì gè mèng chà diǎn r chí dào",
+   "vi": "Sau đó điện thoại reo, tôi mới tỉnh. Hoá ra là mơ, suýt thì muộn làm!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "梦",
+   "hint": "林 (rừng) trên 夕 (chiều tối)."
+  },
+  {
+   "zh": "当",
+   "hint": "Sáu nét, dưới giống 彐."
+  },
+  {
+   "zh": "台",
+   "hint": "厶 trên 口."
+  }
+ ]
+}

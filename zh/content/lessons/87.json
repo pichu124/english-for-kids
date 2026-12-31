@@ -1,0 +1,488 @@
+{
+ "id": "87",
+ "level": 4,
+ "title": "随着经济的发展",
+ "titlePy": "suí zhe jīng jì de fā zhǎn",
+ "titleVi": "Kinh tế và làm ăn",
+ "goal": "Nói chuyện buôn bán, thị trường và quy định.",
+ "scene": "Vợ anh Lý bàn chuyện mở quán với anh.",
+ "cast": {
+  "A": {
+   "name": "Vợ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "老李，我想自己做生意，开一家咖啡店。",
+   "py": "lǎo lǐ wǒ xiǎng zì jǐ zuò shēng yi kāi yì jiā kā fēi diàn",
+   "vi": "Anh Lý này, em muốn tự làm ăn, mở một quán cà phê."
+  },
+  {
+   "who": "B",
+   "zh": "你了解市场吗？这几年竞争很大。",
+   "py": "nǐ liǎo jiě shì chǎng ma zhè jǐ nián jìng zhēng hěn dà",
+   "vi": "Em hiểu thị trường không? Mấy năm nay cạnh tranh lắm."
+  },
+  {
+   "who": "A",
+   "zh": "随着经济的发展，喝咖啡的人越来越多。",
+   "py": "suí zhe jīng jì de fā zhǎn hē kā fēi de rén yuè lái yuè duō",
+   "vi": "Kinh tế càng phát triển, người uống cà phê càng nhiều."
+  },
+  {
+   "who": "B",
+   "zh": "可是法律规定很多，没有得到允许不能开店。",
+   "py": "kě shì fǎ lǜ guī dìng hěn duō méi yǒu dé dào yǔn xǔ bù néng kāi diàn",
+   "vi": "Nhưng luật quy định nhiều, chưa được cho phép thì không mở quán được."
+  },
+  {
+   "who": "A",
+   "zh": "我问过律师了，只要管理好就没问题。",
+   "py": "wǒ wèn guo lǜ shī le zhǐ yào guǎn lǐ hǎo jiù méi wèn tí",
+   "vi": "Em hỏi luật sư rồi, chỉ cần quản lý tốt là không sao."
+  },
+  {
+   "who": "B",
+   "zh": "钱从哪儿来？咱们存的钱够吗？",
+   "py": "qián cóng nǎ r lái zán men cún de qián gòu ma",
+   "vi": "Tiền lấy đâu ra? Tiền mình tiết kiệm đủ không?"
+  },
+  {
+   "who": "A",
+   "zh": "省着点儿用就够了。你别管了，我会考虑好的！",
+   "py": "shěng zhe diǎn r yòng jiù gòu le nǐ bié guǎn le wǒ huì kǎo lǜ hǎo de",
+   "vi": "Dùng tiết kiệm một chút là đủ. Anh đừng lo, em sẽ cân nhắc kỹ!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "经济",
+   "py": "jīng jì",
+   "hv": "kinh tế",
+   "vi": "kinh tế",
+   "ex": {
+    "zh": "这个国家的经济很好。",
+    "py": "zhè gè guó jiā de jīng jì hěn hǎo",
+    "vi": "Kinh tế nước này rất tốt."
+   }
+  },
+  {
+   "zh": "生意",
+   "py": "shēng yi",
+   "hv": "sinh ý",
+   "vi": "việc làm ăn, buôn bán",
+   "ex": {
+    "zh": "最近生意怎么样？",
+    "py": "zuì jìn shēng yi zěn me yàng",
+    "vi": "Dạo này làm ăn thế nào?"
+   }
+  },
+  {
+   "zh": "市场",
+   "py": "shì chǎng",
+   "hv": "thị trường",
+   "vi": "chợ, thị trường",
+   "ex": {
+    "zh": "妈妈去市场买菜。",
+    "py": "mā ma qù shì chǎng mǎi cài",
+    "vi": "Mẹ ra chợ mua rau."
+   }
+  },
+  {
+   "zh": "工厂",
+   "py": "gōng chǎng",
+   "hv": "công xưởng",
+   "vi": "nhà máy",
+   "ex": {
+    "zh": "这个工厂有两千人。",
+    "py": "zhè gè gōng chǎng yǒu liǎng qiān rén",
+    "vi": "Nhà máy này có hai nghìn người."
+   }
+  },
+  {
+   "zh": "厂",
+   "py": "chǎng",
+   "hv": "xưởng",
+   "vi": "xưởng, nhà máy",
+   "ex": {
+    "zh": "他在鞋厂工作。",
+    "py": "tā zài xié chǎng gōng zuò",
+    "vi": "Anh ấy làm ở xưởng giày."
+   }
+  },
+  {
+   "zh": "工人",
+   "py": "gōng rén",
+   "hv": "công nhân",
+   "vi": "công nhân",
+   "ex": {
+    "zh": "工人们很辛苦。",
+    "py": "gōng rén men hěn xīn kǔ",
+    "vi": "Công nhân rất vất vả."
+   }
+  },
+  {
+   "zh": "辛苦",
+   "py": "xīn kǔ",
+   "hv": "tân khổ",
+   "vi": "vất vả",
+   "ex": {
+    "zh": "您辛苦了！",
+    "py": "nín xīn kǔ le",
+    "vi": "Anh vất vả quá!"
+   }
+  },
+  {
+   "zh": "打工",
+   "py": "dǎ gōng",
+   "hv": "đả công",
+   "vi": "làm thuê, làm thêm",
+   "ex": {
+    "zh": "他暑假去打工。",
+    "py": "tā shǔ jià qù dǎ gōng",
+    "vi": "Nghỉ hè cậu ấy đi làm thêm."
+   }
+  },
+  {
+   "zh": "零花钱",
+   "py": "líng huā qián",
+   "hv": "linh hoa tiền",
+   "vi": "tiền tiêu vặt",
+   "ex": {
+    "zh": "妈妈每周给我零花钱。",
+    "py": "mā ma měi zhōu gěi wǒ líng huā qián",
+    "vi": "Mẹ cho tôi tiền tiêu vặt hằng tuần."
+   }
+  },
+  {
+   "zh": "存",
+   "py": "cún",
+   "hv": "tồn",
+   "vi": "gửi, cất, lưu",
+   "ex": {
+    "zh": "我去银行存钱。",
+    "py": "wǒ qù yín háng cún qián",
+    "vi": "Tôi ra ngân hàng gửi tiền."
+   }
+  },
+  {
+   "zh": "省",
+   "py": "shěng",
+   "hv": "tỉnh",
+   "vi": "tiết kiệm; tỉnh",
+   "ex": {
+    "zh": "坐地铁能省时间。",
+    "py": "zuò dì tiě néng shěng shí jiān",
+    "vi": "Đi tàu điện ngầm tiết kiệm thời gian."
+   },
+   "note": "省 cũng là \"tỉnh\" (đơn vị hành chính): 你是哪个省的?"
+  },
+  {
+   "zh": "产生",
+   "py": "chǎn shēng",
+   "hv": "sản sinh",
+   "vi": "nảy sinh",
+   "ex": {
+    "zh": "我对历史产生了兴趣。",
+    "py": "wǒ duì lì shǐ chǎn shēng le xìng qù",
+    "vi": "Tôi nảy sinh hứng thú với lịch sử."
+   }
+  },
+  {
+   "zh": "规定",
+   "py": "guī dìng",
+   "hv": "quy định",
+   "vi": "quy định",
+   "ex": {
+    "zh": "公司规定九点上班。",
+    "py": "gōng sī guī dìng jiǔ diǎn shàng bān",
+    "vi": "Công ty quy định chín giờ vào làm."
+   }
+  },
+  {
+   "zh": "法律",
+   "py": "fǎ lǜ",
+   "hv": "pháp luật",
+   "vi": "pháp luật",
+   "ex": {
+    "zh": "他在大学学法律。",
+    "py": "tā zài dà xué xué fǎ lǜ",
+    "vi": "Anh ấy học luật ở đại học."
+   }
+  },
+  {
+   "zh": "法",
+   "py": "fǎ",
+   "hv": "pháp",
+   "vi": "luật; cách",
+   "ex": {
+    "zh": "这是合法的。",
+    "py": "zhè shì hé fǎ de",
+    "vi": "Việc này hợp pháp."
+   }
+  },
+  {
+   "zh": "律师",
+   "py": "lǜ shī",
+   "hv": "luật sư",
+   "vi": "luật sư",
+   "ex": {
+    "zh": "他的爸爸是律师。",
+    "py": "tā de bà ba shì lǜ shī",
+    "vi": "Bố anh ấy là luật sư."
+   }
+  },
+  {
+   "zh": "允许",
+   "py": "yǔn xǔ",
+   "hv": "doãn hứa",
+   "vi": "cho phép",
+   "ex": {
+    "zh": "这里不允许拍照。",
+    "py": "zhè lǐ bù yǔn xǔ pāi zhào",
+    "vi": "Ở đây không cho phép chụp ảnh."
+   }
+  },
+  {
+   "zh": "管理",
+   "py": "guǎn lǐ",
+   "hv": "quản lý",
+   "vi": "quản lý",
+   "ex": {
+    "zh": "管理一家公司不容易。",
+    "py": "guǎn lǐ yì jiā gōng sī bù róng yì",
+    "vi": "Quản lý một công ty không dễ."
+   }
+  },
+  {
+   "zh": "管",
+   "py": "guǎn",
+   "hv": "quản",
+   "vi": "quản, lo; ống",
+   "ex": {
+    "zh": "这件事你别管。",
+    "py": "zhè jiàn shì nǐ bié guǎn",
+    "vi": "Việc này bạn đừng lo."
+   }
+  },
+  {
+   "zh": "随着",
+   "py": "suí zhe",
+   "hv": "tuỳ trước",
+   "vi": "cùng với (sự thay đổi)",
+   "ex": {
+    "zh": "随着年龄增长，他变了。",
+    "py": "suí zhe nián líng zēng zhǎng tā biàn le",
+    "vi": "Cùng với tuổi tác, anh ấy đã thay đổi."
+   }
+  },
+  {
+   "zh": "考虑",
+   "py": "kǎo lǜ",
+   "hv": "khảo lự",
+   "vi": "cân nhắc, suy nghĩ",
+   "ex": {
+    "zh": "让我考虑一下。",
+    "py": "ràng wǒ kǎo lǜ yí xià",
+    "vi": "Để tôi cân nhắc một chút."
+   }
+  },
+  {
+   "zh": "货",
+   "py": "huò",
+   "hv": "hoá",
+   "vi": "hàng (hoá)",
+   "ex": {
+    "zh": "新货到了。",
+    "py": "xīn huò dào le",
+    "vi": "Hàng mới về rồi."
+   }
+  },
+  {
+   "zh": "对面",
+   "py": "duì miàn",
+   "hv": "đối diện",
+   "vi": "đối diện",
+   "ex": {
+    "zh": "银行在超市对面。",
+    "py": "yín háng zài chāo shì duì miàn",
+    "vi": "Ngân hàng ở đối diện siêu thị."
+   }
+  },
+  {
+   "zh": "公里",
+   "py": "gōng lǐ",
+   "hv": "công lý",
+   "vi": "ki-lô-mét",
+   "ex": {
+    "zh": "从这里到海边有十公里。",
+    "py": "cóng zhè lǐ dào hǎi biān yǒu shí gōng lǐ",
+    "vi": "Từ đây ra biển mười cây số."
+   }
+  },
+  {
+   "zh": "厨师",
+   "py": "chú shī",
+   "hv": "trù sư",
+   "vi": "đầu bếp",
+   "ex": {
+    "zh": "这个饭馆的厨师很有名。",
+    "py": "zhè gè fàn guǎn de chú shī hěn yǒu míng",
+    "vi": "Đầu bếp quán này rất nổi tiếng."
+   }
+  },
+  {
+   "zh": "理发",
+   "py": "lǐ fà",
+   "hv": "lý phát",
+   "vi": "cắt tóc",
+   "ex": {
+    "zh": "我要去理发。",
+    "py": "wǒ yào qù lǐ fà",
+    "vi": "Tôi phải đi cắt tóc."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "开店",
+   "py": "kāi diàn",
+   "hv": "khai điếm",
+   "vi": "mở cửa hàng"
+  },
+  {
+   "zh": "合法",
+   "py": "hé fǎ",
+   "hv": "hợp pháp",
+   "vi": "hợp pháp"
+  },
+  {
+   "zh": "许多",
+   "py": "xǔ duō",
+   "hv": "hứa đa",
+   "vi": "rất nhiều"
+  }
+ ],
+ "grammar": {
+  "title": "随着…, và 让我考虑一下",
+  "body": [
+   "**随着 + A 的 + 发展 / 增加 / 变化，B…** = A thay đổi thì B thay đổi theo. Vế sau hay có 越来越: 随着天气变冷，人**越来越**少.",
+   "Chưa muốn trả lời ngay: **让我考虑一下**, **我再考虑考虑**. Lịch sự hơn 不要 rất nhiều."
+  ],
+  "examples": [
+   {
+    "zh": "随着科技的发展，生活更方便了。",
+    "py": "suí zhe kē jì de fā zhǎn shēng huó gèng fāng biàn le",
+    "vi": "Cùng với sự phát triển của công nghệ, cuộc sống tiện hơn."
+   },
+   {
+    "zh": "这里不允许停车。",
+    "py": "zhè lǐ bù yǔn xǔ tíng chē",
+    "vi": "Ở đây không cho phép đỗ xe."
+   },
+   {
+    "zh": "让我再考虑考虑。",
+    "py": "ràng wǒ zài kǎo lǜ kǎo lǜ",
+    "vi": "Để tôi cân nhắc thêm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___天气变冷，来的人越来越少。",
+    "options": [
+     "随着",
+     "随便",
+     "跟着"
+    ],
+    "answer": "随着",
+    "vi": "Trời càng lạnh, người đến càng ít."
+   },
+   {
+    "q": "图书馆里不___大声说话。",
+    "options": [
+     "允许",
+     "也许",
+     "许多"
+    ],
+    "answer": "允许",
+    "vi": "Trong thư viện không được nói to."
+   },
+   {
+    "q": "Người cãi hộ ở toà là ai?",
+    "options": [
+     "律师",
+     "教师",
+     "厨师"
+    ],
+    "answer": "律师",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "公司",
+    "规定",
+    "九",
+    "点",
+    "上班"
+   ],
+   "end": "。",
+   "vi": "Công ty quy định chín giờ vào làm."
+  },
+  {
+   "parts": [
+    "让",
+    "我",
+    "考虑",
+    "一下",
+    "这",
+    "个",
+    "问题"
+   ],
+   "end": "。",
+   "vi": "Để tôi cân nhắc vấn đề này một chút.",
+   "alt": [
+    "这个问题让我考虑一下"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "老李，我想自己做生意，开一家咖啡店。",
+   "py": "lǎo lǐ wǒ xiǎng zì jǐ zuò shēng yi kāi yì jiā kā fēi diàn",
+   "vi": "Anh Lý này, em muốn tự làm ăn, mở một quán cà phê."
+  },
+  {
+   "zh": "随着经济的发展，喝咖啡的人越来越多。",
+   "py": "suí zhe jīng jì de fā zhǎn hē kā fēi de rén yuè lái yuè duō",
+   "vi": "Kinh tế càng phát triển, người uống cà phê càng nhiều."
+  },
+  {
+   "zh": "省着点儿用就够了。你别管了，我会考虑好的！",
+   "py": "shěng zhe diǎn r yòng jiù gòu le nǐ bié guǎn le wǒ huì kǎo lǜ hǎo de",
+   "vi": "Dùng tiết kiệm một chút là đủ. Anh đừng lo, em sẽ cân nhắc kỹ!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "厂",
+   "hint": "Hai nét."
+  },
+  {
+   "zh": "产",
+   "hint": "Sáu nét, trên giống 立."
+  },
+  {
+   "zh": "存",
+   "hint": "才 và 子."
+  }
+ ]
+}

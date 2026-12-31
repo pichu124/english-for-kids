@@ -1,0 +1,485 @@
+{
+ "id": "81",
+ "level": 4,
+ "title": "他邀请我去约会",
+ "titlePy": "tā yāo qǐng wǒ qù yuē huì",
+ "titleVi": "Tình yêu",
+ "goal": "Kể về một cuộc hẹn, nói lời từ chối hay nhận lời.",
+ "scene": "Lan kể với Vương Minh chuyện có người mời Tiểu Mỹ đi hẹn hò.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "小美说，有人邀请她去约会，她还没答应。",
+   "py": "xiǎo měi shuō yǒu rén yāo qǐng tā qù yuē huì tā hái méi dā ying",
+   "vi": "Tiểu Mỹ bảo có người mời đi hẹn hò, cô ấy còn chưa nhận lời."
+  },
+  {
+   "who": "B",
+   "zh": "为什么？她不喜欢他吗？",
+   "py": "wèi shén me tā bù xǐ huan tā ma",
+   "vi": "Sao thế? Cô ấy không thích anh ta à?"
+  },
+  {
+   "who": "A",
+   "zh": "她心里很喜欢，只是怕互相不了解。",
+   "py": "tā xīn lǐ hěn xǐ huan zhǐ shì pà hù xiāng bù liǎo jiě",
+   "vi": "Trong lòng thích lắm, chỉ sợ chưa hiểu nhau."
+  },
+  {
+   "who": "B",
+   "zh": "那个人怎么样？",
+   "py": "nà gè rén zěn me yàng",
+   "vi": "Người đó thế nào?"
+  },
+  {
+   "who": "A",
+   "zh": "他很浪漫，每个星期都送鲜花，还写信，小美很感动。",
+   "py": "tā hěn làng màn měi gè xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
+   "vi": "Lãng mạn lắm, tuần nào cũng tặng hoa tươi, còn viết thư, Tiểu Mỹ rất cảm động."
+  },
+  {
+   "who": "B",
+   "zh": "真让人羡慕！不过爱情不能只看感觉。",
+   "py": "zhēn ràng rén xiàn mù bú guò ài qíng bù néng zhǐ kàn gǎn jué",
+   "vi": "Ghen tị thật! Nhưng tình yêu không thể chỉ dựa vào cảm giác."
+  },
+  {
+   "who": "A",
+   "zh": "对，两个人要多商量，才能永远幸福。",
+   "py": "duì liǎng gè rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
+   "vi": "Đúng, hai người phải bàn bạc nhiều thì mới hạnh phúc mãi được."
+  }
+ ],
+ "words": [
+  {
+   "zh": "爱情",
+   "py": "ài qíng",
+   "hv": "ái tình",
+   "vi": "tình yêu",
+   "ex": {
+    "zh": "这是一个爱情故事。",
+    "py": "zhè shì yí gè ài qíng gù shi",
+    "vi": "Đây là một câu chuyện tình yêu."
+   }
+  },
+  {
+   "zh": "感情",
+   "py": "gǎn qíng",
+   "hv": "cảm tình",
+   "vi": "tình cảm",
+   "ex": {
+    "zh": "他们夫妻感情很好。",
+    "py": "tā men fū qī gǎn qíng hěn hǎo",
+    "vi": "Vợ chồng họ tình cảm rất tốt."
+   }
+  },
+  {
+   "zh": "感觉",
+   "py": "gǎn jué",
+   "hv": "cảm giác",
+   "vi": "cảm giác, cảm thấy",
+   "ex": {
+    "zh": "我感觉有点儿冷。",
+    "py": "wǒ gǎn jué yǒu diǎn r lěng",
+    "vi": "Tôi cảm thấy hơi lạnh."
+   }
+  },
+  {
+   "zh": "感受",
+   "py": "gǎn shòu",
+   "hv": "cảm thụ",
+   "vi": "cảm nhận",
+   "ex": {
+    "zh": "说说你的感受。",
+    "py": "shuō shuō nǐ de gǎn shòu",
+    "vi": "Nói thử cảm nhận của bạn đi."
+   }
+  },
+  {
+   "zh": "感动",
+   "py": "gǎn dòng",
+   "hv": "cảm động",
+   "vi": "cảm động",
+   "ex": {
+    "zh": "这个电影让我很感动。",
+    "py": "zhè gè diàn yǐng ràng wǒ hěn gǎn dòng",
+    "vi": "Phim này làm tôi rất cảm động."
+   }
+  },
+  {
+   "zh": "感人",
+   "py": "gǎn rén",
+   "hv": "cảm nhân",
+   "vi": "cảm động (chuyện)",
+   "ex": {
+    "zh": "故事很感人。",
+    "py": "gù shi hěn gǎn rén",
+    "vi": "Câu chuyện rất cảm động."
+   },
+   "note": "Người thì 感动, câu chuyện thì 感人."
+  },
+  {
+   "zh": "感",
+   "py": "gǎn",
+   "hv": "cảm",
+   "vi": "cảm giác, cảm",
+   "ex": {
+    "zh": "他很有责任感。",
+    "py": "tā hěn yǒu zé rèn gǎn",
+    "vi": "Anh ấy rất có tinh thần trách nhiệm."
+   }
+  },
+  {
+   "zh": "浪漫",
+   "py": "làng màn",
+   "hv": "lãng mạn",
+   "vi": "lãng mạn",
+   "ex": {
+    "zh": "他一点儿也不浪漫。",
+    "py": "tā yì diǎn r yě bú làng màn",
+    "vi": "Anh ấy chẳng lãng mạn chút nào."
+   }
+  },
+  {
+   "zh": "约",
+   "py": "yuē",
+   "hv": "ước",
+   "vi": "hẹn; khoảng",
+   "ex": {
+    "zh": "我约了朋友吃饭。",
+    "py": "wǒ yuē le péng you chī fàn",
+    "vi": "Tôi hẹn bạn đi ăn."
+   }
+  },
+  {
+   "zh": "约会",
+   "py": "yuē huì",
+   "hv": "ước hội",
+   "vi": "hẹn hò, cuộc hẹn",
+   "ex": {
+    "zh": "今晚我有约会。",
+    "py": "jīn wǎn wǒ yǒu yuē huì",
+    "vi": "Tối nay tôi có hẹn."
+   }
+  },
+  {
+   "zh": "邀请",
+   "py": "yāo qǐng",
+   "hv": "yêu thỉnh",
+   "vi": "mời",
+   "ex": {
+    "zh": "谢谢你的邀请。",
+    "py": "xiè xie nǐ de yāo qǐng",
+    "vi": "Cảm ơn lời mời của bạn."
+   }
+  },
+  {
+   "zh": "答应",
+   "py": "dā ying",
+   "hv": "đáp ứng",
+   "vi": "nhận lời, đồng ý",
+   "ex": {
+    "zh": "他答应帮我了。",
+    "py": "tā dā ying bāng wǒ le",
+    "vi": "Anh ấy nhận lời giúp tôi rồi."
+   },
+   "note": "Ở từ này 答 đọc dā."
+  },
+  {
+   "zh": "拒绝",
+   "py": "jù jué",
+   "hv": "cự tuyệt",
+   "vi": "từ chối",
+   "ex": {
+    "zh": "她拒绝了他的邀请。",
+    "py": "tā jù jué le tā de yāo qǐng",
+    "vi": "Cô ấy từ chối lời mời của anh ta."
+   }
+  },
+  {
+   "zh": "幸福",
+   "py": "xìng fú",
+   "hv": "hạnh phúc",
+   "vi": "hạnh phúc",
+   "ex": {
+    "zh": "祝你们幸福！",
+    "py": "zhù nǐ men xìng fú",
+    "vi": "Chúc hai bạn hạnh phúc!"
+   }
+  },
+  {
+   "zh": "鲜花",
+   "py": "xiān huā",
+   "hv": "tiên hoa",
+   "vi": "hoa tươi",
+   "ex": {
+    "zh": "桌子上放着鲜花。",
+    "py": "zhuō zi shàng fàng zhe xiān huā",
+    "vi": "Trên bàn có đặt hoa tươi."
+   }
+  },
+  {
+   "zh": "互相",
+   "py": "hù xiāng",
+   "hv": "hỗ tương",
+   "vi": "lẫn nhau",
+   "ex": {
+    "zh": "朋友要互相帮助。",
+    "py": "péng you yào hù xiāng bāng zhù",
+    "vi": "Bạn bè phải giúp đỡ lẫn nhau."
+   }
+  },
+  {
+   "zh": "相互",
+   "py": "xiāng hù",
+   "hv": "tương hỗ",
+   "vi": "lẫn nhau, qua lại",
+   "ex": {
+    "zh": "我们要相互尊重。",
+    "py": "wǒ men yào xiāng hù zūn zhòng",
+    "vi": "Chúng ta phải tôn trọng lẫn nhau."
+   }
+  },
+  {
+   "zh": "永远",
+   "py": "yǒng yuǎn",
+   "hv": "vĩnh viễn",
+   "vi": "mãi mãi",
+   "ex": {
+    "zh": "我永远不会忘记你。",
+    "py": "wǒ yǒng yuǎn bú huì wàng jì nǐ",
+    "vi": "Tôi mãi mãi không quên bạn."
+   }
+  },
+  {
+   "zh": "商量",
+   "py": "shāng liang",
+   "hv": "thương lượng",
+   "vi": "bàn bạc",
+   "ex": {
+    "zh": "我跟妻子商量一下。",
+    "py": "wǒ gēn qī zi shāng liang yí xià",
+    "vi": "Để tôi bàn với vợ."
+   }
+  },
+  {
+   "zh": "羡慕",
+   "py": "xiàn mù",
+   "hv": "tiện mộ",
+   "vi": "ngưỡng mộ, ghen tị (thiện ý)",
+   "ex": {
+    "zh": "我很羡慕你。",
+    "py": "wǒ hěn xiàn mù nǐ",
+    "vi": "Tôi rất ngưỡng mộ bạn."
+   }
+  },
+  {
+   "zh": "吸引",
+   "py": "xī yǐn",
+   "hv": "hấp dẫn",
+   "vi": "thu hút",
+   "ex": {
+    "zh": "这个广告很吸引人。",
+    "py": "zhè gè guǎng gào hěn xī yǐn rén",
+    "vi": "Quảng cáo này rất thu hút."
+   }
+  },
+  {
+   "zh": "缺少",
+   "py": "quē shǎo",
+   "hv": "khuyết thiểu",
+   "vi": "thiếu",
+   "ex": {
+    "zh": "他缺少经验。",
+    "py": "tā quē shǎo jīng yàn",
+    "vi": "Anh ấy thiếu kinh nghiệm."
+   }
+  },
+  {
+   "zh": "实在",
+   "py": "shí zài",
+   "hv": "thực tại",
+   "vi": "thật sự; thật thà",
+   "ex": {
+    "zh": "我实在太累了。",
+    "py": "wǒ shí zài tài lèi le",
+    "vi": "Tôi thật sự quá mệt."
+   }
+  },
+  {
+   "zh": "心",
+   "py": "xīn",
+   "hv": "tâm",
+   "vi": "tim, lòng",
+   "ex": {
+    "zh": "她的心很好。",
+    "py": "tā de xīn hěn hǎo",
+    "vi": "Cô ấy tốt bụng."
+   }
+  },
+  {
+   "zh": "心情",
+   "py": "xīn qíng",
+   "hv": "tâm tình",
+   "vi": "tâm trạng",
+   "ex": {
+    "zh": "今天心情怎么样？",
+    "py": "jīn tiān xīn qíng zěn me yàng",
+    "vi": "Hôm nay tâm trạng thế nào?"
+   }
+  },
+  {
+   "zh": "爱心",
+   "py": "ài xīn",
+   "hv": "ái tâm",
+   "vi": "lòng yêu thương",
+   "ex": {
+    "zh": "她对动物很有爱心。",
+    "py": "tā duì dòng wù hěn yǒu ài xīn",
+    "vi": "Cô ấy rất yêu thương động vật."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "广告",
+   "py": "guǎng gào",
+   "hv": "quảng cáo",
+   "vi": "quảng cáo"
+  },
+  {
+   "zh": "之间",
+   "py": "zhī jiān",
+   "hv": "chi gian",
+   "vi": "giữa"
+  },
+  {
+   "zh": "反正",
+   "py": "fǎn zhèng",
+   "hv": "phản chính",
+   "vi": "dù sao"
+  }
+ ],
+ "grammar": {
+  "title": "互相, và 跟…商量",
+  "body": [
+   "**互相 + động từ hai chữ**: 互相帮助, 互相了解. Không nói 我互相帮他, vì chủ ngữ phải là hai bên.",
+   "**跟 + ai + 商量** = bàn với ai: 我跟父母商量. **答应 / 拒绝 + ai / việc**: nhận lời, từ chối."
+  ],
+  "examples": [
+   {
+    "zh": "我们互相学习。",
+    "py": "wǒ men hù xiāng xué xí",
+    "vi": "Chúng tôi học lẫn nhau."
+   },
+   {
+    "zh": "这件事你跟他商量了吗？",
+    "py": "zhè jiàn shì nǐ gēn tā shāng liang le ma",
+    "vi": "Việc này bạn bàn với anh ấy chưa?"
+   },
+   {
+    "zh": "他答应明天来。",
+    "py": "tā dā ying míng tiān lái",
+    "vi": "Anh ấy hứa mai đến."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "同事之间要___帮助。",
+    "options": [
+     "互相",
+     "相信",
+     "反正"
+    ],
+    "answer": "互相",
+    "vi": "Đồng nghiệp phải giúp đỡ lẫn nhau."
+   },
+   {
+    "q": "她没答应，她___了。",
+    "options": [
+     "拒绝",
+     "接受",
+     "邀请"
+    ],
+    "answer": "拒绝",
+    "vi": "Cô ấy không nhận lời, cô ấy từ chối."
+   },
+   {
+    "q": "\"Câu chuyện cảm động\" nói thế nào?",
+    "options": [
+     "感人的故事",
+     "感动的人",
+     "感冒的故事"
+    ],
+    "answer": "感人的故事",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "要",
+    "跟",
+    "父母",
+    "商量",
+    "一下"
+   ],
+   "end": "。",
+   "vi": "Tôi phải bàn với bố mẹ một chút."
+  },
+  {
+   "parts": [
+    "他",
+    "邀请",
+    "我",
+    "参加",
+    "晚会"
+   ],
+   "end": "。",
+   "vi": "Anh ấy mời tôi dự dạ hội."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "小美说，有人邀请她去约会，她还没答应。",
+   "py": "xiǎo měi shuō yǒu rén yāo qǐng tā qù yuē huì tā hái méi dā ying",
+   "vi": "Tiểu Mỹ bảo có người mời đi hẹn hò, cô ấy còn chưa nhận lời."
+  },
+  {
+   "zh": "他很浪漫，每个星期都送鲜花，还写信，小美很感动。",
+   "py": "tā hěn làng màn měi gè xīng qī dōu sòng xiān huā hái xiě xìn xiǎo měi hěn gǎn dòng",
+   "vi": "Lãng mạn lắm, tuần nào cũng tặng hoa tươi, còn viết thư, Tiểu Mỹ rất cảm động."
+  },
+  {
+   "zh": "对，两个人要多商量，才能永远幸福。",
+   "py": "duì liǎng gè rén yào duō shāng liang cái néng yǒng yuǎn xìng fú",
+   "vi": "Đúng, hai người phải bàn bạc nhiều thì mới hạnh phúc mãi được."
+  }
+ ],
+ "write": [
+  {
+   "zh": "永",
+   "hint": "Năm nét: 水 thêm chấm và nét ngang."
+  },
+  {
+   "zh": "约",
+   "hint": "Bộ tơ 纟 và 勺."
+  },
+  {
+   "zh": "幸",
+   "hint": "土 trên, dưới gần giống 羊."
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "79",
+ "level": 4,
+ "title": "我的快递竟然送错了",
+ "titlePy": "wǒ de kuài dì jìng rán sòng cuò le",
+ "titleVi": "Bưu phẩm và xin lỗi",
+ "goal": "Phàn nàn lịch sự, giải thích và bỏ qua.",
+ "scene": "Lan gọi tới công ty chuyển phát.",
+ "cast": {
+  "A": {
+   "name": "Nhân viên",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您好，这里是快递公司，请问有什么问题？",
+   "py": "nín hǎo zhè lǐ shì kuài dì gōng sī qǐng wèn yǒu shén me wèn tí",
+   "vi": "Xin chào, công ty chuyển phát đây, chị cần gì ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "我的盒子竟然送到别人家了！里面是给妈妈的礼物。",
+   "py": "wǒ de hé zi jìng rán sòng dào bié ren jiā le lǐ miàn shì gěi mā ma de lǐ wù",
+   "vi": "Cái hộp của tôi lại giao nhầm đến nhà người khác! Trong đó là quà cho mẹ tôi."
+  },
+  {
+   "who": "A",
+   "zh": "非常抱歉！我查一下原因……是地址写错了。",
+   "py": "fēi cháng bào qiàn wǒ chá yí xià yuán yīn shì dì zhǐ xiě cuò le",
+   "vi": "Vô cùng xin lỗi chị! Để tôi tra nguyên nhân… Địa chỉ bị ghi sai."
+  },
+  {
+   "who": "B",
+   "zh": "原来是误会。那现在怎么办？",
+   "py": "yuán lái shì wù huì nà xiàn zài zěn me bàn",
+   "vi": "Hoá ra là hiểu nhầm. Thế giờ làm sao?"
+  },
+  {
+   "who": "A",
+   "zh": "我们马上重新送，免费上门。请您原谅！",
+   "py": "wǒ men mǎ shàng chóng xīn sòng miǎn fèi shàng mén qǐng nín yuán liàng",
+   "vi": "Chúng tôi giao lại ngay, tận nhà miễn phí. Mong chị thông cảm!"
+  },
+  {
+   "who": "B",
+   "zh": "没事，我能理解。你们的态度很好。",
+   "py": "méi shì wǒ néng lǐ jiě nǐ men de tài du hěn hǎo",
+   "vi": "Không sao, tôi hiểu mà. Thái độ của các anh rất tốt."
+  },
+  {
+   "who": "A",
+   "zh": "您太客气了。打扰您了，再见！",
+   "py": "nín tài kè qi le dǎ rǎo nín le zài jiàn",
+   "vi": "Chị khách sáo quá. Làm phiền chị rồi, chào chị!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "快递",
+   "py": "kuài dì",
+   "hv": "khoái đệ",
+   "vi": "chuyển phát nhanh, bưu phẩm",
+   "ex": {
+    "zh": "我去拿快递。",
+    "py": "wǒ qù ná kuài dì",
+    "vi": "Tôi đi lấy bưu phẩm."
+   }
+  },
+  {
+   "zh": "寄",
+   "py": "jì",
+   "hv": "ký",
+   "vi": "gửi (bưu điện)",
+   "ex": {
+    "zh": "我想寄一本书。",
+    "py": "wǒ xiǎng jì yì běn shū",
+    "vi": "Tôi muốn gửi một quyển sách."
+   }
+  },
+  {
+   "zh": "盒子",
+   "py": "hé zi",
+   "hv": "hạp tử",
+   "vi": "cái hộp",
+   "ex": {
+    "zh": "盒子里有什么？",
+    "py": "hé zi lǐ yǒu shén me",
+    "vi": "Trong hộp có gì?"
+   }
+  },
+  {
+   "zh": "上门",
+   "py": "shàng mén",
+   "hv": "thượng môn",
+   "vi": "đến tận nhà",
+   "ex": {
+    "zh": "师傅明天上门。",
+    "py": "shī fu míng tiān shàng mén",
+    "vi": "Mai thợ đến tận nhà."
+   }
+  },
+  {
+   "zh": "收费",
+   "py": "shōu fèi",
+   "hv": "thu phí",
+   "vi": "thu phí",
+   "ex": {
+    "zh": "停车场收费吗？",
+    "py": "tíng chē chǎng shōu fèi ma",
+    "vi": "Bãi đỗ xe có thu phí không?"
+   }
+  },
+  {
+   "zh": "费用",
+   "py": "fèi yòng",
+   "hv": "phí dụng",
+   "vi": "chi phí",
+   "ex": {
+    "zh": "学习的费用不高。",
+    "py": "xué xí de fèi yòng bù gāo",
+    "vi": "Chi phí học không cao."
+   }
+  },
+  {
+   "zh": "费",
+   "py": "fèi",
+   "hv": "phí",
+   "vi": "phí; tốn",
+   "ex": {
+    "zh": "这个车很费油。",
+    "py": "zhè gè chē hěn fèi yóu",
+    "vi": "Xe này rất tốn xăng."
+   }
+  },
+  {
+   "zh": "支付",
+   "py": "zhī fù",
+   "hv": "chi phó",
+   "vi": "chi trả, thanh toán",
+   "ex": {
+    "zh": "可以用手机支付。",
+    "py": "kě yǐ yòng shǒu jī zhī fù",
+    "vi": "Có thể thanh toán bằng điện thoại."
+   }
+  },
+  {
+   "zh": "支持",
+   "py": "zhī chí",
+   "hv": "chi trì",
+   "vi": "ủng hộ",
+   "ex": {
+    "zh": "谢谢你支持我。",
+    "py": "xiè xie nǐ zhī chí wǒ",
+    "vi": "Cảm ơn bạn đã ủng hộ tôi."
+   }
+  },
+  {
+   "zh": "数量",
+   "py": "shù liàng",
+   "hv": "số lượng",
+   "vi": "số lượng",
+   "ex": {
+    "zh": "数量不够。",
+    "py": "shù liàng bú gòu",
+    "vi": "Số lượng không đủ."
+   }
+  },
+  {
+   "zh": "态度",
+   "py": "tài du",
+   "hv": "thái độ",
+   "vi": "thái độ",
+   "ex": {
+    "zh": "服务员的态度很好。",
+    "py": "fú wù yuán de tài du hěn hǎo",
+    "vi": "Thái độ phục vụ rất tốt."
+   }
+  },
+  {
+   "zh": "抱歉",
+   "py": "bào qiàn",
+   "hv": "bão khiểm",
+   "vi": "xin lỗi, lấy làm tiếc",
+   "ex": {
+    "zh": "很抱歉，我来晚了。",
+    "py": "hěn bào qiàn wǒ lái wǎn le",
+    "vi": "Rất xin lỗi, tôi đến muộn."
+   }
+  },
+  {
+   "zh": "道歉",
+   "py": "dào qiàn",
+   "hv": "đạo khiểm",
+   "vi": "(hành động) xin lỗi",
+   "ex": {
+    "zh": "你应该向她道歉。",
+    "py": "nǐ yīng gāi xiàng tā dào qiàn",
+    "vi": "Bạn nên xin lỗi cô ấy."
+   },
+   "note": "抱歉 là tính từ: 我很抱歉. 道歉 là hành động: 向他道歉."
+  },
+  {
+   "zh": "打扰",
+   "py": "dǎ rǎo",
+   "hv": "đả nhiễu",
+   "vi": "làm phiền",
+   "ex": {
+    "zh": "别打扰他休息。",
+    "py": "bié dǎ rǎo tā xiū xi",
+    "vi": "Đừng làm phiền anh ấy nghỉ."
+   }
+  },
+  {
+   "zh": "解释",
+   "py": "jiě shì",
+   "hv": "giải thích",
+   "vi": "giải thích",
+   "ex": {
+    "zh": "请听我解释。",
+    "py": "qǐng tīng wǒ jiě shì",
+    "vi": "Xin nghe tôi giải thích."
+   }
+  },
+  {
+   "zh": "误会",
+   "py": "wù huì",
+   "hv": "ngộ hội",
+   "vi": "hiểu lầm",
+   "ex": {
+    "zh": "这是一个误会。",
+    "py": "zhè shì yí gè wù huì",
+    "vi": "Đây là một sự hiểu lầm."
+   }
+  },
+  {
+   "zh": "原谅",
+   "py": "yuán liàng",
+   "hv": "nguyên lượng",
+   "vi": "tha thứ",
+   "ex": {
+    "zh": "请原谅我。",
+    "py": "qǐng yuán liàng wǒ",
+    "vi": "Xin tha lỗi cho tôi."
+   }
+  },
+  {
+   "zh": "理解",
+   "py": "lǐ jiě",
+   "hv": "lý giải",
+   "vi": "hiểu, thông cảm",
+   "ex": {
+    "zh": "我理解你的意思。",
+    "py": "wǒ lǐ jiě nǐ de yì si",
+    "vi": "Tôi hiểu ý bạn."
+   },
+   "note": "Tiếng Việt \"lý giải\" là giải thích, còn 理解 là hiểu."
+  },
+  {
+   "zh": "原因",
+   "py": "yuán yīn",
+   "hv": "nguyên nhân",
+   "vi": "nguyên nhân",
+   "ex": {
+    "zh": "他没说原因。",
+    "py": "tā méi shuō yuán yīn",
+    "vi": "Anh ấy không nói nguyên nhân."
+   }
+  },
+  {
+   "zh": "原来",
+   "py": "yuán lái",
+   "hv": "nguyên lai",
+   "vi": "hoá ra; vốn là",
+   "ex": {
+    "zh": "原来是你！",
+    "py": "yuán lái shì nǐ",
+    "vi": "Hoá ra là bạn!"
+   }
+  },
+  {
+   "zh": "竟然",
+   "py": "jìng rán",
+   "hv": "cánh nhiên",
+   "vi": "lại có thể, không ngờ",
+   "ex": {
+    "zh": "他竟然忘了我的名字！",
+    "py": "tā jìng rán wàng le wǒ de míng zi",
+    "vi": "Anh ấy lại quên cả tên tôi!"
+   }
+  },
+  {
+   "zh": "客气",
+   "py": "kè qi",
+   "hv": "khách khí",
+   "vi": "khách sáo, lịch sự",
+   "ex": {
+    "zh": "别客气，多吃点儿。",
+    "py": "bié kè qi duō chī diǎn r",
+    "vi": "Đừng khách sáo, ăn nhiều vào."
+   }
+  },
+  {
+   "zh": "重视",
+   "py": "zhòng shì",
+   "hv": "trọng thị",
+   "vi": "coi trọng",
+   "ex": {
+    "zh": "公司很重视顾客的意见。",
+    "py": "gōng sī hěn zhòng shì gù kè de yì jiàn",
+    "vi": "Công ty rất coi trọng ý kiến khách hàng."
+   }
+  },
+  {
+   "zh": "麻烦",
+   "py": "má fan",
+   "hv": "ma phiền",
+   "vi": "phiền phức; làm phiền",
+   "ex": {
+    "zh": "麻烦你帮我一下。",
+    "py": "má fan nǐ bāng wǒ yí xià",
+    "vi": "Phiền bạn giúp tôi một chút."
+   }
+  },
+  {
+   "zh": "说明书",
+   "py": "shuō míng shū",
+   "hv": "thuyết minh thư",
+   "vi": "sách hướng dẫn",
+   "ex": {
+    "zh": "先看说明书再用。",
+    "py": "xiān kàn shuō míng shū zài yòng",
+    "vi": "Xem hướng dẫn rồi hãy dùng."
+   }
+  },
+  {
+   "zh": "完全",
+   "py": "wán quán",
+   "hv": "hoàn toàn",
+   "vi": "hoàn toàn",
+   "ex": {
+    "zh": "我完全同意。",
+    "py": "wǒ wán quán tóng yì",
+    "vi": "Tôi hoàn toàn đồng ý."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "竟然 và 原来",
+  "body": [
+   "**竟然** = không ngờ lại, đứng trước động từ, tỏ ý ngạc nhiên: 他**竟然**没来.",
+   "**原来** = hoá ra (vừa phát hiện): **原来**你在这儿! Cũng là \"vốn, trước đây\": 我**原来**住在北京."
+  ],
+  "examples": [
+   {
+    "zh": "这么难的题，他竟然答对了。",
+    "py": "zhè me nán de tí tā jìng rán dá duì le",
+    "vi": "Câu khó thế mà anh ấy lại trả lời đúng."
+   },
+   {
+    "zh": "原来你们是兄弟！",
+    "py": "yuán lái nǐ men shì xiōng dì",
+    "vi": "Hoá ra hai người là anh em!"
+   },
+   {
+    "zh": "我向你道歉，请原谅我。",
+    "py": "wǒ xiàng nǐ dào qiàn qǐng yuán liàng wǒ",
+    "vi": "Tôi xin lỗi bạn, mong bạn tha lỗi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___是你！我以为是小美。",
+    "options": [
+     "原来",
+     "竟然",
+     "因此"
+    ],
+    "answer": "原来",
+    "vi": "Hoá ra là bạn! Tôi cứ tưởng là Tiểu Mỹ."
+   },
+   {
+    "q": "他___一个人吃了三碗饭！",
+    "options": [
+     "竟然",
+     "原谅",
+     "原因"
+    ],
+    "answer": "竟然",
+    "vi": "Anh ấy một mình ăn tận ba bát cơm!"
+   },
+   {
+    "q": "我想向她___。",
+    "options": [
+     "道歉",
+     "抱歉",
+     "对不起"
+    ],
+    "answer": "道歉",
+    "vi": "Tôi muốn xin lỗi cô ấy."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "竟然",
+    "忘",
+    "了",
+    "我",
+    "的",
+    "生日"
+   ],
+   "end": "。",
+   "vi": "Anh ấy lại quên sinh nhật tôi.",
+   "alt": [
+    "我的生日他竟然忘了"
+   ]
+  },
+  {
+   "parts": [
+    "你",
+    "应该",
+    "向",
+    "他",
+    "道歉"
+   ],
+   "end": "。",
+   "vi": "Bạn nên xin lỗi anh ấy."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我的盒子竟然送到别人家了！里面是给妈妈的礼物。",
+   "py": "wǒ de hé zi jìng rán sòng dào bié ren jiā le lǐ miàn shì gěi mā ma de lǐ wù",
+   "vi": "Cái hộp của tôi lại giao nhầm đến nhà người khác! Trong đó là quà cho mẹ tôi."
+  },
+  {
+   "zh": "原来是误会。那现在怎么办？",
+   "py": "yuán lái shì wù huì nà xiàn zài zěn me bàn",
+   "vi": "Hoá ra là hiểu nhầm. Thế giờ làm sao?"
+  },
+  {
+   "zh": "没事，我能理解。你们的态度很好。",
+   "py": "méi shì wǒ néng lǐ jiě nǐ men de tài du hěn hǎo",
+   "vi": "Không sao, tôi hiểu mà. Thái độ của các anh rất tốt."
+  }
+ ],
+ "write": [
+  {
+   "zh": "寄",
+   "hint": "宀 trên 奇."
+  },
+  {
+   "zh": "支",
+   "hint": "十 trên 又."
+  },
+  {
+   "zh": "向",
+   "hint": "口 nằm trong khung."
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "id": "89",
+ "level": 4,
+ "title": "我永远不会放弃梦想",
+ "titlePy": "wǒ yǒng yuǎn bú huì fàng qì mèng xiǎng",
+ "titleVi": "Lý tưởng và cuộc đời",
+ "goal": "Kể ước mơ, thất bại, và điều đã học được.",
+ "scene": "Lan phỏng vấn một đầu bếp cho báo trường.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Đầu bếp",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您从小就想当厨师吗？",
+   "py": "nín cóng xiǎo jiù xiǎng dāng chú shī ma",
+   "vi": "Từ nhỏ anh đã muốn làm đầu bếp ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "对，这是我一生的梦想。但是十年之前，我失败了，失去了一切。",
+   "py": "duì zhè shì wǒ yì shēng de mèng xiǎng dàn shì shí nián zhī qián wǒ shī bài le shī qù le yí qiè",
+   "vi": "Ừ, đó là ước mơ cả đời tôi. Nhưng mười năm trước tôi thất bại, mất tất cả."
+  },
+  {
+   "who": "A",
+   "zh": "您考虑过放弃吗？",
+   "py": "nín kǎo lǜ guo fàng qì ma",
+   "vi": "Anh có từng nghĩ đến bỏ cuộc không?"
+  },
+  {
+   "who": "B",
+   "zh": "从来没有。我告诉自己：至少还有健康。",
+   "py": "cóng lái méi yǒu wǒ gào su zì jǐ zhì shǎo hái yǒu jiàn kāng",
+   "vi": "Chưa bao giờ. Tôi tự nhủ: ít nhất còn sức khoẻ."
+  },
+  {
+   "who": "A",
+   "zh": "之后呢？",
+   "py": "zhī hòu ne",
+   "vi": "Sau đó thì sao ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "之后我继续学习，从此不再怕困难。",
+   "py": "zhī hòu wǒ jì xù xué xí cóng cǐ bú zài pà kùn nan",
+   "vi": "Sau đó tôi học tiếp, từ đấy không sợ khó nữa."
+  },
+  {
+   "who": "A",
+   "zh": "从中您学到了什么？",
+   "py": "cóng zhōng nín xué dào le shén me",
+   "vi": "Từ đó anh học được điều gì?"
+  },
+  {
+   "who": "B",
+   "zh": "人生很短，不要错过机会，理想会给你力气。",
+   "py": "rén shēng hěn duǎn bú yào cuò guò jī huì lǐ xiǎng huì gěi nǐ lì qi",
+   "vi": "Đời ngắn lắm, đừng bỏ lỡ cơ hội, lý tưởng sẽ cho mình sức mạnh."
+  }
+ ],
+ "words": [
+  {
+   "zh": "理想",
+   "py": "lǐ xiǎng",
+   "hv": "lý tưởng",
+   "vi": "lý tưởng, ước mơ",
+   "ex": {
+    "zh": "我的理想是当医生。",
+    "py": "wǒ de lǐ xiǎng shì dāng yī shēng",
+    "vi": "Ước mơ của tôi là làm bác sĩ."
+   }
+  },
+  {
+   "zh": "梦想",
+   "py": "mèng xiǎng",
+   "hv": "mộng tưởng",
+   "vi": "ước mơ",
+   "ex": {
+    "zh": "每个人都有梦想。",
+    "py": "měi gè rén dōu yǒu mèng xiǎng",
+    "vi": "Ai cũng có ước mơ."
+   }
+  },
+  {
+   "zh": "放弃",
+   "py": "fàng qì",
+   "hv": "phóng khí",
+   "vi": "từ bỏ",
+   "ex": {
+    "zh": "别放弃，再试一次！",
+    "py": "bié fàng qì zài shì yí cì",
+    "vi": "Đừng bỏ cuộc, thử lại lần nữa!"
+   }
+  },
+  {
+   "zh": "继续",
+   "py": "jì xù",
+   "hv": "kế tục",
+   "vi": "tiếp tục",
+   "ex": {
+    "zh": "我们休息一下再继续。",
+    "py": "wǒ men xiū xi yí xià zài jì xù",
+    "vi": "Nghỉ một chút rồi tiếp tục."
+   }
+  },
+  {
+   "zh": "接着",
+   "py": "jiē zhe",
+   "hv": "tiếp trước",
+   "vi": "tiếp theo, tiếp đó",
+   "ex": {
+    "zh": "你接着说。",
+    "py": "nǐ jiē zhe shuō",
+    "vi": "Bạn nói tiếp đi."
+   }
+  },
+  {
+   "zh": "人生",
+   "py": "rén shēng",
+   "hv": "nhân sinh",
+   "vi": "cuộc đời",
+   "ex": {
+    "zh": "人生有很多选择。",
+    "py": "rén shēng yǒu hěn duō xuǎn zé",
+    "vi": "Đời người có nhiều lựa chọn."
+   }
+  },
+  {
+   "zh": "一生",
+   "py": "yì shēng",
+   "hv": "nhất sinh",
+   "vi": "cả đời",
+   "ex": {
+    "zh": "他一生都在教书。",
+    "py": "tā yì shēng dōu zài jiāo shū",
+    "vi": "Ông ấy cả đời dạy học."
+   }
+  },
+  {
+   "zh": "生命",
+   "py": "shēng mìng",
+   "hv": "sinh mệnh",
+   "vi": "sinh mạng, sự sống",
+   "ex": {
+    "zh": "水是生命的基础。",
+    "py": "shuǐ shì shēng mìng de jī chǔ",
+    "vi": "Nước là nền tảng của sự sống."
+   }
+  },
+  {
+   "zh": "生",
+   "py": "shēng",
+   "hv": "sinh",
+   "vi": "sinh, đẻ; sống (chưa chín)",
+   "ex": {
+    "zh": "她生了一个女儿。",
+    "py": "tā shēng le yí gè nǚ ér",
+    "vi": "Cô ấy sinh một bé gái."
+   }
+  },
+  {
+   "zh": "失去",
+   "py": "shī qù",
+   "hv": "thất khứ",
+   "vi": "mất (điều quý)",
+   "ex": {
+    "zh": "我不想失去你。",
+    "py": "wǒ bù xiǎng shī qù nǐ",
+    "vi": "Tôi không muốn mất bạn."
+   }
+  },
+  {
+   "zh": "错过",
+   "py": "cuò guò",
+   "hv": "thác quá",
+   "vi": "bỏ lỡ",
+   "ex": {
+    "zh": "别错过这个机会。",
+    "py": "bié cuò guò zhè gè jī huì",
+    "vi": "Đừng bỏ lỡ cơ hội này."
+   }
+  },
+  {
+   "zh": "一切",
+   "py": "yí qiè",
+   "hv": "nhất thiết",
+   "vi": "tất cả",
+   "ex": {
+    "zh": "一切都会好的。",
+    "py": "yí qiè dōu huì hǎo de",
+    "vi": "Mọi thứ rồi sẽ ổn."
+   }
+  },
+  {
+   "zh": "至少",
+   "py": "zhì shǎo",
+   "hv": "chí thiểu",
+   "vi": "ít nhất",
+   "ex": {
+    "zh": "你至少要睡六个小时。",
+    "py": "nǐ zhì shǎo yào shuì liù gè xiǎo shí",
+    "vi": "Bạn ít nhất phải ngủ sáu tiếng."
+   }
+  },
+  {
+   "zh": "之前",
+   "py": "zhī qián",
+   "hv": "chi tiền",
+   "vi": "trước khi, trước đó",
+   "ex": {
+    "zh": "吃饭之前要洗手。",
+    "py": "chī fàn zhī qián yào xǐ shǒu",
+    "vi": "Trước khi ăn phải rửa tay."
+   }
+  },
+  {
+   "zh": "之后",
+   "py": "zhī hòu",
+   "hv": "chi hậu",
+   "vi": "sau khi, sau đó",
+   "ex": {
+    "zh": "下班之后我去健身。",
+    "py": "xià bān zhī hòu wǒ qù jiàn shēn",
+    "vi": "Tan làm xong tôi đi tập."
+   }
+  },
+  {
+   "zh": "之间",
+   "py": "zhī jiān",
+   "hv": "chi gian",
+   "vi": "giữa",
+   "ex": {
+    "zh": "两座山之间有一条河。",
+    "py": "liǎng zuò shān zhī jiān yǒu yì tiáo hé",
+    "vi": "Giữa hai ngọn núi có một con sông."
+   }
+  },
+  {
+   "zh": "之中",
+   "py": "zhī zhōng",
+   "hv": "chi trung",
+   "vi": "trong số, trong",
+   "ex": {
+    "zh": "三个人之中他最高。",
+    "py": "sān gè rén zhī zhōng tā zuì gāo",
+    "vi": "Trong ba người anh ấy cao nhất."
+   }
+  },
+  {
+   "zh": "之",
+   "py": "zhī",
+   "hv": "chi",
+   "vi": "của (văn viết)",
+   "ex": {
+    "zh": "这是大自然之美。",
+    "py": "zhè shì dà zì rán zhī měi",
+    "vi": "Đây là vẻ đẹp của thiên nhiên."
+   }
+  },
+  {
+   "zh": "从中",
+   "py": "cóng zhōng",
+   "hv": "tòng trung",
+   "vi": "từ trong đó",
+   "ex": {
+    "zh": "我从中学到很多。",
+    "py": "wǒ cóng zhōng xué dào hěn duō",
+    "vi": "Tôi học được nhiều từ đó."
+   }
+  },
+  {
+   "zh": "从此",
+   "py": "cóng cǐ",
+   "hv": "tòng thử",
+   "vi": "từ đó",
+   "ex": {
+    "zh": "从此他们成了朋友。",
+    "py": "cóng cǐ tā men chéng le péng you",
+    "vi": "Từ đó họ thành bạn."
+   }
+  },
+  {
+   "zh": "此",
+   "py": "cǐ",
+   "hv": "thử",
+   "vi": "này (văn viết)",
+   "ex": {
+    "zh": "此时正是春天。",
+    "py": "cǐ shí zhèng shì chūn tiān",
+    "vi": "Lúc này đang là mùa xuân."
+   }
+  },
+  {
+   "zh": "此次",
+   "py": "cǐ cì",
+   "hv": "thử thứ",
+   "vi": "lần này",
+   "ex": {
+    "zh": "此次比赛很重要。",
+    "py": "cǐ cì bǐ sài hěn zhòng yào",
+    "vi": "Trận đấu lần này rất quan trọng."
+   }
+  },
+  {
+   "zh": "此外",
+   "py": "cǐ wài",
+   "hv": "thử ngoại",
+   "vi": "ngoài ra",
+   "ex": {
+    "zh": "此外，还要注意安全。",
+    "py": "cǐ wài hái yào zhù yì ān quán",
+    "vi": "Ngoài ra còn phải chú ý an toàn."
+   }
+  },
+  {
+   "zh": "师生",
+   "py": "shī shēng",
+   "hv": "sư sinh",
+   "vi": "thầy và trò",
+   "ex": {
+    "zh": "全校师生都来了。",
+    "py": "quán xiào shī shēng dōu lái le",
+    "vi": "Thầy trò toàn trường đều đến."
+   }
+  },
+  {
+   "zh": "回忆",
+   "py": "huí yì",
+   "hv": "hồi ức",
+   "vi": "hồi tưởng, ký ức",
+   "ex": {
+    "zh": "那是美好的回忆。",
+    "py": "nà shì měi hǎo de huí yì",
+    "vi": "Đó là ký ức đẹp."
+   }
+  },
+  {
+   "zh": "得意",
+   "py": "dé yì",
+   "hv": "đắc ý",
+   "vi": "đắc ý, tự mãn",
+   "ex": {
+    "zh": "他得了第一名，很得意。",
+    "py": "tā dé le dì yī míng hěn dé yì",
+    "vi": "Cậu ấy được hạng nhất, rất đắc ý."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "成",
+   "py": "chéng",
+   "hv": "thành",
+   "vi": "thành, trở thành"
+  },
+  {
+   "zh": "教书",
+   "py": "jiāo shū",
+   "hv": "giáo thư",
+   "vi": "dạy học"
+  },
+  {
+   "zh": "信任",
+   "py": "xìn rèn",
+   "hv": "tín nhiệm",
+   "vi": "tin tưởng"
+  }
+ ],
+ "grammar": {
+  "title": "之前, 之后, 之间, và 从此",
+  "body": [
+   "**Việc / thời điểm + 之前 / 之后**: 吃饭**之前**, 三天**之后**. Trang trọng hơn 以前 / 以后; đứng một mình đầu câu cũng được: **之后**他走了.",
+   "**A 和 B 之间** = giữa A và B. **从此** = từ đó về sau; **从中** = từ trong việc ấy."
+  ],
+  "examples": [
+   {
+    "zh": "睡觉之前别喝咖啡。",
+    "py": "shuì jiào zhī qián bié hē kā fēi",
+    "vi": "Trước khi ngủ đừng uống cà phê."
+   },
+   {
+    "zh": "你和他之间有什么误会？",
+    "py": "nǐ hé tā zhī jiān yǒu shén me wù huì",
+    "vi": "Giữa bạn và anh ấy có hiểu lầm gì?"
+   },
+   {
+    "zh": "他病了一次，从此不再吸烟了。",
+    "py": "tā bìng le yí cì cóng cǐ bú zài xī yān le",
+    "vi": "Anh ấy ốm một trận, từ đó không hút thuốc nữa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "吃药___要先吃饭。",
+    "options": [
+     "之前",
+     "之间",
+     "之一"
+    ],
+    "answer": "之前",
+    "vi": "Trước khi uống thuốc phải ăn cơm đã."
+   },
+   {
+    "q": "朋友___要互相信任。",
+    "options": [
+     "之间",
+     "之前",
+     "之中的"
+    ],
+    "answer": "之间",
+    "vi": "Giữa bạn bè phải tin nhau."
+   },
+   {
+    "q": "我们见了一面，___成了好朋友。",
+    "options": [
+     "从此",
+     "此外",
+     "从来"
+    ],
+    "answer": "从此",
+    "vi": "Chúng tôi gặp nhau một lần, từ đó thành bạn tốt."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "下班",
+    "之后",
+    "我",
+    "去",
+    "健身房"
+   ],
+   "end": "。",
+   "vi": "Tan làm xong tôi đến phòng gym.",
+   "alt": [
+    "我下班之后去健身房"
+   ]
+  },
+  {
+   "parts": [
+    "你",
+    "至少",
+    "要",
+    "试",
+    "一",
+    "次"
+   ],
+   "end": "。",
+   "vi": "Bạn ít nhất phải thử một lần.",
+   "alt": [
+    "你要至少试一次",
+    "至少你要试一次"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "对，这是我一生的梦想。但是十年之前，我失败了，失去了一切。",
+   "py": "duì zhè shì wǒ yì shēng de mèng xiǎng dàn shì shí nián zhī qián wǒ shī bài le shī qù le yí qiè",
+   "vi": "Ừ, đó là ước mơ cả đời tôi. Nhưng mười năm trước tôi thất bại, mất tất cả."
+  },
+  {
+   "zh": "从来没有。我告诉自己：至少还有健康。",
+   "py": "cóng lái méi yǒu wǒ gào su zì jǐ zhì shǎo hái yǒu jiàn kāng",
+   "vi": "Chưa bao giờ. Tôi tự nhủ: ít nhất còn sức khoẻ."
+  },
+  {
+   "zh": "人生很短，不要错过机会，理想会给你力气。",
+   "py": "rén shēng hěn duǎn bú yào cuò guò jī huì lǐ xiǎng huì gěi nǐ lì qi",
+   "vi": "Đời ngắn lắm, đừng bỏ lỡ cơ hội, lý tưởng sẽ cho mình sức mạnh."
+  }
+ ],
+ "write": [
+  {
+   "zh": "之",
+   "hint": "Ba nét."
+  },
+  {
+   "zh": "生",
+   "hint": "Năm nét, nét ngang dưới cùng dài nhất."
+  },
+  {
+   "zh": "失",
+   "hint": "Năm nét, giống 夫 thêm một phẩy."
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "85",
+ "level": 4,
+ "title": "各地的风味都不一样",
+ "titlePy": "gè dì de fēng wèi dōu bù yí yàng",
+ "titleVi": "Lễ hội và các vùng miền",
+ "goal": "Nói về phong tục, dân tộc, bắc nam đông tây.",
+ "scene": "Lan hỏi thầy Trương về Tết Trung thu.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Thầy Trương",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "老师，中国各地的人怎么庆祝中秋节？",
+   "py": "lǎo shī zhōng guó gè dì de rén zěn me qìng zhù zhōng qiū jié",
+   "vi": "Thầy ơi, người các nơi ở Trung Quốc mừng Trung thu thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "全家聚在一起吃月饼，看月亮。北部和南部的月饼味道不同。",
+   "py": "quán jiā jù zài yì qǐ chī yuè bǐng kàn yuè liang běi bù hé nán bù de yuè bǐng wèi dao bù tóng",
+   "vi": "Cả nhà tụ họp ăn bánh trung thu, ngắm trăng. Bánh miền bắc và miền nam vị khác nhau."
+  },
+  {
+   "who": "A",
+   "zh": "真丰富！听说中国有五十六个民族？",
+   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù gè mín zú",
+   "vi": "Phong phú thật! Nghe nói Trung Quốc có năm mươi sáu dân tộc?"
+  },
+  {
+   "who": "B",
+   "zh": "对，各个民族都有自己的节日，尤其是西部，特别热闹。",
+   "py": "duì gè gè mín zú dōu yǒu zì jǐ de jié rì yóu qí shì xī bù tè bié rè nao",
+   "vi": "Đúng, dân tộc nào cũng có lễ hội riêng, nhất là miền tây, rất náo nhiệt."
+  },
+  {
+   "who": "A",
+   "zh": "农村和城里过节也不一样吧？",
+   "py": "nóng cūn hé chéng lǐ guò jié yě bù yí yàng ba",
+   "vi": "Nông thôn và thành phố ăn Tết cũng khác nhau nhỉ?"
+  },
+  {
+   "who": "B",
+   "zh": "是啊。村里家家互相拜年，孩子们都拿到红包。",
+   "py": "shì a cūn lǐ jiā jiā hù xiāng bài nián hái zi men dōu ná dào hóng bāo",
+   "vi": "Ừ. Trong làng nhà nào cũng đi chúc Tết nhau, trẻ con đứa nào cũng được lì xì."
+  }
+ ],
+ "words": [
+  {
+   "zh": "民族",
+   "py": "mín zú",
+   "hv": "dân tộc",
+   "vi": "dân tộc",
+   "ex": {
+    "zh": "越南有五十四个民族。",
+    "py": "yuè nán yǒu wǔ shí sì gè mín zú",
+    "vi": "Việt Nam có năm mươi tư dân tộc."
+   }
+  },
+  {
+   "zh": "庆祝",
+   "py": "qìng zhù",
+   "hv": "khánh chúc",
+   "vi": "ăn mừng",
+   "ex": {
+    "zh": "我们一起庆祝新年。",
+    "py": "wǒ men yì qǐ qìng zhù xīn nián",
+    "vi": "Chúng ta cùng mừng năm mới."
+   }
+  },
+  {
+   "zh": "月饼",
+   "py": "yuè bǐng",
+   "hv": "nguyệt bính",
+   "vi": "bánh trung thu",
+   "ex": {
+    "zh": "这个月饼是甜的。",
+    "py": "zhè gè yuè bǐng shì tián de",
+    "vi": "Cái bánh trung thu này ngọt."
+   }
+  },
+  {
+   "zh": "红包",
+   "py": "hóng bāo",
+   "hv": "hồng bao",
+   "vi": "phong bao lì xì",
+   "ex": {
+    "zh": "奶奶给我一个红包。",
+    "py": "nǎi nai gěi wǒ yí gè hóng bāo",
+    "vi": "Bà cho tôi một phong bao lì xì."
+   }
+  },
+  {
+   "zh": "各地",
+   "py": "gè dì",
+   "hv": "các địa",
+   "vi": "các nơi",
+   "ex": {
+    "zh": "他去过世界各地。",
+    "py": "tā qù guo shì jiè gè dì",
+    "vi": "Anh ấy đã đi khắp thế giới."
+   }
+  },
+  {
+   "zh": "各个",
+   "py": "gè gè",
+   "hv": "các cá",
+   "vi": "từng, các",
+   "ex": {
+    "zh": "各个城市都不同。",
+    "py": "gè gè chéng shì dōu bù tóng",
+    "vi": "Các thành phố đều khác nhau."
+   }
+  },
+  {
+   "zh": "各位",
+   "py": "gè wèi",
+   "hv": "các vị",
+   "vi": "các vị, quý vị",
+   "ex": {
+    "zh": "各位朋友，大家好！",
+    "py": "gè wèi péng you dà jiā hǎo",
+    "vi": "Xin chào các bạn!"
+   }
+  },
+  {
+   "zh": "各种",
+   "py": "gè zhǒng",
+   "hv": "các chủng",
+   "vi": "các loại",
+   "ex": {
+    "zh": "超市里有各种水果。",
+    "py": "chāo shì lǐ yǒu gè zhǒng shuǐ guǒ",
+    "vi": "Siêu thị có đủ loại hoa quả."
+   }
+  },
+  {
+   "zh": "丰富",
+   "py": "fēng fù",
+   "hv": "phong phú",
+   "vi": "phong phú",
+   "ex": {
+    "zh": "他的经验很丰富。",
+    "py": "tā de jīng yàn hěn fēng fù",
+    "vi": "Kinh nghiệm của anh ấy rất phong phú."
+   }
+  },
+  {
+   "zh": "多样",
+   "py": "duō yàng",
+   "hv": "đa dạng",
+   "vi": "đa dạng",
+   "ex": {
+    "zh": "这里的文化很多样。",
+    "py": "zhè lǐ de wén huà hěn duō yàng",
+    "vi": "Văn hoá ở đây rất đa dạng."
+   }
+  },
+  {
+   "zh": "交流",
+   "py": "jiāo liú",
+   "hv": "giao lưu",
+   "vi": "giao lưu, trao đổi",
+   "ex": {
+    "zh": "我们常用汉语交流。",
+    "py": "wǒ men cháng yòng hàn yǔ jiāo liú",
+    "vi": "Chúng tôi thường trao đổi bằng tiếng Trung."
+   }
+  },
+  {
+   "zh": "北部",
+   "py": "běi bù",
+   "hv": "bắc bộ",
+   "vi": "miền bắc",
+   "ex": {
+    "zh": "越南北部有四个季节。",
+    "py": "yuè nán běi bù yǒu sì gè jì jié",
+    "vi": "Miền bắc Việt Nam có bốn mùa."
+   }
+  },
+  {
+   "zh": "南部",
+   "py": "nán bù",
+   "hv": "nam bộ",
+   "vi": "miền nam",
+   "ex": {
+    "zh": "南部一年都很热。",
+    "py": "nán bù yì nián dōu hěn rè",
+    "vi": "Miền nam nóng quanh năm."
+   }
+  },
+  {
+   "zh": "东部",
+   "py": "dōng bù",
+   "hv": "đông bộ",
+   "vi": "miền đông"
+  },
+  {
+   "zh": "西部",
+   "py": "xī bù",
+   "hv": "tây bộ",
+   "vi": "miền tây"
+  },
+  {
+   "zh": "农村",
+   "py": "nóng cūn",
+   "hv": "nông thôn",
+   "vi": "nông thôn",
+   "ex": {
+    "zh": "我在农村长大。",
+    "py": "wǒ zài nóng cūn zhǎng dà",
+    "vi": "Tôi lớn lên ở nông thôn."
+   }
+  },
+  {
+   "zh": "村",
+   "py": "cūn",
+   "hv": "thôn",
+   "vi": "làng",
+   "ex": {
+    "zh": "村里有一条小河。",
+    "py": "cūn lǐ yǒu yì tiáo xiǎo hé",
+    "vi": "Trong làng có một con sông nhỏ."
+   }
+  },
+  {
+   "zh": "城",
+   "py": "chéng",
+   "hv": "thành",
+   "vi": "thành phố; thành",
+   "ex": {
+    "zh": "他进城工作了。",
+    "py": "tā jìn chéng gōng zuò le",
+    "vi": "Anh ấy vào thành phố làm việc."
+   }
+  },
+  {
+   "zh": "世纪",
+   "py": "shì jì",
+   "hv": "thế kỷ",
+   "vi": "thế kỷ",
+   "ex": {
+    "zh": "现在是二十一世纪。",
+    "py": "xiàn zài shì èr shí yī shì jì",
+    "vi": "Bây giờ là thế kỷ hai mươi mốt."
+   }
+  },
+  {
+   "zh": "尤其",
+   "py": "yóu qí",
+   "hv": "vưu kỳ",
+   "vi": "đặc biệt là",
+   "ex": {
+    "zh": "我爱吃水果，尤其是西瓜。",
+    "py": "wǒ ài chī shuǐ guǒ yóu qí shì xī guā",
+    "vi": "Tôi thích hoa quả, nhất là dưa hấu."
+   }
+  },
+  {
+   "zh": "更加",
+   "py": "gèng jiā",
+   "hv": "cánh gia",
+   "vi": "càng thêm",
+   "ex": {
+    "zh": "生活更加方便了。",
+    "py": "shēng huó gèng jiā fāng biàn le",
+    "vi": "Cuộc sống càng tiện hơn."
+   }
+  },
+  {
+   "zh": "起到",
+   "py": "qǐ dào",
+   "hv": "khởi đáo",
+   "vi": "có (tác dụng), đóng (vai trò)",
+   "ex": {
+    "zh": "这个办法起到了作用。",
+    "py": "zhè gè bàn fǎ qǐ dào le zuò yòng",
+    "vi": "Cách này đã có tác dụng."
+   }
+  },
+  {
+   "zh": "有着",
+   "py": "yǒu zhe",
+   "hv": "hữu trước",
+   "vi": "có (văn viết)",
+   "ex": {
+    "zh": "这座城市有着八百年的历史。",
+    "py": "zhè zuò chéng shì yǒu zhe bā bǎi nián de lì shǐ",
+    "vi": "Thành phố này có tám trăm năm lịch sử."
+   }
+  },
+  {
+   "zh": "美好",
+   "py": "měi hǎo",
+   "hv": "mỹ hảo",
+   "vi": "tốt đẹp",
+   "ex": {
+    "zh": "祝你有美好的一天！",
+    "py": "zhù nǐ yǒu měi hǎo de yì tiān",
+    "vi": "Chúc bạn một ngày tốt đẹp!"
+   }
+  },
+  {
+   "zh": "之一",
+   "py": "zhī yī",
+   "hv": "chi nhất",
+   "vi": "một trong những",
+   "ex": {
+    "zh": "他是最好的学生之一。",
+    "py": "tā shì zuì hǎo de xué sheng zhī yī",
+    "vi": "Cậu ấy là một trong những học sinh giỏi nhất."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "中秋节",
+   "py": "zhōng qiū jié",
+   "hv": "Trung thu tiết",
+   "vi": "Tết Trung thu"
+  },
+  {
+   "zh": "拜年",
+   "py": "bài nián",
+   "hv": "bái niên",
+   "vi": "chúc Tết"
+  },
+  {
+   "zh": "风味",
+   "py": "fēng wèi",
+   "hv": "phong vị",
+   "vi": "hương vị vùng miền"
+  },
+  {
+   "zh": "长大",
+   "py": "zhǎng dà",
+   "hv": "trưởng đại",
+   "vi": "lớn lên"
+  },
+  {
+   "zh": "之",
+   "py": "zhī",
+   "hv": "chi",
+   "vi": "của, trong"
+  }
+ ],
+ "grammar": {
+  "title": "各 và 每, 尤其是, …之一",
+  "body": [
+   "**每 + lượng từ** nhấn \"ai cũng giống nhau\", hay đi với 都: 每个人都来了. **各** nhấn \"mỗi nơi một kiểu\": 各地有各地的特点.",
+   "**尤其是** = nhất là, chọn ra một thứ nổi bật. **最 + … + 之一** = một trong những… nhất: 最大的城市之一."
+  ],
+  "examples": [
+   {
+    "zh": "各国的文化都不同。",
+    "py": "gè guó de wén huà dōu bù tóng",
+    "vi": "Văn hoá mỗi nước mỗi khác."
+   },
+   {
+    "zh": "我喜欢运动，尤其是游泳。",
+    "py": "wǒ xǐ huan yùn dòng yóu qí shì yóu yǒng",
+    "vi": "Tôi thích thể thao, nhất là bơi."
+   },
+   {
+    "zh": "北京是最大的城市之一。",
+    "py": "běi jīng shì zuì dà de chéng shì zhī yī",
+    "vi": "Bắc Kinh là một trong những thành phố lớn nhất."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他喜欢中国菜，___是饺子。",
+    "options": [
+     "尤其",
+     "其次",
+     "其实"
+    ],
+    "answer": "尤其",
+    "vi": "Anh ấy thích món Trung, nhất là sủi cảo."
+   },
+   {
+    "q": "这是最有名的景点___。",
+    "options": [
+     "之一",
+     "第一",
+     "一个"
+    ],
+    "answer": "之一",
+    "vi": "Đây là một trong những điểm tham quan nổi tiếng nhất."
+   },
+   {
+    "q": "Tiền mừng tuổi là gì?",
+    "options": [
+     "红包",
+     "钱包",
+     "书包"
+    ],
+    "answer": "红包",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "是",
+    "最",
+    "好",
+    "的",
+    "学生",
+    "之一"
+   ],
+   "end": "。",
+   "vi": "Cậu ấy là một trong những học sinh giỏi nhất."
+  },
+  {
+   "parts": [
+    "超市",
+    "里",
+    "有",
+    "各种",
+    "水果"
+   ],
+   "end": "。",
+   "vi": "Trong siêu thị có đủ loại hoa quả."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "全家聚在一起吃月饼，看月亮。北部和南部的月饼味道不同。",
+   "py": "quán jiā jù zài yì qǐ chī yuè bǐng kàn yuè liang běi bù hé nán bù de yuè bǐng wèi dao bù tóng",
+   "vi": "Cả nhà tụ họp ăn bánh trung thu, ngắm trăng. Bánh miền bắc và miền nam vị khác nhau."
+  },
+  {
+   "zh": "真丰富！听说中国有五十六个民族？",
+   "py": "zhēn fēng fù tīng shuō zhōng guó yǒu wǔ shí liù gè mín zú",
+   "vi": "Phong phú thật! Nghe nói Trung Quốc có năm mươi sáu dân tộc?"
+  },
+  {
+   "zh": "是啊。村里家家互相拜年，孩子们都拿到红包。",
+   "py": "shì a cūn lǐ jiā jiā hù xiāng bài nián hái zi men dōu ná dào hóng bāo",
+   "vi": "Ừ. Trong làng nhà nào cũng đi chúc Tết nhau, trẻ con đứa nào cũng được lì xì."
+  }
+ ],
+ "write": [
+  {
+   "zh": "民",
+   "hint": "Năm nét, giống 氏 có khung ở trên."
+  },
+  {
+   "zh": "村",
+   "hint": "木 và 寸."
+  },
+  {
+   "zh": "农",
+   "hint": "Sáu nét, trên là 冖, dưới gần giống phần dưới của 衣."
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "73",
+ "level": 4,
+ "title": "大夫，我肚子难受",
+ "titlePy": "dài fu wǒ dù zi nán shòu",
+ "titleVi": "Khám bệnh",
+ "goal": "Tả triệu chứng, nghe lời dặn của bác sĩ.",
+ "scene": "Vương Minh đi khám vì đau bụng và ho.",
+ "cast": {
+  "A": {
+   "name": "Bác sĩ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好，哪儿不舒服？",
+   "py": "nǐ hǎo nǎ r bù shū fu",
+   "vi": "Chào em, em khó chịu ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "大夫，我肚子难受，还一直咳嗽，疼得受不了。",
+   "py": "dài fu wǒ dù zi nán shòu hái yì zhí ké sou téng de shòu bu liǎo",
+   "vi": "Bác sĩ ơi, em khó chịu trong bụng, lại ho suốt, đau không chịu nổi."
+  },
+  {
+   "who": "A",
+   "zh": "先量一下体温。三十八度五，发烧了。要打针。",
+   "py": "xiān liáng yí xià tǐ wēn sān shí bā dù wǔ fā shāo le yào dǎ zhēn",
+   "vi": "Đo nhiệt độ đã. Ba mươi tám độ rưỡi, sốt rồi. Phải tiêm."
+  },
+  {
+   "who": "B",
+   "zh": "打针？我能不能只吃药？",
+   "py": "dǎ zhēn wǒ néng bù néng zhǐ chī yào",
+   "vi": "Tiêm ạ? Em chỉ uống thuốc được không?"
+  },
+  {
+   "who": "A",
+   "zh": "打针效果更好。护士会轻一点儿的。躺下吧。",
+   "py": "dǎ zhēn xiào guǒ gèng hǎo hù shi huì qīng yì diǎn r de tǎng xià ba",
+   "vi": "Tiêm hiệu quả hơn. Y tá sẽ nhẹ tay thôi. Em nằm xuống đi."
+  },
+  {
+   "who": "B",
+   "zh": "好吧……我都出汗了！",
+   "py": "hǎo ba wǒ dōu chū hàn le",
+   "vi": "Vâng… Em toát cả mồ hôi rồi!"
+  },
+  {
+   "who": "A",
+   "zh": "回家多休息，注意卫生，饭前要洗手。",
+   "py": "huí jiā duō xiū xi zhù yì wèi shēng fàn qián yào xǐ shǒu",
+   "vi": "Về nghỉ ngơi nhiều, chú ý vệ sinh, trước bữa phải rửa tay."
+  }
+ ],
+ "words": [
+  {
+   "zh": "大夫",
+   "py": "dài fu",
+   "hv": "đại phu",
+   "vi": "bác sĩ (khẩu ngữ)",
+   "ex": {
+    "zh": "大夫让我多喝水。",
+    "py": "dài fu ràng wǒ duō hē shuǐ",
+    "vi": "Bác sĩ bảo tôi uống nhiều nước."
+   },
+   "note": "Ở từ này 大 đọc dài."
+  },
+  {
+   "zh": "护士",
+   "py": "hù shi",
+   "hv": "hộ sĩ",
+   "vi": "y tá",
+   "ex": {
+    "zh": "护士对病人很耐心。",
+    "py": "hù shi duì bìng rén hěn nài xīn",
+    "vi": "Y tá rất kiên nhẫn với bệnh nhân."
+   }
+  },
+  {
+   "zh": "咳嗽",
+   "py": "ké sou",
+   "hv": "khái thấu",
+   "vi": "ho",
+   "ex": {
+    "zh": "他咳嗽了一个星期。",
+    "py": "tā ké sou le yí gè xīng qī",
+    "vi": "Anh ấy ho cả tuần."
+   }
+  },
+  {
+   "zh": "咳",
+   "py": "ké",
+   "hv": "khái",
+   "vi": "ho",
+   "ex": {
+    "zh": "孩子晚上咳得很厉害。",
+    "py": "hái zi wǎn shang ké de hěn lì hai",
+    "vi": "Buổi tối đứa bé ho dữ lắm."
+   }
+  },
+  {
+   "zh": "肚子",
+   "py": "dù zi",
+   "hv": "đỗ tử",
+   "vi": "bụng",
+   "ex": {
+    "zh": "我肚子疼。",
+    "py": "wǒ dù zi téng",
+    "vi": "Tôi đau bụng."
+   }
+  },
+  {
+   "zh": "鼻子",
+   "py": "bí zi",
+   "hv": "tị tử",
+   "vi": "mũi",
+   "ex": {
+    "zh": "我的鼻子不舒服。",
+    "py": "wǒ de bí zi bù shū fu",
+    "vi": "Mũi tôi khó chịu."
+   }
+  },
+  {
+   "zh": "胳膊",
+   "py": "gē bo",
+   "hv": "cách bác",
+   "vi": "cánh tay",
+   "ex": {
+    "zh": "他的胳膊受伤了。",
+    "py": "tā de gē bo shòu shāng le",
+    "vi": "Cánh tay anh ấy bị thương."
+   }
+  },
+  {
+   "zh": "皮肤",
+   "py": "pí fū",
+   "hv": "bì phu",
+   "vi": "da",
+   "ex": {
+    "zh": "她的皮肤很白。",
+    "py": "tā de pí fū hěn bái",
+    "vi": "Da cô ấy rất trắng."
+   }
+  },
+  {
+   "zh": "体温",
+   "py": "tǐ wēn",
+   "hv": "thể ôn",
+   "vi": "thân nhiệt",
+   "ex": {
+    "zh": "你的体温正常。",
+    "py": "nǐ de tǐ wēn zhèng cháng",
+    "vi": "Thân nhiệt của bạn bình thường."
+   }
+  },
+  {
+   "zh": "体重",
+   "py": "tǐ zhòng",
+   "hv": "thể trọng",
+   "vi": "cân nặng",
+   "ex": {
+    "zh": "我的体重没有变。",
+    "py": "wǒ de tǐ zhòng méi yǒu biàn",
+    "vi": "Cân nặng của tôi không đổi."
+   }
+  },
+  {
+   "zh": "体检",
+   "py": "tǐ jiǎn",
+   "hv": "thể kiểm",
+   "vi": "khám sức khoẻ",
+   "ex": {
+    "zh": "公司每年安排体检。",
+    "py": "gōng sī měi nián ān pái tǐ jiǎn",
+    "vi": "Công ty mỗi năm đều tổ chức khám sức khoẻ."
+   }
+  },
+  {
+   "zh": "打针",
+   "py": "dǎ zhēn",
+   "hv": "đả châm",
+   "vi": "tiêm",
+   "ex": {
+    "zh": "孩子怕打针。",
+    "py": "hái zi pà dǎ zhēn",
+    "vi": "Trẻ con sợ tiêm."
+   }
+  },
+  {
+   "zh": "汗",
+   "py": "hàn",
+   "hv": "hãn",
+   "vi": "mồ hôi",
+   "ex": {
+    "zh": "天太热了，我出了很多汗。",
+    "py": "tiān tài rè le wǒ chū le hěn duō hàn",
+    "vi": "Trời nóng quá, tôi ra nhiều mồ hôi."
+   }
+  },
+  {
+   "zh": "擦",
+   "py": "cā",
+   "hv": "sát",
+   "vi": "lau, chùi",
+   "ex": {
+    "zh": "擦擦汗吧。",
+    "py": "cā cā hàn ba",
+    "vi": "Lau mồ hôi đi."
+   }
+  },
+  {
+   "zh": "血",
+   "py": "xiě",
+   "hv": "huyết",
+   "vi": "máu",
+   "ex": {
+    "zh": "他的手出血了。",
+    "py": "tā de shǒu chū xiě le",
+    "vi": "Tay anh ấy chảy máu."
+   },
+   "note": "Nói thường đọc xiě, trong từ ghép sách vở đọc xuè."
+  },
+  {
+   "zh": "受伤",
+   "py": "shòu shāng",
+   "hv": "thụ thương",
+   "vi": "bị thương",
+   "ex": {
+    "zh": "他踢球的时候受伤了。",
+    "py": "tā tī qiú de shí hou shòu shāng le",
+    "vi": "Anh ấy bị thương lúc đá bóng."
+   }
+  },
+  {
+   "zh": "难受",
+   "py": "nán shòu",
+   "hv": "nan thụ",
+   "vi": "khó chịu; buồn khổ",
+   "ex": {
+    "zh": "我心里很难受。",
+    "py": "wǒ xīn lǐ hěn nán shòu",
+    "vi": "Lòng tôi rất buồn."
+   }
+  },
+  {
+   "zh": "受不了",
+   "py": "shòu bu liǎo",
+   "hv": "thụ bất liễu",
+   "vi": "không chịu nổi",
+   "ex": {
+    "zh": "热得受不了。",
+    "py": "rè de shòu bu liǎo",
+    "vi": "Nóng không chịu nổi."
+   }
+  },
+  {
+   "zh": "厉害",
+   "py": "lì hai",
+   "hv": "lệ hại",
+   "vi": "dữ dội; giỏi ghê",
+   "ex": {
+    "zh": "你真厉害！",
+    "py": "nǐ zhēn lì hai",
+    "vi": "Bạn giỏi ghê!"
+   }
+  },
+  {
+   "zh": "躺",
+   "py": "tǎng",
+   "hv": "thảng",
+   "vi": "nằm",
+   "ex": {
+    "zh": "他躺在床上看书。",
+    "py": "tā tǎng zài chuáng shàng kàn shū",
+    "vi": "Anh ấy nằm trên giường đọc sách."
+   }
+  },
+  {
+   "zh": "量",
+   "py": "liáng",
+   "hv": "lương",
+   "vi": "đo",
+   "ex": {
+    "zh": "量一下身高。",
+    "py": "liáng yí xià shēn gāo",
+    "vi": "Đo chiều cao một chút."
+   }
+  },
+  {
+   "zh": "效果",
+   "py": "xiào guǒ",
+   "hv": "hiệu quả",
+   "vi": "hiệu quả",
+   "ex": {
+    "zh": "这个药效果很好。",
+    "py": "zhè gè yào xiào guǒ hěn hǎo",
+    "vi": "Thuốc này hiệu quả tốt."
+   }
+  },
+  {
+   "zh": "有效",
+   "py": "yǒu xiào",
+   "hv": "hữu hiệu",
+   "vi": "có hiệu quả; có hiệu lực",
+   "ex": {
+    "zh": "这个办法很有效。",
+    "py": "zhè gè bàn fǎ hěn yǒu xiào",
+    "vi": "Cách này rất hiệu quả."
+   }
+  },
+  {
+   "zh": "卫生",
+   "py": "wèi shēng",
+   "hv": "vệ sinh",
+   "vi": "vệ sinh",
+   "ex": {
+    "zh": "这家饭馆很卫生。",
+    "py": "zhè jiā fàn guǎn hěn wèi shēng",
+    "vi": "Quán này rất vệ sinh."
+   }
+  },
+  {
+   "zh": "牙膏",
+   "py": "yá gāo",
+   "hv": "nha cao",
+   "vi": "kem đánh răng",
+   "ex": {
+    "zh": "牙膏用完了。",
+    "py": "yá gāo yòng wán le",
+    "vi": "Hết kem đánh răng rồi."
+   }
+  },
+  {
+   "zh": "眼镜",
+   "py": "yǎn jìng",
+   "hv": "nhãn kính",
+   "vi": "kính mắt",
+   "ex": {
+    "zh": "他戴着一副眼镜。",
+    "py": "tā dài zhe yí fù yǎn jìng",
+    "vi": "Anh ấy đeo một cặp kính."
+   }
+  },
+  {
+   "zh": "正常",
+   "py": "zhèng cháng",
+   "hv": "chính thường",
+   "vi": "bình thường",
+   "ex": {
+    "zh": "一切正常。",
+    "py": "yí qiè zhèng cháng",
+    "vi": "Mọi thứ bình thường."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "副",
+   "py": "fù",
+   "hv": "phó",
+   "vi": "cặp, bộ (lượng từ)"
+  },
+  {
+   "zh": "一切",
+   "py": "yí qiè",
+   "hv": "nhất thiết",
+   "vi": "mọi thứ"
+  }
+ ],
+ "grammar": {
+  "title": "…得受不了 và lời dặn của bác sĩ",
+  "body": [
+   "**Tính từ + 得 + 受不了** = đến mức không chịu nổi: 疼**得受不了**, 热**得受不了**. Tương tự: 疼**得厉害** = đau dữ dội.",
+   "Đau ở đâu: **chỗ đau + 疼 / 难受 / 不舒服**: 我肚子疼. Không nói 我疼肚子."
+  ],
+  "examples": [
+   {
+    "zh": "我累得受不了了。",
+    "py": "wǒ lèi de shòu bu liǎo le",
+    "vi": "Tôi mệt không chịu nổi nữa."
+   },
+   {
+    "zh": "她咳嗽得很厉害。",
+    "py": "tā ké sou de hěn lì hai",
+    "vi": "Cô ấy ho rất dữ."
+   },
+   {
+    "zh": "我鼻子有点儿难受。",
+    "py": "wǒ bí zi yǒu diǎn r nán shòu",
+    "vi": "Mũi tôi hơi khó chịu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "今天热得___。",
+    "options": [
+     "受不了",
+     "来不及",
+     "差不多"
+    ],
+    "answer": "受不了",
+    "vi": "Hôm nay nóng không chịu nổi."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "我肚子疼",
+     "我疼肚子",
+     "疼我肚子"
+    ],
+    "answer": "我肚子疼",
+    "plain": true
+   },
+   {
+    "q": "医生___了一下我的体温。",
+    "options": [
+     "量",
+     "擦",
+     "躺"
+    ],
+    "answer": "量",
+    "vi": "Bác sĩ đo nhiệt độ cho tôi."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "疼",
+    "得",
+    "受不了",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Tôi đau không chịu nổi nữa."
+  },
+  {
+   "parts": [
+    "他",
+    "躺",
+    "在",
+    "床",
+    "上",
+    "休息"
+   ],
+   "end": "。",
+   "vi": "Anh ấy nằm trên giường nghỉ."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "大夫，我肚子难受，还一直咳嗽，疼得受不了。",
+   "py": "dài fu wǒ dù zi nán shòu hái yì zhí ké sou téng de shòu bu liǎo",
+   "vi": "Bác sĩ ơi, em khó chịu trong bụng, lại ho suốt, đau không chịu nổi."
+  },
+  {
+   "zh": "先量一下体温。三十八度五，发烧了。要打针。",
+   "py": "xiān liáng yí xià tǐ wēn sān shí bā dù wǔ fā shāo le yào dǎ zhēn",
+   "vi": "Đo nhiệt độ đã. Ba mươi tám độ rưỡi, sốt rồi. Phải tiêm."
+  },
+  {
+   "zh": "回家多休息，注意卫生，饭前要洗手。",
+   "py": "huí jiā duō xiū xi zhù yì wèi shēng fàn qián yào xǐ shǒu",
+   "vi": "Về nghỉ ngơi nhiều, chú ý vệ sinh, trước bữa phải rửa tay."
+  }
+ ],
+ "write": [
+  {
+   "zh": "血",
+   "hint": "Sáu nét: 皿 (cái đĩa) thêm một phẩy."
+  },
+  {
+   "zh": "汗",
+   "hint": "Bộ nước 氵 và 干."
+  },
+  {
+   "zh": "正",
+   "hint": "Năm nét, đi từ trên xuống."
+  }
+ ]
+}

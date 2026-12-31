@@ -1,0 +1,378 @@
+{
+ "id": "92",
+ "level": 4,
+ "title": "这个主意真不错",
+ "titlePy": "zhè gè zhǔ yi zhēn bú cuò",
+ "titleVi": "Nêu ý kiến",
+ "goal": "Đề nghị, đồng ý, phản đối mà vẫn lịch sự.",
+ "scene": "Cuộc họp nhỏ về sản phẩm mới.",
+ "cast": {
+  "A": {
+   "name": "Giám đốc",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "对于新产品，大家有什么看法？",
+   "py": "duì yú xīn chǎn pǐn dà jiā yǒu shén me kàn fǎ",
+   "vi": "Về sản phẩm mới, mọi người có ý kiến gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我提个建议：把颜色改成绿色，看起来更环保。",
+   "py": "wǒ tí gè jiàn yì bǎ yán sè gǎi chéng lǜ sè kàn qǐ lái gèng huán bǎo",
+   "vi": "Tôi có một đề nghị: đổi màu thành xanh lá, trông thân thiện môi trường hơn."
+  },
+  {
+   "who": "A",
+   "zh": "这个主意真不错！有人反对吗？",
+   "py": "zhè gè zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
+   "vi": "Ý này hay đấy! Có ai phản đối không?"
+  },
+  {
+   "who": "B",
+   "zh": "大家都点头了。刚才小王还提到价格的问题。",
+   "py": "dà jiā dōu diǎn tóu le gāng cái xiǎo wáng hái tí dào jià gé de wèn tí",
+   "vi": "Mọi người đều gật rồi. Vừa nãy Tiểu Vương còn nhắc đến chuyện giá."
+  },
+  {
+   "who": "A",
+   "zh": "他指出的问题很重要，我们再谈谈。",
+   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tán",
+   "vi": "Vấn đề cậu ấy chỉ ra rất quan trọng, ta bàn thêm."
+  },
+  {
+   "who": "B",
+   "zh": "他表示可以再低一点儿。那下周正式推出吧！",
+   "py": "tā biǎo shì kě yǐ zài dī yì diǎn r nà xià zhōu zhèng shì tuī chū ba",
+   "vi": "Cậu ấy cho biết có thể thấp hơn chút nữa. Vậy tuần sau chính thức ra mắt nhé!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "提",
+   "py": "tí",
+   "hv": "đề",
+   "vi": "xách; nêu ra",
+   "ex": {
+    "zh": "我帮你提箱子吧。",
+    "py": "wǒ bāng nǐ tí xiāng zi ba",
+    "vi": "Để tôi xách va li giúp bạn."
+   }
+  },
+  {
+   "zh": "提出",
+   "py": "tí chū",
+   "hv": "đề xuất",
+   "vi": "đưa ra, nêu ra",
+   "ex": {
+    "zh": "他提出了一个问题。",
+    "py": "tā tí chū le yí gè wèn tí",
+    "vi": "Anh ấy nêu ra một vấn đề."
+   }
+  },
+  {
+   "zh": "提到",
+   "py": "tí dào",
+   "hv": "đề đáo",
+   "vi": "nhắc đến",
+   "ex": {
+    "zh": "他常常提到你。",
+    "py": "tā cháng cháng tí dào nǐ",
+    "vi": "Anh ấy hay nhắc đến bạn."
+   }
+  },
+  {
+   "zh": "建议",
+   "py": "jiàn yì",
+   "hv": "kiến nghị",
+   "vi": "đề nghị, khuyên",
+   "ex": {
+    "zh": "医生建议我多休息。",
+    "py": "yī shēng jiàn yì wǒ duō xiū xi",
+    "vi": "Bác sĩ khuyên tôi nghỉ ngơi nhiều."
+   },
+   "note": "Nhẹ hơn \"kiến nghị\" tiếng Việt, dùng cả khi khuyên bạn bè."
+  },
+  {
+   "zh": "主意",
+   "py": "zhǔ yi",
+   "hv": "chủ ý",
+   "vi": "ý tưởng, cách",
+   "ex": {
+    "zh": "好主意！",
+    "py": "hǎo zhǔ yi",
+    "vi": "Ý hay đấy!"
+   }
+  },
+  {
+   "zh": "看法",
+   "py": "kàn fǎ",
+   "hv": "khán pháp",
+   "vi": "quan điểm, cách nhìn",
+   "ex": {
+    "zh": "我们的看法相同。",
+    "py": "wǒ men de kàn fǎ xiāng tóng",
+    "vi": "Quan điểm của chúng tôi giống nhau."
+   }
+  },
+  {
+   "zh": "相同",
+   "py": "xiāng tóng",
+   "hv": "tương đồng",
+   "vi": "giống nhau",
+   "ex": {
+    "zh": "这两个字的发音相同。",
+    "py": "zhè liǎng gè zì de fā yīn xiāng tóng",
+    "vi": "Hai chữ này phát âm giống nhau."
+   }
+  },
+  {
+   "zh": "表示",
+   "py": "biǎo shì",
+   "hv": "biểu thị",
+   "vi": "bày tỏ, tỏ ý",
+   "ex": {
+    "zh": "他表示同意。",
+    "py": "tā biǎo shì tóng yì",
+    "vi": "Anh ấy tỏ ý đồng ý."
+   }
+  },
+  {
+   "zh": "点头",
+   "py": "diǎn tóu",
+   "hv": "điểm đầu",
+   "vi": "gật đầu",
+   "ex": {
+    "zh": "他点了点头。",
+    "py": "tā diǎn le diǎn tóu",
+    "vi": "Anh ấy gật gật đầu."
+   }
+  },
+  {
+   "zh": "反对",
+   "py": "fǎn duì",
+   "hv": "phản đối",
+   "vi": "phản đối",
+   "ex": {
+    "zh": "父母反对他出国。",
+    "py": "fù mǔ fǎn duì tā chū guó",
+    "vi": "Bố mẹ phản đối anh ấy ra nước ngoài."
+   }
+  },
+  {
+   "zh": "谈",
+   "py": "tán",
+   "hv": "đàm",
+   "vi": "nói chuyện, bàn",
+   "ex": {
+    "zh": "我想跟你谈一谈。",
+    "py": "wǒ xiǎng gēn nǐ tán yì tán",
+    "vi": "Tôi muốn nói chuyện với bạn."
+   }
+  },
+  {
+   "zh": "正式",
+   "py": "zhèng shì",
+   "hv": "chính thức",
+   "vi": "chính thức; trang trọng",
+   "ex": {
+    "zh": "今天穿得正式一点儿。",
+    "py": "jīn tiān chuān de zhèng shì yì diǎn r",
+    "vi": "Hôm nay ăn mặc trang trọng một chút."
+   }
+  },
+  {
+   "zh": "对于",
+   "py": "duì yú",
+   "hv": "đối vu",
+   "vi": "về, đối với",
+   "ex": {
+    "zh": "对于这个问题，我没有意见。",
+    "py": "duì yú zhè gè wèn tí wǒ méi yǒu yì jiàn",
+    "vi": "Về vấn đề này tôi không có ý kiến."
+   }
+  },
+  {
+   "zh": "指",
+   "py": "zhǐ",
+   "hv": "chỉ",
+   "vi": "chỉ; ý nói",
+   "ex": {
+    "zh": "他指着地图说话。",
+    "py": "tā zhǐ zhe dì tú shuō huà",
+    "vi": "Anh ấy chỉ vào bản đồ mà nói."
+   }
+  },
+  {
+   "zh": "指出",
+   "py": "zhǐ chū",
+   "hv": "chỉ xuất",
+   "vi": "chỉ ra",
+   "ex": {
+    "zh": "老师指出了我的错误。",
+    "py": "lǎo shī zhǐ chū le wǒ de cuò wù",
+    "vi": "Thầy chỉ ra lỗi của tôi."
+   }
+  },
+  {
+   "zh": "改",
+   "py": "gǎi",
+   "hv": "cải",
+   "vi": "sửa, đổi",
+   "ex": {
+    "zh": "这个字写错了，改一下吧。",
+    "py": "zhè gè zì xiě cuò le gǎi yí xià ba",
+    "vi": "Chữ này viết sai rồi, sửa đi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "产品",
+   "py": "chǎn pǐn",
+   "hv": "sản phẩm",
+   "vi": "sản phẩm"
+  },
+  {
+   "zh": "发音",
+   "py": "fā yīn",
+   "hv": "phát âm",
+   "vi": "phát âm"
+  },
+  {
+   "zh": "到底",
+   "py": "dào dǐ",
+   "hv": "đáo để",
+   "vi": "rốt cuộc"
+  },
+  {
+   "zh": "于是",
+   "py": "yú shì",
+   "hv": "vu thị",
+   "vi": "thế là"
+  }
+ ],
+ "grammar": {
+  "title": "对于 và 建议, 改成",
+  "body": [
+   "**对于 + chủ đề，…** = về việc…, đứng đầu câu, nêu thái độ với chủ đề ấy. 关于 thì nêu nội dung: 一本**关于**历史的书.",
+   "**建议 + ai + làm gì**: 我**建议**你坐地铁. **把 A 改成 B** = đổi A thành B."
+  ],
+  "examples": [
+   {
+    "zh": "对于年轻人，经验很重要。",
+    "py": "duì yú nián qīng rén jīng yàn hěn zhòng yào",
+    "vi": "Với người trẻ, kinh nghiệm rất quan trọng."
+   },
+   {
+    "zh": "我建议你先休息一下。",
+    "py": "wǒ jiàn yì nǐ xiān xiū xi yí xià",
+    "vi": "Tôi khuyên bạn nghỉ một lát đã."
+   },
+   {
+    "zh": "他把时间改成下午了。",
+    "py": "tā bǎ shí jiān gǎi chéng xià wǔ le",
+    "vi": "Anh ấy đổi giờ sang chiều rồi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "医生___我少喝咖啡。",
+    "options": [
+     "建议",
+     "意见",
+     "主意"
+    ],
+    "answer": "建议",
+    "vi": "Bác sĩ khuyên tôi uống ít cà phê."
+   },
+   {
+    "q": "___这件事，你怎么看？",
+    "options": [
+     "对于",
+     "由于",
+     "于是"
+    ],
+    "answer": "对于",
+    "vi": "Về việc này bạn nghĩ sao?"
+   },
+   {
+    "q": "我想把\"明天\"改___\"后天\"。",
+    "options": [
+     "成",
+     "给",
+     "到底"
+    ],
+    "answer": "成",
+    "vi": "Tôi muốn đổi \"ngày mai\" thành \"ngày kia\"."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "建议",
+    "你",
+    "坐",
+    "地铁",
+    "去"
+   ],
+   "end": "。",
+   "vi": "Tôi khuyên bạn đi tàu điện ngầm.",
+   "alt": [
+    "我建议你去坐地铁"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "指出",
+    "了",
+    "我",
+    "的",
+    "错误"
+   ],
+   "end": "。",
+   "vi": "Anh ấy chỉ ra lỗi của tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我提个建议：把颜色改成绿色，看起来更环保。",
+   "py": "wǒ tí gè jiàn yì bǎ yán sè gǎi chéng lǜ sè kàn qǐ lái gèng huán bǎo",
+   "vi": "Tôi có một đề nghị: đổi màu thành xanh lá, trông thân thiện môi trường hơn."
+  },
+  {
+   "zh": "这个主意真不错！有人反对吗？",
+   "py": "zhè gè zhǔ yi zhēn bú cuò yǒu rén fǎn duì ma",
+   "vi": "Ý này hay đấy! Có ai phản đối không?"
+  },
+  {
+   "zh": "他指出的问题很重要，我们再谈谈。",
+   "py": "tā zhǐ chū de wèn tí hěn zhòng yào wǒ men zài tán tán",
+   "vi": "Vấn đề cậu ấy chỉ ra rất quan trọng, ta bàn thêm."
+  }
+ ],
+ "write": [
+  {
+   "zh": "主",
+   "hint": "Năm nét: 王 thêm một chấm."
+  },
+  {
+   "zh": "反",
+   "hint": "Bốn nét, bên trong là 又."
+  },
+  {
+   "zh": "议",
+   "hint": "Bộ lời nói 讠 và 义."
+  }
+ ]
+}

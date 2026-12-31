@@ -1,0 +1,520 @@
+{
+ "id": "77",
+ "level": 4,
+ "title": "别紧张，仔细答题",
+ "titlePy": "bié jǐn zhāng zǐ xì dá tí",
+ "titleVi": "Đi thi",
+ "goal": "Dặn dò trước giờ thi, nói về điểm và lỗi sai.",
+ "scene": "Lan sắp thi cuối kỳ, thầy Trương dặn dò.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Thầy Trương",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "老师，明天期末考试，我特别紧张。",
+   "py": "lǎo shī míng tiān qī mò kǎo shì wǒ tè bié jǐn zhāng",
+   "vi": "Thầy ơi, mai thi cuối kỳ rồi, em căng thẳng lắm."
+  },
+  {
+   "who": "B",
+   "zh": "放松一点儿！先看说明，再找到自己的座位。",
+   "py": "fàng sōng yì diǎn r xiān kàn shuō míng zài zhǎo dào zì jǐ de zuò wèi",
+   "vi": "Thả lỏng đi! Xem hướng dẫn trước, rồi tìm chỗ ngồi của mình."
+  },
+  {
+   "who": "A",
+   "zh": "试题太多，做不完怎么办？",
+   "py": "shì tí tài duō zuò bù wán zěn me bàn",
+   "vi": "Đề nhiều quá, làm không hết thì sao ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "先答简单的，难题最后做，否则时间不够。",
+   "py": "xiān dá jiǎn dān de nán tí zuì hòu zuò fǒu zé shí jiān bú gòu",
+   "vi": "Trả lời câu dễ trước, câu khó để cuối, nếu không sẽ thiếu giờ."
+  },
+  {
+   "who": "A",
+   "zh": "我怕分数太低，考试失败。",
+   "py": "wǒ pà fēn shù tài dī kǎo shì shī bài",
+   "vi": "Em sợ điểm thấp quá, thi trượt."
+  },
+  {
+   "who": "B",
+   "zh": "一次失败没关系。知道错误在哪儿，下次就能答对了。",
+   "py": "yí cì shī bài méi guān xi zhī dào cuò wù zài nǎ r xià cì jiù néng dá duì le",
+   "vi": "Trượt một lần không sao. Biết sai ở đâu thì lần sau làm đúng."
+  },
+  {
+   "who": "A",
+   "zh": "对，我不想以后后悔，现在就去准备！",
+   "py": "duì wǒ bù xiǎng yǐ hòu hòu huǐ xiàn zài jiù qù zhǔn bèi",
+   "vi": "Vâng, em không muốn sau này hối hận, giờ em đi chuẩn bị ngay!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "考生",
+   "py": "kǎo shēng",
+   "hv": "khảo sinh",
+   "vi": "thí sinh",
+   "ex": {
+    "zh": "请考生准时入场。",
+    "py": "qǐng kǎo shēng zhǔn shí rù chǎng",
+    "vi": "Xin thí sinh vào phòng đúng giờ."
+   }
+  },
+  {
+   "zh": "试题",
+   "py": "shì tí",
+   "hv": "thí đề",
+   "vi": "đề thi, câu hỏi thi",
+   "ex": {
+    "zh": "这次的试题不难。",
+    "py": "zhè cì de shì tí bù nán",
+    "vi": "Đề lần này không khó."
+   }
+  },
+  {
+   "zh": "笔试",
+   "py": "bǐ shì",
+   "hv": "bút thí",
+   "vi": "thi viết",
+   "ex": {
+    "zh": "上午笔试，下午面试。",
+    "py": "shàng wǔ bǐ shì xià wǔ miàn shì",
+    "vi": "Sáng thi viết, chiều phỏng vấn."
+   }
+  },
+  {
+   "zh": "高考",
+   "py": "gāo kǎo",
+   "hv": "cao khảo",
+   "vi": "thi đại học",
+   "ex": {
+    "zh": "他明年参加高考。",
+    "py": "tā míng nián cān jiā gāo kǎo",
+    "vi": "Sang năm cậu ấy thi đại học."
+   }
+  },
+  {
+   "zh": "答案",
+   "py": "dá àn",
+   "hv": "đáp án",
+   "vi": "đáp án",
+   "ex": {
+    "zh": "你的答案对了。",
+    "py": "nǐ de dá àn duì le",
+    "vi": "Đáp án của bạn đúng rồi."
+   }
+  },
+  {
+   "zh": "答",
+   "py": "dá",
+   "hv": "đáp",
+   "vi": "trả lời",
+   "ex": {
+    "zh": "这个题我不会答。",
+    "py": "zhè gè tí wǒ bú huì dá",
+    "vi": "Câu này tôi không biết trả lời."
+   }
+  },
+  {
+   "zh": "正确",
+   "py": "zhèng què",
+   "hv": "chính xác",
+   "vi": "đúng",
+   "ex": {
+    "zh": "请选择正确的答案。",
+    "py": "qǐng xuǎn zé zhèng què de dá àn",
+    "vi": "Hãy chọn đáp án đúng."
+   }
+  },
+  {
+   "zh": "错误",
+   "py": "cuò wù",
+   "hv": "thác ngộ",
+   "vi": "lỗi sai, sai",
+   "ex": {
+    "zh": "这是一个很小的错误。",
+    "py": "zhè shì yí gè hěn xiǎo de cuò wù",
+    "vi": "Đây là một lỗi rất nhỏ."
+   }
+  },
+  {
+   "zh": "准确",
+   "py": "zhǔn què",
+   "hv": "chuẩn xác",
+   "vi": "chính xác",
+   "ex": {
+    "zh": "时间记得很准确。",
+    "py": "shí jiān jì de hěn zhǔn què",
+    "vi": "Giờ giấc nhớ rất chính xác."
+   }
+  },
+  {
+   "zh": "准",
+   "py": "zhǔn",
+   "hv": "chuẩn",
+   "vi": "đúng, chuẩn; cho phép",
+   "ex": {
+    "zh": "我的手表很准。",
+    "py": "wǒ de shǒu biǎo hěn zhǔn",
+    "vi": "Đồng hồ của tôi rất chuẩn."
+   }
+  },
+  {
+   "zh": "分数",
+   "py": "fēn shù",
+   "hv": "phân số",
+   "vi": "điểm số",
+   "ex": {
+    "zh": "你的分数是多少？",
+    "py": "nǐ de fēn shù shì duō shao",
+    "vi": "Điểm của bạn bao nhiêu?"
+   }
+  },
+  {
+   "zh": "期末",
+   "py": "qī mò",
+   "hv": "kỳ mạt",
+   "vi": "cuối kỳ",
+   "ex": {
+    "zh": "期末考试在一月。",
+    "py": "qī mò kǎo shì zài yī yuè",
+    "vi": "Thi cuối kỳ vào tháng một."
+   }
+  },
+  {
+   "zh": "期中",
+   "py": "qī zhōng",
+   "hv": "kỳ trung",
+   "vi": "giữa kỳ",
+   "ex": {
+    "zh": "期中考试我考得很好。",
+    "py": "qī zhōng kǎo shì wǒ kǎo de hěn hǎo",
+    "vi": "Thi giữa kỳ tôi làm tốt."
+   }
+  },
+  {
+   "zh": "期",
+   "py": "qī",
+   "hv": "kỳ",
+   "vi": "kỳ, số (báo)",
+   "ex": {
+    "zh": "新的一期杂志出来了。",
+    "py": "xīn de yì qī zá zhì chū lái le",
+    "vi": "Số tạp chí mới ra rồi."
+   }
+  },
+  {
+   "zh": "末",
+   "py": "mò",
+   "hv": "mạt",
+   "vi": "cuối",
+   "ex": {
+    "zh": "三月末天气就暖和了。",
+    "py": "sān yuè mò tiān qì jiù nuǎn huo le",
+    "vi": "Cuối tháng ba trời ấm lên."
+   }
+  },
+  {
+   "zh": "时间表",
+   "py": "shí jiān biǎo",
+   "hv": "thời gian biểu",
+   "vi": "thời gian biểu",
+   "ex": {
+    "zh": "请看考试时间表。",
+    "py": "qǐng kàn kǎo shì shí jiān biǎo",
+    "vi": "Xin xem lịch thi."
+   }
+  },
+  {
+   "zh": "座位",
+   "py": "zuò wèi",
+   "hv": "toạ vị",
+   "vi": "chỗ ngồi",
+   "ex": {
+    "zh": "这个座位有人吗？",
+    "py": "zhè gè zuò wèi yǒu rén ma",
+    "vi": "Chỗ này có ai ngồi không?"
+   }
+  },
+  {
+   "zh": "紧张",
+   "py": "jǐn zhāng",
+   "hv": "khẩn trương",
+   "vi": "căng thẳng, hồi hộp",
+   "ex": {
+    "zh": "面试的时候我很紧张。",
+    "py": "miàn shì de shí hou wǒ hěn jǐn zhāng",
+    "vi": "Lúc phỏng vấn tôi rất hồi hộp."
+   },
+   "note": "Bẫy: 紧张 là hồi hộp, căng thẳng. \"Khẩn trương lên\" là 赶快."
+  },
+  {
+   "zh": "放松",
+   "py": "fàng sōng",
+   "hv": "phóng tùng",
+   "vi": "thư giãn, thả lỏng",
+   "ex": {
+    "zh": "周末要放松一下。",
+    "py": "zhōu mò yào fàng sōng yí xià",
+    "vi": "Cuối tuần nên thư giãn một chút."
+   }
+  },
+  {
+   "zh": "交",
+   "py": "jiāo",
+   "hv": "giao",
+   "vi": "nộp; kết (bạn)",
+   "ex": {
+    "zh": "作业交了吗？",
+    "py": "zuò yè jiāo le ma",
+    "vi": "Nộp bài chưa?"
+   }
+  },
+  {
+   "zh": "失败",
+   "py": "shī bài",
+   "hv": "thất bại",
+   "vi": "thất bại",
+   "ex": {
+    "zh": "不要怕失败。",
+    "py": "bú yào pà shī bài",
+    "vi": "Đừng sợ thất bại."
+   }
+  },
+  {
+   "zh": "后悔",
+   "py": "hòu huǐ",
+   "hv": "hậu hối",
+   "vi": "hối hận",
+   "ex": {
+    "zh": "我很后悔没来。",
+    "py": "wǒ hěn hòu huǐ méi lái",
+    "vi": "Tôi rất hối hận vì không đến."
+   }
+  },
+  {
+   "zh": "否则",
+   "py": "fǒu zé",
+   "hv": "phủ tắc",
+   "vi": "nếu không thì",
+   "ex": {
+    "zh": "快走，否则来不及了。",
+    "py": "kuài zǒu fǒu zé lái bu jí le",
+    "vi": "Đi nhanh, không thì không kịp."
+   }
+  },
+  {
+   "zh": "说明",
+   "py": "shuō míng",
+   "hv": "thuyết minh",
+   "vi": "giải thích; hướng dẫn",
+   "ex": {
+    "zh": "请说明一下原因。",
+    "py": "qǐng shuō míng yí xià yuán yīn",
+    "vi": "Xin giải thích nguyên nhân."
+   }
+  },
+  {
+   "zh": "数字",
+   "py": "shù zì",
+   "hv": "số tự",
+   "vi": "con số, chữ số",
+   "ex": {
+    "zh": "他记数字很快。",
+    "py": "tā jì shù zì hěn kuài",
+    "vi": "Anh ấy nhớ số rất nhanh."
+   }
+  },
+  {
+   "zh": "数",
+   "py": "shǔ",
+   "hv": "sổ",
+   "vi": "đếm",
+   "ex": {
+    "zh": "数一数有多少人。",
+    "py": "shǔ yì shǔ yǒu duō shao rén",
+    "vi": "Đếm xem có bao nhiêu người."
+   },
+   "note": "Động từ \"đếm\" đọc shǔ, danh từ \"số\" đọc shù."
+  },
+  {
+   "zh": "猜",
+   "py": "cāi",
+   "hv": "sai",
+   "vi": "đoán",
+   "ex": {
+    "zh": "你猜他多大了？",
+    "py": "nǐ cāi tā duō dà le",
+    "vi": "Bạn đoán anh ấy bao nhiêu tuổi?"
+   }
+  },
+  {
+   "zh": "差点儿",
+   "py": "chà diǎn r",
+   "hv": "sai điểm nhi",
+   "vi": "suýt nữa",
+   "ex": {
+    "zh": "我差点儿迟到。",
+    "py": "wǒ chà diǎn r chí dào",
+    "vi": "Tôi suýt đến muộn."
+   }
+  },
+  {
+   "zh": "点名",
+   "py": "diǎn míng",
+   "hv": "điểm danh",
+   "vi": "điểm danh",
+   "ex": {
+    "zh": "老师上课先点名。",
+    "py": "lǎo shī shàng kè xiān diǎn míng",
+    "vi": "Thầy vào lớp điểm danh trước."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "杂志",
+   "py": "zá zhì",
+   "hv": "tạp chí",
+   "vi": "tạp chí"
+  },
+  {
+   "zh": "原因",
+   "py": "yuán yīn",
+   "hv": "nguyên nhân",
+   "vi": "nguyên nhân"
+  },
+  {
+   "zh": "淋",
+   "py": "lín",
+   "hv": "lâm",
+   "vi": "ướt (mưa)"
+  }
+ ],
+ "grammar": {
+  "title": "否则 và 差点儿",
+  "body": [
+   "**A，否则 B** = phải A, nếu không thì B: 快点儿，**否则**会迟到. Giống 要不然, 不然.",
+   "**差点儿 + việc không mong muốn** = suýt nữa thì (may mà không): 差点儿迟到 = suýt muộn. 差点儿没赶上 = suýt lỡ (vẫn kịp)."
+  ],
+  "examples": [
+   {
+    "zh": "你要早点儿睡，否则明天会很累。",
+    "py": "nǐ yào zǎo diǎn r shuì fǒu zé míng tiān huì hěn lèi",
+    "vi": "Bạn phải ngủ sớm, không thì mai rất mệt."
+   },
+   {
+    "zh": "我差点儿忘了考试的时间。",
+    "py": "wǒ chà diǎn r wàng le kǎo shì de shí jiān",
+    "vi": "Tôi suýt quên giờ thi."
+   },
+   {
+    "zh": "他每天练习，否则不会这么流利。",
+    "py": "tā měi tiān liàn xí fǒu zé bú huì zhè me liú lì",
+    "vi": "Ngày nào anh ấy cũng luyện, nếu không đã chẳng lưu loát thế."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "带伞吧，___会被雨淋。",
+    "options": [
+     "否则",
+     "而且",
+     "所以"
+    ],
+    "answer": "否则",
+    "vi": "Mang ô đi, không thì ướt mưa."
+   },
+   {
+    "q": "我___迟到，还好赶上了车。",
+    "options": [
+     "差点儿",
+     "有点儿",
+     "一点儿"
+    ],
+    "answer": "差点儿",
+    "vi": "Tôi suýt muộn, may mà kịp xe."
+   },
+   {
+    "q": "\"Căng thẳng, hồi hộp\" là từ nào?",
+    "options": [
+     "紧张",
+     "放松",
+     "赶紧"
+    ],
+    "answer": "紧张",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "快",
+    "走",
+    "吧，",
+    "否则",
+    "会",
+    "迟到",
+    "的"
+   ],
+   "end": "。",
+   "vi": "Đi nhanh đi, không thì muộn mất."
+  },
+  {
+   "parts": [
+    "我",
+    "差点儿",
+    "忘",
+    "了",
+    "带",
+    "身份证"
+   ],
+   "end": "。",
+   "vi": "Tôi suýt quên mang căn cước."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "老师，明天期末考试，我特别紧张。",
+   "py": "lǎo shī míng tiān qī mò kǎo shì wǒ tè bié jǐn zhāng",
+   "vi": "Thầy ơi, mai thi cuối kỳ rồi, em căng thẳng lắm."
+  },
+  {
+   "zh": "先答简单的，难题最后做，否则时间不够。",
+   "py": "xiān dá jiǎn dān de nán tí zuì hòu zuò fǒu zé shí jiān bú gòu",
+   "vi": "Trả lời câu dễ trước, câu khó để cuối, nếu không sẽ thiếu giờ."
+  },
+  {
+   "zh": "一次失败没关系。知道错误在哪儿，下次就能答对了。",
+   "py": "yí cì shī bài méi guān xi zhī dào cuò wù zài nǎ r xià cì jiù néng dá duì le",
+   "vi": "Trượt một lần không sao. Biết sai ở đâu thì lần sau làm đúng."
+  }
+ ],
+ "write": [
+  {
+   "zh": "末",
+   "hint": "Năm nét, nét ngang trên dài hơn. Nét trên ngắn hơn thì thành 未."
+  },
+  {
+   "zh": "失",
+   "hint": "Năm nét, giống 夫 thêm một phẩy."
+  },
+  {
+   "zh": "交",
+   "hint": "亠 trên 父."
+  }
+ ]
+}

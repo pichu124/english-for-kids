@@ -2,8 +2,9 @@
 // @ts-expect-error node types are not part of the app's setup
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpoken, plainPy, readings, search, situations, sounds, toneOf, toneSets, withTone, wordOf, words } from '../zh/src/content';
+import { allLines, bestMatch, confusable, digitsToHan, hanOf, lessons, matchSpoken, plainPy, readings, search, situations, sounds, talks, toneOf, toneSets, withTone, wordOf, words } from '../zh/src/content';
 import { curve, pitchTrack, shapeOf } from '../zh/src/pitch';
+import { isRight, marks, paper } from '../zh/src/exam';
 import { candidates, codeOf } from '../zh/src/typing';
 import { groupQuestions, GROUPS, NEED } from '../zh/src/level';
 import { addDays, get, known, reset, sanitize } from '../zh/src/store';
@@ -26,7 +27,7 @@ describe('content', () => {
       c.forEach((x, i) => {
         if (x === '不' && c[i + 1] && l.zh.includes(x + c[i + 1]) && toneOf(s[i + 1]) === 4) expect(s[i], l.zh).toBe('bú');
         if (x === '一' && c[i + 1] === '点' && c[i - 1] !== '十') expect(s[i], l.zh).toBe('yì');
-        if (x === '一' && c[i + 1] === '个') expect(s[i], l.zh).toBe('yí');
+        if (x === '一' && c[i + 1] === '个' && c[i - 1] !== '十') expect(s[i], l.zh).toBe('yí');
       });
     }
   });
@@ -62,8 +63,8 @@ describe('content', () => {
 
 describe('beside the lessons', () => {
   it('has readings and role plays with clear answers, each after a real lesson', () => {
-    for (const x of [...readings, ...situations]) expect(lessons.some((l) => l.id === String(x.after)), x.id).toBe(true);
-    for (const r of readings) for (const q of r.quiz) expect(new Set(q.options).size, q.q).toBe(3);
+    for (const x of [...readings, ...situations, ...talks]) expect(lessons.some((l) => l.id === String(x.after)), x.id).toBe(true);
+    for (const r of [...readings, ...talks]) for (const q of r.quiz) expect(new Set(q.options).size, q.q).toBe(3);
     for (const s of situations) for (const t of s.turns) if (!t.they) { expect(t.no!.length).toBe(2); expect(new Set([t.say!.zh, ...t.no!.map((n) => n.zh)]).size).toBe(3); expect(t.no!.every((n) => n.why)).toBe(true); }
   });
   it('types every word: no tones, v for ü, first letters too', () => {
@@ -71,6 +72,27 @@ describe('beside the lessons', () => {
     for (const w of words) expect(candidates(codeOf(w.py), words).map((x) => x.zh), w.zh).toContain(w.zh);
     expect(candidates('zg', words).map((w) => w.zh)).toContain('中国');
     expect([candidates('', words), candidates('zzz', words)]).toEqual([[], []]);
+  });
+});
+
+describe('mock test', () => {
+  it('makes a full paper for every level, every question answerable', () => {
+    for (const level of [1, 2, 3, 4]) for (let i = 0; i < 15; i++) {
+      const items = paper(level);
+      expect(items.length, `HSK ${level}`).toBeGreaterThan(20);
+      expect(new Set(items.map((q) => q.part))).toEqual(new Set(['Nghe', 'Đọc', 'Viết']));
+      for (const q of items) {
+        expect(isRight(q, q.answer), q.answer).toBe(true);
+        expect(isRight(q, undefined)).toBe(false);
+        if (q.options) { const v = q.options.map((o) => o.value); expect(new Set(v).size, v.join(' | ')).toBe(v.length); expect(v).toContain(q.answer); }
+      }
+      expect(marks(items, items.map((q) => q.answer)).score).toBe(100);
+      expect(marks(items, items.map(() => undefined)).score).toBe(0);
+    }
+  });
+  it('counts the parts equally', () => {
+    const items = paper(1);
+    expect(marks(items, items.map((q) => (q.part === 'Nghe' ? q.answer : undefined))).score).toBe(33);
   });
 });
 

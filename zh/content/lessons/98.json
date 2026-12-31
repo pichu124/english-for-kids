@@ -1,0 +1,393 @@
+{
+ "id": "98",
+ "level": 4,
+ "title": "所有房间都订满了",
+ "titlePy": "suǒ yǒu fáng jiān dōu dìng mǎn le",
+ "titleVi": "Khách sạn và đặt chỗ",
+ "goal": "Đặt phòng, đặt bàn, hỏi rõ mọi thứ.",
+ "scene": "Lan gọi đặt phòng ở một khách sạn.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Lễ tân",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您好，我想订两个房间，周五入住。",
+   "py": "nín hǎo wǒ xiǎng dìng liǎng gè fáng jiān zhōu wǔ rù zhù",
+   "vi": "Xin chào, tôi muốn đặt hai phòng, thứ sáu nhận phòng."
+  },
+  {
+   "who": "B",
+   "zh": "很抱歉，周五所有房间都订满了。",
+   "py": "hěn bào qiàn zhōu wǔ suǒ yǒu fáng jiān dōu dìng mǎn le",
+   "vi": "Rất xin lỗi, thứ sáu tất cả phòng đều kín rồi."
+  },
+  {
+   "who": "A",
+   "zh": "整个酒店一间也没有了？",
+   "py": "zhěng gè jiǔ diàn yì jiān yě méi yǒu le",
+   "vi": "Cả khách sạn không còn phòng nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "现在仅仅剩一个大间了，专门给家庭用的，能住四个人。",
+   "py": "xiàn zài jǐn jǐn shèng yí gè dà jiān le zhuān mén gěi jiā tíng yòng de néng zhù sì gè rén",
+   "vi": "Hiện chỉ còn một phòng lớn, dành riêng cho gia đình, ở được bốn người."
+  },
+  {
+   "who": "A",
+   "zh": "那好，就定这个吧。价格包括早餐吗？",
+   "py": "nà hǎo jiù dìng zhè gè ba jià gé bāo kuò zǎo cān ma",
+   "vi": "Vậy được, chốt phòng này. Giá có gồm bữa sáng không?"
+  },
+  {
+   "who": "B",
+   "zh": "包括。早餐在一层大厅，行李也可以存在那儿。",
+   "py": "bāo kuò zǎo cān zài yì céng dà tīng xíng li yě kě yǐ cún zài nà r",
+   "vi": "Có ạ. Bữa sáng ở sảnh tầng một, hành lý cũng gửi ở đó được."
+  }
+ ],
+ "words": [
+  {
+   "zh": "订",
+   "py": "dìng",
+   "hv": "đính",
+   "vi": "đặt (phòng, vé, hàng)",
+   "ex": {
+    "zh": "我在网上订了票。",
+    "py": "wǒ zài wǎng shàng dìng le piào",
+    "vi": "Tôi đặt vé trên mạng rồi."
+   }
+  },
+  {
+   "zh": "定",
+   "py": "dìng",
+   "hv": "định",
+   "vi": "quyết, chốt",
+   "ex": {
+    "zh": "时间定了吗？",
+    "py": "shí jiān dìng le ma",
+    "vi": "Chốt giờ chưa?"
+   },
+   "note": "订 là đặt trước với ai; 定 là quyết định xong."
+  },
+  {
+   "zh": "大厅",
+   "py": "dà tīng",
+   "hv": "đại sảnh",
+   "vi": "sảnh lớn",
+   "ex": {
+    "zh": "我在大厅等你。",
+    "py": "wǒ zài dà tīng děng nǐ",
+    "vi": "Tôi đợi bạn ở sảnh."
+   }
+  },
+  {
+   "zh": "所有",
+   "py": "suǒ yǒu",
+   "hv": "sở hữu",
+   "vi": "tất cả",
+   "ex": {
+    "zh": "所有人都来了。",
+    "py": "suǒ yǒu rén dōu lái le",
+    "vi": "Tất cả mọi người đều đến."
+   },
+   "note": "Bẫy: 所有 là \"tất cả\", đứng trước danh từ và có 都 theo sau."
+  },
+  {
+   "zh": "全部",
+   "py": "quán bù",
+   "hv": "toàn bộ",
+   "vi": "toàn bộ",
+   "ex": {
+    "zh": "作业全部做完了。",
+    "py": "zuò yè quán bù zuò wán le",
+    "vi": "Bài tập làm xong toàn bộ rồi."
+   }
+  },
+  {
+   "zh": "全都",
+   "py": "quán dōu",
+   "hv": "toàn đô",
+   "vi": "đều hết cả",
+   "ex": {
+    "zh": "他们全都走了。",
+    "py": "tā men quán dōu zǒu le",
+    "vi": "Họ đi hết cả rồi."
+   }
+  },
+  {
+   "zh": "整个",
+   "py": "zhěng gè",
+   "hv": "chỉnh cá",
+   "vi": "cả, toàn bộ (một khối)",
+   "ex": {
+    "zh": "我等了整个上午。",
+    "py": "wǒ děng le zhěng gè shàng wǔ",
+    "vi": "Tôi đợi cả buổi sáng."
+   }
+  },
+  {
+   "zh": "现有",
+   "py": "xiàn yǒu",
+   "hv": "hiện hữu",
+   "vi": "hiện có",
+   "ex": {
+    "zh": "现有的材料不够。",
+    "py": "xiàn yǒu de cái liào bú gòu",
+    "vi": "Tài liệu hiện có không đủ."
+   }
+  },
+  {
+   "zh": "仅仅",
+   "py": "jǐn jǐn",
+   "hv": "cận cận",
+   "vi": "chỉ, vẻn vẹn",
+   "ex": {
+    "zh": "仅仅三天就完成了。",
+    "py": "jǐn jǐn sān tiān jiù wán chéng le",
+    "vi": "Chỉ ba ngày đã xong."
+   }
+  },
+  {
+   "zh": "仅",
+   "py": "jǐn",
+   "hv": "cận",
+   "vi": "chỉ (văn viết)",
+   "ex": {
+    "zh": "仅剩两张票。",
+    "py": "jǐn shèng liǎng zhāng piào",
+    "vi": "Chỉ còn hai vé."
+   }
+  },
+  {
+   "zh": "专门",
+   "py": "zhuān mén",
+   "hv": "chuyên môn",
+   "vi": "chuyên, riêng cho; cố ý",
+   "ex": {
+    "zh": "我是专门来看你的。",
+    "py": "wǒ shì zhuān mén lái kàn nǐ de",
+    "vi": "Tôi đến riêng để thăm bạn."
+   }
+  },
+  {
+   "zh": "出租",
+   "py": "chū zū",
+   "hv": "xuất tô",
+   "vi": "cho thuê",
+   "ex": {
+    "zh": "这个房子出租吗？",
+    "py": "zhè gè fáng zi chū zū ma",
+    "vi": "Nhà này có cho thuê không?"
+   }
+  },
+  {
+   "zh": "千克",
+   "py": "qiān kè",
+   "hv": "thiên khắc",
+   "vi": "ki-lô-gam",
+   "ex": {
+    "zh": "这个箱子二十千克。",
+    "py": "zhè gè xiāng zi èr shí qiān kè",
+    "vi": "Va li này hai mươi ki-lô-gam."
+   }
+  },
+  {
+   "zh": "克",
+   "py": "kè",
+   "hv": "khắc",
+   "vi": "gam",
+   "ex": {
+    "zh": "放五克盐。",
+    "py": "fàng wǔ kè yán",
+    "vi": "Cho năm gam muối."
+   }
+  },
+  {
+   "zh": "顿",
+   "py": "dùn",
+   "hv": "đốn",
+   "vi": "bữa; trận (lượng từ)",
+   "ex": {
+    "zh": "我请你吃一顿饭。",
+    "py": "wǒ qǐng nǐ chī yí dùn fàn",
+    "vi": "Tôi mời bạn một bữa cơm."
+   }
+  },
+  {
+   "zh": "用来",
+   "py": "yòng lái",
+   "hv": "dụng lai",
+   "vi": "dùng để",
+   "ex": {
+    "zh": "这个杯子是用来喝茶的。",
+    "py": "zhè gè bēi zi shì yòng lái hē chá de",
+    "vi": "Cái cốc này dùng để uống trà."
+   }
+  },
+  {
+   "zh": "用于",
+   "py": "yòng yú",
+   "hv": "dụng vu",
+   "vi": "dùng cho, dùng vào",
+   "ex": {
+    "zh": "这些钱用于买书。",
+    "py": "zhè xiē qián yòng yú mǎi shū",
+    "vi": "Số tiền này dùng để mua sách."
+   }
+  },
+  {
+   "zh": "便于",
+   "py": "biàn yú",
+   "hv": "tiện vu",
+   "vi": "tiện cho việc",
+   "ex": {
+    "zh": "小箱子便于旅行。",
+    "py": "xiǎo xiāng zi biàn yú lǚ xíng",
+    "vi": "Va li nhỏ tiện cho việc đi lại."
+   }
+  },
+  {
+   "zh": "不便",
+   "py": "bú biàn",
+   "hv": "bất tiện",
+   "vi": "bất tiện",
+   "ex": {
+    "zh": "给您带来不便，非常抱歉。",
+    "py": "gěi nín dài lái bú biàn fēi cháng bào qiàn",
+    "vi": "Gây bất tiện cho ông bà, vô cùng xin lỗi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "包括",
+   "py": "bāo kuò",
+   "hv": "bao quát",
+   "vi": "bao gồm"
+  }
+ ],
+ "grammar": {
+  "title": "所有, 全部, 整个",
+  "body": [
+   "**所有 + (的) + danh từ + 都**: đếm từng cái trong nhóm: 所有学生都来了. **全部** đứng được trước động từ: 全部做完了.",
+   "**整个 + danh từ** = trọn một khối: 整个城市, 整个晚上. Không nói 所有晚上 cho nghĩa \"cả buổi tối\"."
+  ],
+  "examples": [
+   {
+    "zh": "所有的票都卖完了。",
+    "py": "suǒ yǒu de piào dōu mài wán le",
+    "vi": "Tất cả vé đều bán hết rồi."
+   },
+   {
+    "zh": "整个城市都很安静。",
+    "py": "zhěng gè chéng shì dōu hěn ān jìng",
+    "vi": "Cả thành phố đều yên tĩnh."
+   },
+   {
+    "zh": "这个房间是专门给客人用的。",
+    "py": "zhè gè fáng jiān shì zhuān mén gěi kè rén yòng de",
+    "vi": "Phòng này dành riêng cho khách."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___学生都参加了比赛。",
+    "options": [
+     "所有",
+     "所以",
+     "整个"
+    ],
+    "answer": "所有",
+    "vi": "Tất cả học sinh đều tham gia thi đấu."
+   },
+   {
+    "q": "他___晚上都在看书。",
+    "options": [
+     "整个",
+     "所有",
+     "各个"
+    ],
+    "answer": "整个",
+    "vi": "Cả buổi tối anh ấy đọc sách."
+   },
+   {
+    "q": "我想___两张电影票。",
+    "options": [
+     "订",
+     "停",
+     "顿"
+    ],
+    "answer": "订",
+    "vi": "Tôi muốn đặt hai vé xem phim."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "所有",
+    "的",
+    "房间",
+    "都",
+    "订",
+    "满",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Tất cả phòng đều kín rồi."
+  },
+  {
+   "parts": [
+    "我",
+    "请",
+    "你",
+    "吃",
+    "一",
+    "顿",
+    "饭"
+   ],
+   "end": "。",
+   "vi": "Tôi mời bạn một bữa cơm."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "您好，我想订两个房间，周五入住。",
+   "py": "nín hǎo wǒ xiǎng dìng liǎng gè fáng jiān zhōu wǔ rù zhù",
+   "vi": "Xin chào, tôi muốn đặt hai phòng, thứ sáu nhận phòng."
+  },
+  {
+   "zh": "整个酒店一间也没有了？",
+   "py": "zhěng gè jiǔ diàn yì jiān yě méi yǒu le",
+   "vi": "Cả khách sạn không còn phòng nào ạ?"
+  },
+  {
+   "zh": "那好，就定这个吧。价格包括早餐吗？",
+   "py": "nà hǎo jiù dìng zhè gè ba jià gé bāo kuò zǎo cān ma",
+   "vi": "Vậy được, chốt phòng này. Giá có gồm bữa sáng không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "订",
+   "hint": "Bộ lời nói 讠 và 丁: nói trước một tiếng."
+  },
+  {
+   "zh": "厅",
+   "hint": "厂 và 丁."
+  },
+  {
+   "zh": "所",
+   "hint": "Tám nét, bên phải là 斤."
+  }
+ ]
+}

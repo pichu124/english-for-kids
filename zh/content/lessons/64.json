@@ -1,0 +1,465 @@
+{
+ "id": "64",
+ "level": 4,
+ "title": "菜够了，别浪费",
+ "titlePy": "cài gòu le bié làng fèi",
+ "titleVi": "Tụ tập ăn uống",
+ "goal": "Mời bạn ăn, từ chối khéo và không để thừa.",
+ "scene": "Cả nhóm tụ tập ở nhà hàng Trung Quốc.",
+ "cast": {
+  "A": {
+   "name": "Anh Lý",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天聚会人真多，好热闹！这家餐厅的中餐很有名。",
+   "py": "jīn tiān jù huì rén zhēn duō hǎo rè nao zhè jiā cān tīng de zhōng cān hěn yǒu míng",
+   "vi": "Hôm nay tụ tập đông vui thật! Món Trung ở nhà hàng này nổi tiếng lắm."
+  },
+  {
+   "who": "B",
+   "zh": "菜够了吗？点太多会剩下的，别浪费。",
+   "py": "cài gòu le ma diǎn tài duō huì shèng xià de bié làng fèi",
+   "vi": "Đủ món chưa? Gọi nhiều quá là thừa đấy, đừng lãng phí."
+  },
+  {
+   "who": "A",
+   "zh": "还不够，再来一份烤鱼吧。你喝白酒吗？",
+   "py": "hái bú gòu zài lái yí fèn kǎo yú ba nǐ hē bái jiǔ ma",
+   "vi": "Chưa đủ, thêm một suất cá nướng nữa đi. Em uống rượu trắng không?"
+  },
+  {
+   "who": "B",
+   "zh": "不了，我开车来的，给我倒杯果汁吧。",
+   "py": "bù liǎo wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
+   "vi": "Thôi ạ, em lái xe đến, rót cho em cốc nước ép."
+  },
+  {
+   "who": "A",
+   "zh": "好。这里禁止吸烟，我出去一下。",
+   "py": "hǎo zhè lǐ jìn zhǐ xī yān wǒ chū qù yí xià",
+   "vi": "Được. Ở đây cấm hút thuốc, anh ra ngoài một lát."
+  },
+  {
+   "who": "B",
+   "zh": "少吸点儿烟吧！来，大家先干杯！",
+   "py": "shǎo xī diǎn r yān ba lái dà jiā xiān gān bēi",
+   "vi": "Bớt hút thuốc đi anh! Nào, mọi người cạn ly trước đã!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "餐厅",
+   "py": "cān tīng",
+   "hv": "xan sảnh",
+   "vi": "nhà hàng, phòng ăn",
+   "ex": {
+    "zh": "酒店的餐厅在二层。",
+    "py": "jiǔ diàn de cān tīng zài èr céng",
+    "vi": "Nhà hàng của khách sạn ở tầng hai."
+   }
+  },
+  {
+   "zh": "中餐",
+   "py": "zhōng cān",
+   "hv": "trung xan",
+   "vi": "món Trung Quốc",
+   "ex": {
+    "zh": "你会做中餐吗？",
+    "py": "nǐ huì zuò zhōng cān ma",
+    "vi": "Bạn biết nấu món Trung không?"
+   }
+  },
+  {
+   "zh": "快餐",
+   "py": "kuài cān",
+   "hv": "khoái xan",
+   "vi": "đồ ăn nhanh",
+   "ex": {
+    "zh": "常吃快餐对身体不好。",
+    "py": "cháng chī kuài cān duì shēn tǐ bù hǎo",
+    "vi": "Ăn đồ ăn nhanh nhiều không tốt cho sức khoẻ."
+   }
+  },
+  {
+   "zh": "早餐",
+   "py": "zǎo cān",
+   "hv": "tảo xan",
+   "vi": "bữa sáng"
+  },
+  {
+   "zh": "午餐",
+   "py": "wǔ cān",
+   "hv": "ngọ xan",
+   "vi": "bữa trưa"
+  },
+  {
+   "zh": "晚餐",
+   "py": "wǎn cān",
+   "hv": "vãn xan",
+   "vi": "bữa tối"
+  },
+  {
+   "zh": "零食",
+   "py": "líng shí",
+   "hv": "linh thực",
+   "vi": "đồ ăn vặt",
+   "ex": {
+    "zh": "饭前别吃零食。",
+    "py": "fàn qián bié chī líng shí",
+    "vi": "Trước bữa đừng ăn vặt."
+   }
+  },
+  {
+   "zh": "酸奶",
+   "py": "suān nǎi",
+   "hv": "toan nãi",
+   "vi": "sữa chua",
+   "ex": {
+    "zh": "我每天喝一杯酸奶。",
+    "py": "wǒ měi tiān hē yì bēi suān nǎi",
+    "vi": "Ngày nào tôi cũng ăn một hộp sữa chua."
+   }
+  },
+  {
+   "zh": "果汁",
+   "py": "guǒ zhī",
+   "hv": "quả trấp",
+   "vi": "nước ép hoa quả",
+   "ex": {
+    "zh": "来两杯果汁。",
+    "py": "lái liǎng bēi guǒ zhī",
+    "vi": "Cho hai cốc nước ép."
+   }
+  },
+  {
+   "zh": "汽水",
+   "py": "qì shuǐ",
+   "hv": "khí thuỷ",
+   "vi": "nước ngọt có ga",
+   "ex": {
+    "zh": "汽水太甜了。",
+    "py": "qì shuǐ tài tián le",
+    "vi": "Nước ngọt ngọt quá."
+   }
+  },
+  {
+   "zh": "茶叶",
+   "py": "chá yè",
+   "hv": "trà diệp",
+   "vi": "chè khô, trà lá",
+   "ex": {
+    "zh": "这是越南的茶叶。",
+    "py": "zhè shì yuè nán de chá yè",
+    "vi": "Đây là chè Việt Nam."
+   }
+  },
+  {
+   "zh": "白酒",
+   "py": "bái jiǔ",
+   "hv": "bạch tửu",
+   "vi": "rượu trắng",
+   "ex": {
+    "zh": "白酒很辣。",
+    "py": "bái jiǔ hěn là",
+    "vi": "Rượu trắng cay lắm."
+   },
+   "note": "Bẫy: 白酒 là rượu mạnh nấu từ ngũ cốc, không phải vang trắng."
+  },
+  {
+   "zh": "干杯",
+   "py": "gān bēi",
+   "hv": "can bôi",
+   "vi": "cạn ly",
+   "ex": {
+    "zh": "祝大家健康，干杯！",
+    "py": "zhù dà jiā jiàn kāng gān bēi",
+    "vi": "Chúc mọi người mạnh khoẻ, cạn ly!"
+   }
+  },
+  {
+   "zh": "食堂",
+   "py": "shí táng",
+   "hv": "thực đường",
+   "vi": "nhà ăn, căng tin",
+   "ex": {
+    "zh": "学校食堂很便宜。",
+    "py": "xué xiào shí táng hěn pián yi",
+    "vi": "Căng tin trường rất rẻ."
+   }
+  },
+  {
+   "zh": "烟",
+   "py": "yān",
+   "hv": "yên",
+   "vi": "thuốc lá; khói",
+   "ex": {
+    "zh": "他不吸烟。",
+    "py": "tā bù xī yān",
+    "vi": "Anh ấy không hút thuốc."
+   }
+  },
+  {
+   "zh": "吸",
+   "py": "xī",
+   "hv": "hấp",
+   "vi": "hút, hít",
+   "ex": {
+    "zh": "这里不能吸烟。",
+    "py": "zhè lǐ bù néng xī yān",
+    "vi": "Ở đây không được hút thuốc."
+   }
+  },
+  {
+   "zh": "禁止",
+   "py": "jìn zhǐ",
+   "hv": "cấm chỉ",
+   "vi": "cấm",
+   "ex": {
+    "zh": "图书馆里禁止吃东西。",
+    "py": "tú shū guǎn lǐ jìn zhǐ chī dōng xi",
+    "vi": "Trong thư viện cấm ăn."
+   }
+  },
+  {
+   "zh": "倒",
+   "py": "dào",
+   "hv": "đảo",
+   "vi": "rót, đổ; ngược",
+   "ex": {
+    "zh": "请帮我倒杯水。",
+    "py": "qǐng bāng wǒ dào bēi shuǐ",
+    "vi": "Rót giúp tôi cốc nước."
+   }
+  },
+  {
+   "zh": "份",
+   "py": "fèn",
+   "hv": "phần",
+   "vi": "suất, phần, bản",
+   "ex": {
+    "zh": "我要一份饺子。",
+    "py": "wǒ yào yí fèn jiǎo zi",
+    "vi": "Cho tôi một suất sủi cảo."
+   }
+  },
+  {
+   "zh": "空",
+   "py": "kōng",
+   "hv": "không",
+   "vi": "trống, rỗng",
+   "ex": {
+    "zh": "杯子空了。",
+    "py": "bēi zi kōng le",
+    "vi": "Cốc hết rồi."
+   }
+  },
+  {
+   "zh": "剩",
+   "py": "shèng",
+   "hv": "thặng",
+   "vi": "còn thừa",
+   "ex": {
+    "zh": "还剩三个包子。",
+    "py": "hái shèng sān gè bāo zi",
+    "vi": "Còn thừa ba cái bánh bao."
+   }
+  },
+  {
+   "zh": "浪费",
+   "py": "làng fèi",
+   "hv": "lãng phí",
+   "vi": "lãng phí",
+   "ex": {
+    "zh": "别浪费时间。",
+    "py": "bié làng fèi shí jiān",
+    "vi": "Đừng lãng phí thời gian."
+   }
+  },
+  {
+   "zh": "够",
+   "py": "gòu",
+   "hv": "cấu",
+   "vi": "đủ",
+   "ex": {
+    "zh": "钱够了吗？",
+    "py": "qián gòu le ma",
+    "vi": "Đủ tiền chưa?"
+   }
+  },
+  {
+   "zh": "不够",
+   "py": "bú gòu",
+   "hv": "bất cấu",
+   "vi": "không đủ",
+   "ex": {
+    "zh": "时间不够了。",
+    "py": "shí jiān bú gòu le",
+    "vi": "Không đủ thời gian nữa."
+   }
+  },
+  {
+   "zh": "聚",
+   "py": "jù",
+   "hv": "tụ",
+   "vi": "tụ họp",
+   "ex": {
+    "zh": "周末咱们聚一聚。",
+    "py": "zhōu mò zán men jù yí jù",
+    "vi": "Cuối tuần mình tụ tập nhé."
+   }
+  },
+  {
+   "zh": "聚会",
+   "py": "jù huì",
+   "hv": "tụ hội",
+   "vi": "buổi gặp mặt, tụ tập",
+   "ex": {
+    "zh": "明天有一个同学聚会。",
+    "py": "míng tiān yǒu yí gè tóng xué jù huì",
+    "vi": "Mai có buổi họp lớp."
+   }
+  },
+  {
+   "zh": "热闹",
+   "py": "rè nao",
+   "hv": "nhiệt náo",
+   "vi": "đông vui, náo nhiệt",
+   "ex": {
+    "zh": "过年的时候很热闹。",
+    "py": "guò nián de shí hou hěn rè nao",
+    "vi": "Dịp Tết rất đông vui."
+   }
+  },
+  {
+   "zh": "祝",
+   "py": "zhù",
+   "hv": "chúc",
+   "vi": "chúc",
+   "ex": {
+    "zh": "祝你生日快乐！",
+    "py": "zhù nǐ shēng rì kuài lè",
+    "vi": "Chúc bạn sinh nhật vui vẻ!"
+   }
+  }
+ ],
+ "grammar": {
+  "title": "够, 剩下, và 不了 để từ chối khéo",
+  "body": [
+   "**够 + động từ / 了**: đủ. 够吃了 = đủ ăn rồi, 不够用 = không đủ dùng. **剩下** = còn lại, thừa lại.",
+   "Được mời mà không nhận, nói **不了** kèm lý do, nghe mềm hơn 不要: 不了，我开车来的."
+  ],
+  "examples": [
+   {
+    "zh": "这些菜够吃了。",
+    "py": "zhè xiē cài gòu chī le",
+    "vi": "Chỗ món này đủ ăn rồi."
+   },
+   {
+    "zh": "只剩下五分钟了。",
+    "py": "zhǐ shèng xià wǔ fēn zhōng le",
+    "vi": "Chỉ còn lại năm phút."
+   },
+   {
+    "zh": "不了，我还要开车。",
+    "py": "bù liǎo wǒ hái yào kāi chē",
+    "vi": "Thôi, tôi còn phải lái xe."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "三个包子___吃吗？",
+    "options": [
+     "够",
+     "剩",
+     "倒"
+    ],
+    "answer": "够",
+    "vi": "Ba cái bánh bao có đủ ăn không?"
+   },
+   {
+    "q": "菜没吃完，___了很多。",
+    "options": [
+     "剩",
+     "够",
+     "聚"
+    ],
+    "answer": "剩",
+    "vi": "Món ăn không hết, thừa nhiều."
+   },
+   {
+    "q": "Được mời rượu, câu nào từ chối nhẹ nhàng?",
+    "options": [
+     "不了，我开车来的",
+     "我不喜欢你",
+     "倒满吧"
+    ],
+    "answer": "不了，我开车来的",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "请",
+    "给",
+    "我",
+    "倒",
+    "一",
+    "杯",
+    "果汁"
+   ],
+   "end": "。",
+   "vi": "Rót cho tôi một cốc nước ép."
+  },
+  {
+   "parts": [
+    "别",
+    "浪费",
+    "时间",
+    "和",
+    "钱"
+   ],
+   "end": "。",
+   "vi": "Đừng lãng phí thời gian và tiền.",
+   "alt": [
+    "别浪费钱和时间"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "菜够了吗？点太多会剩下的，别浪费。",
+   "py": "cài gòu le ma diǎn tài duō huì shèng xià de bié làng fèi",
+   "vi": "Đủ món chưa? Gọi nhiều quá là thừa đấy, đừng lãng phí."
+  },
+  {
+   "zh": "不了，我开车来的，给我倒杯果汁吧。",
+   "py": "bù liǎo wǒ kāi chē lái de gěi wǒ dào bēi guǒ zhī ba",
+   "vi": "Thôi ạ, em lái xe đến, rót cho em cốc nước ép."
+  },
+  {
+   "zh": "少吸点儿烟吧！来，大家先干杯！",
+   "py": "shǎo xī diǎn r yān ba lái dà jiā xiān gān bēi",
+   "vi": "Bớt hút thuốc đi anh! Nào, mọi người cạn ly trước đã!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "份",
+   "hint": "Bộ người 亻 và 分: chia mỗi người một phần."
+  },
+  {
+   "zh": "空",
+   "hint": "Mũ 穴 và 工."
+  }
+ ]
+}

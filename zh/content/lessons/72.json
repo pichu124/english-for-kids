@@ -1,0 +1,515 @@
+{
+ "id": "72",
+ "level": 4,
+ "title": "少用一个塑料袋",
+ "titlePy": "shǎo yòng yí gè sù liào dài",
+ "titleVi": "Bảo vệ môi trường",
+ "goal": "Nói về ô nhiễm, rác thải và việc mình làm được.",
+ "scene": "Lan và Vương Minh nhặt rác bên bờ sông.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你看，河边有这么多塑料垃圾，污染太严重了！",
+   "py": "nǐ kàn hé biān yǒu zhè me duō sù liào lā jī wū rǎn tài yán zhòng le",
+   "vi": "Cậu nhìn này, bờ sông nhiều rác nhựa thế, ô nhiễm nặng quá!"
+  },
+  {
+   "who": "B",
+   "zh": "是啊，很多人随便扔东西，鱼都死了。",
+   "py": "shì a hěn duō rén suí biàn rēng dōng xi yú dōu sǐ le",
+   "vi": "Ừ, nhiều người vứt đồ bừa bãi, cá chết hết."
+  },
+  {
+   "who": "A",
+   "zh": "保护环境是每个人的责任。",
+   "py": "bǎo hù huán jìng shì měi gè rén de zé rèn",
+   "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
+  },
+  {
+   "who": "B",
+   "zh": "我现在自己带杯子，这样可以减少垃圾。",
+   "py": "wǒ xiàn zài zì jǐ dài bēi zi zhè yàng kě yǐ jiǎn shǎo lā jī",
+   "vi": "Giờ tôi tự mang cốc, thế là giảm được rác."
+  },
+  {
+   "who": "A",
+   "zh": "好办法！节约用水、少开车也很环保。",
+   "py": "hǎo bàn fǎ jié yuē yòng shuǐ shǎo kāi chē yě hěn huán bǎo",
+   "vi": "Cách hay! Tiết kiệm nước, ít lái xe cũng rất tốt cho môi trường."
+  },
+  {
+   "who": "B",
+   "zh": "如果全社会都这样做，就会使空气更干净，人也更健康。",
+   "py": "rú guǒ quán shè huì dōu zhè yàng zuò jiù huì shǐ kōng qì gèng gān jìng rén yě gèng jiàn kāng",
+   "vi": "Nếu cả xã hội đều làm vậy, không khí sẽ sạch hơn, con người cũng khoẻ hơn."
+  },
+  {
+   "who": "A",
+   "zh": "因此，从今天起，咱们把垃圾扔进垃圾桶吧！",
+   "py": "yīn cǐ cóng jīn tiān qǐ zán men bǎ lā jī rēng jìn lā jī tǒng ba",
+   "vi": "Vì thế, từ hôm nay, mình bỏ rác vào thùng nhé!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "环保",
+   "py": "huán bǎo",
+   "hv": "hoàn bảo",
+   "vi": "bảo vệ môi trường",
+   "ex": {
+    "zh": "骑自行车很环保。",
+    "py": "qí zì xíng chē hěn huán bǎo",
+    "vi": "Đi xe đạp rất tốt cho môi trường."
+   }
+  },
+  {
+   "zh": "保护",
+   "py": "bǎo hù",
+   "hv": "bảo hộ",
+   "vi": "bảo vệ",
+   "ex": {
+    "zh": "我们要保护动物。",
+    "py": "wǒ men yào bǎo hù dòng wù",
+    "vi": "Chúng ta phải bảo vệ động vật."
+   }
+  },
+  {
+   "zh": "污染",
+   "py": "wū rǎn",
+   "hv": "ô nhiễm",
+   "vi": "ô nhiễm",
+   "ex": {
+    "zh": "河水被污染了。",
+    "py": "hé shuǐ bèi wū rǎn le",
+    "vi": "Nước sông bị ô nhiễm rồi."
+   }
+  },
+  {
+   "zh": "塑料",
+   "py": "sù liào",
+   "hv": "tố liệu",
+   "vi": "nhựa",
+   "ex": {
+    "zh": "这是塑料的，不是纸的。",
+    "py": "zhè shì sù liào de bú shì zhǐ de",
+    "vi": "Cái này bằng nhựa, không phải giấy."
+   }
+  },
+  {
+   "zh": "垃圾",
+   "py": "lā jī",
+   "hv": "lạp cấp",
+   "vi": "rác",
+   "ex": {
+    "zh": "别忘了倒垃圾。",
+    "py": "bié wàng le dào lā jī",
+    "vi": "Đừng quên đổ rác."
+   }
+  },
+  {
+   "zh": "桶",
+   "py": "tǒng",
+   "hv": "dũng",
+   "vi": "thùng, xô",
+   "ex": {
+    "zh": "桶里还有水吗？",
+    "py": "tǒng lǐ hái yǒu shuǐ ma",
+    "vi": "Trong xô còn nước không?"
+   }
+  },
+  {
+   "zh": "扔",
+   "py": "rēng",
+   "hv": "nhưng",
+   "vi": "vứt, ném",
+   "ex": {
+    "zh": "别把垃圾扔在地上。",
+    "py": "bié bǎ lā jī rēng zài dì shàng",
+    "vi": "Đừng vứt rác xuống đất."
+   }
+  },
+  {
+   "zh": "随便",
+   "py": "suí biàn",
+   "hv": "tuỳ tiện",
+   "vi": "tuỳ ý; bừa bãi",
+   "ex": {
+    "zh": "你随便坐。",
+    "py": "nǐ suí biàn zuò",
+    "vi": "Bạn cứ ngồi tự nhiên."
+   },
+   "note": "\"Ăn gì?\" \"随便\" = gì cũng được."
+  },
+  {
+   "zh": "节约",
+   "py": "jié yuē",
+   "hv": "tiết ước",
+   "vi": "tiết kiệm",
+   "ex": {
+    "zh": "请节约用水。",
+    "py": "qǐng jié yuē yòng shuǐ",
+    "vi": "Hãy tiết kiệm nước."
+   }
+  },
+  {
+   "zh": "减少",
+   "py": "jiǎn shǎo",
+   "hv": "giảm thiểu",
+   "vi": "giảm bớt",
+   "ex": {
+    "zh": "今年的客人减少了。",
+    "py": "jīn nián de kè rén jiǎn shǎo le",
+    "vi": "Năm nay khách giảm đi."
+   }
+  },
+  {
+   "zh": "减",
+   "py": "jiǎn",
+   "hv": "giảm",
+   "vi": "bớt, trừ",
+   "ex": {
+    "zh": "十减三等于七。",
+    "py": "shí jiǎn sān děng yú qī",
+    "vi": "Mười trừ ba bằng bảy."
+   }
+  },
+  {
+   "zh": "减轻",
+   "py": "jiǎn qīng",
+   "hv": "giảm khinh",
+   "vi": "làm nhẹ bớt",
+   "ex": {
+    "zh": "听音乐可以减轻压力。",
+    "py": "tīng yīn yuè kě yǐ jiǎn qīng yā lì",
+    "vi": "Nghe nhạc giúp giảm áp lực."
+   }
+  },
+  {
+   "zh": "轻",
+   "py": "qīng",
+   "hv": "khinh",
+   "vi": "nhẹ",
+   "ex": {
+    "zh": "这个箱子很轻。",
+    "py": "zhè gè xiāng zi hěn qīng",
+    "vi": "Cái thùng này rất nhẹ."
+   }
+  },
+  {
+   "zh": "严重",
+   "py": "yán zhòng",
+   "hv": "nghiêm trọng",
+   "vi": "nghiêm trọng",
+   "ex": {
+    "zh": "他病得很严重。",
+    "py": "tā bìng de hěn yán zhòng",
+    "vi": "Anh ấy ốm nặng."
+   }
+  },
+  {
+   "zh": "空气",
+   "py": "kōng qì",
+   "hv": "không khí",
+   "vi": "không khí",
+   "ex": {
+    "zh": "山上的空气很好。",
+    "py": "shān shàng de kōng qì hěn hǎo",
+    "vi": "Không khí trên núi rất tốt."
+   }
+  },
+  {
+   "zh": "气",
+   "py": "qì",
+   "hv": "khí",
+   "vi": "hơi, khí; giận",
+   "ex": {
+    "zh": "别气了！",
+    "py": "bié qì le",
+    "vi": "Đừng giận nữa!"
+   }
+  },
+  {
+   "zh": "引起",
+   "py": "yǐn qǐ",
+   "hv": "dẫn khởi",
+   "vi": "gây ra",
+   "ex": {
+    "zh": "感冒会引起发烧。",
+    "py": "gǎn mào huì yǐn qǐ fā shāo",
+    "vi": "Cảm có thể gây sốt."
+   }
+  },
+  {
+   "zh": "使",
+   "py": "shǐ",
+   "hv": "sử",
+   "vi": "khiến cho",
+   "ex": {
+    "zh": "这个消息使大家很高兴。",
+    "py": "zhè gè xiāo xi shǐ dà jiā hěn gāo xìng",
+    "vi": "Tin này khiến mọi người rất vui."
+   }
+  },
+  {
+   "zh": "使用",
+   "py": "shǐ yòng",
+   "hv": "sử dụng",
+   "vi": "sử dụng",
+   "ex": {
+    "zh": "请不要使用手机。",
+    "py": "qǐng bú yào shǐ yòng shǒu jī",
+    "vi": "Xin đừng dùng điện thoại."
+   }
+  },
+  {
+   "zh": "责任",
+   "py": "zé rèn",
+   "hv": "trách nhiệm",
+   "vi": "trách nhiệm",
+   "ex": {
+    "zh": "这是我的责任。",
+    "py": "zhè shì wǒ de zé rèn",
+    "vi": "Đây là trách nhiệm của tôi."
+   }
+  },
+  {
+   "zh": "因此",
+   "py": "yīn cǐ",
+   "hv": "nhân thử",
+   "vi": "vì thế",
+   "ex": {
+    "zh": "他病了，因此没来。",
+    "py": "tā bìng le yīn cǐ méi lái",
+    "vi": "Anh ấy ốm, vì thế không đến."
+   }
+  },
+  {
+   "zh": "社会",
+   "py": "shè huì",
+   "hv": "xã hội",
+   "vi": "xã hội",
+   "ex": {
+    "zh": "社会在变化。",
+    "py": "shè huì zài biàn huà",
+    "vi": "Xã hội đang thay đổi."
+   }
+  },
+  {
+   "zh": "火",
+   "py": "huǒ",
+   "hv": "hoả",
+   "vi": "lửa; nổi, hot",
+   "ex": {
+    "zh": "小心火！",
+    "py": "xiǎo xīn huǒ",
+    "vi": "Cẩn thận lửa!"
+   }
+  },
+  {
+   "zh": "着火",
+   "py": "zháo huǒ",
+   "hv": "trước hoả",
+   "vi": "cháy (sự cố)",
+   "ex": {
+    "zh": "森林着火了！",
+    "py": "sēn lín zháo huǒ le",
+    "vi": "Cháy rừng rồi!"
+   },
+   "note": "Ở từ này 着 đọc zháo, không đọc zhe."
+  },
+  {
+   "zh": "老虎",
+   "py": "lǎo hǔ",
+   "hv": "lão hổ",
+   "vi": "con hổ",
+   "ex": {
+    "zh": "动物园里有两只老虎。",
+    "py": "dòng wù yuán lǐ yǒu liǎng zhī lǎo hǔ",
+    "vi": "Sở thú có hai con hổ."
+   }
+  },
+  {
+   "zh": "熊",
+   "py": "xióng",
+   "hv": "hùng",
+   "vi": "con gấu",
+   "ex": {
+    "zh": "熊冬天睡觉。",
+    "py": "xióng dōng tiān shuì jiào",
+    "vi": "Gấu ngủ đông."
+   }
+  },
+  {
+   "zh": "死",
+   "py": "sǐ",
+   "hv": "tử",
+   "vi": "chết",
+   "ex": {
+    "zh": "这棵树死了。",
+    "py": "zhè kē shù sǐ le",
+    "vi": "Cái cây này chết rồi."
+   }
+  },
+  {
+   "zh": "全",
+   "py": "quán",
+   "hv": "toàn",
+   "vi": "toàn bộ, cả",
+   "ex": {
+    "zh": "全家都去旅行了。",
+    "py": "quán jiā dōu qù lǚ xíng le",
+    "vi": "Cả nhà đi du lịch rồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "等于",
+   "py": "děng yú",
+   "hv": "đẳng vu",
+   "vi": "bằng"
+  },
+  {
+   "zh": "袋",
+   "py": "dài",
+   "hv": "đại",
+   "vi": "túi"
+  },
+  {
+   "zh": "消息",
+   "py": "xiāo xi",
+   "hv": "tiêu tức",
+   "vi": "tin tức"
+  },
+  {
+   "zh": "感动",
+   "py": "gǎn dòng",
+   "hv": "cảm động",
+   "vi": "cảm động"
+  }
+ ],
+ "grammar": {
+  "title": "使 và 因此",
+  "body": [
+   "**A 使 B + động từ / tính từ** = A khiến B…: 运动使人健康. Văn viết hơn 让.",
+   "**因此** = vì thế, đứng đầu vế kết quả, trang trọng hơn 所以. Không ghép 因为…因此 trong câu nói thường ngày."
+  ],
+  "examples": [
+   {
+    "zh": "音乐使人快乐。",
+    "py": "yīn yuè shǐ rén kuài lè",
+    "vi": "Âm nhạc khiến con người vui."
+   },
+   {
+    "zh": "那儿污染很严重，因此没有鱼了。",
+    "py": "nà r wū rǎn hěn yán zhòng yīn cǐ méi yǒu yú le",
+    "vi": "Ở đó ô nhiễm nặng, vì thế không còn cá."
+   },
+   {
+    "zh": "水是大家的，请节约使用。",
+    "py": "shuǐ shì dà jiā de qǐng jié yuē shǐ yòng",
+    "vi": "Nước là của chung, hãy dùng tiết kiệm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他的话___我很感动。",
+    "options": [
+     "使",
+     "被",
+     "把"
+    ],
+    "answer": "使",
+    "vi": "Lời anh ấy khiến tôi rất cảm động."
+   },
+   {
+    "q": "昨天下大雪，___学校放假了。",
+    "options": [
+     "因此",
+     "虽然",
+     "如果"
+    ],
+    "answer": "因此",
+    "vi": "Hôm qua tuyết lớn, vì thế trường nghỉ."
+   },
+   {
+    "q": "Việc nào 环保?",
+    "options": [
+     "自己带杯子",
+     "随便扔垃圾",
+     "多用塑料"
+    ],
+    "answer": "自己带杯子",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "个",
+    "消息",
+    "使",
+    "大家",
+    "很",
+    "高兴"
+   ],
+   "end": "。",
+   "vi": "Tin này khiến mọi người rất vui."
+  },
+  {
+   "parts": [
+    "请",
+    "不",
+    "要",
+    "随便",
+    "扔",
+    "垃圾"
+   ],
+   "end": "。",
+   "vi": "Xin đừng vứt rác bừa bãi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "保护环境是每个人的责任。",
+   "py": "bǎo hù huán jìng shì měi gè rén de zé rèn",
+   "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
+  },
+  {
+   "zh": "我现在自己带杯子，这样可以减少垃圾。",
+   "py": "wǒ xiàn zài zì jǐ dài bēi zi zhè yàng kě yǐ jiǎn shǎo lā jī",
+   "vi": "Giờ tôi tự mang cốc, thế là giảm được rác."
+  },
+  {
+   "zh": "好办法！节约用水、少开车也很环保。",
+   "py": "hǎo bàn fǎ jié yuē yòng shuǐ shǎo kāi chē yě hěn huán bǎo",
+   "vi": "Cách hay! Tiết kiệm nước, ít lái xe cũng rất tốt cho môi trường."
+  }
+ ],
+ "write": [
+  {
+   "zh": "火",
+   "hint": "Bốn nét, hai chấm viết trước."
+  },
+  {
+   "zh": "全",
+   "hint": "人 trên 王."
+  },
+  {
+   "zh": "死",
+   "hint": "Sáu nét, bên phải là 匕."
+  }
+ ]
+}

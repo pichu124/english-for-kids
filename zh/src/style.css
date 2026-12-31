@@ -233,3 +233,18 @@ legend { font-weight: 700; padding: 0; }
 .key { flex: 1 1 0; max-width: 50px; height: 50px; padding: 0; border: 0; border-radius: 8px; background: var(--sheet); font-size: 1.25rem; box-shadow: 0 1px 0 var(--line); }
 .key.wide { max-width: 70px; flex-grow: 1.5; display: grid; place-items: center; }
 .key:active { background: #d5e4df; }
+
+/* natural-speed listening, mock tests */
+.talkbox { display: grid; justify-items: center; gap: 6px; margin: 8px 0 14px; }
+.talk { display: inline-flex; align-items: center; gap: 10px; min-height: 64px; padding: 10px 26px; border: 0; border-radius: 32px; background: var(--accent); color: var(--on); font-weight: 650; }
+.talk.live { background: var(--t1); }
+.talkbox .who { min-height: 1.5em; color: var(--soft); }
+.opt[aria-pressed='true'] { border-color: var(--accent); background: #d5e4df; }
+.passage { width: 100%; max-height: 42vh; overflow-y: auto; display: grid; gap: 6px; padding: 14px; border-radius: 12px; background: var(--sheet); text-align: left; font-size: 1.25rem; }
+.passage .small { font-size: .95rem; }
+.marks li { display: grid; grid-template-columns: 4em 1fr 3.5em; align-items: center; gap: 12px; padding: 8px 0; }
+.meter { height: 10px; border-radius: 5px; background: linear-gradient(var(--accent), var(--accent)) 0 / calc(var(--p) * 100%) 100% no-repeat var(--line); }
+.wrongs li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.wrongs p:has(.ibtn) { display: flex; align-items: center; }
+.slots + .bank { margin-top: 14px; }
+.list + .small { margin-top: 14px; }

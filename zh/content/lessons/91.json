@@ -1,0 +1,344 @@
+{
+ "id": "91",
+ "level": 4,
+ "title": "周末有什么活动？",
+ "titlePy": "zhōu mò yǒu shén me huó dòng",
+ "titleVi": "Tổ chức sự kiện",
+ "goal": "Rủ tham gia hội nhóm, sắp xếp thứ tự và chỗ đứng.",
+ "scene": "Tiểu Mỹ mời Vương Minh vào nhóm chạy bộ.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我们跑步小组周末要举办活动，你想加入吗？",
+   "py": "wǒ men pǎo bù xiǎo zǔ zhōu mò yào jǔ bàn huó dòng nǐ xiǎng jiā rù ma",
+   "vi": "Nhóm chạy bộ bọn mình cuối tuần tổ chức hoạt động, cậu muốn tham gia không?"
+  },
+  {
+   "who": "B",
+   "zh": "想啊！需要先成为会员吗？",
+   "py": "xiǎng a xū yào xiān chéng wéi huì yuán ma",
+   "vi": "Có chứ! Có phải làm hội viên trước không?"
+  },
+  {
+   "who": "A",
+   "zh": "不用。活动八点在公园举行，我们提供水和早餐。",
+   "py": "bú yòng huó dòng bā diǎn zài gōng yuán jǔ xíng wǒ men tí gōng shuǐ hé zǎo cān",
+   "vi": "Không cần. Hoạt động diễn ra tám giờ ở công viên, bọn mình có nước và bữa sáng."
+  },
+  {
+   "who": "B",
+   "zh": "到时候怎么安排？",
+   "py": "dào shí hou zěn me ān pái",
+   "vi": "Lúc đó sắp xếp thế nào?"
+  },
+  {
+   "who": "A",
+   "zh": "先排队拿号码，再按顺序出发，五个人一组。",
+   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ gè rén yì zǔ",
+   "vi": "Xếp hàng lấy số trước, rồi xuất phát theo thứ tự, năm người một nhóm."
+  },
+  {
+   "who": "B",
+   "zh": "好，希望一切顺利，别下雨！",
+   "py": "hǎo xī wàng yí qiè shùn lì bié xià yǔ",
+   "vi": "Được, mong mọi việc suôn sẻ, đừng mưa!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "活动",
+   "py": "huó dòng",
+   "hv": "hoạt động",
+   "vi": "hoạt động; vận động",
+   "ex": {
+    "zh": "学校有很多活动。",
+    "py": "xué xiào yǒu hěn duō huó dòng",
+    "vi": "Trường có nhiều hoạt động."
+   }
+  },
+  {
+   "zh": "活",
+   "py": "huó",
+   "hv": "hoạt",
+   "vi": "sống; việc (干活儿)",
+   "ex": {
+    "zh": "这条鱼还活着。",
+    "py": "zhè tiáo yú hái huó zhe",
+    "vi": "Con cá này vẫn còn sống."
+   }
+  },
+  {
+   "zh": "举办",
+   "py": "jǔ bàn",
+   "hv": "cử biện",
+   "vi": "tổ chức",
+   "ex": {
+    "zh": "我们公司要举办晚会。",
+    "py": "wǒ men gōng sī yào jǔ bàn wǎn huì",
+    "vi": "Công ty chúng tôi sắp tổ chức dạ hội."
+   }
+  },
+  {
+   "zh": "举行",
+   "py": "jǔ xíng",
+   "hv": "cử hành",
+   "vi": "diễn ra, tổ chức",
+   "ex": {
+    "zh": "婚礼在酒店举行。",
+    "py": "hūn lǐ zài jiǔ diàn jǔ xíng",
+    "vi": "Đám cưới diễn ra ở khách sạn."
+   }
+  },
+  {
+   "zh": "进行",
+   "py": "jìn xíng",
+   "hv": "tiến hành",
+   "vi": "tiến hành",
+   "ex": {
+    "zh": "比赛正在进行。",
+    "py": "bǐ sài zhèng zài jìn xíng",
+    "vi": "Trận đấu đang diễn ra."
+   }
+  },
+  {
+   "zh": "加入",
+   "py": "jiā rù",
+   "hv": "gia nhập",
+   "vi": "gia nhập, tham gia",
+   "ex": {
+    "zh": "欢迎你加入我们！",
+    "py": "huān yíng nǐ jiā rù wǒ men",
+    "vi": "Chào mừng bạn gia nhập với chúng tôi!"
+   }
+  },
+  {
+   "zh": "会员",
+   "py": "huì yuán",
+   "hv": "hội viên",
+   "vi": "hội viên",
+   "ex": {
+    "zh": "会员可以打八折。",
+    "py": "huì yuán kě yǐ dǎ bā zhé",
+    "vi": "Hội viên được giảm hai mươi phần trăm."
+   }
+  },
+  {
+   "zh": "小组",
+   "py": "xiǎo zǔ",
+   "hv": "tiểu tổ",
+   "vi": "nhóm",
+   "ex": {
+    "zh": "老师把我们分成三个小组。",
+    "py": "lǎo shī bǎ wǒ men fēn chéng sān gè xiǎo zǔ",
+    "vi": "Thầy chia chúng tôi thành ba nhóm."
+   }
+  },
+  {
+   "zh": "组",
+   "py": "zǔ",
+   "hv": "tổ",
+   "vi": "nhóm, tổ",
+   "ex": {
+    "zh": "你在哪一组？",
+    "py": "nǐ zài nǎ yì zǔ",
+    "vi": "Bạn ở nhóm nào?"
+   }
+  },
+  {
+   "zh": "排队",
+   "py": "pái duì",
+   "hv": "bài đội",
+   "vi": "xếp hàng",
+   "ex": {
+    "zh": "请大家排队上车。",
+    "py": "qǐng dà jiā pái duì shàng chē",
+    "vi": "Mời mọi người xếp hàng lên xe."
+   }
+  },
+  {
+   "zh": "列",
+   "py": "liè",
+   "hv": "liệt",
+   "vi": "hàng, đoàn (tàu); liệt kê",
+   "ex": {
+    "zh": "一列火车开过来了。",
+    "py": "yí liè huǒ chē kāi guò lái le",
+    "vi": "Một đoàn tàu chạy tới."
+   }
+  },
+  {
+   "zh": "顺序",
+   "py": "shùn xù",
+   "hv": "thuận tự",
+   "vi": "thứ tự",
+   "ex": {
+    "zh": "请按顺序上车。",
+    "py": "qǐng àn shùn xù shàng chē",
+    "vi": "Xin lên xe theo thứ tự."
+   }
+  },
+  {
+   "zh": "顺利",
+   "py": "shùn lì",
+   "hv": "thuận lợi",
+   "vi": "suôn sẻ",
+   "ex": {
+    "zh": "祝你工作顺利！",
+    "py": "zhù nǐ gōng zuò shùn lì",
+    "vi": "Chúc bạn công việc suôn sẻ!"
+   }
+  },
+  {
+   "zh": "提供",
+   "py": "tí gōng",
+   "hv": "đề cung",
+   "vi": "cung cấp",
+   "ex": {
+    "zh": "酒店提供免费早餐。",
+    "py": "jiǔ diàn tí gōng miǎn fèi zǎo cān",
+    "vi": "Khách sạn có bữa sáng miễn phí."
+   }
+  },
+  {
+   "zh": "按",
+   "py": "àn",
+   "hv": "án",
+   "vi": "theo; ấn",
+   "ex": {
+    "zh": "请按这里。",
+    "py": "qǐng àn zhè lǐ",
+    "vi": "Xin ấn vào đây."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "婚礼",
+   "py": "hūn lǐ",
+   "hv": "hôn lễ",
+   "vi": "đám cưới"
+  }
+ ],
+ "grammar": {
+  "title": "举办, 举行, 进行 và 按 + tiêu chuẩn",
+  "body": [
+   "**Ai + 举办 + sự kiện** (nhấn bên đứng ra lo). **Sự kiện + 在… + 举行** (nhấn thời gian, nơi chốn). **进行** = đang diễn ra, hoặc 进行 + 讨论 / 调查.",
+   "**按 + thứ tự / quy định + động từ**: **按**顺序上车, **按**时间安排."
+  ],
+  "examples": [
+   {
+    "zh": "学校举办了一次比赛。",
+    "py": "xué xiào jǔ bàn le yí cì bǐ sài",
+    "vi": "Trường tổ chức một cuộc thi."
+   },
+   {
+    "zh": "比赛在操场举行。",
+    "py": "bǐ sài zài cāo chǎng jǔ xíng",
+    "vi": "Cuộc thi diễn ra ở sân trường."
+   },
+   {
+    "zh": "我们按顺序回答问题。",
+    "py": "wǒ men àn shùn xù huí dá wèn tí",
+    "vi": "Chúng tôi trả lời theo thứ tự."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "晚会将在明天晚上___。",
+    "options": [
+     "举行",
+     "举例",
+     "举手"
+    ],
+    "answer": "举行",
+    "vi": "Dạ hội sẽ diễn ra tối mai."
+   },
+   {
+    "q": "请___顺序排队。",
+    "options": [
+     "按",
+     "把",
+     "由"
+    ],
+    "answer": "按",
+    "vi": "Xin xếp hàng theo thứ tự."
+   },
+   {
+    "q": "祝你面试___！",
+    "options": [
+     "顺利",
+     "顺序",
+     "顺便"
+    ],
+    "answer": "顺利",
+    "vi": "Chúc bạn phỏng vấn suôn sẻ!"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "会议",
+    "在",
+    "三",
+    "层",
+    "举行"
+   ],
+   "end": "。",
+   "vi": "Cuộc họp diễn ra ở tầng ba."
+  },
+  {
+   "parts": [
+    "请",
+    "大家",
+    "按",
+    "顺序",
+    "上",
+    "车"
+   ],
+   "end": "。",
+   "vi": "Mời mọi người lên xe theo thứ tự."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我们跑步小组周末要举办活动，你想加入吗？",
+   "py": "wǒ men pǎo bù xiǎo zǔ zhōu mò yào jǔ bàn huó dòng nǐ xiǎng jiā rù ma",
+   "vi": "Nhóm chạy bộ bọn mình cuối tuần tổ chức hoạt động, cậu muốn tham gia không?"
+  },
+  {
+   "zh": "不用。活动八点在公园举行，我们提供水和早餐。",
+   "py": "bú yòng huó dòng bā diǎn zài gōng yuán jǔ xíng wǒ men tí gōng shuǐ hé zǎo cān",
+   "vi": "Không cần. Hoạt động diễn ra tám giờ ở công viên, bọn mình có nước và bữa sáng."
+  },
+  {
+   "zh": "先排队拿号码，再按顺序出发，五个人一组。",
+   "py": "xiān pái duì ná hào mǎ zài àn shùn xù chū fā wǔ gè rén yì zǔ",
+   "vi": "Xếp hàng lấy số trước, rồi xuất phát theo thứ tự, năm người một nhóm."
+  }
+ ],
+ "write": [
+  {
+   "zh": "组",
+   "hint": "Bộ tơ 纟 và 且."
+  },
+  {
+   "zh": "列",
+   "hint": "Sáu nét, bên phải là 刂."
+  },
+  {
+   "zh": "活",
+   "hint": "Bộ nước 氵 và 舌."
+  }
+ ]
+}

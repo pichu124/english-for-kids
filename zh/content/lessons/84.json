@@ -1,0 +1,509 @@
+{
+ "id": "84",
+ "level": 4,
+ "title": "这篇文章是谁写的？",
+ "titlePy": "zhè piān wén zhāng shì shéi xiě de",
+ "titleVi": "Sách báo",
+ "goal": "Nói về tác giả, bài viết, và giới thiệu một quyển sách.",
+ "scene": "Lan và Vương Minh ở hiệu sách.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这本小说的作者很年轻，写得真好。",
+   "py": "zhè běn xiǎo shuō de zuò zhě hěn nián qīng xiě de zhēn hǎo",
+   "vi": "Tác giả quyển tiểu thuyết này trẻ lắm, viết hay thật."
+  },
+  {
+   "who": "B",
+   "zh": "我也读过她的作品，给我留下了很深的印象。",
+   "py": "wǒ yě dú guo tā de zuò pǐn gěi wǒ liú xià le hěn shēn de yìn xiàng",
+   "vi": "Tôi cũng đọc tác phẩm của cô ấy rồi, ấn tượng rất sâu."
+  },
+  {
+   "who": "A",
+   "zh": "她原来是记者，由于喜欢写作，才成为作家。",
+   "py": "tā yuán lái shì jì zhě yóu yú xǐ huan xiě zuò cái chéng wéi zuò jiā",
+   "vi": "Cô ấy vốn là phóng viên, vì thích viết nên mới thành nhà văn."
+  },
+  {
+   "who": "B",
+   "zh": "难怪文字这么简单，读者都看得懂。",
+   "py": "nán guài wén zì zhè me jiǎn dān dú zhě dōu kàn de dǒng",
+   "vi": "Thảo nào câu chữ giản dị thế, độc giả ai cũng hiểu."
+  },
+  {
+   "who": "A",
+   "zh": "杂志上有一篇文章，详细介绍了她的经历。",
+   "py": "zá zhì shàng yǒu yì piān wén zhāng xiáng xì jiè shào le tā de jīng lì",
+   "vi": "Trên tạp chí có một bài giới thiệu kỹ cuộc đời cô ấy."
+  },
+  {
+   "who": "B",
+   "zh": "借我看看！我想知道她的内心世界。",
+   "py": "jiè wǒ kàn kàn wǒ xiǎng zhī dào tā de nèi xīn shì jiè",
+   "vi": "Cho tôi mượn xem! Tôi muốn biết thế giới nội tâm của cô ấy."
+  }
+ ],
+ "words": [
+  {
+   "zh": "小说",
+   "py": "xiǎo shuō",
+   "hv": "tiểu thuyết",
+   "vi": "tiểu thuyết, truyện",
+   "ex": {
+    "zh": "我喜欢看爱情小说。",
+    "py": "wǒ xǐ huan kàn ài qíng xiǎo shuō",
+    "vi": "Tôi thích đọc truyện tình yêu."
+   }
+  },
+  {
+   "zh": "作家",
+   "py": "zuò jiā",
+   "hv": "tác gia",
+   "vi": "nhà văn",
+   "ex": {
+    "zh": "他想当作家。",
+    "py": "tā xiǎng dāng zuò jiā",
+    "vi": "Anh ấy muốn làm nhà văn."
+   }
+  },
+  {
+   "zh": "作者",
+   "py": "zuò zhě",
+   "hv": "tác giả",
+   "vi": "tác giả",
+   "ex": {
+    "zh": "这本书的作者是谁？",
+    "py": "zhè běn shū de zuò zhě shì shéi",
+    "vi": "Tác giả quyển này là ai?"
+   }
+  },
+  {
+   "zh": "作品",
+   "py": "zuò pǐn",
+   "hv": "tác phẩm",
+   "vi": "tác phẩm",
+   "ex": {
+    "zh": "这是他的第一部作品。",
+    "py": "zhè shì tā de dì yī bù zuò pǐn",
+    "vi": "Đây là tác phẩm đầu tay của anh ấy."
+   }
+  },
+  {
+   "zh": "读者",
+   "py": "dú zhě",
+   "hv": "độc giả",
+   "vi": "độc giả",
+   "ex": {
+    "zh": "读者给她写信。",
+    "py": "dú zhě gěi tā xiě xìn",
+    "vi": "Độc giả viết thư cho cô ấy."
+   }
+  },
+  {
+   "zh": "者",
+   "py": "zhě",
+   "hv": "giả",
+   "vi": "người (làm việc gì)",
+   "ex": {
+    "zh": "这是给初学者看的。",
+    "py": "zhè shì gěi chū xué zhě kàn de",
+    "vi": "Cái này dành cho người mới học."
+   }
+  },
+  {
+   "zh": "记者",
+   "py": "jì zhě",
+   "hv": "ký giả",
+   "vi": "phóng viên, nhà báo",
+   "ex": {
+    "zh": "记者问了很多问题。",
+    "py": "jì zhě wèn le hěn duō wèn tí",
+    "vi": "Phóng viên hỏi rất nhiều câu."
+   }
+  },
+  {
+   "zh": "文章",
+   "py": "wén zhāng",
+   "hv": "văn chương",
+   "vi": "bài viết",
+   "ex": {
+    "zh": "这篇文章很长。",
+    "py": "zhè piān wén zhāng hěn cháng",
+    "vi": "Bài viết này rất dài."
+   }
+  },
+  {
+   "zh": "文字",
+   "py": "wén zì",
+   "hv": "văn tự",
+   "vi": "chữ viết, câu chữ",
+   "ex": {
+    "zh": "他的文字很幽默。",
+    "py": "tā de wén zì hěn yōu mò",
+    "vi": "Câu chữ của anh ấy rất hài hước."
+   }
+  },
+  {
+   "zh": "杂志",
+   "py": "zá zhì",
+   "hv": "tạp chí",
+   "vi": "tạp chí",
+   "ex": {
+    "zh": "我买了一本杂志。",
+    "py": "wǒ mǎi le yì běn zá zhì",
+    "vi": "Tôi mua một quyển tạp chí."
+   }
+  },
+  {
+   "zh": "印象",
+   "py": "yìn xiàng",
+   "hv": "ấn tượng",
+   "vi": "ấn tượng",
+   "ex": {
+    "zh": "她给我的印象很好。",
+    "py": "tā gěi wǒ de yìn xiàng hěn hǎo",
+    "vi": "Cô ấy để lại ấn tượng tốt cho tôi."
+   }
+  },
+  {
+   "zh": "内心",
+   "py": "nèi xīn",
+   "hv": "nội tâm",
+   "vi": "nội tâm",
+   "ex": {
+    "zh": "他内心很难受。",
+    "py": "tā nèi xīn hěn nán shòu",
+    "vi": "Trong lòng anh ấy rất buồn."
+   }
+  },
+  {
+   "zh": "详细",
+   "py": "xiáng xì",
+   "hv": "tường tế",
+   "vi": "chi tiết, tỉ mỉ",
+   "ex": {
+    "zh": "请说得详细一点儿。",
+    "py": "qǐng shuō de xiáng xì yì diǎn r",
+    "vi": "Xin nói chi tiết hơn một chút."
+   }
+  },
+  {
+   "zh": "例子",
+   "py": "lì zi",
+   "hv": "lệ tử",
+   "vi": "ví dụ",
+   "ex": {
+    "zh": "老师给了我们一个例子。",
+    "py": "lǎo shī gěi le wǒ men yí gè lì zi",
+    "vi": "Thầy cho chúng tôi một ví dụ."
+   }
+  },
+  {
+   "zh": "例如",
+   "py": "lì rú",
+   "hv": "lệ như",
+   "vi": "ví dụ như",
+   "ex": {
+    "zh": "我喜欢运动，例如跑步、游泳。",
+    "py": "wǒ xǐ huan yùn dòng lì rú pǎo bù yóu yǒng",
+    "vi": "Tôi thích thể thao, ví dụ như chạy bộ, bơi lội."
+   }
+  },
+  {
+   "zh": "举",
+   "py": "jǔ",
+   "hv": "cử",
+   "vi": "giơ lên; nêu",
+   "ex": {
+    "zh": "请举手。",
+    "py": "qǐng jǔ shǒu",
+    "vi": "Xin giơ tay."
+   }
+  },
+  {
+   "zh": "举例",
+   "py": "jǔ lì",
+   "hv": "cử lệ",
+   "vi": "nêu ví dụ",
+   "ex": {
+    "zh": "老师举例说明。",
+    "py": "lǎo shī jǔ lì shuō míng",
+    "vi": "Thầy nêu ví dụ để giải thích."
+   }
+  },
+  {
+   "zh": "说法",
+   "py": "shuō fǎ",
+   "hv": "thuyết pháp",
+   "vi": "cách nói, ý kiến",
+   "ex": {
+    "zh": "我不同意这个说法。",
+    "py": "wǒ bù tóng yì zhè gè shuō fǎ",
+    "vi": "Tôi không đồng ý với ý kiến này."
+   }
+  },
+  {
+   "zh": "知识",
+   "py": "zhī shi",
+   "hv": "tri thức",
+   "vi": "kiến thức",
+   "ex": {
+    "zh": "看书能增加知识。",
+    "py": "kàn shū néng zēng jiā zhī shi",
+    "vi": "Đọc sách giúp thêm kiến thức."
+   }
+  },
+  {
+   "zh": "由",
+   "py": "yóu",
+   "hv": "do",
+   "vi": "do, bởi (ai làm)",
+   "ex": {
+    "zh": "这件事由我负责。",
+    "py": "zhè jiàn shì yóu wǒ fù zé",
+    "vi": "Việc này do tôi phụ trách."
+   }
+  },
+  {
+   "zh": "由于",
+   "py": "yóu yú",
+   "hv": "do vu",
+   "vi": "do, bởi vì",
+   "ex": {
+    "zh": "由于天气不好，飞机晚点了。",
+    "py": "yóu yú tiān qì bù hǎo fēi jī wǎn diǎn le",
+    "vi": "Do thời tiết xấu, máy bay trễ giờ."
+   }
+  },
+  {
+   "zh": "成为",
+   "py": "chéng wéi",
+   "hv": "thành vi",
+   "vi": "trở thành",
+   "ex": {
+    "zh": "他们成为了好朋友。",
+    "py": "tā men chéng wéi le hǎo péng you",
+    "vi": "Họ trở thành bạn tốt."
+   }
+  },
+  {
+   "zh": "真正",
+   "py": "zhēn zhèng",
+   "hv": "chân chính",
+   "vi": "thật sự, đích thực",
+   "ex": {
+    "zh": "他是我真正的朋友。",
+    "py": "tā shì wǒ zhēn zhèng de péng you",
+    "vi": "Anh ấy là người bạn thật sự của tôi."
+   }
+  },
+  {
+   "zh": "普遍",
+   "py": "pǔ biàn",
+   "hv": "phổ biến",
+   "vi": "phổ biến",
+   "ex": {
+    "zh": "这种情况很普遍。",
+    "py": "zhè zhǒng qíng kuàng hěn pǔ biàn",
+    "vi": "Tình trạng này rất phổ biến."
+   }
+  },
+  {
+   "zh": "情况",
+   "py": "qíng kuàng",
+   "hv": "tình huống",
+   "vi": "tình hình, tình trạng",
+   "ex": {
+    "zh": "请介绍一下情况。",
+    "py": "qǐng jiè shào yí xià qíng kuàng",
+    "vi": "Xin giới thiệu tình hình một chút."
+   }
+  },
+  {
+   "zh": "作用",
+   "py": "zuò yòng",
+   "hv": "tác dụng",
+   "vi": "tác dụng, vai trò",
+   "ex": {
+    "zh": "这个药没有作用。",
+    "py": "zhè gè yào méi yǒu zuò yòng",
+    "vi": "Thuốc này không có tác dụng."
+   }
+  },
+  {
+   "zh": "留",
+   "py": "liú",
+   "hv": "lưu",
+   "vi": "để lại; ở lại",
+   "ex": {
+    "zh": "我给你留了一份饭。",
+    "py": "wǒ gěi nǐ liú le yí fèn fàn",
+    "vi": "Tôi để phần cơm cho bạn."
+   }
+  },
+  {
+   "zh": "留下",
+   "py": "liú xià",
+   "hv": "lưu hạ",
+   "vi": "để lại, ở lại",
+   "ex": {
+    "zh": "他留下了电话号码。",
+    "py": "tā liú xià le diàn huà hào mǎ",
+    "vi": "Anh ấy để lại số điện thoại."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "初学者",
+   "py": "chū xué zhě",
+   "hv": "sơ học giả",
+   "vi": "người mới học"
+  },
+  {
+   "zh": "写作",
+   "py": "xiě zuò",
+   "hv": "tả tác",
+   "vi": "viết lách"
+  },
+  {
+   "zh": "难怪",
+   "py": "nán guài",
+   "hv": "nan quái",
+   "vi": "thảo nào"
+  },
+  {
+   "zh": "活动",
+   "py": "huó dòng",
+   "hv": "hoạt động",
+   "vi": "hoạt động"
+  }
+ ],
+ "grammar": {
+  "title": "由 và 由于",
+  "body": [
+   "**việc + 由 + người + động từ** = do ai làm: 会议**由**经理安排. Nhấn người chịu trách nhiệm.",
+   "**由于 + nguyên nhân，(所以 / 因此) + kết quả**: văn viết của 因为. Khác 因为, vế 由于 thường đứng trước."
+  ],
+  "examples": [
+   {
+    "zh": "晚会由小美负责。",
+    "py": "wǎn huì yóu xiǎo měi fù zé",
+    "vi": "Dạ hội do Tiểu Mỹ phụ trách."
+   },
+   {
+    "zh": "由于下雪，路上车很慢。",
+    "py": "yóu yú xià xuě lù shang chē hěn màn",
+    "vi": "Do tuyết rơi, xe trên đường đi rất chậm."
+   },
+   {
+    "zh": "请举一个例子。",
+    "py": "qǐng jǔ yí gè lì zi",
+    "vi": "Xin nêu một ví dụ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这次活动___谁安排？",
+    "options": [
+     "由",
+     "被",
+     "把"
+    ],
+    "answer": "由",
+    "vi": "Hoạt động lần này do ai sắp xếp?"
+   },
+   {
+    "q": "___身体不好，他没参加比赛。",
+    "options": [
+     "由于",
+     "由",
+     "关于"
+    ],
+    "answer": "由于",
+    "vi": "Do sức khoẻ kém, anh ấy không thi đấu."
+   },
+   {
+    "q": "Bài viết đếm bằng lượng từ nào?",
+    "options": [
+     "篇",
+     "首",
+     "座"
+    ],
+    "answer": "篇",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "件",
+    "事",
+    "由",
+    "我",
+    "负责"
+   ],
+   "end": "。",
+   "vi": "Việc này do tôi phụ trách."
+  },
+  {
+   "parts": [
+    "他",
+    "给",
+    "我",
+    "留下",
+    "了",
+    "很",
+    "好",
+    "的",
+    "印象"
+   ],
+   "end": "。",
+   "vi": "Anh ấy để lại cho tôi ấn tượng rất tốt."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "我也读过她的作品，给我留下了很深的印象。",
+   "py": "wǒ yě dú guo tā de zuò pǐn gěi wǒ liú xià le hěn shēn de yìn xiàng",
+   "vi": "Tôi cũng đọc tác phẩm của cô ấy rồi, ấn tượng rất sâu."
+  },
+  {
+   "zh": "难怪文字这么简单，读者都看得懂。",
+   "py": "nán guài wén zì zhè me jiǎn dān dú zhě dōu kàn de dǒng",
+   "vi": "Thảo nào câu chữ giản dị thế, độc giả ai cũng hiểu."
+  },
+  {
+   "zh": "杂志上有一篇文章，详细介绍了她的经历。",
+   "py": "zá zhì shàng yǒu yì piān wén zhāng xiáng xì jiè shào le tā de jīng lì",
+   "vi": "Trên tạp chí có một bài giới thiệu kỹ cuộc đời cô ấy."
+  }
+ ],
+ "write": [
+  {
+   "zh": "由",
+   "hint": "Giống 田 nhưng nét sổ ló lên trên."
+  },
+  {
+   "zh": "者",
+   "hint": "土 thêm phẩy, dưới là 日."
+  },
+  {
+   "zh": "印",
+   "hint": "Năm nét, bên phải là 卩."
+  }
+ ]
+}

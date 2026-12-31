@@ -1,0 +1,348 @@
+{
+ "id": "97",
+ "level": 4,
+ "title": "按照计划做就轻松了",
+ "titlePy": "àn zhào jì huà zuò jiù qīng sōng le",
+ "titleVi": "Thói quen làm việc",
+ "goal": "Nói lợi và hại, sửa cách làm, hứa hẹn.",
+ "scene": "Lan than với anh Lý vì làm hoài không xong việc.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Anh Lý",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我老是干活儿干到半夜，全身都痛。",
+   "py": "wǒ lǎo shì gàn huó r gàn dào bàn yè quán shēn dōu tòng",
+   "vi": "Em cứ làm việc đến nửa đêm, đau hết cả người."
+  },
+  {
+   "who": "B",
+   "zh": "你得改变一下做法了。先写计划，再按照计划做。",
+   "py": "nǐ děi gǎi biàn yí xià zuò fǎ le xiān xiě jì huà zài àn zhào jì huà zuò",
+   "vi": "Em phải đổi cách làm thôi. Viết kế hoạch trước, rồi làm theo."
+  },
+  {
+   "who": "A",
+   "zh": "这样做有什么好处？",
+   "py": "zhè yàng zuò yǒu shén me hǎo chù",
+   "vi": "Làm thế có lợi gì?"
+  },
+  {
+   "who": "B",
+   "zh": "过程清楚了，工作就轻松多了，不必每天加班。",
+   "py": "guò chéng qīng chu le gōng zuò jiù qīng sōng duō le bú bì měi tiān jiā bān",
+   "vi": "Quá trình rõ ràng rồi thì việc nhẹ đi nhiều, không cần tăng ca hằng ngày."
+  },
+  {
+   "who": "A",
+   "zh": "好，我保证从今天起按时下班！",
+   "py": "hǎo wǒ bǎo zhèng cóng jīn tiān qǐ àn shí xià bān",
+   "vi": "Vâng, em hứa từ hôm nay tan làm đúng giờ!"
+  },
+  {
+   "who": "B",
+   "zh": "回去好好睡一觉吧，睡不好坏处可多了。",
+   "py": "huí qù hǎo hǎo shuì yí jiào ba shuì bù hǎo huài chù kě duō le",
+   "vi": "Về ngủ một giấc cho ngon đi, ngủ không ngon hại lắm."
+  }
+ ],
+ "words": [
+  {
+   "zh": "按照",
+   "py": "àn zhào",
+   "hv": "án chiếu",
+   "vi": "theo, dựa theo",
+   "ex": {
+    "zh": "请按照说明书使用。",
+    "py": "qǐng àn zhào shuō míng shū shǐ yòng",
+    "vi": "Xin dùng theo hướng dẫn."
+   }
+  },
+  {
+   "zh": "老是",
+   "py": "lǎo shì",
+   "hv": "lão thị",
+   "vi": "cứ, lúc nào cũng (chê)",
+   "ex": {
+    "zh": "他老是迟到。",
+    "py": "tā lǎo shì chí dào",
+    "vi": "Anh ấy cứ đến muộn suốt."
+   }
+  },
+  {
+   "zh": "干活儿",
+   "py": "gàn huó r",
+   "hv": "cán hoạt nhi",
+   "vi": "làm việc (chân tay)",
+   "ex": {
+    "zh": "爸爸在院子里干活儿。",
+    "py": "bà ba zài yuàn zi lǐ gàn huó r",
+    "vi": "Bố đang làm việc ngoài sân."
+   }
+  },
+  {
+   "zh": "过程",
+   "py": "guò chéng",
+   "hv": "quá trình",
+   "vi": "quá trình",
+   "ex": {
+    "zh": "学习是一个过程。",
+    "py": "xué xí shì yí gè guò chéng",
+    "vi": "Học là một quá trình."
+   }
+  },
+  {
+   "zh": "做法",
+   "py": "zuò fǎ",
+   "hv": "tố pháp",
+   "vi": "cách làm",
+   "ex": {
+    "zh": "这个菜的做法很简单。",
+    "py": "zhè gè cài de zuò fǎ hěn jiǎn dān",
+    "vi": "Cách làm món này rất đơn giản."
+   }
+  },
+  {
+   "zh": "好处",
+   "py": "hǎo chù",
+   "hv": "hảo xứ",
+   "vi": "lợi ích",
+   "ex": {
+    "zh": "运动对身体有好处。",
+    "py": "yùn dòng duì shēn tǐ yǒu hǎo chù",
+    "vi": "Vận động có lợi cho cơ thể."
+   }
+  },
+  {
+   "zh": "坏处",
+   "py": "huài chù",
+   "hv": "hoại xứ",
+   "vi": "tác hại",
+   "ex": {
+    "zh": "吸烟有很多坏处。",
+    "py": "xī yān yǒu hěn duō huài chù",
+    "vi": "Hút thuốc có nhiều tác hại."
+   }
+  },
+  {
+   "zh": "改变",
+   "py": "gǎi biàn",
+   "hv": "cải biến",
+   "vi": "thay đổi (chủ động)",
+   "ex": {
+    "zh": "你应该改变这个习惯。",
+    "py": "nǐ yīng gāi gǎi biàn zhè gè xí guàn",
+    "vi": "Bạn nên thay đổi thói quen này."
+   }
+  },
+  {
+   "zh": "保证",
+   "py": "bǎo zhèng",
+   "hv": "bảo chứng",
+   "vi": "bảo đảm, cam đoan",
+   "ex": {
+    "zh": "我保证不迟到。",
+    "py": "wǒ bǎo zhèng bù chí dào",
+    "vi": "Tôi cam đoan không đến muộn."
+   }
+  },
+  {
+   "zh": "不必",
+   "py": "bú bì",
+   "hv": "bất tất",
+   "vi": "không cần",
+   "ex": {
+    "zh": "你不必担心。",
+    "py": "nǐ bú bì dān xīn",
+    "vi": "Bạn không cần lo."
+   }
+  },
+  {
+   "zh": "轻松",
+   "py": "qīng sōng",
+   "hv": "khinh tùng",
+   "vi": "nhẹ nhàng, thoải mái",
+   "ex": {
+    "zh": "考完试很轻松。",
+    "py": "kǎo wán shì hěn qīng sōng",
+    "vi": "Thi xong thấy nhẹ cả người."
+   }
+  },
+  {
+   "zh": "好好",
+   "py": "hǎo hǎo",
+   "hv": "hảo hảo",
+   "vi": "cho tử tế, đàng hoàng",
+   "ex": {
+    "zh": "你要好好学习。",
+    "py": "nǐ yào hǎo hǎo xué xí",
+    "vi": "Con phải học cho tử tế."
+   }
+  },
+  {
+   "zh": "痛",
+   "py": "tòng",
+   "hv": "thống",
+   "vi": "đau",
+   "ex": {
+    "zh": "我头很痛。",
+    "py": "wǒ tóu hěn tòng",
+    "vi": "Tôi đau đầu lắm."
+   }
+  },
+  {
+   "zh": "全身",
+   "py": "quán shēn",
+   "hv": "toàn thân",
+   "vi": "toàn thân",
+   "ex": {
+    "zh": "雨很大，他全身都湿了。",
+    "py": "yǔ hěn dà tā quán shēn dōu shī le",
+    "vi": "Mưa to, anh ấy ướt hết cả người."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "觉",
+   "py": "jiào",
+   "hv": "giác",
+   "vi": "giấc (ngủ)"
+  },
+  {
+   "zh": "半夜",
+   "py": "bàn yè",
+   "hv": "bán dạ",
+   "vi": "nửa đêm"
+  },
+  {
+   "zh": "湿",
+   "py": "shī",
+   "hv": "thấp",
+   "vi": "ướt"
+  }
+ ],
+ "grammar": {
+  "title": "按照, 老是, và 对…有好处",
+  "body": [
+   "**按照 + kế hoạch / yêu cầu / quy định + động từ** = theo đúng…: 按照老师的要求做.",
+   "**老是** = cứ… mãi, có ý phàn nàn. **对 + … + 有好处 / 有坏处** = có lợi, có hại cho…."
+  ],
+  "examples": [
+   {
+    "zh": "我们按照计划出发。",
+    "py": "wǒ men àn zhào jì huà chū fā",
+    "vi": "Chúng tôi xuất phát theo kế hoạch."
+   },
+   {
+    "zh": "你怎么老是忘带钥匙？",
+    "py": "nǐ zěn me lǎo shì wàng dài yào shi",
+    "vi": "Sao bạn cứ quên mang chìa khoá thế?"
+   },
+   {
+    "zh": "早睡早起对身体有好处。",
+    "py": "zǎo shuì zǎo qǐ duì shēn tǐ yǒu hǎo chù",
+    "vi": "Ngủ sớm dậy sớm có lợi cho sức khoẻ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "请___老师的要求做。",
+    "options": [
+     "按照",
+     "按时",
+     "照顾"
+    ],
+    "answer": "按照",
+    "vi": "Hãy làm theo yêu cầu của thầy."
+   },
+   {
+    "q": "吸烟对身体没有___。",
+    "options": [
+     "好处",
+     "坏处",
+     "到处"
+    ],
+    "answer": "好处",
+    "vi": "Hút thuốc không có lợi gì cho cơ thể."
+   },
+   {
+    "q": "时间还早，你___着急。",
+    "options": [
+     "不必",
+     "不如",
+     "必须"
+    ],
+    "answer": "不必",
+    "vi": "Còn sớm, bạn không cần vội."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "多",
+    "运动",
+    "对",
+    "身体",
+    "有",
+    "好处"
+   ],
+   "end": "。",
+   "vi": "Vận động nhiều có lợi cho cơ thể."
+  },
+  {
+   "parts": [
+    "他",
+    "上课",
+    "老是",
+    "迟到"
+   ],
+   "end": "。",
+   "vi": "Anh ấy đi học cứ đến muộn suốt.",
+   "alt": [
+    "他老是上课迟到",
+    "上课他老是迟到"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你得改变一下做法了。先写计划，再按照计划做。",
+   "py": "nǐ děi gǎi biàn yí xià zuò fǎ le xiān xiě jì huà zài àn zhào jì huà zuò",
+   "vi": "Em phải đổi cách làm thôi. Viết kế hoạch trước, rồi làm theo."
+  },
+  {
+   "zh": "过程清楚了，工作就轻松多了，不必每天加班。",
+   "py": "guò chéng qīng chu le gōng zuò jiù qīng sōng duō le bú bì měi tiān jiā bān",
+   "vi": "Quá trình rõ ràng rồi thì việc nhẹ đi nhiều, không cần tăng ca hằng ngày."
+  },
+  {
+   "zh": "好，我保证从今天起按时下班！",
+   "py": "hǎo wǒ bǎo zhèng cóng jīn tiān qǐ àn shí xià bān",
+   "vi": "Vâng, em hứa từ hôm nay tan làm đúng giờ!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "必",
+   "hint": "Năm nét: 心 thêm một phẩy cắt ngang."
+  },
+  {
+   "zh": "改",
+   "hint": "己 và 攵."
+  },
+  {
+   "zh": "坏",
+   "hint": "Bộ đất 土 và 不."
+  }
+ ]
+}

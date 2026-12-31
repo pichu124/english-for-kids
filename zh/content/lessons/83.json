@@ -1,0 +1,538 @@
+{
+ "id": "83",
+ "level": 4,
+ "title": "京剧既热闹又有趣",
+ "titlePy": "jīng jù jì rè nao yòu yǒu qù",
+ "titleVi": "Đi xem biểu diễn",
+ "goal": "Nói về phim, kịch, ca nhạc và diễn viên.",
+ "scene": "Thầy Trương mời Lan đi xem Kinh kịch.",
+ "cast": {
+  "A": {
+   "name": "Thầy Trương",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今晚首都剧院有京剧，你想去看吗？",
+   "py": "jīn wǎn shǒu dū jù yuàn yǒu jīng jù nǐ xiǎng qù kàn ma",
+   "vi": "Tối nay nhà hát Thủ Đô có Kinh kịch, em muốn đi xem không?"
+  },
+  {
+   "who": "B",
+   "zh": "想！可是我不熟悉这种艺术，会不会觉得无聊？",
+   "py": "xiǎng kě shì wǒ bù shú xī zhè zhǒng yì shù huì bú huì jué de wú liáo",
+   "vi": "Có ạ! Nhưng em không quen loại hình này, có thấy chán không ạ?"
+  },
+  {
+   "who": "A",
+   "zh": "不会。演员不仅会唱，而且会功夫，非常有趣。",
+   "py": "bú huì yǎn yuán bù jǐn huì chàng ér qiě huì gōng fu fēi cháng yǒu qù",
+   "vi": "Không đâu. Diễn viên không những biết hát mà còn biết võ, thú vị lắm."
+  },
+  {
+   "who": "B",
+   "zh": "太好了！我平时只看流行的电视剧。",
+   "py": "tài hǎo le wǒ píng shí zhǐ kàn liú xíng de diàn shì jù",
+   "vi": "Hay quá! Ngày thường em chỉ xem phim bộ đang thịnh hành."
+  },
+  {
+   "who": "A",
+   "zh": "今晚的演员很著名，观众也很多，得早点儿去。",
+   "py": "jīn wǎn de yǎn yuán hěn zhù míng guān zhòng yě hěn duō děi zǎo diǎn r qù",
+   "vi": "Diễn viên tối nay rất nổi tiếng, khán giả cũng đông, phải đi sớm."
+  },
+  {
+   "who": "B",
+   "zh": "好的！演出结束以后，能跟演员拍照吗？",
+   "py": "hǎo de yǎn chū jié shù yǐ hòu néng gēn yǎn yuán pāi zhào ma",
+   "vi": "Vâng! Diễn xong có được chụp ảnh với diễn viên không ạ?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "京剧",
+   "py": "jīng jù",
+   "hv": "kinh kịch",
+   "vi": "Kinh kịch",
+   "ex": {
+    "zh": "爷爷喜欢听京剧。",
+    "py": "yé ye xǐ huan tīng jīng jù",
+    "vi": "Ông thích nghe Kinh kịch."
+   }
+  },
+  {
+   "zh": "话剧",
+   "py": "huà jù",
+   "hv": "thoại kịch",
+   "vi": "kịch nói",
+   "ex": {
+    "zh": "我第一次看话剧。",
+    "py": "wǒ dì yī cì kàn huà jù",
+    "vi": "Lần đầu tôi xem kịch nói."
+   }
+  },
+  {
+   "zh": "电视剧",
+   "py": "diàn shì jù",
+   "hv": "điện thị kịch",
+   "vi": "phim truyền hình",
+   "ex": {
+    "zh": "这个电视剧有四十集。",
+    "py": "zhè gè diàn shì jù yǒu sì shí jí",
+    "vi": "Phim này có bốn mươi tập."
+   }
+  },
+  {
+   "zh": "剧院",
+   "py": "jù yuàn",
+   "hv": "kịch viện",
+   "vi": "nhà hát",
+   "ex": {
+    "zh": "剧院在市中心。",
+    "py": "jù yuàn zài shì zhōng xīn",
+    "vi": "Nhà hát ở trung tâm thành phố."
+   }
+  },
+  {
+   "zh": "演",
+   "py": "yǎn",
+   "hv": "diễn",
+   "vi": "diễn, đóng",
+   "ex": {
+    "zh": "他演爸爸。",
+    "py": "tā yǎn bà ba",
+    "vi": "Anh ấy đóng vai bố."
+   }
+  },
+  {
+   "zh": "演出",
+   "py": "yǎn chū",
+   "hv": "diễn xuất",
+   "vi": "biểu diễn, buổi diễn",
+   "ex": {
+    "zh": "演出八点开始。",
+    "py": "yǎn chū bā diǎn kāi shǐ",
+    "vi": "Buổi diễn bắt đầu lúc tám giờ."
+   }
+  },
+  {
+   "zh": "演员",
+   "py": "yǎn yuán",
+   "hv": "diễn viên",
+   "vi": "diễn viên",
+   "ex": {
+    "zh": "她想当演员。",
+    "py": "tā xiǎng dāng yǎn yuán",
+    "vi": "Cô ấy muốn làm diễn viên."
+   }
+  },
+  {
+   "zh": "演唱",
+   "py": "yǎn chàng",
+   "hv": "diễn xướng",
+   "vi": "biểu diễn hát",
+   "ex": {
+    "zh": "他演唱了三首歌。",
+    "py": "tā yǎn chàng le sān shǒu gē",
+    "vi": "Anh ấy hát ba bài."
+   }
+  },
+  {
+   "zh": "首",
+   "py": "shǒu",
+   "hv": "thủ",
+   "vi": "bài (lượng từ cho bài hát, thơ)",
+   "ex": {
+    "zh": "这首歌很好听。",
+    "py": "zhè shǒu gē hěn hǎo tīng",
+    "vi": "Bài hát này rất hay."
+   }
+  },
+  {
+   "zh": "首都",
+   "py": "shǒu dū",
+   "hv": "thủ đô",
+   "vi": "thủ đô",
+   "ex": {
+    "zh": "河内是越南的首都。",
+    "py": "hé nèi shì yuè nán de shǒu dū",
+    "vi": "Hà Nội là thủ đô của Việt Nam."
+   }
+  },
+  {
+   "zh": "观众",
+   "py": "guān zhòng",
+   "hv": "quan chúng",
+   "vi": "khán giả",
+   "ex": {
+    "zh": "观众都站起来了。",
+    "py": "guān zhòng dōu zhàn qǐ lái le",
+    "vi": "Khán giả đều đứng dậy."
+   }
+  },
+  {
+   "zh": "听众",
+   "py": "tīng zhòng",
+   "hv": "thính chúng",
+   "vi": "thính giả",
+   "ex": {
+    "zh": "他有很多年轻的听众。",
+    "py": "tā yǒu hěn duō nián qīng de tīng zhòng",
+    "vi": "Anh ấy có nhiều thính giả trẻ."
+   }
+  },
+  {
+   "zh": "观看",
+   "py": "guān kàn",
+   "hv": "quan khán",
+   "vi": "xem (trang trọng)",
+   "ex": {
+    "zh": "欢迎观看我们的节目。",
+    "py": "huān yíng guān kàn wǒ men de jié mù",
+    "vi": "Mời xem chương trình của chúng tôi."
+   }
+  },
+  {
+   "zh": "收听",
+   "py": "shōu tīng",
+   "hv": "thu thính",
+   "vi": "nghe (đài)",
+   "ex": {
+    "zh": "我每天收听新闻。",
+    "py": "wǒ měi tiān shōu tīng xīn wén",
+    "vi": "Ngày nào tôi cũng nghe tin tức."
+   }
+  },
+  {
+   "zh": "广播",
+   "py": "guǎng bō",
+   "hv": "quảng bá",
+   "vi": "phát thanh, đài",
+   "ex": {
+    "zh": "广播里说要下雨。",
+    "py": "guǎng bō lǐ shuō yào xià yǔ",
+    "vi": "Đài nói sắp mưa."
+   }
+  },
+  {
+   "zh": "广告",
+   "py": "guǎng gào",
+   "hv": "quảng cáo",
+   "vi": "quảng cáo",
+   "ex": {
+    "zh": "电视上广告太多了。",
+    "py": "diàn shì shàng guǎng gào tài duō le",
+    "vi": "Trên tivi nhiều quảng cáo quá."
+   }
+  },
+  {
+   "zh": "推出",
+   "py": "tuī chū",
+   "hv": "thôi xuất",
+   "vi": "cho ra mắt",
+   "ex": {
+    "zh": "公司推出了新手机。",
+    "py": "gōng sī tuī chū le xīn shǒu jī",
+    "vi": "Công ty ra mắt điện thoại mới."
+   }
+  },
+  {
+   "zh": "艺术",
+   "py": "yì shù",
+   "hv": "nghệ thuật",
+   "vi": "nghệ thuật",
+   "ex": {
+    "zh": "他从小学习艺术。",
+    "py": "tā cóng xiǎo xué xí yì shù",
+    "vi": "Anh ấy học nghệ thuật từ nhỏ."
+   }
+  },
+  {
+   "zh": "钢琴",
+   "py": "gāng qín",
+   "hv": "cương cầm",
+   "vi": "đàn piano",
+   "ex": {
+    "zh": "她每天练钢琴。",
+    "py": "tā měi tiān liàn gāng qín",
+    "vi": "Ngày nào cô ấy cũng tập piano."
+   }
+  },
+  {
+   "zh": "琴",
+   "py": "qín",
+   "hv": "cầm",
+   "vi": "đàn",
+   "ex": {
+    "zh": "这个琴声音很好。",
+    "py": "zhè gè qín shēng yīn hěn hǎo",
+    "vi": "Cây đàn này tiếng rất hay."
+   }
+  },
+  {
+   "zh": "弹",
+   "py": "tán",
+   "hv": "đàn",
+   "vi": "đánh (đàn)",
+   "ex": {
+    "zh": "你会弹钢琴吗？",
+    "py": "nǐ huì tán gāng qín ma",
+    "vi": "Bạn biết chơi piano không?"
+   }
+  },
+  {
+   "zh": "歌声",
+   "py": "gē shēng",
+   "hv": "ca thanh",
+   "vi": "tiếng hát",
+   "ex": {
+    "zh": "她的歌声很美。",
+    "py": "tā de gē shēng hěn měi",
+    "vi": "Tiếng hát của cô ấy rất đẹp."
+   }
+  },
+  {
+   "zh": "歌手",
+   "py": "gē shǒu",
+   "hv": "ca thủ",
+   "vi": "ca sĩ",
+   "ex": {
+    "zh": "你喜欢哪个歌手？",
+    "py": "nǐ xǐ huan nǎ gè gē shǒu",
+    "vi": "Bạn thích ca sĩ nào?"
+   }
+  },
+  {
+   "zh": "流行",
+   "py": "liú xíng",
+   "hv": "lưu hành",
+   "vi": "thịnh hành, phổ biến",
+   "ex": {
+    "zh": "这种裤子很流行。",
+    "py": "zhè zhǒng kù zi hěn liú xíng",
+    "vi": "Kiểu quần này rất thịnh hành."
+   }
+  },
+  {
+   "zh": "流",
+   "py": "liú",
+   "hv": "lưu",
+   "vi": "chảy",
+   "ex": {
+    "zh": "河水往东流。",
+    "py": "hé shuǐ wǎng dōng liú",
+    "vi": "Nước sông chảy về đông."
+   }
+  },
+  {
+   "zh": "著名",
+   "py": "zhù míng",
+   "hv": "trứ danh",
+   "vi": "nổi tiếng",
+   "ex": {
+    "zh": "他是著名的画家。",
+    "py": "tā shì zhù míng de huà jiā",
+    "vi": "Ông ấy là hoạ sĩ nổi tiếng."
+   }
+  },
+  {
+   "zh": "熟悉",
+   "py": "shú xī",
+   "hv": "thục tất",
+   "vi": "quen thuộc, thạo",
+   "ex": {
+    "zh": "我对这儿很熟悉。",
+    "py": "wǒ duì zhè r hěn shú xī",
+    "vi": "Tôi rất quen chỗ này."
+   }
+  },
+  {
+   "zh": "无聊",
+   "py": "wú liáo",
+   "hv": "vô liêu",
+   "vi": "chán, buồn tẻ",
+   "ex": {
+    "zh": "一个人在家很无聊。",
+    "py": "yí gè rén zài jiā hěn wú liáo",
+    "vi": "Ở nhà một mình rất chán."
+   }
+  },
+  {
+   "zh": "有趣",
+   "py": "yǒu qù",
+   "hv": "hữu thú",
+   "vi": "thú vị",
+   "ex": {
+    "zh": "这本书很有趣。",
+    "py": "zhè běn shū hěn yǒu qù",
+    "vi": "Quyển sách này rất thú vị."
+   }
+  },
+  {
+   "zh": "不仅",
+   "py": "bù jǐn",
+   "hv": "bất cận",
+   "vi": "không chỉ",
+   "ex": {
+    "zh": "他不仅会唱，还会跳舞。",
+    "py": "tā bù jǐn huì chàng hái huì tiào wǔ",
+    "vi": "Anh ấy không chỉ biết hát mà còn biết nhảy."
+   }
+  },
+  {
+   "zh": "不光",
+   "py": "bù guāng",
+   "hv": "bất quang",
+   "vi": "không chỉ (khẩu ngữ)",
+   "ex": {
+    "zh": "不光我喜欢，大家都喜欢。",
+    "py": "bù guāng wǒ xǐ huan dà jiā dōu xǐ huan",
+    "vi": "Không chỉ tôi thích, ai cũng thích."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "集",
+   "py": "jí",
+   "hv": "tập",
+   "vi": "tập (phim)"
+  },
+  {
+   "zh": "中心",
+   "py": "zhōng xīn",
+   "hv": "trung tâm",
+   "vi": "trung tâm"
+  },
+  {
+   "zh": "不如",
+   "py": "bù rú",
+   "hv": "bất như",
+   "vi": "không bằng"
+  }
+ ],
+ "grammar": {
+  "title": "不仅 / 不光…, 而且 / 还…",
+  "body": [
+   "**不仅 A，而且 / 还 B** = không chỉ A mà còn B. 不光 là cách nói thân mật của 不仅, 不但 dùng được cả hai nơi.",
+   "Cùng một chủ ngữ: chủ ngữ đứng trước 不仅 (他**不仅**会唱，**还**会演). Khác chủ ngữ: 不仅 đứng đầu câu (**不仅**他会，我**也**会)."
+  ],
+  "examples": [
+   {
+    "zh": "她不仅漂亮，而且很聪明。",
+    "py": "tā bù jǐn piào liang ér qiě hěn cōng ming",
+    "vi": "Cô ấy không chỉ xinh mà còn thông minh."
+   },
+   {
+    "zh": "不仅孩子爱看，大人也爱看。",
+    "py": "bù jǐn hái zi ài kàn dà ren yě ài kàn",
+    "vi": "Không chỉ trẻ con thích xem, người lớn cũng thích."
+   },
+   {
+    "zh": "我对京剧不太熟悉。",
+    "py": "wǒ duì jīng jù bú tài shú xī",
+    "vi": "Tôi không quen Kinh kịch lắm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___会弹琴，还会唱歌。",
+    "options": [
+     "不仅",
+     "不过",
+     "不如"
+    ],
+    "answer": "不仅",
+    "vi": "Anh ấy không chỉ biết đàn mà còn biết hát."
+   },
+   {
+    "q": "我___这个城市很熟悉。",
+    "options": [
+     "对",
+     "跟",
+     "从"
+    ],
+    "answer": "对",
+    "vi": "Tôi rất quen thành phố này."
+   },
+   {
+    "q": "Bài hát đếm bằng gì?",
+    "options": [
+     "首",
+     "篇",
+     "座"
+    ],
+    "answer": "首",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "他",
+    "不仅",
+    "会",
+    "唱，",
+    "而且",
+    "会",
+    "演"
+   ],
+   "end": "。",
+   "vi": "Anh ấy không chỉ biết hát mà còn biết diễn."
+  },
+  {
+   "parts": [
+    "她",
+    "每天",
+    "弹",
+    "两",
+    "个",
+    "小时",
+    "钢琴"
+   ],
+   "end": "。",
+   "vi": "Mỗi ngày cô ấy chơi piano hai tiếng.",
+   "alt": [
+    "每天她弹两个小时钢琴"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今晚首都剧院有京剧，你想去看吗？",
+   "py": "jīn wǎn shǒu dū jù yuàn yǒu jīng jù nǐ xiǎng qù kàn ma",
+   "vi": "Tối nay nhà hát Thủ Đô có Kinh kịch, em muốn đi xem không?"
+  },
+  {
+   "zh": "不会。演员不仅会唱，而且会功夫，非常有趣。",
+   "py": "bú huì yǎn yuán bù jǐn huì chàng ér qiě huì gōng fu fēi cháng yǒu qù",
+   "vi": "Không đâu. Diễn viên không những biết hát mà còn biết võ, thú vị lắm."
+  },
+  {
+   "zh": "好的！演出结束以后，能跟演员拍照吗？",
+   "py": "hǎo de yǎn chū jié shù yǐ hòu néng gēn yǎn yuán pāi zhào ma",
+   "vi": "Vâng! Diễn xong có được chụp ảnh với diễn viên không ạ?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "首",
+   "hint": "Chín nét, dưới là 自."
+  },
+  {
+   "zh": "艺",
+   "hint": "Bộ cỏ 艹 trên 乙."
+  },
+  {
+   "zh": "声",
+   "hint": "士 trên, dưới gần giống 尸."
+  }
+ ]
+}

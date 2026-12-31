@@ -1,0 +1,343 @@
+{
+ "id": "96",
+ "level": 4,
+ "title": "这幅画多么美啊！",
+ "titlePy": "zhè fú huà duō me měi a",
+ "titleVi": "Tranh ảnh và cảm thán",
+ "goal": "Khen ngợi, tả điều đang thấy trước mắt.",
+ "scene": "Thầy Trương và Lan xem triển lãm.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Thầy Trương",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "这幅画多么美啊！就像真的在眼前一样。",
+   "py": "zhè fú huà duō me měi a jiù xiàng zhēn de zài yǎn qián yí yàng",
+   "vi": "Bức tranh này đẹp biết bao! Cứ như có thật trước mắt vậy."
+  },
+  {
+   "who": "B",
+   "zh": "画家用了许多年才完成。你看孩子们的样子，多可爱！",
+   "py": "huà jiā yòng le xǔ duō nián cái wán chéng nǐ kàn hái zi men de yàng zi duō kě ài",
+   "vi": "Hoạ sĩ mất nhiều năm mới xong. Em nhìn dáng vẻ bọn trẻ xem, đáng yêu quá!"
+  },
+  {
+   "who": "A",
+   "zh": "是啊，好像能听见他们大声喊。可以拍下来吗？",
+   "py": "shì a hǎo xiàng néng tīng jiàn tā men dà shēng hǎn kě yǐ pāi xià lái ma",
+   "vi": "Vâng, như nghe được chúng nó hét to. Chụp lại được không ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "这里不能拍，不过网上有图片。",
+   "py": "zhè lǐ bù néng pāi bú guò wǎng shàng yǒu tú piàn",
+   "vi": "Ở đây không được chụp, nhưng trên mạng có ảnh."
+  },
+  {
+   "who": "A",
+   "zh": "真巧！我手机里正好有这幅图，原来是它。",
+   "py": "zhēn qiǎo wǒ shǒu jī lǐ zhèng hǎo yǒu zhè fú tú yuán lái shì tā",
+   "vi": "Khéo thật! Trong máy em có đúng bức này, hoá ra là nó."
+  },
+  {
+   "who": "B",
+   "zh": "这个画家真棒，他的动作画得特别自然。",
+   "py": "zhè gè huà jiā zhēn bàng tā de dòng zuò huà de tè bié zì rán",
+   "vi": "Hoạ sĩ này giỏi thật, động tác vẽ rất tự nhiên."
+  }
+ ],
+ "words": [
+  {
+   "zh": "幅",
+   "py": "fú",
+   "hv": "bức",
+   "vi": "bức (lượng từ cho tranh)",
+   "ex": {
+    "zh": "墙上有一幅画。",
+    "py": "qiáng shàng yǒu yì fú huà",
+    "vi": "Trên tường có một bức tranh."
+   }
+  },
+  {
+   "zh": "图",
+   "py": "tú",
+   "hv": "đồ",
+   "vi": "hình, tranh, bản đồ",
+   "ex": {
+    "zh": "请看这张图。",
+    "py": "qǐng kàn zhè zhāng tú",
+    "vi": "Xin xem hình này."
+   }
+  },
+  {
+   "zh": "图片",
+   "py": "tú piàn",
+   "hv": "đồ phiến",
+   "vi": "hình ảnh",
+   "ex": {
+    "zh": "网上有很多图片。",
+    "py": "wǎng shàng yǒu hěn duō tú piàn",
+    "vi": "Trên mạng có nhiều hình ảnh."
+   }
+  },
+  {
+   "zh": "拍",
+   "py": "pāi",
+   "hv": "phách",
+   "vi": "chụp; vỗ",
+   "ex": {
+    "zh": "这张照片拍得很好。",
+    "py": "zhè zhāng zhào piàn pāi de hěn hǎo",
+    "vi": "Bức ảnh này chụp rất đẹp."
+   }
+  },
+  {
+   "zh": "样子",
+   "py": "yàng zi",
+   "hv": "dạng tử",
+   "vi": "dáng vẻ; mẫu mã",
+   "ex": {
+    "zh": "他生气的样子很可爱。",
+    "py": "tā shēng qì de yàng zi hěn kě ài",
+    "vi": "Dáng anh ấy lúc giận rất đáng yêu."
+   }
+  },
+  {
+   "zh": "眼前",
+   "py": "yǎn qián",
+   "hv": "nhãn tiền",
+   "vi": "trước mắt",
+   "ex": {
+    "zh": "眼前是一片大海。",
+    "py": "yǎn qián shì yí piàn dà hǎi",
+    "vi": "Trước mắt là biển rộng."
+   }
+  },
+  {
+   "zh": "多么",
+   "py": "duō me",
+   "hv": "đa ma",
+   "vi": "biết bao",
+   "ex": {
+    "zh": "今天天气多么好啊！",
+    "py": "jīn tiān tiān qì duō me hǎo a",
+    "vi": "Hôm nay trời đẹp biết bao!"
+   }
+  },
+  {
+   "zh": "巧",
+   "py": "qiǎo",
+   "hv": "xảo",
+   "vi": "khéo, trùng hợp",
+   "ex": {
+    "zh": "真巧，你也在这儿！",
+    "py": "zhēn qiǎo nǐ yě zài zhè r",
+    "vi": "Khéo thật, bạn cũng ở đây!"
+   }
+  },
+  {
+   "zh": "棒",
+   "py": "bàng",
+   "hv": "bổng",
+   "vi": "giỏi, tuyệt",
+   "ex": {
+    "zh": "你做得太棒了！",
+    "py": "nǐ zuò de tài bàng le",
+    "vi": "Bạn làm tuyệt lắm!"
+   }
+  },
+  {
+   "zh": "喊",
+   "py": "hǎn",
+   "hv": "hảm",
+   "vi": "gọi to, hét",
+   "ex": {
+    "zh": "妈妈在喊你。",
+    "py": "mā ma zài hǎn nǐ",
+    "vi": "Mẹ đang gọi bạn đấy."
+   }
+  },
+  {
+   "zh": "许多",
+   "py": "xǔ duō",
+   "hv": "hứa đa",
+   "vi": "rất nhiều",
+   "ex": {
+    "zh": "我有许多朋友。",
+    "py": "wǒ yǒu xǔ duō péng you",
+    "vi": "Tôi có rất nhiều bạn."
+   }
+  },
+  {
+   "zh": "动作",
+   "py": "dòng zuò",
+   "hv": "động tác",
+   "vi": "động tác",
+   "ex": {
+    "zh": "这个动作很难。",
+    "py": "zhè gè dòng zuò hěn nán",
+    "vi": "Động tác này rất khó."
+   }
+  },
+  {
+   "zh": "表现",
+   "py": "biǎo xiàn",
+   "hv": "biểu hiện",
+   "vi": "thể hiện, biểu hiện",
+   "ex": {
+    "zh": "他今天表现得很好。",
+    "py": "tā jīn tiān biǎo xiàn de hěn hǎo",
+    "vi": "Hôm nay cậu ấy thể hiện rất tốt."
+   }
+  },
+  {
+   "zh": "嗯",
+   "py": "èn",
+   "hv": "ân",
+   "vi": "ừ",
+   "ex": {
+    "zh": "嗯，我知道了。",
+    "py": "èn wǒ zhī dào le",
+    "vi": "Ừ, tôi biết rồi."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "墙",
+   "py": "qiáng",
+   "hv": "tường",
+   "vi": "tường"
+  },
+  {
+   "zh": "副",
+   "py": "fù",
+   "hv": "phó",
+   "vi": "cặp, bộ"
+  }
+ ],
+ "grammar": {
+  "title": "多么…啊! và 像…一样",
+  "body": [
+   "**多么 / 多 + tính từ + 啊!** = … biết bao! Trang trọng hơn 真 và 太…了.",
+   "**(就)像…一样** = giống như…: 像真的**一样**, 跑得**像**风**一样**快."
+  ],
+  "examples": [
+   {
+    "zh": "这儿的风景多么美啊！",
+    "py": "zhè r de fēng jǐng duō me měi a",
+    "vi": "Phong cảnh ở đây đẹp biết bao!"
+   },
+   {
+    "zh": "她笑起来像花一样。",
+    "py": "tā xiào qǐ lái xiàng huā yí yàng",
+    "vi": "Cô ấy cười lên như hoa."
+   },
+   {
+    "zh": "你汉语说得真棒！",
+    "py": "nǐ hàn yǔ shuō de zhēn bàng",
+    "vi": "Bạn nói tiếng Trung giỏi thật!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "孩子们玩得___高兴啊！",
+    "options": [
+     "多么",
+     "这么多",
+     "怎么"
+    ],
+    "answer": "多么",
+    "vi": "Bọn trẻ chơi vui biết bao!"
+   },
+   {
+    "q": "他跑得像风___快。",
+    "options": [
+     "一样",
+     "一般说",
+     "一起"
+    ],
+    "answer": "一样",
+    "vi": "Anh ấy chạy nhanh như gió."
+   },
+   {
+    "q": "Tranh đếm bằng gì?",
+    "options": [
+     "幅",
+     "副",
+     "份"
+    ],
+    "answer": "幅",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "你",
+    "看，",
+    "天",
+    "上",
+    "的",
+    "云",
+    "多么",
+    "美",
+    "啊"
+   ],
+   "end": "！",
+   "vi": "Nhìn kìa, mây trên trời đẹp biết bao!"
+  },
+  {
+   "parts": [
+    "他",
+    "说",
+    "汉语",
+    "像",
+    "中国人",
+    "一样"
+   ],
+   "end": "。",
+   "vi": "Anh ấy nói tiếng Trung như người Trung Quốc."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "这幅画多么美啊！就像真的在眼前一样。",
+   "py": "zhè fú huà duō me měi a jiù xiàng zhēn de zài yǎn qián yí yàng",
+   "vi": "Bức tranh này đẹp biết bao! Cứ như có thật trước mắt vậy."
+  },
+  {
+   "zh": "画家用了许多年才完成。你看孩子们的样子，多可爱！",
+   "py": "huà jiā yòng le xǔ duō nián cái wán chéng nǐ kàn hái zi men de yàng zi duō kě ài",
+   "vi": "Hoạ sĩ mất nhiều năm mới xong. Em nhìn dáng vẻ bọn trẻ xem, đáng yêu quá!"
+  },
+  {
+   "zh": "这个画家真棒，他的动作画得特别自然。",
+   "py": "zhè gè huà jiā zhēn bàng tā de dòng zuò huà de tè bié zì rán",
+   "vi": "Hoạ sĩ này giỏi thật, động tác vẽ rất tự nhiên."
+  }
+ ],
+ "write": [
+  {
+   "zh": "巧",
+   "hint": "工 và 丂."
+  },
+  {
+   "zh": "图",
+   "hint": "冬 trong khung 囗."
+  },
+  {
+   "zh": "米",
+   "hint": "Sáu nét."
+  }
+ ]
+}

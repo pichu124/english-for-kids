@@ -117,6 +117,46 @@ const wide = (p) => p.evaluate(() => document.documentElement.scrollWidth - inne
     await p.locator(`text=Chọn hợp ngay lần đầu ${mine - 1}/${mine} câu.`).waitFor();
     ok((await p.locator('.dialogue .line').count()) === s.turns.length && (await doneOf(p))[s.id] === 1, `tình huống ${s.id}: đi hết ${s.turns.length} lượt`);
   }
+  for (const t of more('nghe')) {
+    await go(p, `#/nghe/${t.id}`);
+    if (await p.locator(`text=${t.lines[0].zh}`).count()) throw new Error('lộ lời thoại trước khi nghe');
+    await p.click('.talk');
+    await p.locator('.talk:not(.live):has-text("Nghe lại")').waitFor();
+    if ((await p.evaluate(() => new Set(window.__played).size)) < t.lines.length) throw new Error(`nghe ${t.id}: không phát hết`);
+    await p.click('.foot .main');
+    await answer(p, 'h1:has-text("Hiểu đúng")', true);
+    if ((await wide(p)) > 0) throw new Error(`nghe ${t.id}: tràn ngang`);
+    ok((await p.locator('.dialogue .line').count()) === t.lines.length && (await doneOf(p))[t.id] === 1, `nghe ${t.id}: nghe hết, trả lời, rồi mới thấy lời`);
+  }
+  {
+    // the mock test of level `part`: all right but the last, which stays empty; then one that runs out of time
+    await withOrders(p);
+    await go(p, `#/thi/${part}`);
+    const n = +(await p.locator('.steph p').innerText()).match(/\d+/)[0];
+    await p.click('text=Bắt đầu tính giờ');
+    for (let i = 0; i < n; i++) {
+      await p.locator(`text=câu ${i + 1}/${n}`).waitFor();
+      if ((await wide(p)) > 0) throw new Error(`thi HSK ${part} câu ${i + 1}: tràn ngang`);
+      if (i === n - 1) { await p.click('text=Nộp bài'); await p.locator('text=Còn 1 câu bỏ trống').waitFor(); }
+      else if (await p.locator('.bank').count()) for (const x of await p.evaluate((m) => window.__orders[m], await p.locator('.mean').innerText())) await p.locator(`.bank .piece[data-p="${x}"]`).first().click();
+      else await p.locator('.opt[data-ok]').click();
+      if (i === 1) { await p.click('text=Câu trước'); await p.locator('.opt[data-ok][aria-pressed="true"]').waitFor(); await p.locator('.foot .main').click(); await p.locator('.opt[data-ok][aria-pressed="true"]').waitFor(); }
+      await p.locator('.foot .main').click();
+    }
+    await p.locator('h1:has-text("/100 điểm")').waitFor();
+    ok((await p.locator('.wrongs > li').count()) === 1 && (await doneOf(p))[`thi-${part}`] === 92, `thi thử HSK ${part}: ${n} câu, sai đúng câu bỏ trống, 92 điểm`);
+    if (part === 1) {
+      const t = await open();
+      await t.clock.install();
+      await go(t, '#/thi/1');
+      await t.click('text=Bắt đầu tính giờ');
+      await t.locator('.opt').first().waitFor();
+      await t.clock.runFor(13 * 60000);
+      await t.locator('text=Hết giờ.').waitFor();
+      ok((await doneOf(t))['thi-1'] === 0 && !t.errors.length, 'thi thử: hết giờ thì tự nộp');
+      await t.context().close();
+    }
+  }
   const played = await p.evaluate(() => window.__played);
   ok(played.length > 3 && played.every((u) => /mp3\?v=/.test(u)) && !p.errors.length, `đọc và tình huống: đều có bản thu, không lỗi ${p.errors}`);
   if (part === 1) {
@@ -225,7 +265,7 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   ok((await p.locator('.seg').count()) === 6, 'tắt phần viết thì bài còn 6 bước');
   for (const w of [320, 390, 768]) {
     await p.setViewportSize({ width: w, height: w === 320 ? 568 : 844 });
-    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/trinh-do', '#/cai-dat']) {
+    for (const h of ['', '#/am/s1', '#/am/s3', '#/am/s5', '#/bai/1', '#/tu', '#/nghe', '#/thi', '#/trinh-do', '#/cai-dat']) {
       await go(p, h);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       if (over > 0) throw new Error(`tràn ngang ${over}px ở ${w} ${h}`);
@@ -288,7 +328,7 @@ await Promise.all(['s1', 's2', 's3', 's4', 's5'].map(async (id) => {
   await p.waitForFunction(async () => (await (await caches.open('tiengtrung-audio')).keys()).length > 30, null, { timeout: 20000 });
   await go(p, '#/cai-dat');
   await p.click('text=Tải hết giọng đọc về máy');
-  await p.locator('text=Đã có đủ giọng đọc').waitFor({ timeout: 60000 });
+  await p.locator('text=Đã có đủ giọng đọc').waitFor({ timeout: 120000 });
   ok(true, 'mở bài thì tải giọng của bài; cài đặt tải được hết');
   await p.context().setOffline(true);
   await go(p, '#/bai/1');

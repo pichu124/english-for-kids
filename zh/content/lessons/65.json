@@ -1,0 +1,453 @@
+{
+ "id": "65",
+ "level": 4,
+ "title": "我父亲对我很严格",
+ "titlePy": "wǒ fù qīn duì wǒ hěn yán gé",
+ "titleVi": "Gia đình và cách dạy con",
+ "goal": "Kể về bố mẹ, họ hàng và tính nết từng người.",
+ "scene": "Tiểu Mỹ và Vương Minh kể chuyện tuổi thơ.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你的童年是在哪儿过的？",
+   "py": "nǐ de tóng nián shì zài nǎ r guò de",
+   "vi": "Tuổi thơ của cậu ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "在老家，跟爷爷奶奶一起。他们有八个孙子孙女！",
+   "py": "zài lǎo jiā gēn yé ye nǎi nai yì qǐ tā men yǒu bā gè sūn zi sūn nǚ",
+   "vi": "Ở quê, với ông bà. Ông bà có tám đứa cháu!"
+  },
+  {
+   "who": "A",
+   "zh": "真热闹！你父母严格吗？",
+   "py": "zhēn rè nao nǐ fù mǔ yán gé ma",
+   "vi": "Vui thật! Bố mẹ cậu có nghiêm không?"
+  },
+  {
+   "who": "B",
+   "zh": "父亲很严格，常批评我；母亲脾气好，对我很有耐心。",
+   "py": "fù qīn hěn yán gé cháng pī píng wǒ mǔ qīn pí qi hǎo duì wǒ hěn yǒu nài xīn",
+   "vi": "Bố nghiêm lắm, hay phê bình tôi; mẹ tính hiền, rất kiên nhẫn với tôi."
+  },
+  {
+   "who": "A",
+   "zh": "我们家正好倒过来，我爸爸特别幽默。",
+   "py": "wǒ men jiā zhèng hǎo dào guò lái wǒ bà ba tè bié yōu mò",
+   "vi": "Nhà tôi thì ngược lại, bố tôi hài hước cực."
+  },
+  {
+   "who": "B",
+   "zh": "你们父女俩性格真像！",
+   "py": "nǐ men fù nǚ liǎ xìng gé zhēn xiàng",
+   "vi": "Hai bố con cậu tính giống nhau thật!"
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，亲戚们都这么说。",
+   "py": "hā hā qīn qi men dōu zhè me shuō",
+   "vi": "Ha ha, họ hàng ai cũng nói thế."
+  }
+ ],
+ "words": [
+  {
+   "zh": "亲戚",
+   "py": "qīn qi",
+   "hv": "thân thích",
+   "vi": "họ hàng",
+   "ex": {
+    "zh": "过年要去看亲戚。",
+    "py": "guò nián yào qù kàn qīn qi",
+    "vi": "Tết phải đi thăm họ hàng."
+   }
+  },
+  {
+   "zh": "父亲",
+   "py": "fù qīn",
+   "hv": "phụ thân",
+   "vi": "bố, cha (trang trọng)",
+   "ex": {
+    "zh": "我父亲是老师。",
+    "py": "wǒ fù qīn shì lǎo shī",
+    "vi": "Bố tôi là giáo viên."
+   }
+  },
+  {
+   "zh": "母亲",
+   "py": "mǔ qīn",
+   "hv": "mẫu thân",
+   "vi": "mẹ (trang trọng)",
+   "ex": {
+    "zh": "母亲给我打电话了。",
+    "py": "mǔ qīn gěi wǒ dǎ diàn huà le",
+    "vi": "Mẹ gọi điện cho tôi."
+   }
+  },
+  {
+   "zh": "父母",
+   "py": "fù mǔ",
+   "hv": "phụ mẫu",
+   "vi": "bố mẹ",
+   "ex": {
+    "zh": "我跟父母一起住。",
+    "py": "wǒ gēn fù mǔ yì qǐ zhù",
+    "vi": "Tôi sống cùng bố mẹ."
+   }
+  },
+  {
+   "zh": "父子",
+   "py": "fù zǐ",
+   "hv": "phụ tử",
+   "vi": "bố và con trai"
+  },
+  {
+   "zh": "父女",
+   "py": "fù nǚ",
+   "hv": "phụ nữ",
+   "vi": "bố và con gái",
+   "note": "Bẫy: âm Hán Việt là \"phụ nữ\" nhưng nghĩa là hai bố con gái."
+  },
+  {
+   "zh": "母子",
+   "py": "mǔ zǐ",
+   "hv": "mẫu tử",
+   "vi": "mẹ và con trai"
+  },
+  {
+   "zh": "母女",
+   "py": "mǔ nǚ",
+   "hv": "mẫu nữ",
+   "vi": "mẹ và con gái"
+  },
+  {
+   "zh": "孙子",
+   "py": "sūn zi",
+   "hv": "tôn tử",
+   "vi": "cháu trai (của ông bà)",
+   "ex": {
+    "zh": "爷爷在跟孙子玩。",
+    "py": "yé ye zài gēn sūn zi wán",
+    "vi": "Ông đang chơi với cháu trai."
+   }
+  },
+  {
+   "zh": "孙女",
+   "py": "sūn nǚ",
+   "hv": "tôn nữ",
+   "vi": "cháu gái (của ông bà)"
+  },
+  {
+   "zh": "兄弟",
+   "py": "xiōng dì",
+   "hv": "huynh đệ",
+   "vi": "anh em trai",
+   "ex": {
+    "zh": "他们兄弟三个都很高。",
+    "py": "tā men xiōng dì sān gè dōu hěn gāo",
+    "vi": "Ba anh em họ đều cao."
+   }
+  },
+  {
+   "zh": "家庭",
+   "py": "jiā tíng",
+   "hv": "gia đình",
+   "vi": "gia đình",
+   "ex": {
+    "zh": "家庭比工作重要。",
+    "py": "jiā tíng bǐ gōng zuò zhòng yào",
+    "vi": "Gia đình quan trọng hơn công việc."
+   }
+  },
+  {
+   "zh": "家乡",
+   "py": "jiā xiāng",
+   "hv": "gia hương",
+   "vi": "quê hương",
+   "ex": {
+    "zh": "我的家乡在海边。",
+    "py": "wǒ de jiā xiāng zài hǎi biān",
+    "vi": "Quê tôi ở ven biển."
+   }
+  },
+  {
+   "zh": "老家",
+   "py": "lǎo jiā",
+   "hv": "lão gia",
+   "vi": "quê gốc",
+   "ex": {
+    "zh": "你老家在哪儿？",
+    "py": "nǐ lǎo jiā zài nǎ r",
+    "vi": "Quê gốc bạn ở đâu?"
+   }
+  },
+  {
+   "zh": "家长",
+   "py": "jiā zhǎng",
+   "hv": "gia trưởng",
+   "vi": "phụ huynh",
+   "ex": {
+    "zh": "今天学校开家长会。",
+    "py": "jīn tiān xué xiào kāi jiā zhǎng huì",
+    "vi": "Hôm nay trường họp phụ huynh."
+   },
+   "note": "Bẫy: 家长 là phụ huynh học sinh, không có nghĩa \"gia trưởng\" độc đoán."
+  },
+  {
+   "zh": "儿童",
+   "py": "ér tóng",
+   "hv": "nhi đồng",
+   "vi": "trẻ em",
+   "ex": {
+    "zh": "儿童不用买票。",
+    "py": "ér tóng bú yòng mǎi piào",
+    "vi": "Trẻ em không phải mua vé."
+   }
+  },
+  {
+   "zh": "童年",
+   "py": "tóng nián",
+   "hv": "đồng niên",
+   "vi": "tuổi thơ",
+   "ex": {
+    "zh": "我的童年很快乐。",
+    "py": "wǒ de tóng nián hěn kuài lè",
+    "vi": "Tuổi thơ của tôi rất vui."
+   }
+  },
+  {
+   "zh": "俩",
+   "py": "liǎ",
+   "hv": "lưỡng",
+   "vi": "hai (người)",
+   "ex": {
+    "zh": "他们俩是好朋友。",
+    "py": "tā men liǎ shì hǎo péng you",
+    "vi": "Hai người họ là bạn thân."
+   },
+   "note": "俩 = 两个, nên không nói 俩个."
+  },
+  {
+   "zh": "年龄",
+   "py": "nián líng",
+   "hv": "niên linh",
+   "vi": "tuổi tác",
+   "ex": {
+    "zh": "年龄不是问题。",
+    "py": "nián líng bú shì wèn tí",
+    "vi": "Tuổi tác không phải vấn đề."
+   }
+  },
+  {
+   "zh": "严格",
+   "py": "yán gé",
+   "hv": "nghiêm cách",
+   "vi": "nghiêm khắc, nghiêm ngặt",
+   "ex": {
+    "zh": "老师对我们很严格。",
+    "py": "lǎo shī duì wǒ men hěn yán gé",
+    "vi": "Thầy rất nghiêm với chúng tôi."
+   }
+  },
+  {
+   "zh": "脾气",
+   "py": "pí qi",
+   "hv": "tì khí",
+   "vi": "tính khí, tính nóng",
+   "ex": {
+    "zh": "他脾气不好。",
+    "py": "tā pí qi bù hǎo",
+    "vi": "Anh ấy nóng tính."
+   }
+  },
+  {
+   "zh": "性格",
+   "py": "xìng gé",
+   "hv": "tính cách",
+   "vi": "tính cách",
+   "ex": {
+    "zh": "她性格很好。",
+    "py": "tā xìng gé hěn hǎo",
+    "vi": "Tính cô ấy rất tốt."
+   }
+  },
+  {
+   "zh": "幽默",
+   "py": "yōu mò",
+   "hv": "u mặc",
+   "vi": "hài hước",
+   "ex": {
+    "zh": "他说话很幽默。",
+    "py": "tā shuō huà hěn yōu mò",
+    "vi": "Anh ấy nói chuyện hài hước."
+   }
+  },
+  {
+   "zh": "耐心",
+   "py": "nài xīn",
+   "hv": "nại tâm",
+   "vi": "kiên nhẫn",
+   "ex": {
+    "zh": "请耐心等一下。",
+    "py": "qǐng nài xīn děng yí xià",
+    "vi": "Xin kiên nhẫn đợi một chút."
+   }
+  },
+  {
+   "zh": "批评",
+   "py": "pī píng",
+   "hv": "phê bình",
+   "vi": "phê bình",
+   "ex": {
+    "zh": "他因为迟到被批评了。",
+    "py": "tā yīn wèi chí dào bèi pī píng le",
+    "vi": "Anh ấy bị phê bình vì đến muộn."
+   }
+  },
+  {
+   "zh": "表扬",
+   "py": "biǎo yáng",
+   "hv": "biểu dương",
+   "vi": "khen ngợi",
+   "ex": {
+    "zh": "老师表扬了她。",
+    "py": "lǎo shī biǎo yáng le tā",
+    "vi": "Thầy khen cô ấy."
+   }
+  },
+  {
+   "zh": "陪",
+   "py": "péi",
+   "hv": "bồi",
+   "vi": "đi cùng, ở bên",
+   "ex": {
+    "zh": "我陪你去吧。",
+    "py": "wǒ péi nǐ qù ba",
+    "vi": "Tôi đi cùng bạn nhé."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "对 + ai + thái độ, và 俩",
+  "body": [
+   "**对 + người + 很 + thái độ**: 对我很**严格**, 对孩子很有**耐心**. Tiếng Việt nói \"nghiêm với tôi\", tiếng Trung đưa người lên trước.",
+   "**俩** = 两个: 我们**俩**, 母女**俩**. Đã có 俩 thì bỏ 个."
+  ],
+  "examples": [
+   {
+    "zh": "妈妈对我很有耐心。",
+    "py": "mā ma duì wǒ hěn yǒu nài xīn",
+    "vi": "Mẹ rất kiên nhẫn với tôi."
+   },
+   {
+    "zh": "他们俩都没来。",
+    "py": "tā men liǎ dōu méi lái",
+    "vi": "Hai người họ đều không đến."
+   },
+   {
+    "zh": "老师对学生很好。",
+    "py": "lǎo shī duì xué sheng hěn hǎo",
+    "vi": "Thầy rất tốt với học sinh."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "爸爸___我很严格。",
+    "options": [
+     "对",
+     "跟",
+     "把"
+    ],
+    "answer": "对",
+    "vi": "Bố rất nghiêm với tôi."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "我们俩",
+     "我们俩个",
+     "俩我们"
+    ],
+    "answer": "我们俩",
+    "plain": true
+   },
+   {
+    "q": "他做得很好，老师___了他。",
+    "options": [
+     "表扬",
+     "批评",
+     "担心"
+    ],
+    "answer": "表扬",
+    "vi": "Cậu ấy làm rất tốt, thầy khen cậu ấy."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "母亲",
+    "对",
+    "孩子",
+    "很",
+    "有",
+    "耐心"
+   ],
+   "end": "。",
+   "vi": "Mẹ rất kiên nhẫn với con."
+  },
+  {
+   "parts": [
+    "我",
+    "陪",
+    "你",
+    "去",
+    "医院",
+    "吧"
+   ],
+   "end": "。",
+   "vi": "Tôi đi cùng bạn đến bệnh viện nhé."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "你的童年是在哪儿过的？",
+   "py": "nǐ de tóng nián shì zài nǎ r guò de",
+   "vi": "Tuổi thơ của cậu ở đâu?"
+  },
+  {
+   "zh": "父亲很严格，常批评我；母亲脾气好，对我很有耐心。",
+   "py": "fù qīn hěn yán gé cháng pī píng wǒ mǔ qīn pí qi hǎo duì wǒ hěn yǒu nài xīn",
+   "vi": "Bố nghiêm lắm, hay phê bình tôi; mẹ tính hiền, rất kiên nhẫn với tôi."
+  },
+  {
+   "zh": "我们家正好倒过来，我爸爸特别幽默。",
+   "py": "wǒ men jiā zhèng hǎo dào guò lái wǒ bà ba tè bié yōu mò",
+   "vi": "Nhà tôi thì ngược lại, bố tôi hài hước cực."
+  }
+ ],
+ "write": [
+  {
+   "zh": "父",
+   "hint": "Bốn nét, vốn vẽ bàn tay cầm rìu."
+  },
+  {
+   "zh": "母",
+   "hint": "Năm nét, hai chấm bên trong."
+  },
+  {
+   "zh": "亲",
+   "hint": "立 trên, dưới gần giống 木."
+  }
+ ]
+}

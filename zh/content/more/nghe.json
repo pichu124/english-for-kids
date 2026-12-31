@@ -1,0 +1,1580 @@
+[
+ {
+  "id": "g1",
+  "titleVi": "Hẹn đi ăn",
+  "after": 18,
+  "cast": {
+   "A": {
+    "name": "Tiểu Mỹ",
+    "v": "f"
+   },
+   "B": {
+    "name": "Vương Minh",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "喂，王明，你在哪儿？",
+    "py": "wèi wáng míng nǐ zài nǎ r",
+    "vi": "Alô, Vương Minh, cậu ở đâu?"
+   },
+   {
+    "who": "B",
+    "zh": "我在家。今天星期日，我不上班。",
+    "py": "wǒ zài jiā jīn tiān xīng qī rì wǒ bú shàng bān",
+    "vi": "Tôi ở nhà. Hôm nay chủ nhật, tôi không đi làm."
+   },
+   {
+    "who": "A",
+    "zh": "我们去吃饺子，好吗？",
+    "py": "wǒ men qù chī jiǎo zi hǎo ma",
+    "vi": "Mình đi ăn sủi cảo nhé?"
+   },
+   {
+    "who": "B",
+    "zh": "好啊！几点？",
+    "py": "hǎo a jǐ diǎn",
+    "vi": "Được đấy! Mấy giờ?"
+   },
+   {
+    "who": "A",
+    "zh": "十二点，在饭店见。",
+    "py": "shí èr diǎn zài fàn diàn jiàn",
+    "vi": "Mười hai giờ, gặp ở quán."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao Vương Minh ở nhà?",
+    "options": [
+     "Hôm nay chủ nhật",
+     "Bị ốm",
+     "Đang đợi bạn"
+    ]
+   },
+   {
+    "q": "Họ hẹn mấy giờ?",
+    "options": [
+     "12 giờ",
+     "2 giờ",
+     "10 giờ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g2",
+  "titleVi": "Áo mới",
+  "after": 19,
+  "cast": {
+   "A": {
+    "name": "Lan",
+    "v": "f"
+   },
+   "B": {
+    "name": "Vương Minh",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "这件衣服很漂亮，是新的吗？",
+    "py": "zhè jiàn yī fu hěn piào liang shì xīn de ma",
+    "vi": "Cái áo này đẹp thế, mới à?"
+   },
+   {
+    "who": "B",
+    "zh": "是新的，昨天买的。",
+    "py": "shì xīn de zuó tiān mǎi de",
+    "vi": "Mới, mua hôm qua."
+   },
+   {
+    "who": "A",
+    "zh": "贵不贵？",
+    "py": "guì bú guì",
+    "vi": "Đắt không?"
+   },
+   {
+    "who": "B",
+    "zh": "不太贵，八十块。",
+    "py": "bú tài guì bā shí kuài",
+    "vi": "Không đắt lắm, tám mươi tệ."
+   },
+   {
+    "who": "A",
+    "zh": "我也想买一件。你在哪儿买的？",
+    "py": "wǒ yě xiǎng mǎi yí jiàn nǐ zài nǎ r mǎi de",
+    "vi": "Tớ cũng muốn mua một cái. Cậu mua ở đâu?"
+   },
+   {
+    "who": "B",
+    "zh": "在学校前边的商店。",
+    "py": "zài xué xiào qián biān de shāng diàn",
+    "vi": "Ở cửa hàng trước cổng trường."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Cái áo bao nhiêu tiền?",
+    "options": [
+     "80 tệ",
+     "18 tệ",
+     "800 tệ"
+    ]
+   },
+   {
+    "q": "Cửa hàng ở đâu?",
+    "options": [
+     "Trước trường học",
+     "Cạnh siêu thị",
+     "Trong nhà ga"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g3",
+  "titleVi": "Trời mưa",
+  "after": 23,
+  "cast": {
+   "A": {
+    "name": "Vương Minh",
+    "v": "m"
+   },
+   "B": {
+    "name": "Lan",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你看，下雨了！",
+    "py": "nǐ kàn xià yǔ le",
+    "vi": "Nhìn này, mưa rồi!"
+   },
+   {
+    "who": "B",
+    "zh": "怎么办？我没有伞。",
+    "py": "zěn me bàn wǒ méi yǒu sǎn",
+    "vi": "Làm sao giờ? Tôi không có ô."
+   },
+   {
+    "who": "A",
+    "zh": "没关系，我开车来的。你家在哪儿？",
+    "py": "méi guān xi wǒ kāi chē lái de nǐ jiā zài nǎ r",
+    "vi": "Không sao, tôi lái xe đến. Nhà cậu ở đâu?"
+   },
+   {
+    "who": "B",
+    "zh": "在医院旁边。太谢谢你了！",
+    "py": "zài yī yuàn páng biān tài xiè xie nǐ le",
+    "vi": "Bên cạnh bệnh viện. Cảm ơn cậu nhiều!"
+   },
+   {
+    "who": "A",
+    "zh": "不客气。你等一会儿，我去开车。",
+    "py": "bú kè qi nǐ děng yí huì r wǒ qù kāi chē",
+    "vi": "Có gì đâu. Cậu đợi một lát, tôi đi lấy xe."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lan gặp chuyện gì?",
+    "options": [
+     "Không có ô",
+     "Xe hỏng",
+     "Đi lạc"
+    ]
+   },
+   {
+    "q": "Nhà Lan ở đâu?",
+    "options": [
+     "Cạnh bệnh viện",
+     "Cạnh trường",
+     "Cạnh ga"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "怎么办",
+    "py": "zěn me bàn",
+    "hv": "chẩm ma biện",
+    "vi": "làm thế nào"
+   },
+   {
+    "zh": "伞",
+    "py": "sǎn",
+    "hv": "tán",
+    "vi": "cái ô"
+   }
+  ]
+ },
+ {
+  "id": "g4",
+  "titleVi": "Gọi cho mẹ",
+  "after": 29,
+  "cast": {
+   "A": {
+    "name": "Mẹ",
+    "v": "f"
+   },
+   "B": {
+    "name": "Con trai",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你吃晚饭了吗？",
+    "py": "nǐ chī wǎn fàn le ma",
+    "vi": "Con ăn tối chưa?"
+   },
+   {
+    "who": "B",
+    "zh": "还没呢，我在学习。明天有考试。",
+    "py": "hái méi ne wǒ zài xué xí míng tiān yǒu kǎo shì",
+    "vi": "Chưa ạ, con đang học. Mai con thi."
+   },
+   {
+    "who": "A",
+    "zh": "别太累了，先吃饭再学习。",
+    "py": "bié tài lèi le xiān chī fàn zài xué xí",
+    "vi": "Đừng để mệt quá, ăn cơm đã rồi hẵng học."
+   },
+   {
+    "who": "B",
+    "zh": "好的，妈。我八点去吃。",
+    "py": "hǎo de mā wǒ bā diǎn qù chī",
+    "vi": "Vâng ạ. Tám giờ con đi ăn."
+   },
+   {
+    "who": "A",
+    "zh": "现在都八点半了！",
+    "py": "xiàn zài dōu bā diǎn bàn le",
+    "vi": "Bây giờ tám rưỡi rồi còn gì!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Người con đang làm gì?",
+    "options": [
+     "Học bài",
+     "Nấu cơm",
+     "Xem phim"
+    ]
+   },
+   {
+    "q": "Bây giờ mấy giờ?",
+    "options": [
+     "8 giờ 30",
+     "8 giờ",
+     "7 giờ 30"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "考试",
+    "py": "kǎo shì",
+    "hv": "khảo thí",
+    "vi": "thi, kỳ thi"
+   },
+   {
+    "zh": "妈",
+    "py": "mā",
+    "hv": "ma",
+    "vi": "mẹ"
+   },
+   {
+    "zh": "别",
+    "py": "bié",
+    "hv": "biệt",
+    "vi": "đừng"
+   }
+  ]
+ },
+ {
+  "id": "g5",
+  "titleVi": "Hỏi đường",
+  "after": 25,
+  "cast": {
+   "A": {
+    "name": "Khách",
+    "v": "f"
+   },
+   "B": {
+    "name": "Người qua đường",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "请问，去火车站怎么走？",
+    "py": "qǐng wèn qù huǒ chē zhàn zěn me zǒu",
+    "vi": "Cho hỏi đến ga tàu đi thế nào ạ?"
+   },
+   {
+    "who": "B",
+    "zh": "往前走，看到银行往右走就到了。",
+    "py": "wǎng qián zǒu kàn dào yín háng wǎng yòu zǒu jiù dào le",
+    "vi": "Đi thẳng, thấy ngân hàng thì rẽ phải là tới."
+   },
+   {
+    "who": "A",
+    "zh": "远吗？走路要多长时间？",
+    "py": "yuǎn ma zǒu lù yào duō cháng shí jiān",
+    "vi": "Có xa không ạ? Đi bộ mất bao lâu?"
+   },
+   {
+    "who": "B",
+    "zh": "不远，走路十五分钟。你也可以坐公交车，两站就到。",
+    "py": "bù yuǎn zǒu lù shí wǔ fēn zhōng nǐ yě kě yǐ zuò gōng jiāo chē liǎng zhàn jiù dào",
+    "vi": "Không xa, đi bộ mười lăm phút. Cô cũng có thể đi xe buýt, hai bến là tới."
+   },
+   {
+    "who": "A",
+    "zh": "我的火车四十分钟后开，我还是走路吧。",
+    "py": "wǒ de huǒ chē sì shí fēn zhōng hòu kāi wǒ hái shi zǒu lù ba",
+    "vi": "Tàu của tôi bốn mươi phút nữa chạy, thôi tôi đi bộ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Thấy ngân hàng thì làm gì?",
+    "options": [
+     "Rẽ phải",
+     "Rẽ trái",
+     "Đi thẳng"
+    ]
+   },
+   {
+    "q": "Cuối cùng khách chọn đi thế nào?",
+    "options": [
+     "Đi bộ",
+     "Đi xe buýt",
+     "Đi taxi"
+    ]
+   },
+   {
+    "q": "Tàu còn bao lâu thì chạy?",
+    "options": [
+     "40 phút",
+     "15 phút",
+     "14 phút"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "银行",
+    "py": "yín háng",
+    "hv": "ngân hàng",
+    "vi": "ngân hàng"
+   }
+  ]
+ },
+ {
+  "id": "g6",
+  "titleVi": "Ở phòng khám",
+  "after": 32,
+  "cast": {
+   "A": {
+    "name": "Bác sĩ",
+    "v": "m"
+   },
+   "B": {
+    "name": "Lan",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你怎么了？",
+    "py": "nǐ zěn me le",
+    "vi": "Em làm sao?"
+   },
+   {
+    "who": "B",
+    "zh": "我头疼，从昨天晚上开始的。",
+    "py": "wǒ tóu téng cóng zuó tiān wǎn shang kāi shǐ de",
+    "vi": "Em đau đầu, từ tối qua ạ."
+   },
+   {
+    "who": "A",
+    "zh": "吃药了吗？",
+    "py": "chī yào le ma",
+    "vi": "Uống thuốc chưa?"
+   },
+   {
+    "who": "B",
+    "zh": "吃了一次，没有用。",
+    "py": "chī le yí cì méi yǒu yòng",
+    "vi": "Uống một lần rồi, không ăn thua ạ."
+   },
+   {
+    "who": "A",
+    "zh": "没关系，你是太累了。回家好好儿休息两天，多喝水。",
+    "py": "méi guān xi nǐ shì tài lèi le huí jiā hǎo hāo r xiū xi liǎng tiān duō hē shuǐ",
+    "vi": "Không sao, em mệt quá thôi. Về nghỉ cho kỹ hai hôm, uống nhiều nước."
+   },
+   {
+    "who": "B",
+    "zh": "明天能上班吗？",
+    "py": "míng tiān néng shàng bān ma",
+    "vi": "Mai em đi làm được không ạ?"
+   },
+   {
+    "who": "A",
+    "zh": "最好别去。",
+    "py": "zuì hǎo bié qù",
+    "vi": "Tốt nhất là đừng."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lan đau đầu từ khi nào?",
+    "options": [
+     "Tối qua",
+     "Sáng nay",
+     "Hai hôm trước"
+    ]
+   },
+   {
+    "q": "Bác sĩ khuyên gì?",
+    "options": [
+     "Nghỉ hai ngày",
+     "Uống thêm thuốc",
+     "Mai đi làm"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "有用",
+    "py": "yǒu yòng",
+    "hv": "hữu dụng",
+    "vi": "có ích"
+   },
+   {
+    "zh": "好好儿",
+    "py": "hǎo hāo r",
+    "hv": "hảo hảo nhi",
+    "vi": "cho tử tế"
+   },
+   {
+    "zh": "最好",
+    "py": "zuì hǎo",
+    "hv": "tối hảo",
+    "vi": "tốt nhất là"
+   }
+  ]
+ },
+ {
+  "id": "g7",
+  "titleVi": "Quên điện thoại",
+  "after": 33,
+  "cast": {
+   "A": {
+    "name": "Tiểu Mỹ",
+    "v": "f"
+   },
+   "B": {
+    "name": "Vương Minh",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "王明，你怎么不接电话？我给你打了三次！",
+    "py": "wáng míng nǐ zěn me bù jiē diàn huà wǒ gěi nǐ dǎ le sān cì",
+    "vi": "Vương Minh, sao cậu không nghe máy? Tôi gọi ba lần rồi!"
+   },
+   {
+    "who": "B",
+    "zh": "不好意思，我的手机忘在家里了。有什么事？",
+    "py": "bù hǎo yì si wǒ de shǒu jī wàng zài jiā lǐ le yǒu shén me shì",
+    "vi": "Ngại quá, tôi để quên điện thoại ở nhà. Có chuyện gì thế?"
+   },
+   {
+    "who": "A",
+    "zh": "电影票我买好了，七点的。",
+    "py": "diàn yǐng piào wǒ mǎi hǎo le qī diǎn de",
+    "vi": "Vé xem phim tôi mua rồi, suất bảy giờ."
+   },
+   {
+    "who": "B",
+    "zh": "太好了！我六点半下班，来得及吗？",
+    "py": "tài hǎo le wǒ liù diǎn bàn xià bān lái de jí ma",
+    "vi": "Tuyệt! Sáu rưỡi tôi tan làm, có kịp không?"
+   },
+   {
+    "who": "A",
+    "zh": "电影院就在你公司对面，你说呢？",
+    "py": "diàn yǐng yuàn jiù zài nǐ gōng sī duì miàn nǐ shuō ne",
+    "vi": "Rạp ở ngay đối diện công ty cậu, cậu bảo sao?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao Vương Minh không nghe máy?",
+    "options": [
+     "Để quên điện thoại ở nhà",
+     "Đang họp",
+     "Máy hết pin"
+    ]
+   },
+   {
+    "q": "Phim chiếu lúc mấy giờ?",
+    "options": [
+     "7 giờ",
+     "6 giờ 30",
+     "3 giờ"
+    ]
+   },
+   {
+    "q": "Ý Tiểu Mỹ ở câu cuối là gì?",
+    "options": [
+     "Rất gần, chắc chắn kịp",
+     "Không kịp đâu",
+     "Đi suất khác"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "接",
+    "py": "jiē",
+    "hv": "tiếp",
+    "vi": "nghe (điện thoại)"
+   },
+   {
+    "zh": "来得及",
+    "py": "lái de jí",
+    "hv": "lai đắc cập",
+    "vi": "kịp"
+   },
+   {
+    "zh": "对面",
+    "py": "duì miàn",
+    "hv": "đối diện",
+    "vi": "đối diện"
+   }
+  ]
+ },
+ {
+  "id": "g8",
+  "titleVi": "Quà sinh nhật",
+  "after": 34,
+  "cast": {
+   "A": {
+    "name": "Anh Lý",
+    "v": "m"
+   },
+   "B": {
+    "name": "Tiểu Mỹ",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "后天是我妻子的生日，你说送什么好？",
+    "py": "hòu tiān shì wǒ qī zi de shēng rì nǐ shuō sòng shén me hǎo",
+    "vi": "Ngày kia sinh nhật vợ anh, em bảo tặng gì thì hay?"
+   },
+   {
+    "who": "B",
+    "zh": "送花吧，女孩子都喜欢花。",
+    "py": "sòng huā ba nǚ hái zi dōu xǐ huan huā",
+    "vi": "Tặng hoa đi anh, con gái ai cũng thích hoa."
+   },
+   {
+    "who": "A",
+    "zh": "去年送过了。",
+    "py": "qù nián sòng guo le",
+    "vi": "Năm ngoái tặng rồi."
+   },
+   {
+    "who": "B",
+    "zh": "那她有什么爱好？",
+    "py": "nà tā yǒu shén me ài hào",
+    "vi": "Thế chị ấy có sở thích gì?"
+   },
+   {
+    "who": "A",
+    "zh": "她喜欢唱歌，还喜欢游泳。",
+    "py": "tā xǐ huan chàng gē hái xǐ huan yóu yǒng",
+    "vi": "Cô ấy thích hát, còn thích bơi."
+   },
+   {
+    "who": "B",
+    "zh": "你可以请她去听歌啊！",
+    "py": "nǐ kě yǐ qǐng tā qù tīng gē a",
+    "vi": "Anh mời chị ấy đi nghe hát ấy!"
+   },
+   {
+    "who": "A",
+    "zh": "这个想法好，比买东西有意思多了。",
+    "py": "zhè gè xiǎng fǎ hǎo bǐ mǎi dōng xi yǒu yì si duō le",
+    "vi": "Ý này hay, thú vị hơn mua đồ nhiều."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sinh nhật vợ anh Lý là hôm nào?",
+    "options": [
+     "Ngày kia",
+     "Ngày mai",
+     "Hôm nay"
+    ]
+   },
+   {
+    "q": "Vì sao không tặng hoa?",
+    "options": [
+     "Năm ngoái đã tặng",
+     "Vợ không thích hoa",
+     "Hoa đắt"
+    ]
+   },
+   {
+    "q": "Cuối cùng anh Lý chọn gì?",
+    "options": [
+     "Mời vợ đi nghe hát",
+     "Mua quần áo",
+     "Đi bơi"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "后天",
+    "py": "hòu tiān",
+    "hv": "hậu thiên",
+    "vi": "ngày kia"
+   },
+   {
+    "zh": "过",
+    "py": "guo",
+    "hv": "quá",
+    "vi": "(đã từng)"
+   },
+   {
+    "zh": "想法",
+    "py": "xiǎng fǎ",
+    "hv": "tưởng pháp",
+    "vi": "ý nghĩ"
+   }
+  ]
+ },
+ {
+  "id": "g9",
+  "titleVi": "Máy giặt hỏng",
+  "after": 42,
+  "cast": {
+   "A": {
+    "name": "Lan",
+    "v": "f"
+   },
+   "B": {
+    "name": "Chủ nhà",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "喂，您好，洗衣机坏了，您能来看看吗？",
+    "py": "wèi nín hǎo xǐ yī jī huài le nín néng lái kàn kàn ma",
+    "vi": "Alô, chào anh, máy giặt hỏng rồi, anh đến xem được không?"
+   },
+   {
+    "who": "B",
+    "zh": "是不是没有电了？",
+    "py": "shì bú shì méi yǒu diàn le",
+    "vi": "Có phải mất điện không?"
+   },
+   {
+    "who": "A",
+    "zh": "不是，灯和空调都能用。",
+    "py": "bú shì dēng hé kōng tiáo dōu néng yòng",
+    "vi": "Không ạ, đèn với điều hoà vẫn dùng được."
+   },
+   {
+    "who": "B",
+    "zh": "那我明天下午过去。你几点在家？",
+    "py": "nà wǒ míng tiān xià wǔ guò qù nǐ jǐ diǎn zài jiā",
+    "vi": "Vậy chiều mai tôi qua. Mấy giờ chị ở nhà?"
+   },
+   {
+    "who": "A",
+    "zh": "我五点下班，五点半到家。",
+    "py": "wǒ wǔ diǎn xià bān wǔ diǎn bàn dào jiā",
+    "vi": "Năm giờ tôi tan làm, năm rưỡi về đến nhà."
+   },
+   {
+    "who": "B",
+    "zh": "好，那我六点来。",
+    "py": "hǎo nà wǒ liù diǎn lái",
+    "vi": "Được, thế sáu giờ tôi đến."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Cái gì hỏng?",
+    "options": [
+     "Máy giặt",
+     "Điều hoà",
+     "Đèn"
+    ]
+   },
+   {
+    "q": "Chủ nhà đến lúc nào?",
+    "options": [
+     "6 giờ chiều mai",
+     "5 giờ chiều nay",
+     "5 rưỡi chiều mai"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g10",
+  "titleVi": "Trả đôi giày",
+  "after": 45,
+  "cast": {
+   "A": {
+    "name": "Khách",
+    "v": "f"
+   },
+   "B": {
+    "name": "Nhân viên",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你好，这双鞋我昨天买的，有点儿小，可以换吗？",
+    "py": "nǐ hǎo zhè shuāng xié wǒ zuó tiān mǎi de yǒu diǎn r xiǎo kě yǐ huàn ma",
+    "vi": "Chào anh, đôi giày này tôi mua hôm qua, hơi chật, đổi được không?"
+   },
+   {
+    "who": "B",
+    "zh": "可以。您穿多大的？",
+    "py": "kě yǐ nín chuān duō dà de",
+    "vi": "Được ạ. Chị đi cỡ bao nhiêu?"
+   },
+   {
+    "who": "A",
+    "zh": "三十七的。",
+    "py": "sān shí qī de",
+    "vi": "Ba mươi bảy."
+   },
+   {
+    "who": "B",
+    "zh": "不好意思，黑色的三十七没有了，只有白色的。",
+    "py": "bù hǎo yì si hēi sè de sān shí qī méi yǒu le zhǐ yǒu bái sè de",
+    "vi": "Xin lỗi, màu đen cỡ ba bảy hết rồi, chỉ còn màu trắng."
+   },
+   {
+    "who": "A",
+    "zh": "白色容易脏……我能不能换别的鞋？",
+    "py": "bái sè róng yì zāng wǒ néng bù néng huàn bié de xié",
+    "vi": "Màu trắng dễ bẩn… Tôi đổi đôi khác được không?"
+   },
+   {
+    "who": "B",
+    "zh": "当然，您慢慢看。",
+    "py": "dāng rán nín màn màn kàn",
+    "vi": "Tất nhiên, chị cứ xem thoải mái."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao khách muốn đổi?",
+    "options": [
+     "Giày hơi chật",
+     "Giày hỏng",
+     "Không thích màu"
+    ]
+   },
+   {
+    "q": "Vì sao khách không lấy màu trắng?",
+    "options": [
+     "Dễ bẩn",
+     "Đắt hơn",
+     "Hết cỡ"
+    ]
+   },
+   {
+    "q": "Khách định làm gì?",
+    "options": [
+     "Đổi sang đôi khác",
+     "Lấy lại tiền",
+     "Đợi hàng mới"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "容易",
+    "py": "róng yì",
+    "hv": "dung dị",
+    "vi": "dễ"
+   },
+   {
+    "zh": "当然",
+    "py": "dāng rán",
+    "hv": "đương nhiên",
+    "vi": "tất nhiên"
+   },
+   {
+    "zh": "别的",
+    "py": "bié de",
+    "hv": "biệt đích",
+    "vi": "khác"
+   }
+  ]
+ },
+ {
+  "id": "g11",
+  "titleVi": "Cuối tuần leo núi",
+  "after": 53,
+  "cast": {
+   "A": {
+    "name": "Vương Minh",
+    "v": "m"
+   },
+   "B": {
+    "name": "Tiểu Mỹ",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "周末咱们去爬山怎么样？",
+    "py": "zhōu mò zán men qù pá shān zěn me yàng",
+    "vi": "Cuối tuần mình đi leo núi nhé?"
+   },
+   {
+    "who": "B",
+    "zh": "天气预报说星期六有大雨。",
+    "py": "tiān qì yù bào shuō xīng qī liù yǒu dà yǔ",
+    "vi": "Dự báo bảo thứ bảy mưa to."
+   },
+   {
+    "who": "A",
+    "zh": "那星期天呢？",
+    "py": "nà xīng qī tiān ne",
+    "vi": "Thế chủ nhật thì sao?"
+   },
+   {
+    "who": "B",
+    "zh": "星期天晴天，可是我要陪奶奶去医院检查。",
+    "py": "xīng qī tiān qíng tiān kě shì wǒ yào péi nǎi nai qù yī yuàn jiǎn chá",
+    "vi": "Chủ nhật nắng, nhưng tôi phải đưa bà đi viện khám."
+   },
+   {
+    "who": "A",
+    "zh": "没关系，奶奶的身体更重要。下个星期再去吧。",
+    "py": "méi guān xi nǎi nai de shēn tǐ gèng zhòng yào xià gè xīng qī zài qù ba",
+    "vi": "Không sao, sức khoẻ của bà quan trọng hơn. Tuần sau đi vậy."
+   },
+   {
+    "who": "B",
+    "zh": "好，下个星期我一定去！",
+    "py": "hǎo xià gè xīng qī wǒ yí dìng qù",
+    "vi": "Ừ, tuần sau nhất định tôi đi!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Thời tiết thứ bảy thế nào?",
+    "options": [
+     "Mưa to",
+     "Nắng",
+     "Có tuyết"
+    ]
+   },
+   {
+    "q": "Chủ nhật Tiểu Mỹ bận gì?",
+    "options": [
+     "Đưa bà đi khám",
+     "Đi làm",
+     "Leo núi với bạn khác"
+    ]
+   },
+   {
+    "q": "Họ quyết định thế nào?",
+    "options": [
+     "Tuần sau mới đi",
+     "Chủ nhật đi",
+     "Không đi nữa"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "预报",
+    "py": "yù bào",
+    "hv": "dự báo",
+    "vi": "dự báo"
+   },
+   {
+    "zh": "陪",
+    "py": "péi",
+    "hv": "bồi",
+    "vi": "đi cùng"
+   },
+   {
+    "zh": "重要",
+    "py": "zhòng yào",
+    "hv": "trọng yếu",
+    "vi": "quan trọng"
+   },
+   {
+    "zh": "一定",
+    "py": "yí dìng",
+    "hv": "nhất định",
+    "vi": "nhất định"
+   }
+  ]
+ },
+ {
+  "id": "g12",
+  "titleVi": "Tìm ví",
+  "after": 60,
+  "cast": {
+   "A": {
+    "name": "Lan",
+    "v": "f"
+   },
+   "B": {
+    "name": "Nhân viên",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你好，我的钱包好像忘在你们店里了。",
+    "py": "nǐ hǎo wǒ de qián bāo hǎo xiàng wàng zài nǐ men diàn lǐ le",
+    "vi": "Chào anh, hình như tôi để quên ví ở quán anh."
+   },
+   {
+    "who": "B",
+    "zh": "别着急。钱包是什么颜色的？",
+    "py": "bié zháo jí qián bāo shì shén me yán sè de",
+    "vi": "Chị đừng lo. Ví màu gì ạ?"
+   },
+   {
+    "who": "A",
+    "zh": "红色的，里面有两张银行卡和三百块钱。",
+    "py": "hóng sè de lǐ miàn yǒu liǎng zhāng yín háng kǎ hé sān bǎi kuài qián",
+    "vi": "Màu đỏ, trong đó có hai thẻ ngân hàng và ba trăm tệ."
+   },
+   {
+    "who": "B",
+    "zh": "刚才有个客人交给我一个，您看看是不是这个？",
+    "py": "gāng cái yǒu gè kè rén jiāo gěi wǒ yí gè nín kàn kàn shì bú shì zhè gè",
+    "vi": "Vừa nãy có vị khách đưa tôi một cái, chị xem có phải cái này không?"
+   },
+   {
+    "who": "A",
+    "zh": "就是它！太感谢了！那位客人还在吗？",
+    "py": "jiù shì tā tài gǎn xiè le nà wèi kè rén hái zài ma",
+    "vi": "Đúng nó rồi! Cảm ơn nhiều quá! Vị khách ấy còn ở đây không?"
+   },
+   {
+    "who": "B",
+    "zh": "他已经走了，连名字都没留下。",
+    "py": "tā yǐ jīng zǒu le lián míng zi dōu méi liú xià",
+    "vi": "Anh ấy đi rồi, đến tên cũng không để lại."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong ví có gì?",
+    "options": [
+     "Hai thẻ và 300 tệ",
+     "Ba thẻ và 200 tệ",
+     "Chỉ có tiền"
+    ]
+   },
+   {
+    "q": "Ai tìm thấy ví?",
+    "options": [
+     "Một vị khách",
+     "Nhân viên",
+     "Lan"
+    ]
+   },
+   {
+    "q": "Người tìm thấy ví giờ ở đâu?",
+    "options": [
+     "Đã đi rồi",
+     "Đang ăn",
+     "Đợi ở cửa"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "交给",
+    "py": "jiāo gěi",
+    "hv": "giao cấp",
+    "vi": "giao cho"
+   },
+   {
+    "zh": "感谢",
+    "py": "gǎn xiè",
+    "hv": "cảm tạ",
+    "vi": "cảm ơn"
+   },
+   {
+    "zh": "连",
+    "py": "lián",
+    "hv": "liên",
+    "vi": "đến cả"
+   },
+   {
+    "zh": "留下",
+    "py": "liú xià",
+    "hv": "lưu hạ",
+    "vi": "để lại"
+   }
+  ]
+ },
+ {
+  "id": "g13",
+  "titleVi": "Đổi lịch họp",
+  "after": 70,
+  "cast": {
+   "A": {
+    "name": "Giám đốc",
+    "v": "m"
+   },
+   "B": {
+    "name": "Lan",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "小兰，明天的会议得推迟，我临时要出差。",
+    "py": "xiǎo lán míng tiān de huì yì děi tuī chí wǒ lín shí yào chū chāi",
+    "vi": "Tiểu Lan, họp ngày mai phải lùi lại, anh đột xuất đi công tác."
+   },
+   {
+    "who": "B",
+    "zh": "好的，推迟到哪天？",
+    "py": "hǎo de tuī chí dào nǎ tiān",
+    "vi": "Vâng, lùi đến hôm nào ạ?"
+   },
+   {
+    "who": "A",
+    "zh": "周五上午十点吧。你通知一下各部门。",
+    "py": "zhōu wǔ shàng wǔ shí diǎn ba nǐ tōng zhī yí xià gè bù mén",
+    "vi": "Mười giờ sáng thứ sáu nhé. Em báo các phòng giúp anh."
+   },
+   {
+    "who": "B",
+    "zh": "周五上午会议室已经有人用了，下午可以吗？",
+    "py": "zhōu wǔ shàng wǔ huì yì shì yǐ jīng yǒu rén yòng le xià wǔ kě yǐ ma",
+    "vi": "Sáng thứ sáu phòng họp có người dùng rồi, chiều được không ạ?"
+   },
+   {
+    "who": "A",
+    "zh": "那就下午两点。材料提前一天发给我。",
+    "py": "nà jiù xià wǔ liǎng diǎn cái liào tí qián yì tiān fā gěi wǒ",
+    "vi": "Vậy hai giờ chiều. Tài liệu gửi anh trước một ngày."
+   },
+   {
+    "who": "B",
+    "zh": "没问题，周四下班以前发给您。",
+    "py": "méi wèn tí zhōu sì xià bān yǐ qián fā gěi nín",
+    "vi": "Không vấn đề ạ, em gửi anh trước giờ tan làm thứ năm."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao phải lùi họp?",
+    "options": [
+     "Giám đốc đi công tác",
+     "Phòng họp hỏng",
+     "Tài liệu chưa xong"
+    ]
+   },
+   {
+    "q": "Cuộc họp mới vào lúc nào?",
+    "options": [
+     "2 giờ chiều thứ sáu",
+     "10 giờ sáng thứ sáu",
+     "Chiều thứ năm"
+    ]
+   },
+   {
+    "q": "Khi nào Lan gửi tài liệu?",
+    "options": [
+     "Trong thứ năm",
+     "Sáng thứ sáu",
+     "Ngay hôm nay"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "兰",
+    "py": "lán",
+    "hv": "lan",
+    "vi": "(tên người)"
+   },
+   {
+    "zh": "临时",
+    "py": "lín shí",
+    "hv": "lâm thời",
+    "vi": "đột xuất"
+   },
+   {
+    "zh": "会议室",
+    "py": "huì yì shì",
+    "hv": "hội nghị thất",
+    "vi": "phòng họp"
+   }
+  ]
+ },
+ {
+  "id": "g14",
+  "titleVi": "Đơn hàng thất lạc",
+  "after": 80,
+  "cast": {
+   "A": {
+    "name": "Khách",
+    "v": "f"
+   },
+   "B": {
+    "name": "Tổng đài",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "我上周买的毛衣怎么还没到？都八天了！",
+    "py": "wǒ shàng zhōu mǎi de máo yī zěn me hái méi dào dōu bā tiān le",
+    "vi": "Cái áo len tôi mua tuần trước sao vẫn chưa đến? Tám ngày rồi!"
+   },
+   {
+    "who": "B",
+    "zh": "非常抱歉，我帮您查一下。您的电话号码是多少？",
+    "py": "fēi cháng bào qiàn wǒ bāng nín chá yí xià nín de diàn huà hào mǎ shì duō shao",
+    "vi": "Vô cùng xin lỗi chị, để tôi tra giúp. Số điện thoại của chị là gì ạ?"
+   },
+   {
+    "who": "A",
+    "zh": "最后四位是六六三九。",
+    "py": "zuì hòu sì wèi shì liù liù sān jiǔ",
+    "vi": "Bốn số cuối là 6639."
+   },
+   {
+    "who": "B",
+    "zh": "查到了。因为大雪，高速公路关了，快递还在路上，估计后天能到。",
+    "py": "chá dào le yīn wèi dà xuě gāo sù gōng lù guān le kuài dì hái zài lù shang gū jì hòu tiān néng dào",
+    "vi": "Thấy rồi ạ. Vì tuyết lớn, cao tốc đóng, hàng vẫn đang trên đường, chắc ngày kia tới."
+   },
+   {
+    "who": "A",
+    "zh": "后天我不在家。能不能放在邻居那儿？",
+    "py": "hòu tiān wǒ bú zài jiā néng bù néng fàng zài lín jū nà r",
+    "vi": "Ngày kia tôi không ở nhà. Gửi chỗ hàng xóm được không?"
+   },
+   {
+    "who": "B",
+    "zh": "可以，请把邻居的名字和电话发给我们。",
+    "py": "kě yǐ qǐng bǎ lín jū de míng zi hé diàn huà fā gěi wǒ men",
+    "vi": "Được ạ, chị gửi tên và số điện thoại hàng xóm cho chúng tôi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Khách phàn nàn chuyện gì?",
+    "options": [
+     "Áo len mãi chưa đến",
+     "Áo bị rách",
+     "Giao nhầm nhà"
+    ]
+   },
+   {
+    "q": "Vì sao hàng đến chậm?",
+    "options": [
+     "Cao tốc đóng vì tuyết",
+     "Ghi sai địa chỉ",
+     "Hết hàng"
+    ]
+   },
+   {
+    "q": "Hàng sẽ được để ở đâu?",
+    "options": [
+     "Nhà hàng xóm",
+     "Công ty chuyển phát",
+     "Trước cửa"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "估计",
+    "py": "gū jì",
+    "hv": "cổ kế",
+    "vi": "đoán chừng"
+   }
+  ]
+ },
+ {
+  "id": "g15",
+  "titleVi": "Chuyện nghề",
+  "after": 89,
+  "cast": {
+   "A": {
+    "name": "Lan",
+    "v": "f"
+   },
+   "B": {
+    "name": "Vương Minh",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "听说你放弃了律师的工作，去当老师了？",
+    "py": "tīng shuō nǐ fàng qì le lǜ shī de gōng zuò qù dāng lǎo shī le",
+    "vi": "Nghe nói cậu bỏ nghề luật sư, đi làm giáo viên rồi à?"
+   },
+   {
+    "who": "B",
+    "zh": "对，很多人不理解，连我父母一开始也反对。",
+    "py": "duì hěn duō rén bù lǐ jiě lián wǒ fù mǔ yì kāi shǐ yě fǎn duì",
+    "vi": "Ừ, nhiều người không hiểu, đến bố mẹ tôi lúc đầu cũng phản đối."
+   },
+   {
+    "who": "A",
+    "zh": "当老师收入没有律师高吧？",
+    "py": "dāng lǎo shī shōu rù méi yǒu lǜ shī gāo ba",
+    "vi": "Làm giáo viên thu nhập không cao bằng luật sư nhỉ?"
+   },
+   {
+    "who": "B",
+    "zh": "确实少了一半，可是我每天都很愉快，跟学生在一起很有意思。",
+    "py": "què shí shǎo le yí bàn kě shì wǒ měi tiān dōu hěn yú kuài gēn xué sheng zài yì qǐ hěn yǒu yì si",
+    "vi": "Đúng là giảm một nửa, nhưng ngày nào tôi cũng vui, ở với học sinh thú vị lắm."
+   },
+   {
+    "who": "A",
+    "zh": "那现在你父母怎么看？",
+    "py": "nà xiàn zài nǐ fù mǔ zěn me kàn",
+    "vi": "Thế giờ bố mẹ cậu nghĩ sao?"
+   },
+   {
+    "who": "B",
+    "zh": "他们看到我有了笑容，就不再说什么了。",
+    "py": "tā men kàn dào wǒ yǒu le xiào róng jiù bú zài shuō shén me le",
+    "vi": "Thấy tôi tươi cười trở lại, bố mẹ không nói gì nữa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vương Minh hiện làm nghề gì?",
+    "options": [
+     "Giáo viên",
+     "Luật sư",
+     "Phóng viên"
+    ]
+   },
+   {
+    "q": "Thu nhập của Vương Minh thay đổi thế nào?",
+    "options": [
+     "Giảm một nửa",
+     "Tăng gấp đôi",
+     "Không đổi"
+    ]
+   },
+   {
+    "q": "Vì sao bố mẹ không phản đối nữa?",
+    "options": [
+     "Thấy con vui vẻ",
+     "Con kiếm nhiều tiền",
+     "Con hứa quay lại"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "笑容",
+    "py": "xiào róng",
+    "hv": "tiếu dung",
+    "vi": "nụ cười"
+   },
+   {
+    "zh": "反对",
+    "py": "fǎn duì",
+    "hv": "phản đối",
+    "vi": "phản đối"
+   }
+  ]
+ },
+ {
+  "id": "g16",
+  "titleVi": "Bàn chuyện du lịch",
+  "after": 98,
+  "cast": {
+   "A": {
+    "name": "Vợ",
+    "v": "f"
+   },
+   "B": {
+    "name": "Anh Lý",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "今年春节咱们别回老家了，去南方旅行吧。",
+    "py": "jīn nián chūn jié zán men bié huí lǎo jiā le qù nán fāng lǚ xíng ba",
+    "vi": "Tết năm nay mình đừng về quê nữa, đi du lịch miền nam đi."
+   },
+   {
+    "who": "B",
+    "zh": "恐怕不行，春节前后机票贵得吓人，而且酒店肯定都订满了。",
+    "py": "kǒng pà bù xíng chūn jié qián hòu jī piào guì de xià rén ér qiě jiǔ diàn kěn dìng dōu dìng mǎn le",
+    "vi": "E là không được, quanh Tết vé máy bay đắt phát khiếp, mà khách sạn chắc chắn kín hết."
+   },
+   {
+    "who": "A",
+    "zh": "那等到三月再去？那时候人少，价格也低。",
+    "py": "nà děng dào sān yuè zài qù nà shí hou rén shǎo jià gé yě dī",
+    "vi": "Thế đợi đến tháng ba mới đi? Lúc đó vắng, giá cũng thấp."
+   },
+   {
+    "who": "B",
+    "zh": "这个主意不错。不过孩子三月要上课。",
+    "py": "zhè gè zhǔ yi bú cuò bú guò hái zi sān yuè yào shàng kè",
+    "vi": "Ý này hay. Nhưng tháng ba con phải đi học."
+   },
+   {
+    "who": "A",
+    "zh": "咱们可以周五晚上出发，周日回来，只请半天假。",
+    "py": "zán men kě yǐ zhōu wǔ wǎn shang chū fā zhōu rì huí lái zhǐ qǐng bàn tiān jià",
+    "vi": "Mình đi tối thứ sáu, chủ nhật về, chỉ xin nghỉ nửa buổi."
+   },
+   {
+    "who": "B",
+    "zh": "行，听你的。春节还是回去陪爸妈吧。",
+    "py": "xíng tīng nǐ de chūn jié hái shi huí qù péi bà mā ba",
+    "vi": "Được, nghe em. Tết vẫn về với bố mẹ thôi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao anh Lý không muốn đi dịp Tết?",
+    "options": [
+     "Vé đắt, khách sạn kín",
+     "Con phải học",
+     "Thời tiết xấu"
+    ]
+   },
+   {
+    "q": "Họ quyết định đi khi nào?",
+    "options": [
+     "Một cuối tuần tháng ba",
+     "Dịp Tết",
+     "Nghỉ hè"
+    ]
+   },
+   {
+    "q": "Tết năm nay họ làm gì?",
+    "options": [
+     "Về quê với bố mẹ",
+     "Đi miền nam",
+     "Ở nhà"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "zh": "春节",
+    "py": "chūn jié",
+    "hv": "xuân tiết",
+    "vi": "Tết"
+   },
+   {
+    "zh": "吓人",
+    "py": "xià rén",
+    "hv": "hách nhân",
+    "vi": "phát khiếp"
+   },
+   {
+    "zh": "爸妈",
+    "py": "bà mā",
+    "hv": "bá ma",
+    "vi": "bố mẹ"
+   }
+  ]
+ },
+ {
+  "id": "g17",
+  "titleVi": "Mua táo",
+  "after": 20,
+  "cast": {
+   "A": {
+    "name": "Khách",
+    "v": "f"
+   },
+   "B": {
+    "name": "Người bán",
+    "v": "m"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你好，苹果多少钱？",
+    "py": "nǐ hǎo píng guǒ duō shao qián",
+    "vi": "Chào anh, táo bao nhiêu tiền?"
+   },
+   {
+    "who": "B",
+    "zh": "十块钱五个。",
+    "py": "shí kuài qián wǔ gè",
+    "vi": "Mười tệ năm quả."
+   },
+   {
+    "who": "A",
+    "zh": "我要十个。",
+    "py": "wǒ yào shí gè",
+    "vi": "Cho tôi mười quả."
+   },
+   {
+    "who": "B",
+    "zh": "好的，二十块。你还要什么？",
+    "py": "hǎo de èr shí kuài nǐ hái yào shén me",
+    "vi": "Vâng, hai mươi tệ. Chị còn lấy gì nữa?"
+   },
+   {
+    "who": "A",
+    "zh": "不要了，谢谢！",
+    "py": "bú yào le xiè xie",
+    "vi": "Thôi ạ, cảm ơn!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Khách mua mấy quả táo?",
+    "options": [
+     "10 quả",
+     "5 quả",
+     "20 quả"
+    ]
+   },
+   {
+    "q": "Khách trả bao nhiêu tiền?",
+    "options": [
+     "20 tệ",
+     "10 tệ",
+     "50 tệ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g18",
+  "titleVi": "Bạn học mới",
+  "after": 21,
+  "cast": {
+   "A": {
+    "name": "Vương Minh",
+    "v": "m"
+   },
+   "B": {
+    "name": "Lan",
+    "v": "f"
+   }
+  },
+  "lines": [
+   {
+    "who": "A",
+    "zh": "你好！你是新来的学生吗？",
+    "py": "nǐ hǎo nǐ shì xīn lái de xué sheng ma",
+    "vi": "Chào bạn! Bạn là học sinh mới à?"
+   },
+   {
+    "who": "B",
+    "zh": "是，我叫阿兰，我是越南人。你呢？",
+    "py": "shì wǒ jiào ā lán wǒ shì yuè nán rén nǐ ne",
+    "vi": "Vâng, tôi tên Lan, tôi là người Việt Nam. Còn bạn?"
+   },
+   {
+    "who": "A",
+    "zh": "我是北京人。你住在哪儿？",
+    "py": "wǒ shì běi jīng rén nǐ zhù zài nǎ r",
+    "vi": "Tôi người Bắc Kinh. Bạn ở đâu?"
+   },
+   {
+    "who": "B",
+    "zh": "我住在学校里。",
+    "py": "wǒ zhù zài xué xiào lǐ",
+    "vi": "Tôi ở trong trường."
+   },
+   {
+    "who": "A",
+    "zh": "太好了，我也是！明天八点我们去上课，好吗？",
+    "py": "tài hǎo le wǒ yě shì míng tiān bā diǎn wǒ men qù shàng kè hǎo ma",
+    "vi": "Hay quá, tôi cũng thế! Tám giờ mai mình đi học nhé?"
+   },
+   {
+    "who": "B",
+    "zh": "好，明天见！",
+    "py": "hǎo míng tiān jiàn",
+    "vi": "Được, mai gặp!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vương Minh là người ở đâu?",
+    "options": [
+     "Bắc Kinh",
+     "Hà Nội",
+     "Thượng Hải"
+    ]
+   },
+   {
+    "q": "Hai người ở đâu?",
+    "options": [
+     "Trong trường",
+     "Ở khách sạn",
+     "Ở nhà riêng"
+    ]
+   },
+   {
+    "q": "Mai mấy giờ họ đi học?",
+    "options": [
+     "8 giờ",
+     "7 giờ",
+     "10 giờ"
+    ]
+   }
+  ]
+ }
+]

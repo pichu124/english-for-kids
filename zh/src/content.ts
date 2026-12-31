@@ -2,7 +2,7 @@
 export type Line = { zh: string; py: string; vi: string };
 export type Word = { zh: string; py: string; hv?: string; vi: string; ex?: Line; note?: string; group?: 'num' };
 export type Lesson = {
-  id: string; level?: 1 | 2 | 3; title: string; titlePy: string; titleVi: string; goal: string; scene: string;
+  id: string; level?: 1 | 2 | 3 | 4; title: string; titlePy: string; titleVi: string; goal: string; scene: string;
   cast: Record<string, { name: string; v: 'm' | 'f' }>;
   dialogue: (Line & { who: string })[];
   words: Word[];
@@ -18,6 +18,8 @@ export type Reading = { id: string; title: string; titlePy: string; titleVi: str
 /** A role play: they say something (`they`), or the learner finds the line for what they want to say (`say`; `no` = unsuitable ones). */
 export type Turn = { they?: Line; want?: string; say?: Line; no?: { zh: string; py: string; why: string }[] };
 export type Situation = { id: string; title: string; titlePy: string; titleVi: string; after: number; scene: string; who: string; v: 'm' | 'f'; turns: Turn[]; extra?: Word[] };
+/** A short talk recorded at natural speed. */
+export type Talk = { id: string; titleVi: string; after: number; cast: Record<string, { name: string; v: 'm' | 'f' }>; lines: (Line & { who: string })[]; quiz: { q: string; options: string[] }[]; extra?: Word[] };
 export type Syl = { zh: string; py: string; tip?: string };
 export type Block =
   | { type: 'text'; body: string[] }
@@ -36,13 +38,17 @@ export const sounds = list<Sound>(import.meta.glob('../content/sounds/*.json', {
 import tones from '../content/tones.json';
 import docJson from '../content/more/doc.json';
 import noiJson from '../content/more/noi.json';
+import ngheJson from '../content/more/nghe.json';
 export const readings = docJson as Reading[];
 export const situations = noiJson as Situation[];
+export const talks = (ngheJson as Talk[]).sort((a, b) => a.after - b.after);
 /** Base syllable → its four characters, tone 1 to 4: "ma" → 妈麻马骂. */
 export const toneSets: Record<string, string> = tones;
 
 export const words: (Word & { lesson: string })[] = lessons.flatMap((l) => l.words.map((w) => ({ ...w, lesson: l.id })));
-export const levels = [1, 2, 3].map((n) => ({ n, lessons: lessons.filter((l) => (l.level ?? 1) === n) }));
+export const levels = [1, 2, 3, 4].map((n) => ({ n, lessons: lessons.filter((l) => (l.level ?? 1) === n) }));
+/** The HSK level of a lesson number. */
+export const levelOf = (lesson: number) => lessons.find((l) => +l.id === lesson)?.level ?? 1;
 export const wordOf = (zh: string) => words.find((w) => w.zh === zh);
 
 export const isHan = (c: string) => /[\u4e00-\u9fff]/.test(c);
@@ -104,7 +110,7 @@ export function search(text: string): Found {
 /** Every line with its pinyin (for the speaking check). */
 export const allLines: { zh: string; py: string }[] = [
   ...lessons.flatMap((l) => [...l.dialogue, ...l.grammar.examples, ...l.speak, ...l.words, ...l.words.flatMap((w) => (w.ex ? [w.ex] : []))]),
-  ...readings.flatMap((r) => r.lines), ...situations.flatMap((s) => s.turns.flatMap((t) => (t.they ? [t.they] : [t.say!, ...t.no!]))),
+  ...readings.flatMap((r) => r.lines), ...talks.flatMap((t) => t.lines), ...situations.flatMap((s) => s.turns.flatMap((t) => (t.they ? [t.they] : [t.say!, ...t.no!]))),
   ...sounds.flatMap((s) => s.blocks.flatMap((b) => (b.type === 'tones' || b.type === 'words' ? b.items : b.type === 'pairs' ? b.pairs.flat() : []))),
 ];
 /** Character → the plain syllables it has in the course: homophones the recognizer writes differently still count. */

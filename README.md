@@ -221,8 +221,9 @@ Cần khoá Azure Speech (gói miễn phí F0, 0,5 triệu ký tự/tháng; cả
 App riêng, chung kho mã và chung lần build: `npm run build` tạo thêm `dist/zh/`, nên lệnh cập nhật VPS như cũ là có, mở ở `<tên miền>/zh/`. App của bé không có link sang đây; tiến độ và bộ nhớ offline của hai app tách riêng. Thiết kế: `docs/superpowers/specs/2026-12-31-tieng-trung-ban-thu-design.md`.
 
 - Chạy thử: `npm run dev:zh`. Kiểm thử: `tests/zh.test.ts`, `tests/e2e/zh.mjs` (cần `npm run build` trước).
-- Nội dung: 5 bài phát âm, 21 bài HSK 1, 13 bài HSK 2 và 26 bài HSK 3 (đủ từ của ba cấp, thêm vài tên riêng và từ phụ). Bài 1 đến 5 là JSON viết tay; từ bài 6, sửa `zh/content/src/hsk1.txt`, `hsk2.txt`, `hsk3.txt` rồi chạy `python3 scripts/zh-lessons.py --check` (tự ghép pinyin, báo chữ dùng trước khi dạy; cách ghi nằm đầu script).
-- Luyện thêm (`zh/src/more.ts`): 12 bài đọc (`zh/content/src/more/doc.txt`), 10 tình huống (`noi.txt`), gõ pinyin bằng bàn phím riêng của app (`zh/src/typing.ts`; bàn phím Telex sẽ biến "wo" thành "ươ").
+- Nội dung: 5 bài phát âm, 21 bài HSK 1, 13 bài HSK 2, 26 bài HSK 3 và 40 bài HSK 4 (đủ từ của bốn cấp, thêm vài tên riêng và từ phụ). Bài 1 đến 5 là JSON viết tay; từ bài 6, sửa `zh/content/src/hsk1.txt`, `hsk2.txt`, `hsk3.txt`, `hsk4-1.txt` đến `hsk4-4.txt` rồi chạy `python3 scripts/zh-lessons.py --check` (tự ghép pinyin, báo chữ dùng trước khi dạy; cách ghi nằm đầu script).
+- Luyện thêm (`zh/src/more.ts`): 20 bài đọc (`zh/content/src/more/doc.txt`), 10 tình huống (`noi.txt`), 18 đoạn nghe tốc độ thật (`nghe.txt`, `zh/src/hear.ts`, thu bằng hai giọng khác), gõ pinyin bằng bàn phím riêng của app (`zh/src/typing.ts`; bàn phím Telex sẽ biến "wo" thành "ươ").
+- Thi thử (`zh/src/exam.ts`): đề HSK 1 đến 4 ghép ngẫu nhiên từ bài học, có bấm giờ, ba phần nghe, đọc, viết câu tính điểm ngang nhau. Đề ngắn hơn đề thật và không phải đề chính thức.
 - Thêm hoặc sửa bài xong thì chạy `scripts/zh-assets.py` (font, nét chữ) và `node scripts/zh-voice.mjs` (giọng Azure, chỉ thu câu còn thiếu). Test báo nếu thiếu.
 - Tra từ: `zh/src/dict.ts`. Bài kiểm tra trình độ: `zh/src/level.ts`. Giọng đọc không tải hết lúc cài: mở bài nào lưu bài đó, hoặc tải hết trong Cài đặt.
 - `scripts/zh-tones.mts` đo thanh điệu các bản thu một âm.

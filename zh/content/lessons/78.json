@@ -1,0 +1,512 @@
+{
+ "id": "78",
+ "level": 4,
+ "title": "密码忘了怎么办？",
+ "titlePy": "mì mǎ wàng le zěn me bàn",
+ "titleVi": "Mạng và điện thoại",
+ "goal": "Tìm thông tin, nhắn tin và xử lý khi quên mật khẩu.",
+ "scene": "Vương Minh giúp Tiểu Mỹ đăng nhập trang web.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "我打不开这个网页，它让我输入密码，可我忘了。",
+   "py": "wǒ dǎ bù kāi zhè gè wǎng yè tā ràng wǒ shū rù mì mǎ kě wǒ wàng le",
+   "vi": "Tôi không mở được trang này, nó bắt nhập mật khẩu mà tôi quên mất."
+  },
+  {
+   "who": "B",
+   "zh": "没事，可以通过短信重新拿到密码。",
+   "py": "méi shì kě yǐ tōng guò duǎn xìn chóng xīn ná dào mì mǎ",
+   "vi": "Không sao, có thể lấy lại mật khẩu qua tin nhắn."
+  },
+  {
+   "who": "A",
+   "zh": "我点了“发送”，可是没收到信息。",
+   "py": "wǒ diǎn le fā sòng kě shì méi shōu dào xìn xī",
+   "vi": "Tôi bấm \"gửi\" rồi mà không nhận được tin."
+  },
+  {
+   "who": "B",
+   "zh": "你查看一下，手机号码是不是填错了？",
+   "py": "nǐ chá kàn yí xià shǒu jī hào mǎ shì bú shì tián cuò le",
+   "vi": "Cậu xem lại xem, có điền sai số điện thoại không?"
+  },
+  {
+   "who": "A",
+   "zh": "哎呀，数字错了一个！现在的技术真方便。",
+   "py": "āi yā shù zì cuò le yí gè xiàn zài de jì shù zhēn fāng biàn",
+   "vi": "Ôi, sai một số! Công nghệ bây giờ tiện thật."
+  },
+  {
+   "who": "B",
+   "zh": "互联网上什么内容都有，不过网友的话不要全信。",
+   "py": "hù lián wǎng shàng shén me nèi róng dōu yǒu bú guò wǎng yǒu de huà bú yào quán xìn",
+   "vi": "Trên mạng cái gì cũng có, nhưng đừng tin hết lời cư dân mạng."
+  },
+  {
+   "who": "A",
+   "zh": "明白。谢谢你，我回复了老师再联系你！",
+   "py": "míng bai xiè xie nǐ wǒ huí fù le lǎo shī zài lián xì nǐ",
+   "vi": "Hiểu rồi. Cảm ơn cậu, tôi trả lời thầy xong sẽ liên lạc với cậu!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "互联网",
+   "py": "hù lián wǎng",
+   "hv": "hỗ liên võng",
+   "vi": "internet",
+   "ex": {
+    "zh": "互联网改变了生活。",
+    "py": "hù lián wǎng gǎi biàn le shēng huó",
+    "vi": "Internet đã thay đổi cuộc sống."
+   }
+  },
+  {
+   "zh": "网页",
+   "py": "wǎng yè",
+   "hv": "võng hiệt",
+   "vi": "trang web",
+   "ex": {
+    "zh": "这个网页打不开。",
+    "py": "zhè gè wǎng yè dǎ bù kāi",
+    "vi": "Trang web này không mở được."
+   }
+  },
+  {
+   "zh": "网址",
+   "py": "wǎng zhǐ",
+   "hv": "võng chỉ",
+   "vi": "địa chỉ web",
+   "ex": {
+    "zh": "把网址发给我。",
+    "py": "bǎ wǎng zhǐ fā gěi wǒ",
+    "vi": "Gửi địa chỉ web cho tôi."
+   }
+  },
+  {
+   "zh": "地址",
+   "py": "dì zhǐ",
+   "hv": "địa chỉ",
+   "vi": "địa chỉ",
+   "ex": {
+    "zh": "请写上你的地址。",
+    "py": "qǐng xiě shàng nǐ de dì zhǐ",
+    "vi": "Xin ghi địa chỉ của bạn."
+   }
+  },
+  {
+   "zh": "网友",
+   "py": "wǎng yǒu",
+   "hv": "võng hữu",
+   "vi": "bạn trên mạng, cư dân mạng",
+   "ex": {
+    "zh": "很多网友喜欢这个视频。",
+    "py": "hěn duō wǎng yǒu xǐ huan zhè gè shì pín",
+    "vi": "Nhiều cư dân mạng thích video này."
+   }
+  },
+  {
+   "zh": "密码",
+   "py": "mì mǎ",
+   "hv": "mật mã",
+   "vi": "mật khẩu",
+   "ex": {
+    "zh": "我忘了银行卡的密码。",
+    "py": "wǒ wàng le yín háng kǎ de mì mǎ",
+    "vi": "Tôi quên mật khẩu thẻ ngân hàng."
+   }
+  },
+  {
+   "zh": "短信",
+   "py": "duǎn xìn",
+   "hv": "đoản tín",
+   "vi": "tin nhắn SMS",
+   "ex": {
+    "zh": "我给他发了一条短信。",
+    "py": "wǒ gěi tā fā le yì tiáo duǎn xìn",
+    "vi": "Tôi nhắn cho anh ấy một tin."
+   }
+  },
+  {
+   "zh": "回复",
+   "py": "huí fù",
+   "hv": "hồi phục",
+   "vi": "trả lời (tin, thư)",
+   "ex": {
+    "zh": "他还没回复我。",
+    "py": "tā hái méi huí fù wǒ",
+    "vi": "Anh ấy vẫn chưa trả lời tôi."
+   },
+   "note": "Bẫy: 回复 là trả lời tin nhắn, không phải \"hồi phục\" sức khoẻ."
+  },
+  {
+   "zh": "回信",
+   "py": "huí xìn",
+   "hv": "hồi tín",
+   "vi": "thư trả lời, viết thư trả lời",
+   "ex": {
+    "zh": "我等你的回信。",
+    "py": "wǒ děng nǐ de huí xìn",
+    "vi": "Tôi đợi thư trả lời của bạn."
+   }
+  },
+  {
+   "zh": "发送",
+   "py": "fā sòng",
+   "hv": "phát tống",
+   "vi": "gửi đi",
+   "ex": {
+    "zh": "邮件已经发送了。",
+    "py": "yóu jiàn yǐ jīng fā sòng le",
+    "vi": "Email đã gửi đi."
+   }
+  },
+  {
+   "zh": "发出",
+   "py": "fā chū",
+   "hv": "phát xuất",
+   "vi": "phát ra, gửi đi",
+   "ex": {
+    "zh": "手机发出了声音。",
+    "py": "shǒu jī fā chū le shēng yīn",
+    "vi": "Điện thoại phát ra tiếng."
+   }
+  },
+  {
+   "zh": "查看",
+   "py": "chá kàn",
+   "hv": "tra khán",
+   "vi": "xem, kiểm tra",
+   "ex": {
+    "zh": "请查看您的邮箱。",
+    "py": "qǐng chá kàn nín de yóu xiāng",
+    "vi": "Xin kiểm tra hộp thư."
+   }
+  },
+  {
+   "zh": "查找",
+   "py": "chá zhǎo",
+   "hv": "tra trảo",
+   "vi": "tìm kiếm",
+   "ex": {
+    "zh": "我在查找资料。",
+    "py": "wǒ zài chá zhǎo zī liào",
+    "vi": "Tôi đang tìm tư liệu."
+   }
+  },
+  {
+   "zh": "播放",
+   "py": "bō fàng",
+   "hv": "bá phóng",
+   "vi": "phát (nhạc, video)",
+   "ex": {
+    "zh": "正在播放音乐。",
+    "py": "zhèng zài bō fàng yīn yuè",
+    "vi": "Đang phát nhạc."
+   }
+  },
+  {
+   "zh": "科技",
+   "py": "kē jì",
+   "hv": "khoa kỹ",
+   "vi": "khoa học công nghệ",
+   "ex": {
+    "zh": "科技发展得很快。",
+    "py": "kē jì fā zhǎn de hěn kuài",
+    "vi": "Công nghệ phát triển rất nhanh."
+   }
+  },
+  {
+   "zh": "科学",
+   "py": "kē xué",
+   "hv": "khoa học",
+   "vi": "khoa học",
+   "ex": {
+    "zh": "这个说法不科学。",
+    "py": "zhè gè shuō fǎ bù kē xué",
+    "vi": "Cách nói này không khoa học."
+   }
+  },
+  {
+   "zh": "技术",
+   "py": "jì shù",
+   "hv": "kỹ thuật",
+   "vi": "kỹ thuật, công nghệ",
+   "ex": {
+    "zh": "这是最新的技术。",
+    "py": "zhè shì zuì xīn de jì shù",
+    "vi": "Đây là công nghệ mới nhất."
+   }
+  },
+  {
+   "zh": "方式",
+   "py": "fāng shì",
+   "hv": "phương thức",
+   "vi": "phương thức, cách",
+   "ex": {
+    "zh": "每个人的生活方式不同。",
+    "py": "měi gè rén de shēng huó fāng shì bù tóng",
+    "vi": "Lối sống mỗi người khác nhau."
+   }
+  },
+  {
+   "zh": "通过",
+   "py": "tōng guò",
+   "hv": "thông qua",
+   "vi": "thông qua; vượt qua (thi)",
+   "ex": {
+    "zh": "我通过了考试。",
+    "py": "wǒ tōng guò le kǎo shì",
+    "vi": "Tôi thi đỗ rồi."
+   }
+  },
+  {
+   "zh": "通",
+   "py": "tōng",
+   "hv": "thông",
+   "vi": "thông, liên lạc được",
+   "ex": {
+    "zh": "电话打通了。",
+    "py": "diàn huà dǎ tōng le",
+    "vi": "Gọi được rồi."
+   }
+  },
+  {
+   "zh": "联系",
+   "py": "lián xì",
+   "hv": "liên hệ",
+   "vi": "liên lạc",
+   "ex": {
+    "zh": "到了以后联系我。",
+    "py": "dào le yǐ hòu lián xì wǒ",
+    "vi": "Đến nơi thì liên lạc với tôi."
+   }
+  },
+  {
+   "zh": "重新",
+   "py": "chóng xīn",
+   "hv": "trùng tân",
+   "vi": "lại từ đầu",
+   "ex": {
+    "zh": "请重新写一遍。",
+    "py": "qǐng chóng xīn xiě yí biàn",
+    "vi": "Xin viết lại từ đầu."
+   },
+   "note": "Ở từ này 重 đọc chóng."
+  },
+  {
+   "zh": "关键",
+   "py": "guān jiàn",
+   "hv": "quan kiện",
+   "vi": "mấu chốt",
+   "ex": {
+    "zh": "关键是坚持。",
+    "py": "guān jiàn shì jiān chí",
+    "vi": "Mấu chốt là kiên trì."
+   }
+  },
+  {
+   "zh": "秒",
+   "py": "miǎo",
+   "hv": "miểu",
+   "vi": "giây",
+   "ex": {
+    "zh": "一分钟有六十秒。",
+    "py": "yì fēn zhōng yǒu liù shí miǎo",
+    "vi": "Một phút có sáu mươi giây."
+   }
+  },
+  {
+   "zh": "内",
+   "py": "nèi",
+   "hv": "nội",
+   "vi": "trong",
+   "ex": {
+    "zh": "三天内给你回信。",
+    "py": "sān tiān nèi gěi nǐ huí xìn",
+    "vi": "Trong ba ngày sẽ trả lời bạn."
+   }
+  },
+  {
+   "zh": "以内",
+   "py": "yǐ nèi",
+   "hv": "dĩ nội",
+   "vi": "trong vòng",
+   "ex": {
+    "zh": "一个小时以内能到。",
+    "py": "yí gè xiǎo shí yǐ nèi néng dào",
+    "vi": "Trong vòng một tiếng là đến."
+   }
+  },
+  {
+   "zh": "不断",
+   "py": "bú duàn",
+   "hv": "bất đoạn",
+   "vi": "không ngừng",
+   "ex": {
+    "zh": "网上的信息不断增加。",
+    "py": "wǎng shàng de xìn xī bú duàn zēng jiā",
+    "vi": "Thông tin trên mạng không ngừng tăng."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "改变",
+   "py": "gǎi biàn",
+   "hv": "cải biến",
+   "vi": "thay đổi"
+  },
+  {
+   "zh": "说法",
+   "py": "shuō fǎ",
+   "hv": "thuyết pháp",
+   "vi": "cách nói"
+  },
+  {
+   "zh": "输入",
+   "py": "shū rù",
+   "hv": "thâu nhập",
+   "vi": "nhập (dữ liệu)"
+  },
+  {
+   "zh": "增加",
+   "py": "zēng jiā",
+   "hv": "tăng gia",
+   "vi": "tăng"
+  },
+  {
+   "zh": "哎呀",
+   "py": "āi yā",
+   "hv": "ai nha",
+   "vi": "ôi trời"
+  }
+ ],
+ "grammar": {
+  "title": "通过: thông qua, và động từ + 不 + kết quả",
+  "body": [
+   "**通过 + cách thức / người, …** = bằng cách, thông qua: **通过**朋友找到工作. Là động từ thì nghĩa là đỗ, qua: **通过**考试.",
+   "Không làm nổi: **động từ + 不 + kết quả**: 打**不**开 = không mở được, 找**不**到, 打**不**通 (gọi không được)."
+  ],
+  "examples": [
+   {
+    "zh": "我通过网友认识了她。",
+    "py": "wǒ tōng guò wǎng yǒu rèn shi le tā",
+    "vi": "Tôi quen cô ấy qua một người bạn trên mạng."
+   },
+   {
+    "zh": "他的电话一直打不通。",
+    "py": "tā de diàn huà yì zhí dǎ bù tōng",
+    "vi": "Điện thoại của anh ấy gọi mãi không được."
+   },
+   {
+    "zh": "你通过面试了吗？",
+    "py": "nǐ tōng guò miàn shì le ma",
+    "vi": "Bạn qua vòng phỏng vấn chưa?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___了汉语四级考试。",
+    "options": [
+     "通过",
+     "经过",
+     "超过"
+    ],
+    "answer": "通过",
+    "vi": "Anh ấy đỗ kỳ thi tiếng Trung cấp bốn."
+   },
+   {
+    "q": "这个网页打不___。",
+    "options": [
+     "开",
+     "完",
+     "见"
+    ],
+    "answer": "开",
+    "vi": "Trang này không mở được."
+   },
+   {
+    "q": "密码错了，请___输入。",
+    "options": [
+     "重新",
+     "重点",
+     "重要"
+    ],
+    "answer": "重新",
+    "vi": "Sai mật khẩu, xin nhập lại."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "我",
+    "通过",
+    "朋友",
+    "找到",
+    "了",
+    "工作"
+   ],
+   "end": "。",
+   "vi": "Tôi tìm được việc qua bạn bè.",
+   "alt": [
+    "通过朋友我找到了工作"
+   ]
+  },
+  {
+   "parts": [
+    "请",
+    "重新",
+    "输入",
+    "你",
+    "的",
+    "密码"
+   ],
+   "end": "。",
+   "vi": "Xin nhập lại mật khẩu của bạn."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "没事，可以通过短信重新拿到密码。",
+   "py": "méi shì kě yǐ tōng guò duǎn xìn chóng xīn ná dào mì mǎ",
+   "vi": "Không sao, có thể lấy lại mật khẩu qua tin nhắn."
+  },
+  {
+   "zh": "你查看一下，手机号码是不是填错了？",
+   "py": "nǐ chá kàn yí xià shǒu jī hào mǎ shì bú shì tián cuò le",
+   "vi": "Cậu xem lại xem, có điền sai số điện thoại không?"
+  },
+  {
+   "zh": "明白。谢谢你，我回复了老师再联系你！",
+   "py": "míng bai xiè xie nǐ wǒ huí fù le lǎo shī zài lián xì nǐ",
+   "vi": "Hiểu rồi. Cảm ơn cậu, tôi trả lời thầy xong sẽ liên lạc với cậu!"
+  }
+ ],
+ "write": [
+  {
+   "zh": "友",
+   "hint": "Bốn nét: ナ và 又, hai bàn tay nắm nhau."
+  },
+  {
+   "zh": "网",
+   "hint": "Khung 冂 chứa hai chữ 乂: tấm lưới."
+  },
+  {
+   "zh": "式",
+   "hint": "Sáu nét, bên trong là 工."
+  }
+ ]
+}

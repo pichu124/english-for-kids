@@ -1,0 +1,204 @@
+# g1|Hẹn đi ăn|18|Tiểu Mỹ,f|Vương Minh,m
+T A|喂，王明，你在哪儿？|Alô, Vương Minh, cậu ở đâu?
+T B|我在家。今天星期日，我不上班。|Tôi ở nhà. Hôm nay chủ nhật, tôi không đi làm.
+T A|我们去吃饺子，好吗？|Mình đi ăn sủi cảo nhé?
+T B|好啊！几点？|Được đấy! Mấy giờ?
+T A|十二点，在饭店见。|Mười hai giờ, gặp ở quán.
+Q Vì sao Vương Minh ở nhà?|Hôm nay chủ nhật;Bị ốm;Đang đợi bạn
+Q Họ hẹn mấy giờ?|12 giờ;2 giờ;10 giờ
+# g2|Áo mới|19|Lan,f|Vương Minh,m
+T A|这件衣服很漂亮，是新的吗？|Cái áo này đẹp thế, mới à?
+T B|是新的，昨天买的。|Mới, mua hôm qua.
+T A|贵不贵？|Đắt không?
+T B|不太贵，八十块。|Không đắt lắm, tám mươi tệ.
+T A|我也想买一件。你在哪儿买的？|Tớ cũng muốn mua một cái. Cậu mua ở đâu?
+T B|在学校前边的商店。|Ở cửa hàng trước cổng trường.
+Q Cái áo bao nhiêu tiền?|80 tệ;18 tệ;800 tệ
+Q Cửa hàng ở đâu?|Trước trường học;Cạnh siêu thị;Trong nhà ga
+# g3|Trời mưa|23|Vương Minh,m|Lan,f
+T A|你看，下雨了！|Nhìn này, mưa rồi!
+T B|怎么办？我没有伞。|Làm sao giờ? Tôi không có ô.
+T A|没关系，我开车来的。你家在哪儿？|Không sao, tôi lái xe đến. Nhà cậu ở đâu?
+T B|在医院旁边。太谢谢你了！|Bên cạnh bệnh viện. Cảm ơn cậu nhiều!
+T A|不客气。你等一会儿，我去开车。|Có gì đâu. Cậu đợi một lát, tôi đi lấy xe.
+X 怎么办|zěn me bàn|chẩm ma biện|làm thế nào
+X 伞|sǎn|tán|cái ô
+Q Lan gặp chuyện gì?|Không có ô;Xe hỏng;Đi lạc
+Q Nhà Lan ở đâu?|Cạnh bệnh viện;Cạnh trường;Cạnh ga
+# g4|Gọi cho mẹ|29|Mẹ,f|Con trai,m
+T A|你吃晚饭了吗？|Con ăn tối chưa?
+T B|还没呢，我在学习。明天有考试。|Chưa ạ, con đang học. Mai con thi.
+T A|别太累了，先吃饭再学习。|Đừng để mệt quá, ăn cơm đã rồi hẵng học.
+T B|好的，妈。我八点去吃。|Vâng ạ. Tám giờ con đi ăn.
+T A|现在都八点半了！|Bây giờ tám rưỡi rồi còn gì!
+X 考试|kǎo shì|khảo thí|thi, kỳ thi
+X 妈|mā|ma|mẹ
+X 别|bié|biệt|đừng
+Q Người con đang làm gì?|Học bài;Nấu cơm;Xem phim
+Q Bây giờ mấy giờ?|8 giờ 30;8 giờ;7 giờ 30
+# g5|Hỏi đường|25|Khách,f|Người qua đường,m
+T A|请问，去火车站怎么走？|Cho hỏi đến ga tàu đi thế nào ạ?
+T B|往前走，看到银行往右走就到了。|Đi thẳng, thấy ngân hàng thì rẽ phải là tới.
+T A|远吗？走路要多长时间？|Có xa không ạ? Đi bộ mất bao lâu?
+T B|不远，走路十五分钟。你也可以坐公交车，两站就到。|Không xa, đi bộ mười lăm phút. Cô cũng có thể đi xe buýt, hai bến là tới.
+T A|我的火车四十分钟后开，我还是走路吧。|Tàu của tôi bốn mươi phút nữa chạy, thôi tôi đi bộ.
+X 银行|yín háng|ngân hàng|ngân hàng
+Q Thấy ngân hàng thì làm gì?|Rẽ phải;Rẽ trái;Đi thẳng
+Q Cuối cùng khách chọn đi thế nào?|Đi bộ;Đi xe buýt;Đi taxi
+Q Tàu còn bao lâu thì chạy?|40 phút;15 phút;14 phút
+# g6|Ở phòng khám|32|Bác sĩ,m|Lan,f
+T A|你怎么了？|Em làm sao?
+T B|我头疼，从昨天晚上开始的。|Em đau đầu, từ tối qua ạ.
+T A|吃药了吗？|Uống thuốc chưa?
+T B|吃了一次，没有用。|Uống một lần rồi, không ăn thua ạ.
+T A|没关系，你是太累了。回家好好儿休息两天，多喝水。|Không sao, em mệt quá thôi. Về nghỉ cho kỹ hai hôm, uống nhiều nước.
+T B|明天能上班吗？|Mai em đi làm được không ạ?
+T A|最好别去。|Tốt nhất là đừng.
+X 有用|yǒu yòng|hữu dụng|có ích
+X 好好儿|hǎo hāo r|hảo hảo nhi|cho tử tế
+X 最好|zuì hǎo|tối hảo|tốt nhất là
+Q Lan đau đầu từ khi nào?|Tối qua;Sáng nay;Hai hôm trước
+Q Bác sĩ khuyên gì?|Nghỉ hai ngày;Uống thêm thuốc;Mai đi làm
+# g7|Quên điện thoại|33|Tiểu Mỹ,f|Vương Minh,m
+T A|王明，你怎么不接电话？我给你打了三次！|Vương Minh, sao cậu không nghe máy? Tôi gọi ba lần rồi!
+T B|不好意思，我的手机忘在家里了。有什么事？|Ngại quá, tôi để quên điện thoại ở nhà. Có chuyện gì thế?
+T A|电影票我买好了，七点的。|Vé xem phim tôi mua rồi, suất bảy giờ.
+T B|太好了！我六点半下班，来得及吗？|Tuyệt! Sáu rưỡi tôi tan làm, có kịp không?
+T A|电影院就在你公司对面，你说呢？|Rạp ở ngay đối diện công ty cậu, cậu bảo sao?
+X 接|jiē|tiếp|nghe (điện thoại)
+X 来得及|lái de jí|lai đắc cập|kịp
+X 对面|duì miàn|đối diện|đối diện
+Q Vì sao Vương Minh không nghe máy?|Để quên điện thoại ở nhà;Đang họp;Máy hết pin
+Q Phim chiếu lúc mấy giờ?|7 giờ;6 giờ 30;3 giờ
+Q Ý Tiểu Mỹ ở câu cuối là gì?|Rất gần, chắc chắn kịp;Không kịp đâu;Đi suất khác
+# g8|Quà sinh nhật|34|Anh Lý,m|Tiểu Mỹ,f
+T A|后天是我妻子的生日，你说送什么好？|Ngày kia sinh nhật vợ anh, em bảo tặng gì thì hay?
+T B|送花吧，女孩子都喜欢花。|Tặng hoa đi anh, con gái ai cũng thích hoa.
+T A|去年送过了。|Năm ngoái tặng rồi.
+T B|那她有什么爱好？|Thế chị ấy có sở thích gì?
+T A|她喜欢唱歌，还喜欢游泳。|Cô ấy thích hát, còn thích bơi.
+T B|你可以请她去听歌啊！|Anh mời chị ấy đi nghe hát ấy!
+T A|这个想法好，比买东西有意思多了。|Ý này hay, thú vị hơn mua đồ nhiều.
+X 后天|hòu tiān|hậu thiên|ngày kia
+X 过|guo|quá|(đã từng)
+X 想法|xiǎng fǎ|tưởng pháp|ý nghĩ
+Q Sinh nhật vợ anh Lý là hôm nào?|Ngày kia;Ngày mai;Hôm nay
+Q Vì sao không tặng hoa?|Năm ngoái đã tặng;Vợ không thích hoa;Hoa đắt
+Q Cuối cùng anh Lý chọn gì?|Mời vợ đi nghe hát;Mua quần áo;Đi bơi
+# g9|Máy giặt hỏng|42|Lan,f|Chủ nhà,m
+T A|喂，您好，洗衣机坏了，您能来看看吗？|Alô, chào anh, máy giặt hỏng rồi, anh đến xem được không?
+T B|是不是没有电了？|Có phải mất điện không?
+T A|不是，灯和空调都能用。|Không ạ, đèn với điều hoà vẫn dùng được.
+T B|那我明天下午过去。你几点在家？|Vậy chiều mai tôi qua. Mấy giờ chị ở nhà?
+T A|我五点下班，五点半到家。|Năm giờ tôi tan làm, năm rưỡi về đến nhà.
+T B|好，那我六点来。|Được, thế sáu giờ tôi đến.
+Q Cái gì hỏng?|Máy giặt;Điều hoà;Đèn
+Q Chủ nhà đến lúc nào?|6 giờ chiều mai;5 giờ chiều nay;5 rưỡi chiều mai
+# g10|Trả đôi giày|45|Khách,f|Nhân viên,m
+T A|你好，这双鞋我昨天买的，有点儿小，可以换吗？|Chào anh, đôi giày này tôi mua hôm qua, hơi chật, đổi được không?
+T B|可以。您穿多大的？|Được ạ. Chị đi cỡ bao nhiêu?
+T A|三十七的。|Ba mươi bảy.
+T B|不好意思，黑色的三十七没有了，只有白色的。|Xin lỗi, màu đen cỡ ba bảy hết rồi, chỉ còn màu trắng.
+T A|白色容易脏……我能不能换别的鞋？|Màu trắng dễ bẩn… Tôi đổi đôi khác được không?
+T B|当然，您慢慢看。|Tất nhiên, chị cứ xem thoải mái.
+X 容易|róng yì|dung dị|dễ
+X 当然|dāng rán|đương nhiên|tất nhiên
+X 别的|bié de|biệt đích|khác
+Q Vì sao khách muốn đổi?|Giày hơi chật;Giày hỏng;Không thích màu
+Q Vì sao khách không lấy màu trắng?|Dễ bẩn;Đắt hơn;Hết cỡ
+Q Khách định làm gì?|Đổi sang đôi khác;Lấy lại tiền;Đợi hàng mới
+# g11|Cuối tuần leo núi|53|Vương Minh,m|Tiểu Mỹ,f
+T A|周末咱们去爬山怎么样？|Cuối tuần mình đi leo núi nhé?
+T B|天气预报说星期六有大雨。|Dự báo bảo thứ bảy mưa to.
+T A|那星期天呢？|Thế chủ nhật thì sao?
+T B|星期天晴天，可是我要陪奶奶去医院检查。|Chủ nhật nắng, nhưng tôi phải đưa bà đi viện khám.
+T A|没关系，奶奶的身体更重要。下个星期再去吧。|Không sao, sức khoẻ của bà quan trọng hơn. Tuần sau đi vậy.
+T B|好，下个星期我一定去！|Ừ, tuần sau nhất định tôi đi!
+X 预报|yù bào|dự báo|dự báo
+X 陪|péi|bồi|đi cùng
+X 重要|zhòng yào|trọng yếu|quan trọng
+X 一定|yí dìng|nhất định|nhất định
+Q Thời tiết thứ bảy thế nào?|Mưa to;Nắng;Có tuyết
+Q Chủ nhật Tiểu Mỹ bận gì?|Đưa bà đi khám;Đi làm;Leo núi với bạn khác
+Q Họ quyết định thế nào?|Tuần sau mới đi;Chủ nhật đi;Không đi nữa
+# g12|Tìm ví|60|Lan,f|Nhân viên,m
+T A|你好，我的钱包好像忘在你们店里了。|Chào anh, hình như tôi để quên ví ở quán anh.
+T B|别着急。钱包是什么颜色的？|Chị đừng lo. Ví màu gì ạ?
+T A|红色的，里面有两张银行卡和三百块钱。|Màu đỏ, trong đó có hai thẻ ngân hàng và ba trăm tệ.
+T B|刚才有个客人交给我一个，您看看是不是这个？|Vừa nãy có vị khách đưa tôi một cái, chị xem có phải cái này không?
+T A|就是它！太感谢了！那位客人还在吗？|Đúng nó rồi! Cảm ơn nhiều quá! Vị khách ấy còn ở đây không?
+T B|他已经走了，连名字都没留下。|Anh ấy đi rồi, đến tên cũng không để lại.
+X 交给|jiāo gěi|giao cấp|giao cho
+X 感谢|gǎn xiè|cảm tạ|cảm ơn
+X 连|lián|liên|đến cả
+X 留下|liú xià|lưu hạ|để lại
+Q Trong ví có gì?|Hai thẻ và 300 tệ;Ba thẻ và 200 tệ;Chỉ có tiền
+Q Ai tìm thấy ví?|Một vị khách;Nhân viên;Lan
+Q Người tìm thấy ví giờ ở đâu?|Đã đi rồi;Đang ăn;Đợi ở cửa
+# g13|Đổi lịch họp|70|Giám đốc,m|Lan,f
+T A|小兰，明天的会议得{děi}推迟，我临时要出差。|Tiểu Lan, họp ngày mai phải lùi lại, anh đột xuất đi công tác.
+T B|好的，推迟到哪天？|Vâng, lùi đến hôm nào ạ?
+T A|周五上午十点吧。你通知一下各部门。|Mười giờ sáng thứ sáu nhé. Em báo các phòng giúp anh.
+T B|周五上午会议室已经有人用了，下午可以吗？|Sáng thứ sáu phòng họp có người dùng rồi, chiều được không ạ?
+T A|那就下午两点。材料提前一天发给我。|Vậy hai giờ chiều. Tài liệu gửi anh trước một ngày.
+T B|没问题，周四下班以前发给您。|Không vấn đề ạ, em gửi anh trước giờ tan làm thứ năm.
+X 兰|lán|lan|(tên người)
+X 临时|lín shí|lâm thời|đột xuất
+X 会议室|huì yì shì|hội nghị thất|phòng họp
+Q Vì sao phải lùi họp?|Giám đốc đi công tác;Phòng họp hỏng;Tài liệu chưa xong
+Q Cuộc họp mới vào lúc nào?|2 giờ chiều thứ sáu;10 giờ sáng thứ sáu;Chiều thứ năm
+Q Khi nào Lan gửi tài liệu?|Trong thứ năm;Sáng thứ sáu;Ngay hôm nay
+# g14|Đơn hàng thất lạc|80|Khách,f|Tổng đài,m
+T A|我上周买的毛衣怎么还没到？都八天了！|Cái áo len tôi mua tuần trước sao vẫn chưa đến? Tám ngày rồi!
+T B|非常抱歉，我帮您查一下。您的电话号码是多少？|Vô cùng xin lỗi chị, để tôi tra giúp. Số điện thoại của chị là gì ạ?
+T A|最后四位是六六三九。|Bốn số cuối là 6639.
+T B|查到了。因为大雪，高速公路关了，快递还在路上，估计后天能到。|Thấy rồi ạ. Vì tuyết lớn, cao tốc đóng, hàng vẫn đang trên đường, chắc ngày kia tới.
+T A|后天我不在家。能不能放在邻居那儿？|Ngày kia tôi không ở nhà. Gửi chỗ hàng xóm được không?
+T B|可以，请把邻居的名字和电话发给我们。|Được ạ, chị gửi tên và số điện thoại hàng xóm cho chúng tôi.
+X 估计|gū jì|cổ kế|đoán chừng
+Q Khách phàn nàn chuyện gì?|Áo len mãi chưa đến;Áo bị rách;Giao nhầm nhà
+Q Vì sao hàng đến chậm?|Cao tốc đóng vì tuyết;Ghi sai địa chỉ;Hết hàng
+Q Hàng sẽ được để ở đâu?|Nhà hàng xóm;Công ty chuyển phát;Trước cửa
+# g15|Chuyện nghề|89|Lan,f|Vương Minh,m
+T A|听说你放弃了律师的工作，去当老师了？|Nghe nói cậu bỏ nghề luật sư, đi làm giáo viên rồi à?
+T B|对，很多人不理解，连我父母一开始也反对。|Ừ, nhiều người không hiểu, đến bố mẹ tôi lúc đầu cũng phản đối.
+T A|当老师收入没有律师高吧？|Làm giáo viên thu nhập không cao bằng luật sư nhỉ?
+T B|确实少了一半，可是我每天都很愉快，跟学生在一起很有意思。|Đúng là giảm một nửa, nhưng ngày nào tôi cũng vui, ở với học sinh thú vị lắm.
+T A|那现在你父母怎么看？|Thế giờ bố mẹ cậu nghĩ sao?
+T B|他们看到我有了笑容，就不再说什么了。|Thấy tôi tươi cười trở lại, bố mẹ không nói gì nữa.
+X 笑容|xiào róng|tiếu dung|nụ cười
+X 反对|fǎn duì|phản đối|phản đối
+Q Vương Minh hiện làm nghề gì?|Giáo viên;Luật sư;Phóng viên
+Q Thu nhập của Vương Minh thay đổi thế nào?|Giảm một nửa;Tăng gấp đôi;Không đổi
+Q Vì sao bố mẹ không phản đối nữa?|Thấy con vui vẻ;Con kiếm nhiều tiền;Con hứa quay lại
+# g16|Bàn chuyện du lịch|98|Vợ,f|Anh Lý,m
+T A|今年春节咱们别回老家了，去南方旅行吧。|Tết năm nay mình đừng về quê nữa, đi du lịch miền nam đi.
+T B|恐怕不行，春节前后机票贵得吓人，而且酒店肯定都订满了。|E là không được, quanh Tết vé máy bay đắt phát khiếp, mà khách sạn chắc chắn kín hết.
+T A|那等到三月再去？那时候人少，价格也低。|Thế đợi đến tháng ba mới đi? Lúc đó vắng, giá cũng thấp.
+T B|这个主意不错。不过孩子三月要上课。|Ý này hay. Nhưng tháng ba con phải đi học.
+T A|咱们可以周五晚上出发，周日回来，只{zhǐ}请半天假。|Mình đi tối thứ sáu, chủ nhật về, chỉ xin nghỉ nửa buổi.
+T B|行，听你的。春节还是回去陪爸妈吧。|Được, nghe em. Tết vẫn về với bố mẹ thôi.
+X 春节|chūn jié|xuân tiết|Tết
+X 吓人|xià rén|hách nhân|phát khiếp
+X 爸妈|bà mā|bá ma|bố mẹ
+Q Vì sao anh Lý không muốn đi dịp Tết?|Vé đắt, khách sạn kín;Con phải học;Thời tiết xấu
+Q Họ quyết định đi khi nào?|Một cuối tuần tháng ba;Dịp Tết;Nghỉ hè
+Q Tết năm nay họ làm gì?|Về quê với bố mẹ;Đi miền nam;Ở nhà
+# g17|Mua táo|20|Khách,f|Người bán,m
+T A|你好，苹果多少钱？|Chào anh, táo bao nhiêu tiền?
+T B|十块钱五个。|Mười tệ năm quả.
+T A|我要十个。|Cho tôi mười quả.
+T B|好的，二十块。你还要什么？|Vâng, hai mươi tệ. Chị còn lấy gì nữa?
+T A|不要了，谢谢！|Thôi ạ, cảm ơn!
+Q Khách mua mấy quả táo?|10 quả;5 quả;20 quả
+Q Khách trả bao nhiêu tiền?|20 tệ;10 tệ;50 tệ
+# g18|Bạn học mới|21|Vương Minh,m|Lan,f
+T A|你好！你是新来的学生吗？|Chào bạn! Bạn là học sinh mới à?
+T B|是，我叫阿兰，我是越南人。你呢？|Vâng, tôi tên Lan, tôi là người Việt Nam. Còn bạn?
+T A|我是北京人。你住在哪儿？|Tôi người Bắc Kinh. Bạn ở đâu?
+T B|我住在学校里。|Tôi ở trong trường.
+T A|太好了，我也是！明天八点我们去上课，好吗？|Hay quá, tôi cũng thế! Tám giờ mai mình đi học nhé?
+T B|好，明天见！|Được, mai gặp!
+Q Vương Minh là người ở đâu?|Bắc Kinh;Hà Nội;Thượng Hải
+Q Hai người ở đâu?|Trong trường;Ở khách sạn;Ở nhà riêng
+Q Mai mấy giờ họ đi học?|8 giờ;7 giờ;10 giờ

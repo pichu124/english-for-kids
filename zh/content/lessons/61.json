@@ -1,0 +1,443 @@
+{
+ "id": "61",
+ "level": 4,
+ "title": "这套房子值得租吗？",
+ "titlePy": "zhè tào fáng zi zhí de zū ma",
+ "titleVi": "Thuê nhà",
+ "goal": "Hỏi giá thuê, tả căn nhà và mặc cả với chủ nhà.",
+ "scene": "Lan đi xem một căn nhà cho thuê ở ngoại ô.",
+ "cast": {
+  "A": {
+   "name": "Lan",
+   "v": "f"
+  },
+  "B": {
+   "name": "Chủ nhà",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "您好，请问这个房子的房租是多少？",
+   "py": "nín hǎo qǐng wèn zhè gè fáng zi de fáng zū shì duō shao",
+   "vi": "Chào anh, cho hỏi nhà này giá thuê bao nhiêu?"
+  },
+  {
+   "who": "B",
+   "zh": "一个月三千块左右，价格不高。",
+   "py": "yí gè yuè sān qiān kuài zuǒ yòu jià gé bù gāo",
+   "vi": "Khoảng ba nghìn tệ một tháng, giá không cao."
+  },
+  {
+   "who": "A",
+   "zh": "客厅很大，厨房的窗户也很亮。有家具吗？",
+   "py": "kè tīng hěn dà chú fáng de chuāng hu yě hěn liàng yǒu jiā jù ma",
+   "vi": "Phòng khách rộng, cửa sổ bếp cũng sáng. Có đồ đạc không ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "都有。院子里还能停车，不用找车位。",
+   "py": "dōu yǒu yuàn zi lǐ hái néng tíng chē bú yòng zhǎo chē wèi",
+   "vi": "Có đủ. Trong sân còn đỗ xe được, khỏi phải tìm chỗ."
+  },
+  {
+   "who": "A",
+   "zh": "这里是郊区，离市区有点儿远。能不能便宜一点儿？",
+   "py": "zhè lǐ shì jiāo qū lí shì qū yǒu diǎn r yuǎn néng bù néng pián yi yì diǎn r",
+   "vi": "Ở đây là ngoại ô, hơi xa nội thành. Bớt chút được không anh?"
+  },
+  {
+   "who": "B",
+   "zh": "也许可以。如果你提前付半年的钱，我少收两百。",
+   "py": "yě xǔ kě yǐ rú guǒ nǐ tí qián fù bàn nián de qián wǒ shǎo shōu liǎng bǎi",
+   "vi": "Có lẽ được. Nếu chị trả trước nửa năm, tôi bớt hai trăm."
+  },
+  {
+   "who": "A",
+   "zh": "好，这个房子值得租！什么时候能拿钥匙？",
+   "py": "hǎo zhè gè fáng zi zhí de zū shén me shí hou néng ná yào shi",
+   "vi": "Được, nhà này đáng thuê! Khi nào tôi lấy được chìa khoá?"
+  }
+ ],
+ "words": [
+  {
+   "zh": "租",
+   "py": "zū",
+   "hv": "tô",
+   "vi": "thuê, cho thuê",
+   "ex": {
+    "zh": "我想租一个小房子。",
+    "py": "wǒ xiǎng zū yí gè xiǎo fáng zi",
+    "vi": "Tôi muốn thuê một căn nhà nhỏ."
+   },
+   "note": "租 dùng cho cả người thuê lẫn người cho thuê."
+  },
+  {
+   "zh": "房东",
+   "py": "fáng dōng",
+   "hv": "phòng đông",
+   "vi": "chủ nhà (cho thuê)",
+   "ex": {
+    "zh": "房东住在楼下。",
+    "py": "fáng dōng zhù zài lóu xià",
+    "vi": "Chủ nhà ở tầng dưới."
+   }
+  },
+  {
+   "zh": "房租",
+   "py": "fáng zū",
+   "hv": "phòng tô",
+   "vi": "tiền thuê nhà",
+   "ex": {
+    "zh": "这个月的房租我付了。",
+    "py": "zhè gè yuè de fáng zū wǒ fù le",
+    "vi": "Tiền nhà tháng này tôi trả rồi."
+   }
+  },
+  {
+   "zh": "客厅",
+   "py": "kè tīng",
+   "hv": "khách sảnh",
+   "vi": "phòng khách",
+   "ex": {
+    "zh": "客厅里有一个大沙发。",
+    "py": "kè tīng lǐ yǒu yí gè dà shā fā",
+    "vi": "Phòng khách có một ghế sô pha to."
+   }
+  },
+  {
+   "zh": "厨房",
+   "py": "chú fáng",
+   "hv": "trù phòng",
+   "vi": "nhà bếp",
+   "ex": {
+    "zh": "妈妈在厨房做饭。",
+    "py": "mā ma zài chú fáng zuò fàn",
+    "vi": "Mẹ đang nấu cơm trong bếp."
+   }
+  },
+  {
+   "zh": "窗户",
+   "py": "chuāng hu",
+   "hv": "song hộ",
+   "vi": "cửa sổ",
+   "ex": {
+    "zh": "请把窗户关上。",
+    "py": "qǐng bǎ chuāng hu guān shàng",
+    "vi": "Làm ơn đóng cửa sổ lại."
+   }
+  },
+  {
+   "zh": "家具",
+   "py": "jiā jù",
+   "hv": "gia cụ",
+   "vi": "đồ nội thất",
+   "ex": {
+    "zh": "家具都是新的。",
+    "py": "jiā jù dōu shì xīn de",
+    "vi": "Đồ nội thất đều mới."
+   }
+  },
+  {
+   "zh": "厕所",
+   "py": "cè suǒ",
+   "hv": "xí sở",
+   "vi": "nhà vệ sinh",
+   "ex": {
+    "zh": "请问，厕所在哪儿？",
+    "py": "qǐng wèn cè suǒ zài nǎ r",
+    "vi": "Cho hỏi nhà vệ sinh ở đâu?"
+   },
+   "note": "Ở nơi lịch sự nói 洗手间 nghe nhẹ hơn."
+  },
+  {
+   "zh": "院子",
+   "py": "yuàn zi",
+   "hv": "viện tử",
+   "vi": "sân, sân vườn",
+   "ex": {
+    "zh": "孩子们在院子里玩。",
+    "py": "hái zi men zài yuàn zi lǐ wán",
+    "vi": "Bọn trẻ chơi trong sân."
+   }
+  },
+  {
+   "zh": "钥匙",
+   "py": "yào shi",
+   "hv": "thược thi",
+   "vi": "chìa khoá",
+   "ex": {
+    "zh": "我找不到钥匙了。",
+    "py": "wǒ zhǎo bú dào yào shi le",
+    "vi": "Tôi không tìm thấy chìa khoá."
+   }
+  },
+  {
+   "zh": "郊区",
+   "py": "jiāo qū",
+   "hv": "giao khu",
+   "vi": "ngoại ô",
+   "ex": {
+    "zh": "郊区的空气更好。",
+    "py": "jiāo qū de kōng qì gèng hǎo",
+    "vi": "Không khí ngoại ô tốt hơn."
+   }
+  },
+  {
+   "zh": "市区",
+   "py": "shì qū",
+   "hv": "thị khu",
+   "vi": "nội thành",
+   "ex": {
+    "zh": "从这儿到市区要一个小时。",
+    "py": "cóng zhè r dào shì qū yào yí gè xiǎo shí",
+    "vi": "Từ đây vào nội thành mất một tiếng."
+   }
+  },
+  {
+   "zh": "区",
+   "py": "qū",
+   "hv": "khu",
+   "vi": "khu, quận",
+   "ex": {
+    "zh": "你住在哪个区？",
+    "py": "nǐ zhù zài nǎ gè qū",
+    "vi": "Bạn ở quận nào?"
+   }
+  },
+  {
+   "zh": "停",
+   "py": "tíng",
+   "hv": "đình",
+   "vi": "dừng, ngừng; đỗ",
+   "ex": {
+    "zh": "雨停了。",
+    "py": "yǔ tíng le",
+    "vi": "Mưa tạnh rồi."
+   }
+  },
+  {
+   "zh": "停车",
+   "py": "tíng chē",
+   "hv": "đình xa",
+   "vi": "đỗ xe",
+   "ex": {
+    "zh": "这里不能停车。",
+    "py": "zhè lǐ bù néng tíng chē",
+    "vi": "Ở đây không được đỗ xe."
+   }
+  },
+  {
+   "zh": "停车场",
+   "py": "tíng chē chǎng",
+   "hv": "đình xa trường",
+   "vi": "bãi đỗ xe"
+  },
+  {
+   "zh": "车位",
+   "py": "chē wèi",
+   "hv": "xa vị",
+   "vi": "chỗ đỗ xe"
+  },
+  {
+   "zh": "也许",
+   "py": "yě xǔ",
+   "hv": "dã hứa",
+   "vi": "có lẽ",
+   "ex": {
+    "zh": "他也许不来了。",
+    "py": "tā yě xǔ bù lái le",
+    "vi": "Có lẽ anh ấy không đến nữa."
+   }
+  },
+  {
+   "zh": "左右",
+   "py": "zuǒ yòu",
+   "hv": "tả hữu",
+   "vi": "khoảng (đứng sau con số)",
+   "ex": {
+    "zh": "我八点左右到。",
+    "py": "wǒ bā diǎn zuǒ yòu dào",
+    "vi": "Khoảng tám giờ tôi đến."
+   },
+   "note": "Bẫy: 左右 đứng SAU con số, 大概 đứng trước."
+  },
+  {
+   "zh": "价格",
+   "py": "jià gé",
+   "hv": "giá cách",
+   "vi": "giá cả",
+   "ex": {
+    "zh": "价格合适我就买。",
+    "py": "jià gé hé shì wǒ jiù mǎi",
+    "vi": "Giá hợp lý thì tôi mua."
+   }
+  },
+  {
+   "zh": "付",
+   "py": "fù",
+   "hv": "phó",
+   "vi": "trả (tiền)",
+   "ex": {
+    "zh": "你付钱了吗？",
+    "py": "nǐ fù qián le ma",
+    "vi": "Bạn trả tiền chưa?"
+   }
+  },
+  {
+   "zh": "提前",
+   "py": "tí qián",
+   "hv": "đề tiền",
+   "vi": "sớm hơn dự định, trước",
+   "ex": {
+    "zh": "请提前告诉我。",
+    "py": "qǐng tí qián gào su wǒ",
+    "vi": "Hãy báo trước cho tôi."
+   }
+  },
+  {
+   "zh": "值",
+   "py": "zhí",
+   "hv": "trị",
+   "vi": "đáng giá",
+   "ex": {
+    "zh": "这个手机不值三千块。",
+    "py": "zhè gè shǒu jī bù zhí sān qiān kuài",
+    "vi": "Cái điện thoại này không đáng ba nghìn tệ."
+   }
+  },
+  {
+   "zh": "值得",
+   "py": "zhí de",
+   "hv": "trị đắc",
+   "vi": "đáng (để làm)",
+   "ex": {
+    "zh": "这本书值得看。",
+    "py": "zhè běn shū zhí de kàn",
+    "vi": "Quyển sách này đáng đọc."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "空气",
+   "py": "kōng qì",
+   "hv": "không khí",
+   "vi": "không khí"
+  },
+  {
+   "zh": "套",
+   "py": "tào",
+   "hv": "sáo",
+   "vi": "căn, bộ (lượng từ)"
+  }
+ ],
+ "grammar": {
+  "title": "Ước chừng: 左右, 也许, và 值得 + động từ",
+  "body": [
+   "**Con số + 左右** = khoảng: 三千块**左右**, 八点**左右**. 大概 thì đứng trước: **大概**三千块.",
+   "**也许** = có lẽ, đứng trước động từ hoặc đầu câu. **值得 + động từ** = đáng để làm: 值得买, 值得去. Phủ định là **不值得**."
+  ],
+  "examples": [
+   {
+    "zh": "他三十岁左右。",
+    "py": "tā sān shí suì zuǒ yòu",
+    "vi": "Anh ấy khoảng ba mươi tuổi."
+   },
+   {
+    "zh": "也许他在路上。",
+    "py": "yě xǔ tā zài lù shang",
+    "vi": "Có lẽ anh ấy đang trên đường."
+   },
+   {
+    "zh": "这个地方值得去。",
+    "py": "zhè gè dì fang zhí de qù",
+    "vi": "Nơi này đáng đi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "我六点___到家。",
+    "options": [
+     "左右",
+     "大概",
+     "也许"
+    ],
+    "answer": "左右",
+    "vi": "Khoảng sáu giờ tôi về đến nhà."
+   },
+   {
+    "q": "这个电影很___看。",
+    "options": [
+     "值得",
+     "觉得",
+     "记得"
+    ],
+    "answer": "值得",
+    "vi": "Phim này rất đáng xem."
+   },
+   {
+    "q": "Muốn nói \"khoảng 10 người\", câu nào đúng?",
+    "options": [
+     "十个人左右",
+     "左右十个人",
+     "十左右个人"
+    ],
+    "answer": "十个人左右",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这",
+    "本",
+    "书",
+    "值得",
+    "买"
+   ],
+   "end": "。",
+   "vi": "Quyển sách này đáng mua."
+  },
+  {
+   "parts": [
+    "请",
+    "你",
+    "提前",
+    "告诉",
+    "我"
+   ],
+   "end": "。",
+   "vi": "Bạn hãy báo trước cho tôi."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "您好，请问这个房子的房租是多少？",
+   "py": "nín hǎo qǐng wèn zhè gè fáng zi de fáng zū shì duō shao",
+   "vi": "Chào anh, cho hỏi nhà này giá thuê bao nhiêu?"
+  },
+  {
+   "zh": "这里是郊区，离市区有点儿远。能不能便宜一点儿？",
+   "py": "zhè lǐ shì jiāo qū lí shì qū yǒu diǎn r yuǎn néng bù néng pián yi yì diǎn r",
+   "vi": "Ở đây là ngoại ô, hơi xa nội thành. Bớt chút được không anh?"
+  },
+  {
+   "zh": "好，这个房子值得租！什么时候能拿钥匙？",
+   "py": "hǎo zhè gè fáng zi zhí de zū shén me shí hou néng ná yào shi",
+   "vi": "Được, nhà này đáng thuê! Khi nào tôi lấy được chìa khoá?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "租",
+   "hint": "Bộ lúa 禾 và 且: ngày xưa trả tiền thuê ruộng bằng thóc."
+  },
+  {
+   "zh": "区",
+   "hint": "Khung 匚, bên trong là 乂."
+  }
+ ]
+}

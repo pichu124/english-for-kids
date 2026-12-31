@@ -1,0 +1,522 @@
+{
+ "id": "62",
+ "level": 4,
+ "title": "打折的时候再买",
+ "titlePy": "dǎ zhé de shí hou zài mǎi",
+ "titleVi": "Đi mua sắm",
+ "goal": "Nói về giảm giá, chất lượng và thanh toán.",
+ "scene": "Tiểu Mỹ rủ Vương Minh đi dạo trung tâm thương mại.",
+ "cast": {
+  "A": {
+   "name": "Tiểu Mỹ",
+   "v": "f"
+  },
+  "B": {
+   "name": "Vương Minh",
+   "v": "m"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天商场打折，咱们去逛逛吧！",
+   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guàng ba",
+   "vi": "Hôm nay trung tâm thương mại giảm giá, mình đi dạo đi!"
+  },
+  {
+   "who": "B",
+   "zh": "好。我正好要买一双皮鞋和一顶帽子。",
+   "py": "hǎo wǒ zhèng hǎo yào mǎi yì shuāng pí xié hé yì dǐng mào zi",
+   "vi": "Được. Tôi đang cần mua đôi giày da và cái mũ."
+  },
+  {
+   "who": "A",
+   "zh": "你看这个牌子，既便宜，质量又好。",
+   "py": "nǐ kàn zhè gè pái zi jì pián yi zhì liàng yòu hǎo",
+   "vi": "Cậu xem hiệu này, vừa rẻ, chất lượng lại vừa tốt."
+  },
+  {
+   "who": "B",
+   "zh": "真的降价了！原价八百，现在四百。",
+   "py": "zhēn de jiàng jià le yuán jià bā bǎi xiàn zài sì bǎi",
+   "vi": "Giảm giá thật! Giá gốc tám trăm, giờ bốn trăm."
+  },
+  {
+   "who": "A",
+   "zh": "买两件商品，还免费送一双袜子。",
+   "py": "mǎi liǎng jiàn shāng pǐn hái miǎn fèi sòng yì shuāng wà zi",
+   "vi": "Mua hai món còn được tặng miễn phí một đôi tất."
+  },
+  {
+   "who": "B",
+   "zh": "难怪顾客这么多。结账的时候可以用现金吗？",
+   "py": "nán guài gù kè zhè me duō jié zhàng de shí hou kě yǐ yòng xiàn jīn ma",
+   "vi": "Thảo nào khách đông thế. Lúc thanh toán dùng tiền mặt được không?"
+  },
+  {
+   "who": "A",
+   "zh": "当然可以，不过你得准备一点儿零钱。",
+   "py": "dāng rán kě yǐ bú guò nǐ děi zhǔn bèi yì diǎn r líng qián",
+   "vi": "Tất nhiên được, nhưng cậu phải chuẩn bị ít tiền lẻ."
+  }
+ ],
+ "words": [
+  {
+   "zh": "逛",
+   "py": "guàng",
+   "hv": "cuống",
+   "vi": "dạo (phố, cửa hàng)",
+   "ex": {
+    "zh": "周末我常去逛街。",
+    "py": "zhōu mò wǒ cháng qù guàng jiē",
+    "vi": "Cuối tuần tôi hay đi dạo phố."
+   }
+  },
+  {
+   "zh": "打折",
+   "py": "dǎ zhé",
+   "hv": "đả chiết",
+   "vi": "giảm giá",
+   "ex": {
+    "zh": "商场在打折。",
+    "py": "shāng chǎng zài dǎ zhé",
+    "vi": "Trung tâm thương mại đang giảm giá."
+   },
+   "note": "Bẫy: 打八折 là trả tám phần mười, tức giảm 20%, không phải giảm 80%."
+  },
+  {
+   "zh": "顾客",
+   "py": "gù kè",
+   "hv": "cố khách",
+   "vi": "khách hàng",
+   "ex": {
+    "zh": "今天顾客很多。",
+    "py": "jīn tiān gù kè hěn duō",
+    "vi": "Hôm nay khách rất đông."
+   }
+  },
+  {
+   "zh": "商品",
+   "py": "shāng pǐn",
+   "hv": "thương phẩm",
+   "vi": "hàng hoá",
+   "ex": {
+    "zh": "这里的商品很便宜。",
+    "py": "zhè lǐ de shāng pǐn hěn pián yi",
+    "vi": "Hàng hoá ở đây rất rẻ."
+   }
+  },
+  {
+   "zh": "质量",
+   "py": "zhì liàng",
+   "hv": "chất lượng",
+   "vi": "chất lượng",
+   "ex": {
+    "zh": "这双鞋质量很好。",
+    "py": "zhè shuāng xié zhì liàng hěn hǎo",
+    "vi": "Đôi giày này chất lượng tốt."
+   }
+  },
+  {
+   "zh": "价钱",
+   "py": "jià qián",
+   "hv": "giá tiền",
+   "vi": "giá tiền",
+   "ex": {
+    "zh": "价钱太高了。",
+    "py": "jià qián tài gāo le",
+    "vi": "Giá tiền cao quá."
+   }
+  },
+  {
+   "zh": "降",
+   "py": "jiàng",
+   "hv": "giáng",
+   "vi": "hạ, giảm xuống",
+   "ex": {
+    "zh": "手机的价格降了。",
+    "py": "shǒu jī de jià gé jiàng le",
+    "vi": "Giá điện thoại hạ rồi."
+   }
+  },
+  {
+   "zh": "降价",
+   "py": "jiàng jià",
+   "hv": "giáng giá",
+   "vi": "hạ giá",
+   "ex": {
+    "zh": "水果降价了。",
+    "py": "shuǐ guǒ jiàng jià le",
+    "vi": "Hoa quả hạ giá rồi."
+   }
+  },
+  {
+   "zh": "低",
+   "py": "dī",
+   "hv": "đê",
+   "vi": "thấp; cúi",
+   "ex": {
+    "zh": "他说话的声音很低。",
+    "py": "tā shuō huà de shēng yīn hěn dī",
+    "vi": "Giọng anh ấy nói rất nhỏ."
+   }
+  },
+  {
+   "zh": "低价",
+   "py": "dī jià",
+   "hv": "đê giá",
+   "vi": "giá thấp"
+  },
+  {
+   "zh": "高价",
+   "py": "gāo jià",
+   "hv": "cao giá",
+   "vi": "giá cao"
+  },
+  {
+   "zh": "购买",
+   "py": "gòu mǎi",
+   "hv": "cấu mãi",
+   "vi": "mua (trang trọng)",
+   "ex": {
+    "zh": "请在网上购买。",
+    "py": "qǐng zài wǎng shàng gòu mǎi",
+    "vi": "Xin mua trên mạng."
+   }
+  },
+  {
+   "zh": "购物",
+   "py": "gòu wù",
+   "hv": "cấu vật",
+   "vi": "mua sắm",
+   "ex": {
+    "zh": "她喜欢购物。",
+    "py": "tā xǐ huan gòu wù",
+    "vi": "Cô ấy thích mua sắm."
+   }
+  },
+  {
+   "zh": "牌子",
+   "py": "pái zi",
+   "hv": "bài tử",
+   "vi": "nhãn hiệu; biển",
+   "ex": {
+    "zh": "这个牌子很有名。",
+    "py": "zhè gè pái zi hěn yǒu míng",
+    "vi": "Nhãn hiệu này rất nổi tiếng."
+   }
+  },
+  {
+   "zh": "牌",
+   "py": "pái",
+   "hv": "bài",
+   "vi": "hiệu; quân bài",
+   "ex": {
+    "zh": "这是名牌。",
+    "py": "zhè shì míng pái",
+    "vi": "Đây là hàng hiệu."
+   }
+  },
+  {
+   "zh": "皮鞋",
+   "py": "pí xié",
+   "hv": "bì hài",
+   "vi": "giày da",
+   "ex": {
+    "zh": "他每天穿皮鞋上班。",
+    "py": "tā měi tiān chuān pí xié shàng bān",
+    "vi": "Ngày nào anh ấy cũng đi giày da đi làm."
+   }
+  },
+  {
+   "zh": "毛衣",
+   "py": "máo yī",
+   "hv": "mao y",
+   "vi": "áo len",
+   "ex": {
+    "zh": "奶奶给我买了一件毛衣。",
+    "py": "nǎi nai gěi wǒ mǎi le yí jiàn máo yī",
+    "vi": "Bà mua cho tôi một cái áo len."
+   }
+  },
+  {
+   "zh": "帽子",
+   "py": "mào zi",
+   "hv": "mạo tử",
+   "vi": "mũ",
+   "ex": {
+    "zh": "太阳大，戴帽子吧。",
+    "py": "tài yang dà dài mào zi ba",
+    "vi": "Nắng to, đội mũ đi."
+   }
+  },
+  {
+   "zh": "戴",
+   "py": "dài",
+   "hv": "đới",
+   "vi": "đội, đeo (mũ, kính, đồng hồ)",
+   "ex": {
+    "zh": "他戴着手表。",
+    "py": "tā dài zhe shǒu biǎo",
+    "vi": "Anh ấy đeo đồng hồ."
+   },
+   "note": "戴 cho thứ đội, đeo; quần áo, giày thì dùng 穿."
+  },
+  {
+   "zh": "袜子",
+   "py": "wà zi",
+   "hv": "miệt tử",
+   "vi": "tất, vớ",
+   "ex": {
+    "zh": "我的袜子在哪儿？",
+    "py": "wǒ de wà zi zài nǎ r",
+    "vi": "Tất của tôi đâu?"
+   }
+  },
+  {
+   "zh": "毛巾",
+   "py": "máo jīn",
+   "hv": "mao cân",
+   "vi": "khăn mặt",
+   "ex": {
+    "zh": "这是我的毛巾。",
+    "py": "zhè shì wǒ de máo jīn",
+    "vi": "Đây là khăn mặt của tôi."
+   }
+  },
+  {
+   "zh": "免费",
+   "py": "miǎn fèi",
+   "hv": "miễn phí",
+   "vi": "miễn phí",
+   "ex": {
+    "zh": "公园是免费的。",
+    "py": "gōng yuán shì miǎn fèi de",
+    "vi": "Công viên miễn phí."
+   }
+  },
+  {
+   "zh": "赚",
+   "py": "zhuàn",
+   "hv": "trám",
+   "vi": "kiếm (tiền), lãi",
+   "ex": {
+    "zh": "他一个月赚一万块。",
+    "py": "tā yí gè yuè zhuàn yí wàn kuài",
+    "vi": "Một tháng anh ấy kiếm mười nghìn tệ."
+   }
+  },
+  {
+   "zh": "现金",
+   "py": "xiàn jīn",
+   "hv": "hiện kim",
+   "vi": "tiền mặt",
+   "ex": {
+    "zh": "我没有带现金。",
+    "py": "wǒ méi yǒu dài xiàn jīn",
+    "vi": "Tôi không mang tiền mặt."
+   }
+  },
+  {
+   "zh": "零钱",
+   "py": "líng qián",
+   "hv": "linh tiền",
+   "vi": "tiền lẻ",
+   "ex": {
+    "zh": "你有零钱吗？",
+    "py": "nǐ yǒu líng qián ma",
+    "vi": "Bạn có tiền lẻ không?"
+   }
+  },
+  {
+   "zh": "结账",
+   "py": "jié zhàng",
+   "hv": "kết trướng",
+   "vi": "thanh toán, tính tiền",
+   "ex": {
+    "zh": "服务员，结账！",
+    "py": "fú wù yuán jié zhàng",
+    "vi": "Phục vụ ơi, tính tiền!"
+   }
+  },
+  {
+   "zh": "既",
+   "py": "jì",
+   "hv": "ký",
+   "vi": "vừa, đã (既…又…)",
+   "ex": {
+    "zh": "他既会说汉语，又会说英语。",
+    "py": "tā jì huì shuō hàn yǔ yòu huì shuō yīng yǔ",
+    "vi": "Anh ấy vừa biết nói tiếng Trung vừa biết tiếng Anh."
+   }
+  },
+  {
+   "zh": "正好",
+   "py": "zhèng hǎo",
+   "hv": "chính hảo",
+   "vi": "vừa đúng, đúng lúc",
+   "ex": {
+    "zh": "你来得正好。",
+    "py": "nǐ lái de zhèng hǎo",
+    "vi": "Bạn đến đúng lúc lắm."
+   }
+  },
+  {
+   "zh": "不过",
+   "py": "bú guò",
+   "hv": "bất quá",
+   "vi": "nhưng, có điều",
+   "ex": {
+    "zh": "很漂亮，不过太贵了。",
+    "py": "hěn piào liang bú guò tài guì le",
+    "vi": "Rất đẹp, có điều đắt quá."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "顶",
+   "py": "dǐng",
+   "hv": "đỉnh",
+   "vi": "cái (mũ)"
+  },
+  {
+   "zh": "折",
+   "py": "zhé",
+   "hv": "chiết",
+   "vi": "phần mười giá gốc"
+  },
+  {
+   "zh": "原价",
+   "py": "yuán jià",
+   "hv": "nguyên giá",
+   "vi": "giá gốc"
+  },
+  {
+   "zh": "难怪",
+   "py": "nán guài",
+   "hv": "nan quái",
+   "vi": "thảo nào"
+  },
+  {
+   "zh": "英语",
+   "py": "yīng yǔ",
+   "hv": "Anh ngữ",
+   "vi": "tiếng Anh"
+  }
+ ],
+ "grammar": {
+  "title": "Vừa… vừa…: 既…又…, và cách nói giảm giá",
+  "body": [
+   "**既 A 又 B** = vừa A vừa B: 既便宜又好看. Giống 又…又… nhưng trang trọng hơn.",
+   "**打 + số + 折**: 打九折 trả 90%, 打七五折 trả 75%. Số càng nhỏ càng rẻ."
+  ],
+  "examples": [
+   {
+    "zh": "这儿既安静又干净。",
+    "py": "zhè r jì ān jìng yòu gān jìng",
+    "vi": "Chỗ này vừa yên tĩnh vừa sạch."
+   },
+   {
+    "zh": "这双皮鞋打五折。",
+    "py": "zhè shuāng pí xié dǎ wǔ zhé",
+    "vi": "Đôi giày da này giảm một nửa."
+   },
+   {
+    "zh": "我想去，不过没有时间。",
+    "py": "wǒ xiǎng qù bú guò méi yǒu shí jiān",
+    "vi": "Tôi muốn đi, nhưng không có thời gian."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "他___聪明又努力。",
+    "options": [
+     "既",
+     "不",
+     "更"
+    ],
+    "answer": "既",
+    "vi": "Anh ấy vừa thông minh vừa chăm."
+   },
+   {
+    "q": "100 tệ, 打七折 thì trả bao nhiêu?",
+    "options": [
+     "七十块",
+     "三十块",
+     "七块"
+    ],
+    "answer": "七十块",
+    "plain": true
+   },
+   {
+    "q": "衣服很好看，___有点儿贵。",
+    "options": [
+     "不过",
+     "所以",
+     "而且"
+    ],
+    "answer": "不过",
+    "vi": "Áo rất đẹp, có điều hơi đắt."
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "这个",
+    "商店",
+    "既",
+    "便宜",
+    "又",
+    "干净"
+   ],
+   "end": "。",
+   "vi": "Cửa hàng này vừa rẻ vừa sạch.",
+   "alt": [
+    "这个商店既干净又便宜"
+   ]
+  },
+  {
+   "parts": [
+    "今天",
+    "皮鞋",
+    "打",
+    "八",
+    "折"
+   ],
+   "end": "。",
+   "vi": "Hôm nay giày da giảm 20%.",
+   "alt": [
+    "皮鞋今天打八折"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "zh": "今天商场打折，咱们去逛逛吧！",
+   "py": "jīn tiān shāng chǎng dǎ zhé zán men qù guàng guàng ba",
+   "vi": "Hôm nay trung tâm thương mại giảm giá, mình đi dạo đi!"
+  },
+  {
+   "zh": "你看这个牌子，既便宜，质量又好。",
+   "py": "nǐ kàn zhè gè pái zi jì pián yi zhì liàng yòu hǎo",
+   "vi": "Cậu xem hiệu này, vừa rẻ, chất lượng lại vừa tốt."
+  },
+  {
+   "zh": "难怪顾客这么多。结账的时候可以用现金吗？",
+   "py": "nán guài gù kè zhè me duō jié zhàng de shí hou kě yǐ yòng xiàn jīn ma",
+   "vi": "Thảo nào khách đông thế. Lúc thanh toán dùng tiền mặt được không?"
+  }
+ ],
+ "write": [
+  {
+   "zh": "低",
+   "hint": "Bộ người 亻 bên trái, bên phải là 氐, nhớ chấm dưới cùng."
+  },
+  {
+   "zh": "皮",
+   "hint": "Năm nét, dưới là 又."
+  }
+ ]
+}

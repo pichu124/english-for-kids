@@ -19,7 +19,8 @@ import { pathToFileURL } from 'node:url';
 import { speakAzure, speakAzureBatch } from './tts-azure.mjs';
 
 const DIR = 'zh/public/audio';
-const VOICE = { f: 'zh-CN-XiaoxiaoNeural', m: 'zh-CN-YunxiNeural' };
+// n, mn = natural speed, by two other people, so the learner meets more than one voice
+const VOICE = { f: 'zh-CN-XiaoxiaoNeural', m: 'zh-CN-YunxiNeural', n: 'zh-CN-XiaohanNeural', mn: 'zh-CN-YunyangNeural' };
 const json = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const all = (d) => readdirSync(`zh/content/${d}`).sort().map((f) => json(`zh/content/${d}/${f}`));
 
@@ -31,7 +32,7 @@ const split = (py) => py.split(' ').map((s) => [[...s].map((c) => MARKS[c]?.[0] 
 export function wanted() {
   const out = new Map();
   // the tone tables and the pronunciation pages come first: there a character stands for one exact sound
-  const add = (zh, v = 'f', py) => { const key = v === 'm' ? `${zh}|m` : zh; if (!out.has(key)) out.set(key, { key, text: zh, v, py }); };
+  const add = (zh, v = 'f', py) => { const key = v === 'f' ? zh : `${zh}|${v}`; if (!out.has(key)) out.set(key, { key, text: zh, v, py }); };
   for (const [base, chars] of Object.entries(json('zh/content/tones.json'))) [...chars].forEach((c, i) => add(c, 'f', [[base, i + 1]]));
   for (const s of all('sounds')) for (const b of s.blocks) {
     if (b.type === 'tones' || b.type === 'words') b.items.forEach((x) => add(x.zh, 'f', split(x.py)));
@@ -45,6 +46,7 @@ export function wanted() {
   }
   for (const r of json('zh/content/more/doc.json')) r.lines.forEach((x) => add(x.zh, r.v));
   for (const s of json('zh/content/more/noi.json')) for (const t of s.turns) add((t.they ?? t.say).zh, t.they ? s.v : 'f');
+  for (const t of json('zh/content/more/nghe.json')) for (const x of t.lines) add(x.zh, t.cast[x.who].v === 'm' ? 'mn' : 'n');
   return [...out.values()];
 }
 export const fileFor = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12) + '.mp3';
@@ -74,10 +76,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   if (args.includes('--limit')) todo = todo.slice(0, Number(args[args.indexOf('--limit') + 1]));
   if (args.includes('--manifest')) todo = [];
   let made = 0;
-  for (const v of ['f', 'm']) {
+  for (const v of ['f', 'm', 'n', 'mn']) {
     const l = todo.filter((w) => w.v === v);
     for (let i = 0; i < l.length; i += 12) {
-      const b = l.slice(i, i + 12), opts = { voice: VOICE[v], rate: '-10%' }, files = b.map((w) => `${DIR}/${fileFor(w.key)}`);
+      const b = l.slice(i, i + 12), opts = { voice: VOICE[v], rate: v.endsWith('n') ? '+0%' : '-10%' }, files = b.map((w) => `${DIR}/${fileFor(w.key)}`);
       if (b.length < 2 || !speakAzureBatch(b.map(said), opts, files)) b.forEach((w, k) => speakAzure(said(w), opts, files[k]));
       console.log(`${(made += b.length)}/${todo.length}`, b.map((w) => w.key).join(' / '));
     }

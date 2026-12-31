@@ -1,0 +1,409 @@
+{
+ "id": "95",
+ "level": 4,
+ "title": "把外套穿上，外面风很大",
+ "titlePy": "bǎ wài tào chuān shàng wài miàn fēng hěn dà",
+ "titleVi": "Đi dã ngoại",
+ "goal": "Tả hành động, quần áo và khoảng cách.",
+ "scene": "Lan và Vương Minh đi bộ đường dài trong núi.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "风刮得真大，把外套穿上吧，别脱了。",
+   "py": "fēng guā de zhēn dà bǎ wài tào chuān shàng ba bié tuō le",
+   "vi": "Gió thổi mạnh thật, mặc áo khoác vào đi, đừng cởi nữa."
+  },
+  {
+   "who": "B",
+   "zh": "我穿得够厚了。距离山下的村子还有多远？",
+   "py": "wǒ chuān de gòu hòu le jù lí shān xià de cūn zi hái yǒu duō yuǎn",
+   "vi": "Tôi mặc đủ dày rồi. Còn cách làng dưới núi bao xa?"
+  },
+  {
+   "who": "A",
+   "zh": "前方两公里。你的背包重不重？我帮你背。",
+   "py": "qián fāng liǎng gōng lǐ nǐ de bēi bāo zhòng bú zhòng wǒ bāng nǐ bēi",
+   "vi": "Hai cây số phía trước. Ba lô cậu nặng không? Để tôi đeo giúp."
+  },
+  {
+   "who": "B",
+   "zh": "不用。你抬头看，大树底下有一只小鸟！",
+   "py": "bú yòng nǐ tái tóu kàn dà shù dǐ xia yǒu yì zhī xiǎo niǎo",
+   "vi": "Không cần. Cậu ngẩng lên nhìn kìa, dưới gốc cây to có con chim nhỏ!"
+  },
+  {
+   "who": "A",
+   "zh": "真的！你闻，周围都是花香。",
+   "py": "zhēn de nǐ wén zhōu wéi dōu shì huā xiāng",
+   "vi": "Thật kìa! Ngửi xem, xung quanh toàn mùi hoa."
+  },
+  {
+   "who": "B",
+   "zh": "远离城市真舒服。再走几步就休息吧。",
+   "py": "yuǎn lí chéng shì zhēn shū fu zài zǒu jǐ bù jiù xiū xi ba",
+   "vi": "Xa thành phố dễ chịu thật. Đi thêm vài bước rồi nghỉ nhé."
+  }
+ ],
+ "words": [
+  {
+   "zh": "外套",
+   "py": "wài tào",
+   "hv": "ngoại sáo",
+   "vi": "áo khoác",
+   "ex": {
+    "zh": "这件外套很厚。",
+    "py": "zhè jiàn wài tào hěn hòu",
+    "vi": "Cái áo khoác này rất dày."
+   }
+  },
+  {
+   "zh": "脱",
+   "py": "tuō",
+   "hv": "thoát",
+   "vi": "cởi",
+   "ex": {
+    "zh": "进门请脱鞋。",
+    "py": "jìn mén qǐng tuō xié",
+    "vi": "Vào nhà xin cởi giày."
+   }
+  },
+  {
+   "zh": "厚",
+   "py": "hòu",
+   "hv": "hậu",
+   "vi": "dày",
+   "ex": {
+    "zh": "这本书真厚。",
+    "py": "zhè běn shū zhēn hòu",
+    "vi": "Quyển sách này dày thật."
+   }
+  },
+  {
+   "zh": "吹",
+   "py": "chuī",
+   "hv": "xuy",
+   "vi": "thổi",
+   "ex": {
+    "zh": "风把帽子吹走了。",
+    "py": "fēng bǎ mào zi chuī zǒu le",
+    "vi": "Gió thổi bay mũ rồi."
+   }
+  },
+  {
+   "zh": "背",
+   "py": "bēi",
+   "hv": "bối",
+   "vi": "đeo, cõng",
+   "ex": {
+    "zh": "他背着书包上学。",
+    "py": "tā bēi zhe shū bāo shàng xué",
+    "vi": "Cậu ấy đeo cặp đi học."
+   },
+   "note": "Đọc bēi là đeo; đọc bèi là \"lưng\" hoặc \"học thuộc\"."
+  },
+  {
+   "zh": "背包",
+   "py": "bēi bāo",
+   "hv": "bối bao",
+   "vi": "ba lô",
+   "ex": {
+    "zh": "我的背包里有水。",
+    "py": "wǒ de bēi bāo lǐ yǒu shuǐ",
+    "vi": "Trong ba lô tôi có nước."
+   }
+  },
+  {
+   "zh": "闻",
+   "py": "wén",
+   "hv": "văn",
+   "vi": "ngửi",
+   "ex": {
+    "zh": "你闻闻，真香！",
+    "py": "nǐ wén wén zhēn xiāng",
+    "vi": "Ngửi mà xem, thơm quá!"
+   },
+   "note": "Bẫy: 闻 bây giờ là ngửi bằng mũi, không phải nghe."
+  },
+  {
+   "zh": "抬",
+   "py": "tái",
+   "hv": "đài",
+   "vi": "nhấc, khiêng",
+   "ex": {
+    "zh": "我们一起抬桌子。",
+    "py": "wǒ men yì qǐ tái zhuō zi",
+    "vi": "Mình cùng khiêng bàn."
+   }
+  },
+  {
+   "zh": "抬头",
+   "py": "tái tóu",
+   "hv": "đài đầu",
+   "vi": "ngẩng đầu",
+   "ex": {
+    "zh": "抬头看，星星真多！",
+    "py": "tái tóu kàn xīng xing zhēn duō",
+    "vi": "Ngẩng lên nhìn, nhiều sao quá!"
+   }
+  },
+  {
+   "zh": "步",
+   "py": "bù",
+   "hv": "bộ",
+   "vi": "bước",
+   "ex": {
+    "zh": "我累得一步也走不动了。",
+    "py": "wǒ lèi de yí bù yě zǒu bú dòng le",
+    "vi": "Tôi mệt không bước nổi bước nào nữa."
+   }
+  },
+  {
+   "zh": "周围",
+   "py": "zhōu wéi",
+   "hv": "chu vi",
+   "vi": "xung quanh",
+   "ex": {
+    "zh": "学校周围有很多饭馆。",
+    "py": "xué xiào zhōu wéi yǒu hěn duō fàn guǎn",
+    "vi": "Xung quanh trường có nhiều quán ăn."
+   }
+  },
+  {
+   "zh": "远离",
+   "py": "yuǎn lí",
+   "hv": "viễn ly",
+   "vi": "tránh xa",
+   "ex": {
+    "zh": "请远离火。",
+    "py": "qǐng yuǎn lí huǒ",
+    "vi": "Xin tránh xa lửa."
+   }
+  },
+  {
+   "zh": "路过",
+   "py": "lù guò",
+   "hv": "lộ quá",
+   "vi": "đi ngang qua",
+   "ex": {
+    "zh": "我路过你家。",
+    "py": "wǒ lù guò nǐ jiā",
+    "vi": "Tôi đi ngang qua nhà bạn."
+   }
+  },
+  {
+   "zh": "距离",
+   "py": "jù lí",
+   "hv": "cự ly",
+   "vi": "khoảng cách, cách",
+   "ex": {
+    "zh": "两个城市的距离是五十公里。",
+    "py": "liǎng gè chéng shì de jù lí shì wǔ shí gōng lǐ",
+    "vi": "Khoảng cách hai thành phố là năm mươi cây số."
+   }
+  },
+  {
+   "zh": "前方",
+   "py": "qián fāng",
+   "hv": "tiền phương",
+   "vi": "phía trước",
+   "ex": {
+    "zh": "请注意前方车辆。",
+    "py": "qǐng zhù yì qián fāng chē liàng",
+    "vi": "Chú ý xe phía trước."
+   }
+  },
+  {
+   "zh": "前后",
+   "py": "qián hòu",
+   "hv": "tiền hậu",
+   "vi": "trước sau; khoảng (thời điểm)",
+   "ex": {
+    "zh": "春节前后火车票很难买。",
+    "py": "chūn jié qián hòu huǒ chē piào hěn nán mǎi",
+    "vi": "Quanh dịp Tết vé tàu rất khó mua."
+   }
+  },
+  {
+   "zh": "底下",
+   "py": "dǐ xia",
+   "hv": "để hạ",
+   "vi": "bên dưới",
+   "ex": {
+    "zh": "猫在桌子底下。",
+    "py": "māo zài zhuō zi dǐ xia",
+    "vi": "Con mèo ở dưới gầm bàn."
+   }
+  },
+  {
+   "zh": "底",
+   "py": "dǐ",
+   "hv": "để",
+   "vi": "đáy; cuối",
+   "ex": {
+    "zh": "海底有很多鱼。",
+    "py": "hǎi dǐ yǒu hěn duō yú",
+    "vi": "Đáy biển có nhiều cá."
+   }
+  },
+  {
+   "zh": "外出",
+   "py": "wài chū",
+   "hv": "ngoại xuất",
+   "vi": "ra ngoài",
+   "ex": {
+    "zh": "外出请关灯。",
+    "py": "wài chū qǐng guān dēng",
+    "vi": "Ra ngoài xin tắt đèn."
+   }
+  },
+  {
+   "zh": "棵",
+   "py": "kē",
+   "hv": "khoả",
+   "vi": "cây (lượng từ)",
+   "ex": {
+    "zh": "门前有两棵树。",
+    "py": "mén qián yǒu liǎng kē shù",
+    "vi": "Trước cửa có hai cái cây."
+   }
+  }
+ ],
+ "extra": [
+  {
+   "zh": "春节",
+   "py": "chūn jié",
+   "hv": "xuân tiết",
+   "vi": "Tết Nguyên đán"
+  },
+  {
+   "zh": "车辆",
+   "py": "chē liàng",
+   "hv": "xa lượng",
+   "vi": "xe cộ"
+  }
+ ],
+ "grammar": {
+  "title": "Động từ + 上 / 下 / 走 và 前后, 左右",
+  "body": [
+   "**穿上, 戴上, 关上** (khít vào, dính vào) ↔ **脱下** (bỏ ra). **吹走, 拿走, 带走** = đi mất.",
+   "**前后** ước chừng cho thời điểm: 春节**前后**. **左右** cho cả thời điểm lẫn số lượng: 五点**左右**, 五个**左右**."
+  ],
+  "examples": [
+   {
+    "zh": "把帽子戴上，外面很冷。",
+    "py": "bǎ mào zi dài shàng wài miàn hěn lěng",
+    "vi": "Đội mũ vào, ngoài trời lạnh lắm."
+   },
+   {
+    "zh": "他脱下外套坐了下来。",
+    "py": "tā tuō xià wài tào zuò le xià lái",
+    "vi": "Anh ấy cởi áo khoác rồi ngồi xuống."
+   },
+   {
+    "zh": "我家距离学校三公里。",
+    "py": "wǒ jiā jù lí xué xiào sān gōng lǐ",
+    "vi": "Nhà tôi cách trường ba cây số."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "天冷，把外套穿___。",
+    "options": [
+     "上",
+     "下",
+     "出"
+    ],
+    "answer": "上",
+    "vi": "Trời lạnh, mặc áo khoác vào."
+   },
+   {
+    "q": "春节___，票很贵。",
+    "options": [
+     "前后",
+     "左右",
+     "前方"
+    ],
+    "answer": "前后",
+    "vi": "Quanh dịp Tết vé rất đắt."
+   },
+   {
+    "q": "\"Ngửi\" là từ nào?",
+    "options": [
+     "闻",
+     "听",
+     "问"
+    ],
+    "answer": "闻",
+    "plain": true
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "风",
+    "把",
+    "我",
+    "的",
+    "帽子",
+    "吹",
+    "走",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Gió thổi bay mũ của tôi rồi."
+  },
+  {
+   "parts": [
+    "猫",
+    "在",
+    "桌子",
+    "底下",
+    "睡觉"
+   ],
+   "end": "。",
+   "vi": "Con mèo ngủ dưới gầm bàn."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "风刮得真大，把外套穿上吧，别脱了。",
+   "py": "fēng guā de zhēn dà bǎ wài tào chuān shàng ba bié tuō le",
+   "vi": "Gió thổi mạnh thật, mặc áo khoác vào đi, đừng cởi nữa."
+  },
+  {
+   "zh": "前方两公里。你的背包重不重？我帮你背。",
+   "py": "qián fāng liǎng gōng lǐ nǐ de bēi bāo zhòng bú zhòng wǒ bāng nǐ bēi",
+   "vi": "Hai cây số phía trước. Ba lô cậu nặng không? Để tôi đeo giúp."
+  },
+  {
+   "zh": "远离城市真舒服。再走几步就休息吧。",
+   "py": "yuǎn lí chéng shì zhēn shū fu zài zǒu jǐ bù jiù xiū xi ba",
+   "vi": "Xa thành phố dễ chịu thật. Đi thêm vài bước rồi nghỉ nhé."
+  }
+ ],
+ "write": [
+  {
+   "zh": "步",
+   "hint": "止 trên, dưới gần giống 少."
+  },
+  {
+   "zh": "闻",
+   "hint": "耳 trong 门."
+  },
+  {
+   "zh": "背",
+   "hint": "北 trên 月."
+  }
+ ]
+}

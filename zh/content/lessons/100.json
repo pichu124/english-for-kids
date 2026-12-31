@@ -1,0 +1,300 @@
+{
+ "id": "100",
+ "level": 4,
+ "title": "一百课以后",
+ "titlePy": "yì bǎi kè yǐ hòu",
+ "titleVi": "Ôn: nhìn lại một trăm bài",
+ "goal": "Gom các cặp nối của HSK 4 để kể một chặng dài.",
+ "scene": "Lan và Vương Minh ăn mừng bài học thứ một trăm.",
+ "cast": {
+  "A": {
+   "name": "Vương Minh",
+   "v": "m"
+  },
+  "B": {
+   "name": "Lan",
+   "v": "f"
+  }
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "祝贺你，一百课都学完了！你有什么感受？",
+   "py": "zhù hè nǐ yì bǎi kè dōu xué wán le nǐ yǒu shén me gǎn shòu",
+   "vi": "Chúc mừng cậu, học hết một trăm bài rồi! Cảm nghĩ thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "刚开始时，我连“你好”都不敢说，现在竟然能跟中国人开玩笑了。",
+   "py": "gāng kāi shǐ shí wǒ lián nǐ hǎo dōu bù gǎn shuō xiàn zài jìng rán néng gēn zhōng guó rén kāi wán xiào le",
+   "vi": "Hồi đầu đến \"xin chào\" tôi cũng không dám nói, giờ lại đùa được với người Trung Quốc."
+  },
+  {
+   "who": "A",
+   "zh": "难道你没想过放弃吗？",
+   "py": "nán dào nǐ méi xiǎng guo fàng qì ma",
+   "vi": "Chẳng lẽ cậu chưa từng nghĩ đến bỏ cuộc?"
+  },
+  {
+   "who": "B",
+   "zh": "当然想过。不过既然开始了，我就不想后悔。",
+   "py": "dāng rán xiǎng guo bú guò jì rán kāi shǐ le wǒ jiù bù xiǎng hòu huǐ",
+   "vi": "Tất nhiên có. Nhưng đã bắt đầu thì tôi không muốn hối hận."
+  },
+  {
+   "who": "A",
+   "zh": "不管多忙，你都坚持学习，这才是关键。",
+   "py": "bù guǎn duō máng nǐ dōu jiān chí xué xí zhè cái shì guān jiàn",
+   "vi": "Dù bận thế nào cậu vẫn kiên trì học, đó mới là mấu chốt."
+  },
+  {
+   "who": "B",
+   "zh": "随着学会的词语越来越多，看电影、交朋友都轻松了。",
+   "py": "suí zhe xué huì de cí yǔ yuè lái yuè duō kàn diàn yǐng jiāo péng you dōu qīng sōng le",
+   "vi": "Biết càng nhiều từ, xem phim, kết bạn đều nhẹ nhàng hơn."
+  },
+  {
+   "who": "A",
+   "zh": "说得真好！学习与生活是分不开的。走，我请你吃顿好的！",
+   "py": "shuō de zhēn hǎo xué xí yǔ shēng huó shì fēn bu kāi de zǒu wǒ qǐng nǐ chī dùn hǎo de",
+   "vi": "Nói hay lắm! Học với cuộc sống không tách rời nhau. Đi, tôi mời cậu một bữa ngon!"
+  }
+ ],
+ "words": [
+  {
+   "zh": "与",
+   "py": "yǔ",
+   "hv": "dữ",
+   "vi": "và, với (văn viết)",
+   "ex": {
+    "zh": "工作与生活同样重要。",
+    "py": "gōng zuò yǔ shēng huó tóng yàng zhòng yào",
+    "vi": "Công việc và cuộc sống quan trọng như nhau."
+   }
+  },
+  {
+   "zh": "自",
+   "py": "zì",
+   "hv": "tự",
+   "vi": "từ (văn viết); tự",
+   "ex": {
+    "zh": "他来自河内。",
+    "py": "tā lái zì hé nèi",
+    "vi": "Anh ấy đến từ Hà Nội."
+   }
+  },
+  {
+   "zh": "已",
+   "py": "yǐ",
+   "hv": "dĩ",
+   "vi": "đã (văn viết)",
+   "ex": {
+    "zh": "会议已结束。",
+    "py": "huì yì yǐ jié shù",
+    "vi": "Cuộc họp đã kết thúc."
+   }
+  },
+  {
+   "zh": "待",
+   "py": "dāi",
+   "hv": "đãi",
+   "vi": "ở lại, nán lại",
+   "ex": {
+    "zh": "我在家待了一天。",
+    "py": "wǒ zài jiā dāi le yì tiān",
+    "vi": "Tôi ở nhà cả ngày."
+   },
+   "note": "Đọc dāi là ở lại, đọc dài là chờ, đối đãi."
+  },
+  {
+   "zh": "开心果",
+   "py": "kāi xīn guǒ",
+   "hv": "khai tâm quả",
+   "vi": "hạt dẻ cười; cây hài",
+   "ex": {
+    "zh": "她是我们家的开心果。",
+    "py": "tā shì wǒ men jiā de kāi xīn guǒ",
+    "vi": "Con bé là cây hài của nhà tôi."
+   }
+  },
+  {
+   "zh": "交朋友",
+   "py": "jiāo péng you",
+   "hv": "giao bằng hữu",
+   "vi": "kết bạn",
+   "ex": {
+    "zh": "他很会交朋友。",
+    "py": "tā hěn huì jiāo péng you",
+    "vi": "Anh ấy rất biết kết bạn."
+   }
+  },
+  {
+   "zh": "分不开",
+   "py": "fēn bu kāi",
+   "hv": "phân bất khai",
+   "vi": "không tách rời",
+   "ex": {
+    "zh": "他们俩分不开。",
+    "py": "tā men liǎ fēn bu kāi",
+    "vi": "Hai người họ không rời nhau được."
+   }
+  }
+ ],
+ "grammar": {
+  "title": "Ôn các cặp nối của HSK 4",
+  "body": [
+   "Dù: **即使…也** (giả định) · **尽管…可是** (có thật) · **不管 / 无论…都** (mọi trường hợp).",
+   "Vì: **由于…因此** · **既然…就** (đã… thì) · **随着…越来越**. Không thì: **否则**. Thế là: **于是**.",
+   "Ngạc nhiên: **竟然, 原来, 难道…吗**. Nhấn: **连…都, 甚至, 尤其, 千万**."
+  ],
+  "examples": [
+   {
+    "zh": "我已在这儿待了三年。",
+    "py": "wǒ yǐ zài zhè r dāi le sān nián",
+    "vi": "Tôi đã ở đây ba năm."
+   },
+   {
+    "zh": "你要多练习，否则会忘的。",
+    "py": "nǐ yào duō liàn xí fǒu zé huì wàng de",
+    "vi": "Phải luyện nhiều, không là quên."
+   },
+   {
+    "zh": "学习汉语改变了我的生活。",
+    "py": "xué xí hàn yǔ gǎi biàn le wǒ de shēng huó",
+    "vi": "Học tiếng Trung đã thay đổi cuộc sống của tôi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "___遇到困难，我也不会放弃。",
+    "options": [
+     "即使",
+     "既然",
+     "由于"
+    ],
+    "answer": "即使",
+    "vi": "Cho dù gặp khó khăn tôi cũng không bỏ."
+   },
+   {
+    "q": "___你喜欢，就买吧。",
+    "options": [
+     "既然",
+     "尽管",
+     "无论"
+    ],
+    "answer": "既然",
+    "vi": "Đã thích thì mua đi."
+   },
+   {
+    "q": "快点儿，___赶不上车了。",
+    "options": [
+     "否则",
+     "于是",
+     "甚至"
+    ],
+    "answer": "否则",
+    "vi": "Nhanh lên, không thì lỡ xe."
+   },
+   {
+    "q": "他___自己的地址都写错了。",
+    "options": [
+     "连",
+     "随着",
+     "由"
+    ],
+    "answer": "连",
+    "vi": "Đến địa chỉ nhà mình anh ấy cũng viết sai."
+   },
+   {
+    "q": "___你忘了我们的约会吗？",
+    "options": [
+     "难道",
+     "究竟",
+     "原来"
+    ],
+    "answer": "难道",
+    "vi": "Chẳng lẽ bạn quên cuộc hẹn của chúng ta?"
+   }
+  ]
+ },
+ "order": [
+  {
+   "parts": [
+    "不管",
+    "多",
+    "忙，",
+    "我",
+    "都",
+    "坚持",
+    "学习"
+   ],
+   "end": "。",
+   "vi": "Dù bận thế nào tôi cũng kiên trì học.",
+   "alt": [
+    "我不管多忙，都坚持学习"
+   ]
+  },
+  {
+   "parts": [
+    "他",
+    "竟然",
+    "连",
+    "自己",
+    "的",
+    "生日",
+    "都",
+    "忘",
+    "了"
+   ],
+   "end": "。",
+   "vi": "Anh ấy lại quên cả sinh nhật mình.",
+   "alt": [
+    "他连自己的生日竟然都忘了"
+   ]
+  },
+  {
+   "parts": [
+    "既然",
+    "开始",
+    "了，",
+    "就",
+    "不",
+    "要",
+    "放弃"
+   ],
+   "end": "。",
+   "vi": "Đã bắt đầu thì đừng bỏ cuộc."
+  }
+ ],
+ "speak": [
+  {
+   "zh": "刚开始时，我连“你好”都不敢说，现在竟然能跟中国人开玩笑了。",
+   "py": "gāng kāi shǐ shí wǒ lián nǐ hǎo dōu bù gǎn shuō xiàn zài jìng rán néng gēn zhōng guó rén kāi wán xiào le",
+   "vi": "Hồi đầu đến \"xin chào\" tôi cũng không dám nói, giờ lại đùa được với người Trung Quốc."
+  },
+  {
+   "zh": "当然想过。不过既然开始了，我就不想后悔。",
+   "py": "dāng rán xiǎng guo bú guò jì rán kāi shǐ le wǒ jiù bù xiǎng hòu huǐ",
+   "vi": "Tất nhiên có. Nhưng đã bắt đầu thì tôi không muốn hối hận."
+  },
+  {
+   "zh": "随着学会的词语越来越多，看电影、交朋友都轻松了。",
+   "py": "suí zhe xué huì de cí yǔ yuè lái yuè duō kàn diàn yǐng jiāo péng you dōu qīng sōng le",
+   "vi": "Biết càng nhiều từ, xem phim, kết bạn đều nhẹ nhàng hơn."
+  }
+ ],
+ "write": [
+  {
+   "zh": "已",
+   "hint": "Ba nét, đừng lẫn với 己: nét của 已 khép nửa chừng."
+  },
+  {
+   "zh": "百",
+   "hint": "一 trên 白."
+  },
+  {
+   "zh": "开",
+   "hint": "Bốn nét."
+  }
+ ]
+}
