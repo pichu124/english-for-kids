@@ -1,0 +1,87 @@
+/* The child's home, three clear bands: Bix with the big Today button, the islands, the doors on the grass. */
+.home { overflow: hidden; }
+.home-top { position: relative; z-index: 3; flex: none; display: flex; align-items: flex-end; gap: 3vmin; padding: 14px 3vmin 0; }
+.home-bix .bix-svg { height: clamp(140px, 24vmin, 200px); }
+.home-bix .bix-bubble { top: 0; z-index: 3; }
+
+/* ---------- Today ---------- */
+.home-go { display: flex; align-items: center; gap: 2.5vmin; padding-bottom: 10px; }
+.home-today {
+  display: flex; align-items: center; justify-content: center; gap: 18px;
+  min-width: clamp(230px, 36vmin, 320px); min-height: clamp(76px, 12vmin, 104px); padding: 6px 30px 6px 24px;
+  border-radius: 28px; background: #1a8540; font-size: clamp(28px, 5vmin, 42px); line-height: 1.05;
+}
+.home-today .today-play { font-size: 1.1em; line-height: 1; }
+.home-today .today-text { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.home-today .today-dots { gap: 6px; }
+.home-today .today-dots i { width: 14px; height: 14px; }
+/* the day's work is done: the button steps back, the islands are for free play */
+.home-today:not(.is-fresh) { min-width: 0; font-size: clamp(22px, 3.8vmin, 32px); }
+
+.home-level { position: absolute; top: 64px; right: 12px; padding: 2px 10px; border-radius: 10px; background: rgba(255, 255, 255, .6); color: var(--ink-soft); font-size: 15px; font-weight: 800; }
+.home-top > .btn-who { position: absolute; top: 12px; right: 140px; margin: 0; }
+
+/* ---------- islands ---------- */
+.home .map { min-height: 0; padding-top: 3vmin; padding-bottom: 2vmin; }
+.home .island:nth-child(even) { margin-top: -5vmin; }
+.home .island:nth-child(odd) { margin-top: 3vmin; }
+.home .map-n1 .island:nth-child(n), .home .map-n2 .island:nth-child(n) { margin-top: 0; }
+.home .map-many { --isl: clamp(140px, min(18vw, 31vh), 240px); gap: 3.5vmin; padding-right: 60px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 50px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 50px), transparent); }
+.home .map-many .island-icon { font-size: calc(var(--isl) * .36); }
+.home .map-many .island-name { font-size: clamp(16px, 2.9vmin, 24px); line-height: 1.15; padding: 3px 12px; text-align: center; }
+/* the island to play next is the big one */
+.home .map-many .island.is-next { --isl: clamp(160px, min(21vw, 37vh), 290px); }
+/* only the next island has the yellow sign */
+.home .island-review .island-name { background: #fff; }
+/* finished: ⭐, and ✏️ tucked beside it when reading and writing is done too */
+.home .island-star { top: 0; right: 2%; font-size: clamp(22px, 4.2vmin, 36px); }
+.home .island-pen { top: clamp(24px, 4.6vmin, 40px); right: 0; left: auto; font-size: clamp(18px, 3.2vmin, 28px); }
+
+/* ---------- doors ---------- */
+.home-dock {
+  position: relative; z-index: 2; flex: none; display: flex; justify-content: center; gap: clamp(16px, 4vw, 56px);
+  padding: 14px 16px 16px; background: #8fd06a; border-top: 8px solid #6fb84c;
+}
+.dock-group { display: flex; gap: clamp(6px, 1vw, 14px); }
+.home .dock-btn { width: clamp(72px, 9.6vw, 116px); min-width: 0; min-height: 78px; padding: 8px 2px 6px; justify-content: center; font-size: clamp(15px, 2.2vmin, 18px); white-space: nowrap; }
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .home-top { padding: 6px 12px 0; gap: 12px; }
+  .home-bix .bix-svg { height: 88px; }
+  .home-bix .bix-bubble { display: none; }
+  .home-go { padding-bottom: 12px; gap: 14px; }
+  .home-today { min-width: 190px; min-height: 64px; padding: 2px 20px; gap: 12px; border-radius: 20px; font-size: 26px; }
+  .home-today .today-text { gap: 3px; }
+  .home-today .today-dots i { width: 11px; height: 11px; }
+  .home-today:not(.is-fresh) { min-width: 130px; font-size: 20px; }
+  .home-level { top: 50px; right: 8px; font-size: 14px; }
+  .home-top > .btn-who { top: 6px; right: 120px; min-height: 64px; min-width: 64px; font-size: 26px; }
+  .home-go .cert-btn { width: 64px; height: 64px; font-size: 34px; }
+  .home .map { padding-top: 12px; padding-bottom: 6px; }
+  .home .map-many { --isl: clamp(104px, 31vh, 140px); gap: 18px; }
+  .home .map-many .island.is-next { --isl: clamp(112px, 34vh, 156px); }
+  .home .map-many .island-name { font-size: 15px; padding: 1px 9px; }
+  .home .island:nth-child(even) { margin-top: -10px; }
+  .home .island:nth-child(odd) { margin-top: 4px; }
+  .home-dock { padding: 5px 8px 8px; border-top-width: 5px; gap: clamp(8px, 2vw, 24px); }
+  .dock-group { gap: 5px; }
+  .home .dock-btn { width: clamp(64px, 9.4vw, 92px); min-height: 64px; padding: 3px 0 2px; font-size: clamp(12px, 1.7vw, 15px); }
+}
+@media (orientation: portrait) {
+  .home .map.map-many { -webkit-mask-image: none; mask-image: none; }
+  .home .map.map-many .island { margin-top: 0; }
+  .home-dock { gap: 14px; padding-left: 8px; padding-right: 8px; }
+  .dock-group { gap: 6px; }
+  .home .dock-btn { width: clamp(64px, 10.6vw, 110px); }
+}
+/* the smallest phones: lower islands, so a two-line name still ends above the grass */
+@media (orientation: landscape) and (max-height: 360px) {
+  .home-bix .bix-svg { height: 76px; }
+  .home-go { padding-bottom: 8px; }
+  .home .map-many, .home .map-many .island.is-next { --isl: 116px; }
+  .home .map-many .island-svg { width: 74%; }
+  .home .map-many .island-icon { font-size: 34px; }
+  .home .map-many .island-name { font-size: 14px; }
+  .home .island-star { right: 10%; }
+  .home .island-pen { right: 8%; }
+}

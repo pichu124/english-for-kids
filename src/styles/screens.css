@@ -31,15 +31,7 @@
 
 /* ---------- home ---------- */
 .home { display: flex; flex-direction: column; }
-.home-top {
-  display: flex;
-  align-items: flex-end;
-  gap: 4vmin;
-  padding: 2vmin 4vmin 0;
-  min-height: 34vmin;
-}
 .home-bix { cursor: pointer; }
-.home-top .btn-world { margin-left: auto; margin-right: 12vmin; margin-bottom: 4vmin; }
 .btn-world { background: var(--sun); color: var(--ink); box-shadow: 0 7px 0 var(--sun-dark), 0 7px 0 3px var(--ink); padding: 8px 26px 8px 14px; }
 .btn-world:active { box-shadow: 0 1px 0 var(--sun-dark), 0 1px 0 3px var(--ink); }
 .btn-world-blocks { display: flex; }
@@ -76,8 +68,6 @@
   animation: bounce-soft 3s ease-in-out infinite;
   animation-delay: calc(var(--i) * -0.6s);
 }
-.island:nth-child(even) { margin-top: -10vmin; }
-.island:nth-child(odd) { margin-top: 8vmin; }
 .island-svg { width: 100%; height: auto; filter: drop-shadow(0 10px 0 rgba(0, 0, 0, .12)); }
 .island-icon {
   position: absolute;
@@ -120,11 +110,6 @@
   .map-path { display: none; }
 }
 
-.home-level {
-  position: absolute; left: 12px; bottom: 10px;
-  font-size: 15px; font-weight: 800; color: var(--ink-soft);
-  background: rgba(255, 255, 255, .6); border-radius: 10px; padding: 2px 10px;
-}
 .map-n1 .island:nth-child(n), .map-n2 .island:nth-child(n) { margin-top: 0; }
 /* Many units: the map scrolls sideways, islands keep a child-friendly size. */
 .map-many { justify-content: flex-start; overflow-x: auto; overflow-y: hidden; gap: 3vmin; padding-left: 4vmin; padding-right: 4vmin; touch-action: pan-x; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none; }

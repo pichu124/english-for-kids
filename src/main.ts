@@ -16,6 +16,7 @@ import './styles/duo.css';
 import './styles/games3.css';
 import './styles/moves.css';
 import './styles/fit.css';
+import './styles/home.css';
 
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';

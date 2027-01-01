@@ -1,5 +1,4 @@
 /* ---------- home dock (My World, My Words, Bix, Garden, Stories) ---------- */
-.home-dock { margin-left: auto; margin-right: 12vmin; margin-bottom: 3vmin; display: flex; gap: 1.5vmin; flex-wrap: wrap; justify-content: flex-end; max-width: 70vw; } /* 8 buttons in one row on a tablet */
 .dock-btn {
   position: relative; font: inherit; font-weight: 800; color: var(--ink);
   display: flex; flex-direction: column; align-items: center; gap: 2px;
@@ -378,19 +377,11 @@
 .today-next { font-size: clamp(22px, 4vmin, 34px); }
 
 /* the Today button on the home screen */
-.home-today {
-  position: absolute; right: 2.4vmin; bottom: 2.4vmin; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  min-width: clamp(96px, 15vmin, 140px); min-height: clamp(96px, 15vmin, 140px); padding: 8px 12px; border-radius: 30px;
-  font-size: clamp(18px, 3.2vmin, 28px);
-}
-.home-today .today-play { font-size: clamp(34px, 6vmin, 56px); line-height: 1; }
 .home-today.is-fresh { animation: pulse 1.4s ease-in-out infinite; }
 .home-today .today-dots { display: flex; gap: 4px; }
 .home-today .today-dots i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, .45); border: 2px solid var(--ink); }
 .home-today .today-dots i.on { background: #ffca3a; }
 @media (orientation: landscape) and (max-height: 500px) {
-  .home-today { min-width: 76px; min-height: 76px; border-radius: 22px; font-size: 15px; right: 10px; bottom: 10px; }
-  .home-today .today-play { font-size: 30px; }
   .today-card { width: clamp(90px, 30vh, 130px); border-radius: 18px; }
   .today-icon { font-size: clamp(36px, 13vh, 60px); }
   .today-label { font-size: 14px; }
@@ -399,7 +390,6 @@
   .today-bix .bix-svg { height: clamp(90px, 30vh, 130px); }
 }
 @media (orientation: portrait) { .today-body { flex-direction: column-reverse; } .today-bix { width: 100%; } }
-.map-many { padding-right: calc(4vmin + 150px); }
 
 /* ---------- island: choose part 1 / part 2 ---------- */
 .island-pen { position: absolute; top: 4%; left: 14%; font-size: clamp(22px, 4vmin, 34px); }
@@ -583,7 +573,6 @@
 }
 
 /* the level certificate cup on the home map: above the Today button */
-.home-cert { position: absolute; right: 2.4vmin; bottom: calc(2.4vmin + clamp(96px, 15vmin, 140px) + 16px); z-index: 3; }
 /* a reward with four buttons (new clothes, Read & Write, My World, Home): two by two */
 .reward-actions:has(> :nth-child(4)) { display: grid; grid-template-columns: 1fr 1fr; gap: 2vmin; }
 .reward-actions:has(> :nth-child(4)) .btn { white-space: nowrap; }

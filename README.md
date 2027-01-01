@@ -173,6 +173,7 @@ Câu ngắn, thì hiện tại, gọi nhân vật là "Bix" (không dùng he/she
 - **Nói cả câu**: trong Talk, bé chọn "Blue" thì Bix nói "My favourite colour is blue!"; mỗi cuộc có một lần bé nói theo cả câu (trường `full` và `echo` trong `content/talk.json`).
 - **🧑‍🏫 Tell Bix!** (Games, `src/screens/tell.ts`): bé làm cô giáo, ra lệnh "Jump!", "Go to sleep!" thì Bix làm theo.
 - **Chịu được đời thật** (`tests/e2e/robust.mjs`): mở hai cửa sổ vẫn giữ tiến độ của cả hai; mạng yếu thì giọng máy nói thay ngay; bài học dở trong ngày học tiếp từ phần đang dở; máy bật qua đêm thì sáng ra chơi được; ẩn app thì Bix im; khôi phục nhầm có nút lấy lại. Trẻ không chạm gì 12 giây, Bix nhắc lại câu cuối một lần.
+- **Trang chủ ba tầng** (`src/styles/home.css`): Bix cạnh nút Today to, bản đồ đảo ở giữa (đảo nên học tiếp to hơn, tên vàng), các cửa vào nằm trên dải cỏ dưới cùng, chia hai nhóm: học và chơi, đồ của bé.
 - **Vừa màn hình** (`src/styles/fit.css`, nạp cuối cùng): các chỉnh sửa bố cục cho tablet thấp và điện thoại.
 - **Âm phonics** (`scripts/phonics-sounds.py`): mười âm như /s/, /f/, /l/ tạo riêng từ ký hiệu âm, chạy lại sau mỗi lần thu toàn bộ giọng.
 - **Bix cử động** (`src/art/moves.ts`, `src/styles/moves.css`): Bix tự làm động tác của câu lệnh (vỗ tay, chạm mũi, ngủ…), đoán từ chữ trong câu.

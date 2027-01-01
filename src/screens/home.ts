@@ -128,17 +128,23 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   const clothes = unlockedItems(lessonsDone()).length;
   const newClothes = clothes - (getState().outfitSeen ?? 0);
   // a door opens when there is something in the room: the first day shows few buttons
+  // two groups, always in the same place: things to do, then the child's own things
+  const group = (...doors: (HTMLElement | null)[]) => (doors.some(Boolean) ? h('div', { class: 'dock-group' }, ...doors) : null);
   const dock = h(
     'nav',
     { class: 'home-dock', 'aria-label': 'Menu' },
-    totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
-    Object.keys(s.words).length ? dockBtn('📖', 'My Words', 'book') : null,
-    clothes ? dockBtn('👕', 'Bix', 'wardrobe', newClothes > 0) : null,
-    level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,
-    dockBtn('📚', 'Stories', 'stories', newStories > 0),
-    dockBtn('🎮', 'Games', 'games'),
-    level.id !== 'L0' ? dockBtn('💬', 'Talk', 'talk') : null,
-    learningDays().length ? dockBtn('🌻', 'Garden', 'garden', gardenHasNew()) : null,
+    group(
+      dockBtn('📚', 'Stories', 'stories', newStories > 0),
+      dockBtn('🎮', 'Games', 'games'),
+      level.id !== 'L0' ? dockBtn('💬', 'Talk', 'talk') : null,
+      level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,
+      Object.keys(s.words).length ? dockBtn('📖', 'My Words', 'book') : null,
+    ),
+    group(
+      totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
+      clothes ? dockBtn('👕', 'Bix', 'wardrobe', newClothes > 0) : null,
+      learningDays().length ? dockBtn('🌻', 'Garden', 'garden', gardenHasNew()) : null,
+    ),
   );
 
   const plan = getState().today?.day === today() ? getState().today : undefined;
@@ -147,17 +153,21 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     'button',
     { class: `btn btn-good home-today ${todayDone ? '' : 'is-fresh'}`, 'aria-label': 'Today', onclick: () => (sfx.tap(), ctx.go('today')) },
     h('span', { class: 'today-play', 'aria-hidden': 'true' }, todayDone ? '🌟' : '▶'),
-    h('span', {}, 'Today'),
-    plan ? h('span', { class: 'today-dots', 'aria-hidden': 'true' }, plan.steps.map((st) => h('i', { class: st.done ? 'on' : '' }))) : null,
+    h(
+      'span',
+      { class: 'today-text' },
+      h('span', {}, 'Today'),
+      plan ? h('span', { class: 'today-dots', 'aria-hidden': 'true' }, plan.steps.map((st) => h('i', { class: st.done ? 'on' : '' }))) : null,
+    ),
   );
 
+  const go = h('div', { class: 'home-go' }, todayBtn); // the one big thing to press, right beside Bix
   const el = h(
     'main',
     { class: `home ${todayDone ? '' : 'is-today'}` },
-    todayBtn,
-    h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), dock, whoButton(ctx), parentButton(ctx)),
+    h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), go, whoButton(ctx), parentButton(ctx), h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name)),
     h('section', { class: `map map-n${Math.min(topics.length, 6)} ${islands.length >= 8 ? 'map-many' : ''}`, 'aria-label': 'Topics', style: `--n:${islands.length}` }, h('div', { class: 'map-path', 'aria-hidden': 'true' }), islands),
-    h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name),
+    dock,
   );
 
   // the map opens on the child's next island (review comes by itself in Today)
@@ -170,9 +180,9 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       sfx.reward();
       await bix.talk(`Wow! You finished all the ${level.name} islands! You are a star!`, 'happy', '🌟 You are a star!');
       if (!ctx.alive()) return;
-      // the cup sits just above the Today button (never on top of the islands)
+      // the cup stands beside the Today button (never on top of the islands)
       const cert = h('button', { class: 'cert-btn home-cert pop', 'aria-label': 'Certificate', onclick: () => (sfx.tap(), ctx.go('certificate', { level: level.id, from: 'home' })) }, '🏆');
-      el.appendChild(cert);
+      go.appendChild(cert);
       await bix.talk('Here is your certificate! Tap the cup!', 'happy', 'Tap the cup!');
       return;
     }
