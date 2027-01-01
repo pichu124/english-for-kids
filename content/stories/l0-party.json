@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-party",
+  "unit": "l0-party",
+  "title": "A Party for Bix",
+  "icon": "🎈",
+  "pages": [
+    {
+      "text": "Today is a party! Hooray!",
+      "scene": "🎉",
+      "bix": true
+    },
+    {
+      "text": "Up, up! A red balloon!",
+      "scene": "🎈"
+    },
+    {
+      "text": "A big present! What is it?",
+      "scene": "🎁"
+    },
+    {
+      "text": "It is a teddy!",
+      "scene": "🧸",
+      "bix": true
+    },
+    {
+      "text": "Ice cream for everyone! Yum!",
+      "scene": "🍦"
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What goes up, up, up?",
+      "answer": "balloon"
+    },
+    {
+      "ask": "What is in a big box for Bix?",
+      "answer": "present"
+    }
+  ]
+}

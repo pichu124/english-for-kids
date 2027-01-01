@@ -1,0 +1,40 @@
+{
+  "id": "story-l1-zoo",
+  "unit": "l1-zoo",
+  "title": "Hello, Zoo!",
+  "icon": "🦒",
+  "pages": [
+    {
+      "text": "Bix is at the zoo today.",
+      "scene": "🎟️",
+      "bix": true
+    },
+    {
+      "text": "The giraffe is very tall. Hello up there!",
+      "scene": "🦒"
+    },
+    {
+      "text": "The monkey eats a banana.",
+      "scene": "🐒🍌"
+    },
+    {
+      "text": "The lion is tired. Shh!",
+      "scene": "🦁"
+    },
+    {
+      "text": "The elephant says hello. Splash!",
+      "scene": "🐘💦",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who is very tall?",
+      "answer": "giraffe"
+    },
+    {
+      "ask": "Who eats a banana?",
+      "answer": "monkey"
+    }
+  ]
+}

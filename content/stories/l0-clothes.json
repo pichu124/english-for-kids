@@ -1,0 +1,41 @@
+{
+  "id": "story-l0-clothes",
+  "unit": "l0-clothes",
+  "title": "Where Is My Hat?",
+  "icon": "👒",
+  "pages": [
+    {
+      "text": "Bix has two socks. One, two!",
+      "scene": "🧦",
+      "bix": true
+    },
+    {
+      "text": "Bix has two shoes. Tap, tap!",
+      "scene": "👟"
+    },
+    {
+      "text": "Where is the hat? Oh no!",
+      "scene": "❓",
+      "bix": true
+    },
+    {
+      "text": "The dog has the hat! Woof!",
+      "scene": "🐶👒"
+    },
+    {
+      "text": "Hat on! Good dog!",
+      "scene": "👒",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "What does the dog have?",
+      "answer": "hat"
+    },
+    {
+      "ask": "Tap, tap! What are they?",
+      "answer": "shoes"
+    }
+  ]
+}

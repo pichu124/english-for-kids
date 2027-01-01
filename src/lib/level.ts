@@ -9,6 +9,10 @@ export function currentLevel(): Level {
   return withContent.find((l) => l.id === DEFAULT_LEVEL) ?? withContent[0] ?? levelById(DEFAULT_LEVEL)!;
 }
 
+/** The youngest levels get a home with few buttons, unless the parent asked for all of them. */
+export const canSimpleHome = (levelId: string): boolean => levelId === 'L0' || levelId === 'L1';
+export const simpleHome = (): boolean => canSimpleHome(currentLevel().id) && getState().settings.simpleHome !== false;
+
 export function setLevel(id: string): void {
   if (levelById(id)) update((s) => (s.settings.level = id));
 }

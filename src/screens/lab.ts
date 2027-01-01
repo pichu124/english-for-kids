@@ -8,6 +8,7 @@ import { EXPERIMENTS, experimentById, type Experiment } from '../lib/experiments
 import { actById, actsFor, candidates, findWay, move, peers, playedAs, STRANDS, type Act, type Dir, type Round } from '../lib/lab';
 import { currentLevel } from '../lib/level';
 import { numWord } from '../lib/numbers';
+import { labLevel, labPlayed, labRound } from '../lib/labstep';
 import { countActivity, countGame } from '../lib/progress';
 import { readScore, wordHits } from '../lib/readcheck';
 import { sfx } from '../lib/sfx';
@@ -93,7 +94,9 @@ function menu(ctx: Ctx): HTMLElement {
 
 function playScreen(ctx: Ctx, act: Act): HTMLElement {
   const lv = levelIndex();
-  const rounds = act.make!(Math.random, lv);
+  // the rounds follow the child in this activity; what is written on the screen follows the level
+  const rounds = act.make!(Math.random, labLevel(act.id, act.from));
+  const score = { right: 0, asked: 0 };
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('idle');
   const hear = h('button', { class: 'btn btn-round btn-sun btn-ear lb-ear', 'aria-label': 'Listen again' }, h('span', { class: 'icon-speaker' }));
   const stage = h('div', { class: 'lb-stage' });
@@ -108,13 +111,9 @@ function playScreen(ctx: Ctx, act: Act): HTMLElement {
   });
   const mark = (first: boolean) => {
     recordTap(first);
-    update((s) => {
-      const r = ((s.lab ??= {})[act.id] ??= { right: 0, asked: 0 });
-      // the last rounds count most: an old bad day fades away
-      if (r.asked >= 30) (r.asked = Math.round(r.asked / 2)), (r.right = Math.round(r.right / 2));
-      r.asked++;
-      if (first) r.right++;
-    });
+    labRound(act.id, first);
+    score.asked++;
+    if (first) score.right++;
   };
 
   const run = async () => {
@@ -156,6 +155,7 @@ function playScreen(ctx: Ctx, act: Act): HTMLElement {
     host.classList.add('is-finished');
     countActivity();
     countGame(playedAs(act));
+    labPlayed(act.id, score.right, score.asked, act.from);
     update(() => (dayLog().lab = (dayLog().lab ?? 0) + 1));
     sfx.reward();
     confetti(document.body, 40);

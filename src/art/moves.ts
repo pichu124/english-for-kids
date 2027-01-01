@@ -30,6 +30,17 @@ const RULES: [RegExp, Move][] = [
   [/\bturn around\b|\bspin\b/i, 'spin'],
   [/\bshake\b|\bbrr\b/i, 'shiver'],
   [/\bfingers\b.*!|\bhold up\b|\bput on\b|\btake off\b|\bzip\b|\bdrive\b|\bgive\b|\bcarry\b|\bpull\b|\bpeel\b|\bopen your book\b|\btouch something\b|\bdraw\b|\bplay the\b|\bthrow\b|\bhit\b|\bstomp\b/i, 'hold'],
+  [/\bgood night\b|\bgo to bed\b/i, 'sleep'],
+  [/\bthank you\b/i, 'happy'],
+  [/\bwake up\b|\barms up\b|\bbe big\b|\bbig circle\b/i, 'stretch'],
+  [/\bbe small\b/i, 'hug'],
+  [/\bcold\b/i, 'shiver'],
+  [/\bsplash\b/i, 'swim'],
+  [/\blick\b/i, 'eat'],
+  [/\bwash your face\b/i, 'eyes'],
+  [/\bteeth\b/i, 'mouth'],
+  [/\bwalk slowly\b/i, 'stamp'],
+  [/\b(wash|pick|crack|knock|sit|open|ring|put up|make|find|paint|cook|dig)\b/i, 'hold'],
 ];
 
 /** The movement for a command; a little dance when there is none of its own ("Moo like a cow!"). */

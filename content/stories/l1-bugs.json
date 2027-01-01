@@ -1,0 +1,39 @@
+{
+  "id": "story-l1-bugs",
+  "unit": "l1-bugs",
+  "title": "Slow Little Snail",
+  "icon": "🐌",
+  "pages": [
+    {
+      "text": "The snail wants to go to the flower.",
+      "scene": "🐌"
+    },
+    {
+      "text": "The bee can fly. Buzz! It is fast.",
+      "scene": "🐝"
+    },
+    {
+      "text": "The ant can run. It is fast too!",
+      "scene": "🐜"
+    },
+    {
+      "text": "The snail is slow. Slow, slow, slow.",
+      "scene": "🐌"
+    },
+    {
+      "text": "The snail is at the flower! Hooray!",
+      "scene": "🐌🌸",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who is slow?",
+      "answer": "snail"
+    },
+    {
+      "ask": "Who says buzz?",
+      "answer": "bee"
+    }
+  ]
+}

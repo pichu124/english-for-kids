@@ -1,0 +1,40 @@
+{
+  "id": "story-l1-toys",
+  "unit": "l1-toys",
+  "title": "The Lost Teddy",
+  "icon": "🧸",
+  "pages": [
+    {
+      "text": "Bix has a big toy box.",
+      "scene": "📦",
+      "bix": true
+    },
+    {
+      "text": "Is teddy in the box? No, a robot!",
+      "scene": "🤖"
+    },
+    {
+      "text": "Is teddy under the kite? No!",
+      "scene": "🪁"
+    },
+    {
+      "text": "Is teddy on the bike? No!",
+      "scene": "🚲"
+    },
+    {
+      "text": "Look! Teddy is in the bed. Shh!",
+      "scene": "🧸🛏️",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who is in the bed?",
+      "answer": "teddy"
+    },
+    {
+      "ask": "What is in the toy box?",
+      "answer": "robot"
+    }
+  ]
+}

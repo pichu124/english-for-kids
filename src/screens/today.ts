@@ -24,6 +24,8 @@ function label(st: TodayStep): { icon: string; text: string; say: string } {
   if (st.kind === 'lesson') {
     const t = topicById(st.id ?? '');
     if (st.part === 2) return { icon: '📖', text: `${t?.title ?? 'Lesson'} · Read`, say: `read and write ${t?.title ?? ''}` };
+    if (st.visit === 2) return { icon: t?.icon ?? '⭐', text: `${t?.title ?? 'Lesson'} · Play`, say: 'play with our new words' };
+    if (st.visit === 3) return { icon: t?.icon ?? '⭐', text: `${t?.title ?? 'Lesson'} · Say`, say: 'say our new words' };
     return { icon: t?.icon ?? '⭐', text: t?.title ?? 'Lesson', say: `learn ${t?.title ?? 'a new lesson'}` };
   }
   if (st.kind === 'talk') {
@@ -82,7 +84,7 @@ export function todayScreen(ctx: Ctx): HTMLElement {
       }
       return ctx.go('lesson', { topic: REVIEW_ID });
     }
-    if (st.kind === 'lesson') return ctx.go('lesson', st.part === 2 ? { topic: st.id!, part: '2' } : { topic: st.id! });
+    if (st.kind === 'lesson') return ctx.go('lesson', { topic: st.id!, ...(st.part === 2 ? { part: '2' } : {}), ...(st.visit ? { visit: String(st.visit) } : {}) });
     if (st.kind === 'talk') {
       const [k, id] = (st.id ?? '').split(':');
       if (k === 'phonics') return ctx.go('phonics', { set: id });

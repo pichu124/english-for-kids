@@ -1,0 +1,103 @@
+{
+  "id": "l1-weather",
+  "level": "L1",
+  "topic": "weather",
+  "order": 12,
+  "title": "Sunny or Windy?",
+  "titleVi": "Thời tiết",
+  "icon": "🌈",
+  "color": "#74c0fc",
+  "intro": "Look out of the window! What's the weather like?",
+  "playPrompt": "Where is it {word}?",
+  "block": {
+    "name": "Cloud block",
+    "style": "window",
+    "color": "#a5d8ff"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Weather",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "sunny",
+      "sentence": "It is sunny. Put on your hat!"
+    },
+    {
+      "id": "cloudy",
+      "sentence": "It is cloudy. Look at the sky!"
+    },
+    {
+      "id": "windy",
+      "sentence": "It is windy. Hold your hat!"
+    },
+    {
+      "id": "rain",
+      "sentence": "I can see the rain. Drip, drop!",
+      "play": "Where's the rain?"
+    },
+    {
+      "id": "snow",
+      "sentence": "I can see the snow. Brrr!",
+      "play": "Where's the snow?"
+    },
+    {
+      "id": "rainbow",
+      "sentence": "I can see a rainbow. So many colours!",
+      "play": "Where's the rainbow?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Put up your umbrella!",
+      "emoji": "☂️"
+    },
+    {
+      "say": "Make a snowball!",
+      "emoji": "☃️"
+    },
+    {
+      "say": "Blow like the wind!",
+      "emoji": "🌬️"
+    }
+  ],
+  "chant": {
+    "title": "Weather Song",
+    "lines": [
+      {
+        "text": "It is sunny, play, play, play!",
+        "emoji": "☀️"
+      },
+      {
+        "text": "It is windy, blow, blow, blow!",
+        "emoji": "🌬️"
+      },
+      {
+        "text": "Rain is falling, drip, drip, drop!",
+        "emoji": "🌧️"
+      },
+      {
+        "text": "Look, a rainbow, go, go, go!",
+        "emoji": "🌈"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Mỗi sáng nhìn ra cửa sổ và hỏi con hôm nay trời thế nào.",
+    "say": "Is it sunny today?"
+  },
+  "chat": {
+    "ask": "Do you like rain?",
+    "yes": "Splash, splash! Me too!",
+    "no": "That's okay! Sunny days are fun!"
+  }
+}

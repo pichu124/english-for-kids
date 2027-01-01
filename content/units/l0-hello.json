@@ -1,0 +1,96 @@
+{
+  "id": "l0-hello",
+  "level": "L0",
+  "topic": "hello",
+  "order": 9,
+  "title": "Hello, Friend!",
+  "titleVi": "Chào bạn nhé",
+  "icon": "👋",
+  "color": "#ffd166",
+  "intro": "Hello, hello! Let's say hello!",
+  "playPrompt": "Who says {word}?",
+  "block": {
+    "name": "Wave block",
+    "style": "rainbow",
+    "color": "#ffd166"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Myself",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "hello",
+      "sentence": "Wave, wave! Hello!",
+      "play": "Who says hello?"
+    },
+    {
+      "id": "goodbye",
+      "sentence": "Bye, bye! Goodbye!",
+      "play": "Who says goodbye?"
+    },
+    {
+      "id": "thank-you",
+      "sentence": "For me? Thank you!",
+      "play": "Who says thank you?"
+    },
+    {
+      "id": "good-morning",
+      "sentence": "Wake up! Good morning!",
+      "play": "Who says good morning?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Wave hello!",
+      "emoji": "👋"
+    },
+    {
+      "say": "Say thank you!",
+      "emoji": "🙏"
+    },
+    {
+      "say": "Wake up!",
+      "emoji": "🌞"
+    }
+  ],
+  "chant": {
+    "title": "Hello Song",
+    "lines": [
+      {
+        "text": "Hello, hello! Wave, wave, wave!",
+        "emoji": "🙋"
+      },
+      {
+        "text": "Good morning! Wake, wake, wake!",
+        "emoji": "🌞"
+      },
+      {
+        "text": "Thank you! Clap, clap, clap!",
+        "emoji": "🙏"
+      },
+      {
+        "text": "Goodbye! Wave, wave, wave!",
+        "emoji": "👋"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Mỗi sáng nói \"Good morning!\", tối nói \"Goodbye!\" kèm vẫy tay. Con chỉ vẫy tay cũng được.",
+    "say": "Good morning!"
+  },
+  "chat": {
+    "ask": "Can you wave hello?",
+    "yes": "Hello, hello! I see you!",
+    "no": "That's okay! I can wave to you!"
+  }
+}

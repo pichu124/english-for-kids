@@ -1,0 +1,100 @@
+{
+  "id": "l0-numbers",
+  "level": "L0",
+  "topic": "numbers",
+  "order": 17,
+  "title": "One, Two, Three!",
+  "titleVi": "Một, hai, ba",
+  "icon": "🦆",
+  "color": "#ffe066",
+  "intro": "Let's count! One, two, three!",
+  "playPrompt": "Touch {word}!",
+  "block": {
+    "name": "Number block",
+    "style": "gold",
+    "color": "#ffe066"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Numbers",
+    "monHoc": "Mathematics"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "one",
+      "sentence": "One little duck!",
+      "play": "Where is one duck?",
+      "image": {
+        "emoji": "🦆"
+      }
+    },
+    {
+      "id": "two",
+      "sentence": "Two little ducks!",
+      "play": "Where are two ducks?",
+      "image": {
+        "emoji": "🦆🦆"
+      }
+    },
+    {
+      "id": "three",
+      "sentence": "Three little ducks!",
+      "play": "Where are three ducks?",
+      "image": {
+        "emoji": "🦆🦆🦆"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "say": "Clap one time!",
+      "emoji": "👏"
+    },
+    {
+      "say": "Jump two times!",
+      "emoji": "🦘"
+    },
+    {
+      "say": "Clap three times!",
+      "emoji": "👏"
+    }
+  ],
+  "chant": {
+    "title": "Three Ducks",
+    "lines": [
+      {
+        "text": "One little duck says quack, quack, quack!",
+        "emoji": "🦆"
+      },
+      {
+        "text": "Two little ducks say quack, quack, quack!",
+        "emoji": "🦆"
+      },
+      {
+        "text": "Three little ducks say quack, quack, quack!",
+        "emoji": "🦆"
+      },
+      {
+        "text": "Swim, swim, swim and all come back!",
+        "emoji": "🌊"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Đếm bậc thang, đếm miếng quả: chỉ đến ba thôi. Con chỉ tay từng thứ khi đếm.",
+    "say": "One, two, three!"
+  },
+  "chat": {
+    "ask": "Can you count to three?",
+    "yes": "One, two, three! Hooray!",
+    "no": "That's okay! Count with me: one, two, three!"
+  }
+}

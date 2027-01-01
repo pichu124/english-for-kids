@@ -1,0 +1,92 @@
+{
+  "id": "l0-music",
+  "level": "L0",
+  "topic": "instruments",
+  "order": 24,
+  "title": "Ting, Ting, Boom!",
+  "titleVi": "Leng keng, tùng tùng",
+  "icon": "🥁",
+  "color": "#c77dff",
+  "intro": "Listen! Let's make music!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Music block",
+    "style": "gold",
+    "color": "#c77dff"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Music",
+    "monHoc": "Expressive Arts and Design"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "drum",
+      "sentence": "Boom, boom! A drum!"
+    },
+    {
+      "id": "bell",
+      "sentence": "Ting, ting! A bell!"
+    },
+    {
+      "id": "guitar",
+      "sentence": "Strum, strum! A guitar!"
+    },
+    {
+      "id": "piano",
+      "sentence": "Plink, plonk! A piano!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Play the drum!",
+      "emoji": "🥁"
+    },
+    {
+      "say": "Ring the bell!",
+      "emoji": "🔔"
+    },
+    {
+      "say": "Play the guitar!",
+      "emoji": "🎸"
+    }
+  ],
+  "chant": {
+    "title": "Music Song",
+    "lines": [
+      {
+        "text": "Play the drum, go boom, boom, boom!",
+        "emoji": "🥁"
+      },
+      {
+        "text": "Ring the bell, go ting, ting, ting!",
+        "emoji": "🔔"
+      },
+      {
+        "text": "The guitar goes strum, strum, strum!",
+        "emoji": "🎸"
+      },
+      {
+        "text": "Everybody sing, sing, sing!",
+        "emoji": "🎤"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Lấy nồi và thìa gỗ làm trống. Gõ chậm, gõ nhanh, to rồi nhỏ.",
+    "say": "Play the drum!"
+  },
+  "chat": {
+    "ask": "Do you like music?",
+    "yes": "Boom, boom! Me too!",
+    "no": "That's okay! Shh, let's be quiet!"
+  }
+}

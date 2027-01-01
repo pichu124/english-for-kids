@@ -1,0 +1,40 @@
+{
+  "id": "story-l1-day",
+  "unit": "l1-day",
+  "title": "Bix's Busy Day",
+  "icon": "⏰",
+  "pages": [
+    {
+      "text": "Good morning! Bix gets up.",
+      "scene": "🌞",
+      "bix": true
+    },
+    {
+      "text": "Bix has breakfast. Yummy egg!",
+      "scene": "🥚"
+    },
+    {
+      "text": "Bix goes to school. Hello, friends!",
+      "scene": "🏫",
+      "bix": true
+    },
+    {
+      "text": "Bix plays in the park.",
+      "scene": "🌳⚽"
+    },
+    {
+      "text": "Good night! Bix goes to bed.",
+      "scene": "🛏️🌙"
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Yummy egg! What is it?",
+      "answer": "have-breakfast"
+    },
+    {
+      "ask": "Good night! What does Bix do?",
+      "answer": "go-to-bed"
+    }
+  ]
+}

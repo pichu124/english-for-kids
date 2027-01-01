@@ -1,0 +1,92 @@
+{
+  "id": "l0-garden",
+  "level": "L0",
+  "topic": "nature",
+  "order": 14,
+  "title": "Little Garden",
+  "titleVi": "Khu vườn nhỏ",
+  "icon": "🌷",
+  "color": "#90be6d",
+  "intro": "Let's go to the garden! What can you see?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Leaf block",
+    "style": "grass",
+    "color": "#90be6d"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Nature",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "tree",
+      "sentence": "Up, up, up! A big tree!"
+    },
+    {
+      "id": "flower",
+      "sentence": "Sniff, sniff! A flower!"
+    },
+    {
+      "id": "bee",
+      "sentence": "Buzz... buzz! A bee!"
+    },
+    {
+      "id": "butterfly",
+      "sentence": "Flap, flap! A butterfly!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Smell the flower!",
+      "emoji": "🌸"
+    },
+    {
+      "say": "Fly like a bee!",
+      "emoji": "🐝"
+    },
+    {
+      "say": "Stand like a tree!",
+      "emoji": "🌳"
+    }
+  ],
+  "chant": {
+    "title": "Garden Song",
+    "lines": [
+      {
+        "text": "Buzz, buzz, buzz, little bee!",
+        "emoji": "🐝"
+      },
+      {
+        "text": "Fly up to the tree!",
+        "emoji": "🌳"
+      },
+      {
+        "text": "Butterfly, butterfly, butterfly, butterfly!",
+        "emoji": "🦋"
+      },
+      {
+        "text": "Come and sit with me!",
+        "emoji": "🌸"
+      }
+    ],
+    "tune": "row"
+  },
+  "parentTip": {
+    "vi": "Ra sân hoặc công viên, cùng con tìm một cái cây, một bông hoa.",
+    "say": "Can you see a flower?"
+  },
+  "chat": {
+    "ask": "Do you like flowers?",
+    "yes": "Me too! They smell nice!",
+    "no": "That's okay! Trees are nice too!"
+  }
+}

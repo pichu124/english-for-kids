@@ -1,0 +1,92 @@
+{
+  "id": "l0-big-small",
+  "level": "L0",
+  "topic": "adjectives",
+  "order": 18,
+  "title": "Big and Small",
+  "titleVi": "To và nhỏ",
+  "icon": "🐘",
+  "color": "#bdb2ff",
+  "intro": "Look! Big things and small things!",
+  "playPrompt": "Which one is {word}?",
+  "block": {
+    "name": "Giant block",
+    "style": "stone",
+    "color": "#bdb2ff"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Shapes and sizes",
+    "monHoc": "Mathematics"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "big",
+      "sentence": "Wow! It is so big!"
+    },
+    {
+      "id": "small",
+      "sentence": "Oh! It is so small!"
+    },
+    {
+      "id": "hot",
+      "sentence": "Phew, phew! It is hot!"
+    },
+    {
+      "id": "cold",
+      "sentence": "Brrr, brrr! It is cold!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Be big, big, big!",
+      "emoji": "🙆"
+    },
+    {
+      "say": "Be small, small, small!",
+      "emoji": "🐭"
+    },
+    {
+      "say": "You are cold! Brrr!",
+      "emoji": "🥶"
+    }
+  ],
+  "chant": {
+    "title": "Big and Small",
+    "lines": [
+      {
+        "text": "Big, big elephant! Big, big elephant!",
+        "emoji": "🐘"
+      },
+      {
+        "text": "Small, small mouse! Small, small mouse!",
+        "emoji": "🐭"
+      },
+      {
+        "text": "Hot, hot, hot, hot! Hot, hot, hot, hot!",
+        "emoji": "🥵"
+      },
+      {
+        "text": "Cold, cold, cold! Brrr, brrr, brrr!",
+        "emoji": "🥶"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Đặt hai món cùng loại cạnh nhau (thìa to, thìa nhỏ) và hỏi con cái nào to.",
+    "say": "Which one is big?"
+  },
+  "chat": {
+    "ask": "Are you big?",
+    "yes": "Wow! You are so big!",
+    "no": "That's okay! Small is super too!"
+  }
+}

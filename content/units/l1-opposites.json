@@ -1,0 +1,100 @@
+{
+  "id": "l1-opposites",
+  "level": "L1",
+  "topic": "adjectives",
+  "order": 24,
+  "title": "Big, Small, Fast, Slow",
+  "titleVi": "Đối lập",
+  "icon": "🐢",
+  "color": "#cdb4db",
+  "intro": "Big or small? Fast or slow?",
+  "playPrompt": "Which one is {word}?",
+  "block": {
+    "name": "Turtle block",
+    "style": "stone",
+    "color": "#cdb4db"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Shapes and sizes",
+    "monHoc": "Mathematics"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "big",
+      "sentence": "It is big. A big elephant!"
+    },
+    {
+      "id": "small",
+      "sentence": "It is small. A small mouse!"
+    },
+    {
+      "id": "fast",
+      "sentence": "It is fast. Zoom, zoom!"
+    },
+    {
+      "id": "slow",
+      "sentence": "It is slow. Slow, slow snail!"
+    },
+    {
+      "id": "hot",
+      "sentence": "It is hot. Phew, phew!"
+    },
+    {
+      "id": "cold",
+      "sentence": "It is cold. Brrr, brrr!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Walk slowly, slowly!",
+      "emoji": "🐌"
+    },
+    {
+      "say": "Run fast!",
+      "emoji": "🏃"
+    },
+    {
+      "say": "Make a big circle!",
+      "emoji": "🙆"
+    }
+  ],
+  "chant": {
+    "title": "Opposites",
+    "lines": [
+      {
+        "text": "Big and small! Big and small!",
+        "emoji": "🐘"
+      },
+      {
+        "text": "Fast and slow! Fast and slow!",
+        "emoji": "🏎️"
+      },
+      {
+        "text": "Hot and cold and hot and cold!",
+        "emoji": "🥵"
+      },
+      {
+        "text": "Off we go! Off we go!",
+        "emoji": "🙌"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Khi đi bộ, chơi \"fast\" thì đi nhanh, \"slow\" thì đi chậm.",
+    "say": "Fast, fast! Now slow!"
+  },
+  "chat": {
+    "ask": "Are you fast?",
+    "yes": "Zoom, zoom! Wow!",
+    "no": "That's okay! Slow is good too!"
+  }
+}

@@ -1,6 +1,7 @@
 import { Bix } from '../art/bix';
+import { labLevel, labPlayed, labRound } from '../lib/labstep';
 import { clockSVG } from '../art/clock';
-import { LEVELS, writable, type Word } from '../content';
+import { writable, type Word } from '../content';
 import { fromHTML, h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { spellOut } from '../lib/letters';
@@ -164,7 +165,8 @@ export function timeWords(hh: number, mm: number): string {
 }
 
 export function clockGame(ctx: Ctx): HTMLElement {
-  const lv = LEVELS.findIndex((l) => l.id === currentLevel().id);
+  const lv = labLevel('clock', 2); // harder or easier with the child
+  let right = 0;
   // Starters: o'clock; Movers: + half past; Flyers: + quarter past / to
   const minutes = lv >= 4 ? [0, 30, 15, 45] : lv >= 3 ? [0, 30] : [0];
   const ROUNDS = 6;
@@ -176,7 +178,11 @@ export function clockGame(ctx: Ctx): HTMLElement {
 
   const round = async (r: number) => {
     if (!ctx.alive()) return;
-    if (r >= ROUNDS) return finish(ctx, host, bix, 'clock', 'You can tell the time! Play again?');
+    if (r >= ROUNDS) {
+      labPlayed('clock', right, ROUNDS, 2);
+      return finish(ctx, host, bix, 'clock', 'You can tell the time! Play again?');
+    }
+    let misses = 0;
     let hh = 1;
     let mm = 0;
     do {
@@ -209,6 +215,8 @@ export function clockGame(ctx: Ctx): HTMLElement {
         continue;
       }
       if (t.dataset.time === `${hh}:${pad(mm)}`) {
+        labRound('clock', !misses);
+        if (!misses) right++;
         sfx.success();
         t.classList.add('is-right');
         options.forEach((o) => o !== t && o.classList.add('is-faded'));
@@ -217,6 +225,7 @@ export function clockGame(ctx: Ctx): HTMLElement {
         break;
       }
       sfx.soft();
+      misses++;
       t.classList.remove('shake');
       void t.offsetWidth;
       t.classList.add('shake');

@@ -1,0 +1,92 @@
+{
+  "id": "l0-pets",
+  "level": "L0",
+  "topic": "animals2",
+  "order": 25,
+  "title": "Hop, Hop, Hop!",
+  "titleVi": "Nhảy nhảy nhảy",
+  "icon": "🐰",
+  "color": "#b5e48c",
+  "intro": "Hop, hop! Who is here?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Carrot block",
+    "style": "grass",
+    "color": "#b5e48c"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Animals",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "rabbit",
+      "sentence": "Hop, hop! A rabbit!"
+    },
+    {
+      "id": "frog",
+      "sentence": "Ribbit, ribbit! A frog!"
+    },
+    {
+      "id": "bird",
+      "sentence": "Tweet, tweet! A bird!"
+    },
+    {
+      "id": "mouse",
+      "sentence": "Squeak, squeak! A mouse!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Hop like a rabbit!",
+      "emoji": "🐰"
+    },
+    {
+      "say": "Jump like a frog!",
+      "emoji": "🐸"
+    },
+    {
+      "say": "Fly like a bird!",
+      "emoji": "🐦"
+    }
+  ],
+  "chant": {
+    "title": "Hop Song",
+    "lines": [
+      {
+        "text": "Hop, hop, rabbit! Hop, hop, rabbit!",
+        "emoji": "🐰"
+      },
+      {
+        "text": "Jump, frog, jump! Jump, frog, jump!",
+        "emoji": "🐸"
+      },
+      {
+        "text": "Tweet, tweet, little bird! Tweet, tweet, little bird!",
+        "emoji": "🐦"
+      },
+      {
+        "text": "Squeak, mouse, squeak! Squeak, mouse, squeak!",
+        "emoji": "🐭"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Ra ngoài nghe tiếng chim và hỏi con: con gì kêu đấy?",
+    "say": "Can you hear a bird?"
+  },
+  "chat": {
+    "ask": "Can you hop?",
+    "yes": "Hop, hop, hop! Like a rabbit!",
+    "no": "That's okay! You can fly like a bird!"
+  }
+}

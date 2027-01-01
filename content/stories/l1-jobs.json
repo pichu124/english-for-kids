@@ -1,0 +1,39 @@
+{
+  "id": "story-l1-jobs",
+  "unit": "l1-jobs",
+  "title": "Cook, Cook, Cook!",
+  "icon": "👨‍🍳",
+  "pages": [
+    {
+      "text": "The cook makes soup.",
+      "scene": "👨‍🍳🍲"
+    },
+    {
+      "text": "The farmer has carrots. Thank you!",
+      "scene": "👨‍🌾🥕"
+    },
+    {
+      "text": "Oh no! It is very hot! Smoke!",
+      "scene": "💨"
+    },
+    {
+      "text": "The firefighter helps. Splash!",
+      "scene": "👩‍🚒💦"
+    },
+    {
+      "text": "The soup is ready. Yum, yum!",
+      "scene": "🍲",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who makes the soup?",
+      "answer": "cook"
+    },
+    {
+      "ask": "Who has the carrots?",
+      "answer": "farmer"
+    }
+  ]
+}

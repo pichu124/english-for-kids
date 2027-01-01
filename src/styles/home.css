@@ -91,3 +91,32 @@ button.home-bix { min-width: 64px; position: relative; font: inherit; padding: 0
 .home-bix-tag { position: absolute; right: -6px; bottom: 4px; width: 48px; height: 48px; display: grid; place-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 50%; font-size: 26px; line-height: 1; }
 .home-bix.is-new .home-bix-tag { background: #ffca3a; animation: pulse 1.2s ease-in-out infinite; }
 @media (orientation: landscape) and (max-height: 500px) { .home-bix-tag { width: 34px; height: 34px; font-size: 18px; border-width: 2px; } }
+
+/* ---------- 3–5 years: one very big button, a few big doors ---------- */
+.home.is-simple .home-go { flex: 1; justify-content: center; padding-right: 150px; }
+.home.is-simple .home-today { min-width: clamp(300px, 52vmin, 480px); min-height: clamp(104px, 18vmin, 156px); border-radius: 36px; font-size: clamp(40px, 8vmin, 66px); gap: 24px; }
+.home.is-simple .home-today .today-dots i { width: 18px; height: 18px; }
+.home.is-simple .home-today:not(.is-fresh) { min-width: 0; min-height: 84px; font-size: clamp(28px, 5vmin, 42px); }
+.home.is-simple .home-dock { gap: 0; }
+.home.is-simple .dock-group { gap: clamp(12px, 3vw, 36px); }
+.home.is-simple .dock-btn { width: clamp(104px, 15vw, 176px); min-height: 96px; font-size: clamp(18px, 2.8vmin, 24px); }
+.home.is-simple .dock-icon { font-size: clamp(44px, 8vmin, 64px); }
+@media (orientation: landscape) and (max-height: 500px) {
+  .home.is-simple .home-go { padding-right: 190px; }
+  .home.is-simple .home-today { min-width: 230px; min-height: 84px; border-radius: 26px; font-size: 38px; gap: 16px; }
+  .home.is-simple .home-today .today-dots i { width: 13px; height: 13px; }
+  .home.is-simple .home-today:not(.is-fresh) { min-width: 150px; min-height: 68px; font-size: 26px; }
+  .home.is-simple .dock-btn { width: clamp(88px, 15vw, 132px); min-height: 66px; font-size: 16px; }
+  .home.is-simple .dock-icon { font-size: 32px; }
+}
+@media (orientation: portrait) {
+  .home.is-simple .home-go { padding-right: 0; }
+  .home.is-simple .home-today { min-width: 0; padding: 6px 24px; }
+}
+@media (orientation: landscape) and (max-height: 360px) {
+  .home.is-simple .home-today { min-height: 72px; font-size: 32px; }
+  .home.is-simple .map, .home.is-simple .map .island.is-next { --isl: 112px; }
+  .home.is-simple .map .island-svg { width: 74%; }
+  .home.is-simple .map .island-icon { font-size: 34px; }
+  .home.is-simple .map .island-name { font-size: 14px; line-height: 1.1; padding: 1px 9px; }
+}

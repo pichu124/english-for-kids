@@ -5,13 +5,18 @@
  */
 import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
-import { hasPart2, LEVELS, levelById, seasonalUnits, storiesOfLevel, topicsOfLevel, type Topic } from '../content';
+import { hasPart2, LEVELS, levelById, seasonalUnits, storiesOfLevel, topicsOfLevel, type StepType, type Topic } from '../content';
 import { actsFor, isLabGame, playedAs } from './lab';
 import { currentLevel } from './level';
 import { buildReview } from './review';
 import { getState, today, update } from './storage';
 
-export type TodayStep = { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; done?: boolean };
+/** 3–5 years: one unit is three short visits on different days — listen, then play, then say. */
+export type Visit = 1 | 2 | 3;
+export const VISIT_STEPS: Record<Visit, StepType[]> = { 1: ['listen', 'do-it', 'chant'], 2: ['peek', 'tap-picture', 'do-it'], 3: ['say', 'tap-picture', 'chant'] };
+export const inVisits = (levelId: string) => levelId === 'L0' || levelId === 'L1';
+
+export type TodayStep = { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; visit?: Visit; done?: boolean };
 export type TodayPlan = { day: string; steps: TodayStep[]; finished?: boolean };
 
 /** First unit not done yet, else the one practised least. */
@@ -22,6 +27,32 @@ export function suggestedTopic(levelId: string): Topic | undefined {
   const now = seasonalUnits(levelId).find((t) => !s.topics[t.id]?.completed);
   if (now) return now;
   return list.find((t) => !s.topics[t.id]?.completed) ?? [...list].sort((a, b) => (s.topics[a.id]?.completed ?? 0) - (s.topics[b.id]?.completed ?? 0))[0];
+}
+
+const daysSince = (d?: string) => (d ? Math.round((Date.parse(today()) - Date.parse(d)) / 86400000) : 99);
+
+/**
+ * The visit for today at the two youngest levels. A unit begun comes back the next day to play and
+ * two days or more after that to say; a new unit starts in between, so there is always something
+ * new and nothing is rushed (about three days a unit). All done: the least practised, in full.
+ */
+export function nextVisit(levelId: string): { topic: Topic; visit?: Visit } | undefined {
+  const s = getState();
+  const of = (t: Topic) => s.topics[t.id];
+  const all = [...seasonalUnits(levelId), ...topicsOfLevel(levelId)];
+  const due = all
+    .filter((t) => (of(t)?.completed === 1 && daysSince(of(t)?.lastDone) >= 1) || (of(t)?.completed === 2 && daysSince(of(t)?.lastDone) >= 2))
+    .sort((a, b) => (of(a)?.lastDone ?? '').localeCompare(of(b)?.lastDone ?? ''))[0];
+  if (due) return { topic: due, visit: of(due)!.completed === 1 ? 2 : 3 };
+  const t = suggestedTopic(levelId);
+  return t && { topic: t, visit: of(t)?.completed ? undefined : 1 };
+}
+
+/** The map of the youngest: units already begun and the next two, so it grows with the child. */
+export function growingMap(list: Topic[]): Topic[] {
+  const s = getState();
+  let fresh = 0;
+  return list.filter((t) => s.topics[t.id]?.completed || fresh++ < 2);
 }
 
 /** Today's plan for the current child (made on first use each day). */
@@ -36,8 +67,10 @@ export function todayPlan(): TodayPlan {
   // alternate: new unit → its Read & Write → next unit …); otherwise the next unit.
   const st = getState();
   const toRead = topicsOfLevel(level).find((u) => hasPart2(u) && (st.topics[u.id]?.completed ?? 0) > 0 && !st.topics[u.id]?.readDone);
+  const little = inVisits(level) ? nextVisit(level) : undefined;
   const t = suggestedTopic(level);
-  if (toRead) steps.push({ kind: 'lesson', id: toRead.id, part: 2 });
+  if (little) steps.push({ kind: 'lesson', id: little.topic.id, ...(little.visit ? { visit: little.visit } : {}) });
+  else if (toRead) steps.push({ kind: 'lesson', id: toRead.id, part: 2 });
   else if (t) steps.push({ kind: 'lesson', id: t.id });
   const speak = speakingStep(level);
   if (speak) steps.push({ kind: 'talk', id: speak });

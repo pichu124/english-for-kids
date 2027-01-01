@@ -1,0 +1,100 @@
+{
+  "id": "l1-colours",
+  "level": "L1",
+  "topic": "colors",
+  "order": 13,
+  "title": "More Colours",
+  "titleVi": "Thêm nhiều màu",
+  "icon": "🎨",
+  "color": "#ffc6ff",
+  "intro": "Let's paint! What colour is it?",
+  "playPrompt": "Where is {word}?",
+  "block": {
+    "name": "Paint block",
+    "style": "plain",
+    "color": "#ffc6ff"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Colours",
+    "monHoc": "Expressive Arts and Design"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "orange",
+      "sentence": "It is orange. Like an orange!"
+    },
+    {
+      "id": "pink",
+      "sentence": "It is pink. Like a pig!"
+    },
+    {
+      "id": "purple",
+      "sentence": "It is purple. Like grapes!"
+    },
+    {
+      "id": "black",
+      "sentence": "It is black. Like the night!"
+    },
+    {
+      "id": "white",
+      "sentence": "It is white. Like snow!"
+    },
+    {
+      "id": "brown",
+      "sentence": "It is brown. Like a bear!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Find something white!",
+      "emoji": "🔍"
+    },
+    {
+      "say": "Find something black!",
+      "emoji": "👀"
+    },
+    {
+      "say": "Paint a big circle!",
+      "emoji": "🖌️"
+    }
+  ],
+  "chant": {
+    "title": "Colour Song",
+    "lines": [
+      {
+        "text": "Pink and purple, black and white!",
+        "emoji": "🎨"
+      },
+      {
+        "text": "Brown like chocolate, what a bite!",
+        "emoji": "🍫"
+      },
+      {
+        "text": "Orange, orange in the sun!",
+        "emoji": "🍊"
+      },
+      {
+        "text": "Painting colours is such fun!",
+        "emoji": "🖌️"
+      }
+    ],
+    "tune": "twinkle"
+  },
+  "parentTip": {
+    "vi": "Cùng con tìm trong nhà một món màu trắng, một món màu đen.",
+    "say": "Find something white!"
+  },
+  "chat": {
+    "ask": "Do you like pink?",
+    "yes": "Pink is pretty! Me too!",
+    "no": "That's okay! Purple is great!"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "l1-sea",
+  "level": "L1",
+  "topic": "sea",
+  "order": 20,
+  "title": "By the Sea",
+  "titleVi": "Ở biển",
+  "icon": "🦀",
+  "color": "#48cae4",
+  "intro": "Splash! Let's go to the sea!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Shell block",
+    "style": "window",
+    "color": "#48cae4"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Animals",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "fish",
+      "sentence": "This is a fish. It can swim!"
+    },
+    {
+      "id": "crab",
+      "sentence": "This is a crab. Snap, snap!"
+    },
+    {
+      "id": "dolphin",
+      "sentence": "This is a dolphin. It can jump!"
+    },
+    {
+      "id": "octopus",
+      "sentence": "This is an octopus. It has eight arms!"
+    },
+    {
+      "id": "shark",
+      "sentence": "This is a shark. Big teeth!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Jump like a dolphin!",
+      "emoji": "🐬"
+    },
+    {
+      "say": "Walk like a crab!",
+      "emoji": "🦀"
+    },
+    {
+      "say": "Show me shark teeth!",
+      "emoji": "🦈"
+    }
+  ],
+  "chant": {
+    "title": "Sea Chant",
+    "lines": [
+      {
+        "text": "Swim, swim, swim with me!",
+        "emoji": "🏊"
+      },
+      {
+        "text": "Down into the sea!",
+        "emoji": "🌊"
+      },
+      {
+        "text": "Dolphin, crab and octopus!",
+        "emoji": "🐙"
+      },
+      {
+        "text": "Swim along with me!",
+        "emoji": "🐬"
+      }
+    ],
+    "tune": "row"
+  },
+  "parentTip": {
+    "vi": "Vẽ biển và thả vào đó từng con vật con gọi tên được.",
+    "say": "What is in the sea?"
+  },
+  "chat": {
+    "ask": "Can you swim like a fish?",
+    "yes": "Swish, swish! Super!",
+    "no": "That's okay! Crabs walk!"
+  }
+}

@@ -91,7 +91,7 @@ const TOPIC_ANIM: Record<string, Anim> = {
 /** The animation to play for a word. */
 export const animFor = (w: Word & { topic?: string }): Anim => w.anim ?? TOPIC_ANIM[(w as { topic?: string }).topic ?? ''] ?? 'bounce';
 
-export type StepType = 'listen' | 'say' | 'tap-picture' | 'do-it' | 'chant' | 'read' | 'spell' | 'sentence' | 'write' | 'text' | 'gap' | 'define' | /** review only (not for unit files) */ 'recall';
+export type StepType = 'listen' | 'say' | 'tap-picture' | 'do-it' | 'chant' | 'read' | 'spell' | 'sentence' | 'write' | 'text' | 'gap' | 'define' | /** review only (not for unit files) */ 'recall' | /** the second day of a unit for 3–5 years (not for unit files) */ 'peek';
 export const STEP_TYPES: StepType[] = ['listen', 'say', 'tap-picture', 'do-it', 'chant', 'read', 'spell', 'sentence', 'write', 'text', 'gap', 'define'];
 /** Part 2 of a unit ("Read & Write"); everything else is part 1 ("Listen & Say"). */
 export const READING_STEPS: StepType[] = ['read', 'spell', 'sentence', 'write', 'text', 'gap', 'define'];

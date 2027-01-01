@@ -1,0 +1,137 @@
+{
+  "topic": "early",
+  "words": [
+    {
+      "id": "strawberry",
+      "text": "strawberry",
+      "vi": "quả dâu tây",
+      "topic": "fruit",
+      "image": {
+        "emoji": "🍓"
+      },
+      "sentence": "This is a strawberry. It is red and sweet!",
+      "accept": [
+        "strawberries"
+      ]
+    },
+    {
+      "id": "soap",
+      "text": "soap",
+      "vi": "xà phòng",
+      "topic": "home",
+      "image": {
+        "emoji": "🧼"
+      },
+      "sentence": "This is soap. Wash your hands!",
+      "accept": [
+        "soup"
+      ],
+      "anim": "wiggle"
+    },
+    {
+      "id": "hot",
+      "text": "hot",
+      "vi": "nóng",
+      "topic": "adjectives",
+      "image": {
+        "emoji": "🥵"
+      },
+      "sentence": "Phew! It is hot!",
+      "accept": [
+        "hard",
+        "hut"
+      ],
+      "anim": "pulse"
+    },
+    {
+      "id": "cold",
+      "text": "cold",
+      "vi": "lạnh",
+      "topic": "adjectives",
+      "image": {
+        "emoji": "🥶"
+      },
+      "sentence": "Brrr! It is cold!",
+      "accept": [
+        "gold",
+        "called"
+      ],
+      "anim": "wiggle"
+    },
+    {
+      "id": "crab",
+      "text": "crab",
+      "vi": "con cua",
+      "topic": "sea",
+      "image": {
+        "emoji": "🦀"
+      },
+      "sentence": "This is a crab. It walks sideways!",
+      "accept": [
+        "crabs",
+        "grab"
+      ],
+      "anim": "wiggle"
+    },
+    {
+      "id": "balloon",
+      "text": "balloon",
+      "vi": "bóng bay",
+      "topic": "toys",
+      "image": {
+        "emoji": "🎈"
+      },
+      "sentence": "This is a balloon. Up, up, up!",
+      "accept": [
+        "balloons",
+        "baloon"
+      ],
+      "anim": "fly"
+    },
+    {
+      "id": "bell",
+      "text": "bell",
+      "vi": "cái chuông",
+      "topic": "instruments",
+      "image": {
+        "emoji": "🔔"
+      },
+      "sentence": "This is a bell. Ting, ting!",
+      "accept": [
+        "bells",
+        "bail"
+      ],
+      "anim": "wiggle"
+    },
+    {
+      "id": "ant",
+      "text": "ant",
+      "vi": "con kiến",
+      "topic": "animals",
+      "image": {
+        "emoji": "🐜"
+      },
+      "sentence": "This is an ant. It is very small!",
+      "accept": [
+        "ants",
+        "aunt"
+      ],
+      "anim": "wiggle"
+    },
+    {
+      "id": "snail",
+      "text": "snail",
+      "vi": "ốc sên",
+      "topic": "animals",
+      "image": {
+        "emoji": "🐌"
+      },
+      "sentence": "This is a snail. It is very slow!",
+      "accept": [
+        "snails",
+        "snell"
+      ],
+      "anim": "sway"
+    }
+  ]
+}

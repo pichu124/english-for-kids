@@ -1,0 +1,36 @@
+{
+  "id": "story-l0-hello",
+  "unit": "l0-hello",
+  "title": "Hello, Bix!",
+  "icon": "👋",
+  "pages": [
+    {
+      "text": "Hello! I am Bix!",
+      "scene": "🙋",
+      "bix": true
+    },
+    {
+      "text": "Good morning, sun!",
+      "scene": "🌞"
+    },
+    {
+      "text": "A flower for Bix. Thank you!",
+      "scene": "🌸",
+      "bix": true
+    },
+    {
+      "text": "Time to go home. Goodbye!",
+      "scene": "👋"
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Wave, wave! What do we say first?",
+      "answer": "hello"
+    },
+    {
+      "ask": "Bix goes home. What does Bix say?",
+      "answer": "goodbye"
+    }
+  ]
+}

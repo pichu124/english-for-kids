@@ -8,10 +8,12 @@ import { markKnown, noteSlip, unSlip } from '../../lib/progress';
 import { getState, today, update, wordKey } from '../../lib/storage';
 import { runReviewReward } from './reward';
 import type { Ctx } from '../../router';
+import { inVisits, VISIT_STEPS, type Visit } from '../../lib/today';
 import { homeButton } from '../widgets';
 import { runListen } from './listen';
 import { runPlay } from './play';
 import { runRecall } from './recall';
+import { peekRounds, runPeek } from './peek';
 import { runDoIt } from './doit';
 import { runChant } from './chant';
 import { readRounds, runRead } from './read';
@@ -36,9 +38,11 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
   const level = levelById(topic.level)!;
   // Starters units come in two parts: 1 = Listen & Say, 2 = Read & Write.
   const part: 1 | 2 = !review && ctx.params.part === '2' && hasPart2(topic) ? 2 : 1;
-  const steps = review ? topic.steps : partSteps(topic, part);
-  const STEP_ICON: Record<StepType, string> = { listen: '👂', say: '🎤', 'tap-picture': '🎯', 'do-it': '🤸', chant: '🥁', read: '📖', spell: '🔤', sentence: '✍️', write: '⌨️', text: '📃', gap: '🧩', define: '📝', recall: '🗣️' };
-  const STEP_UNITS: Record<StepType, number> = { listen: topic.words.length, say: topic.words.length, 'tap-picture': topic.playRounds ?? level.playRounds, 'do-it': topic.actions.length, chant: (topic.chant?.lines.length ?? 0) * 2, read: readRounds(topic.words), spell: spellWords(topic.words).length, sentence: sentenceCount(topic.words), write: writeWords(topic.words).length, text: topic.text?.questions.length ?? 0, gap: topic.gaps?.length ? Math.min(3, topic.gaps.length) : gapCount(topic.words), define: defineWords(topic.words).length, recall: topic.recall?.length ?? 0 };
+  // from Today, 3–5 years: a third of the unit (listen / play / say); from the map: all of it
+  const visit = !review && inVisits(topic.level) && /^[123]$/.test(ctx.params.visit ?? '') ? (Number(ctx.params.visit) as Visit) : undefined;
+  const steps = review ? topic.steps : visit ? VISIT_STEPS[visit].filter((s) => s !== 'chant' || topic.chant) : partSteps(topic, part);
+  const STEP_ICON: Record<StepType, string> = { listen: '👂', say: '🎤', 'tap-picture': '🎯', 'do-it': '🤸', chant: '🥁', read: '📖', spell: '🔤', sentence: '✍️', write: '⌨️', text: '📃', gap: '🧩', define: '📝', recall: '🗣️', peek: '📦' };
+  const STEP_UNITS: Record<StepType, number> = { listen: topic.words.length, say: topic.words.length, 'tap-picture': topic.playRounds ?? level.playRounds, 'do-it': topic.actions.length, chant: (topic.chant?.lines.length ?? 0) * 2, read: readRounds(topic.words), spell: spellWords(topic.words).length, sentence: sentenceCount(topic.words), write: writeWords(topic.words).length, text: topic.text?.questions.length ?? 0, gap: topic.gaps?.length ? Math.min(3, topic.gaps.length) : gapCount(topic.words), define: defineWords(topic.words).length, recall: topic.recall?.length ?? 0, peek: peekRounds(topic.words) };
   const total = steps.reduce((n, s) => n + STEP_UNITS[s], 0);
   let done = 0;
   const fill = h('div', { class: 'progress-fill' });
@@ -90,9 +94,9 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
   (async () => {
     try {
       await ui.pause(300);
-      const RUN: Record<StepType, (u: typeof ui) => Promise<void>> = { listen: runListen, say: runSpeak, 'tap-picture': runPlay, 'do-it': runDoIt, chant: runChant, read: runRead, spell: runSpell, sentence: runSentence, write: runWrite, text: runText, gap: runGap, define: runDefine, recall: runRecall };
+      const RUN: Record<StepType, (u: typeof ui) => Promise<void>> = { listen: runListen, say: runSpeak, 'tap-picture': runPlay, 'do-it': runDoIt, chant: runChant, read: runRead, spell: runSpell, sentence: runSentence, write: runWrite, text: runText, gap: runGap, define: runDefine, recall: runRecall, peek: runPeek };
       // left half-way today (time was up, the tablet was closed): go on from that step
-      const key = `${topic.id}#${part}`;
+      const key = `${topic.id}#${part}${visit ? `v${visit}` : ''}`;
       const at = getState().lessonAt;
       const from = !review && at?.key === key && at.day === today() && at.step < steps.length ? at.step : 0;
       if (from) {

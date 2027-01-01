@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-farm",
+  "unit": "l0-farm",
+  "title": "Who Is That?",
+  "icon": "🐷",
+  "pages": [
+    {
+      "text": "Bix is on the farm.",
+      "scene": "🏡",
+      "bix": true
+    },
+    {
+      "text": "Oink, oink! Hello, pig!",
+      "scene": "🐷"
+    },
+    {
+      "text": "Baa, baa! Hello, sheep!",
+      "scene": "🐑"
+    },
+    {
+      "text": "Cluck, cluck! Hello, chicken!",
+      "scene": "🐔"
+    },
+    {
+      "text": "Goodbye, farm friends!",
+      "scene": "👋",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who says oink?",
+      "answer": "pig"
+    },
+    {
+      "ask": "Who says baa?",
+      "answer": "sheep"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "l1-jobs",
+  "level": "L1",
+  "topic": "jobs",
+  "order": 15,
+  "title": "When I Grow Up",
+  "titleVi": "Lớn lên bé làm gì",
+  "icon": "👩‍🚒",
+  "color": "#ef476f",
+  "intro": "Who helps us every day?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Helmet block",
+    "style": "brick",
+    "color": "#ef476f"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "People who help us",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "doctor",
+      "sentence": "This is a doctor. You feel better!"
+    },
+    {
+      "id": "teacher",
+      "sentence": "This is a teacher. Hello, class!"
+    },
+    {
+      "id": "farmer",
+      "sentence": "This is a farmer. Moo, says the cow!"
+    },
+    {
+      "id": "cook",
+      "sentence": "This is a cook. Yummy soup!"
+    },
+    {
+      "id": "firefighter",
+      "sentence": "This is a firefighter. Nee-naw, nee-naw!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Drive the fire engine!",
+      "emoji": "🚒"
+    },
+    {
+      "say": "Cook the soup!",
+      "emoji": "🍲"
+    },
+    {
+      "say": "Dig like a farmer!",
+      "emoji": "👨‍🌾"
+    }
+  ],
+  "chant": {
+    "title": "Jobs Song",
+    "lines": [
+      {
+        "text": "The cook can make a cake, cake, cake!",
+        "emoji": "👨‍🍳"
+      },
+      {
+        "text": "The farmer is awake, wake, wake!",
+        "emoji": "👨‍🌾"
+      },
+      {
+        "text": "The doctor helps when you are ill!",
+        "emoji": "👨‍⚕️"
+      },
+      {
+        "text": "The firefighter runs up the hill!",
+        "emoji": "👩‍🚒"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Chơi đóng vai: con làm bác sĩ, gấu bông bị ốm. Hỏi con muốn làm gì.",
+    "say": "Are you a doctor?"
+  },
+  "chat": {
+    "ask": "Do you want to be a cook?",
+    "yes": "Yum! Cook for me, please!",
+    "no": "That's okay! You can be anything!"
+  }
+}

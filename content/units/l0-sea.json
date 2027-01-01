@@ -1,0 +1,92 @@
+{
+  "id": "l0-sea",
+  "level": "L0",
+  "topic": "sea",
+  "order": 20,
+  "title": "Under the Sea",
+  "titleVi": "Dưới biển",
+  "icon": "🐙",
+  "color": "#4cc9f0",
+  "intro": "Splash! Let's look under the sea!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Bubble sea block",
+    "style": "window",
+    "color": "#4cc9f0"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Animals",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "fish",
+      "sentence": "Swish, swish! A little fish!"
+    },
+    {
+      "id": "crab",
+      "sentence": "Snap, snap! A red crab!"
+    },
+    {
+      "id": "whale",
+      "sentence": "Splash! A big, big whale!"
+    },
+    {
+      "id": "octopus",
+      "sentence": "Wiggle, wiggle! An octopus!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Swim like a fish!",
+      "emoji": "🐟"
+    },
+    {
+      "say": "Snap like a crab!",
+      "emoji": "🦀"
+    },
+    {
+      "say": "Wiggle like an octopus!",
+      "emoji": "🐙"
+    }
+  ],
+  "chant": {
+    "title": "Sea Song",
+    "lines": [
+      {
+        "text": "Swim, swim, swim, little fish!",
+        "emoji": "🐟"
+      },
+      {
+        "text": "Swim in the blue sea!",
+        "emoji": "🌊"
+      },
+      {
+        "text": "Crab goes snap and whale goes splash!",
+        "emoji": "🐳"
+      },
+      {
+        "text": "Octopus waves at me!",
+        "emoji": "🐙"
+      }
+    ],
+    "tune": "row"
+  },
+  "parentTip": {
+    "vi": "Lúc tắm, làm cá bơi bằng bàn tay. Con bắt chước là giỏi rồi.",
+    "say": "Swim like a fish!"
+  },
+  "chat": {
+    "ask": "Do you like fish?",
+    "yes": "Swish, swish! Me too!",
+    "no": "That's okay! Crabs are funny!"
+  }
+}

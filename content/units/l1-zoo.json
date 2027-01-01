@@ -1,0 +1,100 @@
+{
+  "id": "l1-zoo",
+  "level": "L1",
+  "topic": "zoo",
+  "order": 17,
+  "title": "At the Zoo",
+  "titleVi": "Ở sở thú",
+  "icon": "🦁",
+  "color": "#f9c74f",
+  "intro": "Let's go to the zoo! Who can you see?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Zoo block",
+    "style": "stone",
+    "color": "#f9c74f"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Animals",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "lion",
+      "sentence": "This is a lion. Roar!"
+    },
+    {
+      "id": "tiger",
+      "sentence": "This is a tiger. It has stripes!"
+    },
+    {
+      "id": "giraffe",
+      "sentence": "This is a giraffe. It is very tall!"
+    },
+    {
+      "id": "monkey",
+      "sentence": "This is a monkey. It can climb!"
+    },
+    {
+      "id": "elephant",
+      "sentence": "This is an elephant. It is very big!"
+    },
+    {
+      "id": "zebra",
+      "sentence": "This is a zebra. Black and white!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Walk like an elephant!",
+      "emoji": "🐘"
+    },
+    {
+      "say": "Climb like a monkey!",
+      "emoji": "🐒"
+    },
+    {
+      "say": "Be tall like a giraffe!",
+      "emoji": "🦒"
+    }
+  ],
+  "chant": {
+    "title": "Zoo Chant",
+    "lines": [
+      {
+        "text": "Walk, walk, walk in the zoo!",
+        "emoji": "🚶"
+      },
+      {
+        "text": "What can you see?",
+        "emoji": "👀"
+      },
+      {
+        "text": "A lion, a tiger, a tall giraffe!",
+        "emoji": "🦒"
+      },
+      {
+        "text": "And a monkey looks at me!",
+        "emoji": "🐒"
+      }
+    ],
+    "tune": "row"
+  },
+  "parentTip": {
+    "vi": "Xem tranh hoặc đi sở thú: bố mẹ tả \"It is very tall!\", con đoán con gì.",
+    "say": "It is very tall! What is it?"
+  },
+  "chat": {
+    "ask": "Do you like lions?",
+    "yes": "Roar! Me too!",
+    "no": "That's okay! Giraffes are quiet!"
+  }
+}

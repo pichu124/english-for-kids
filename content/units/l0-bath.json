@@ -1,0 +1,92 @@
+{
+  "id": "l0-bath",
+  "level": "L0",
+  "topic": "home",
+  "order": 15,
+  "title": "Splash, Splash!",
+  "titleVi": "Giờ tắm",
+  "icon": "🛁",
+  "color": "#9bf6ff",
+  "intro": "Splash! It's bath time!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Splash block",
+    "style": "window",
+    "color": "#9bf6ff"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Body",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bath",
+      "sentence": "Splash! I am in the bath!"
+    },
+    {
+      "id": "water",
+      "sentence": "Drip, drop! Warm water!"
+    },
+    {
+      "id": "soap",
+      "sentence": "Rub, rub! Soap!"
+    },
+    {
+      "id": "towel",
+      "sentence": "Rub, rub, dry! A soft towel!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Wash your hands!",
+      "emoji": "🧼"
+    },
+    {
+      "say": "Splash the water!",
+      "emoji": "💦"
+    },
+    {
+      "say": "Wash your face!",
+      "emoji": "😊"
+    }
+  ],
+  "chant": {
+    "title": "Bath Song",
+    "lines": [
+      {
+        "text": "Wash your hands with soap, soap, soap!",
+        "emoji": "🧼"
+      },
+      {
+        "text": "Splash the water, splash, splash, splash!",
+        "emoji": "💦"
+      },
+      {
+        "text": "In the bath we play, play, play!",
+        "emoji": "🛁"
+      },
+      {
+        "text": "Now a towel, dry, dry, dry!",
+        "emoji": "✨"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Lúc tắm, bố mẹ gọi tên đồ dùng, con chỉ hoặc đưa. Luôn ở cạnh con khi có nước.",
+    "say": "Where is the soap?"
+  },
+  "chat": {
+    "ask": "Do you like bath time?",
+    "yes": "Splash, splash! Me too!",
+    "no": "That's okay! Let's play with water!"
+  }
+}

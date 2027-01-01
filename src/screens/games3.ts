@@ -4,6 +4,7 @@ import { h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { isLearned } from '../lib/progress';
 import { hintAfter } from '../lib/adapt';
+import { labLevel, labPlayed, labRound } from '../lib/labstep';
 import { sfx } from '../lib/sfx';
 import { getState, wordKey } from '../lib/storage';
 import { say } from '../lib/tts';
@@ -70,7 +71,7 @@ export const sentence = (before: string, word: string, after: string) => [before
 
 /** Nouns that make a plural with -s / -es and take "a" or "an". */
 const NOUN_TOPICS = ['animals', 'animals2', 'animals3', 'zoo', 'farm', 'wild', 'food', 'food2', 'food3', 'food4', 'fruit', 'meals', 'toys', 'toys2', 'transport', 'transport3', 'school', 'home', 'home2', 'kitchen', 'clothes', 'clothes2', 'clothes3'];
-const UNCOUNT = new Set(['milk', 'rice', 'bread', 'juice', 'meat', 'lemonade', 'soup', 'pasta', 'salad', 'cheese', 'chocolate', 'tea', 'water', 'sweets', 'chips', 'noodles', 'grapes', 'chicken', 'game', 'teacher', 'orange', 'underground']);
+const UNCOUNT = new Set(['soap', 'milk', 'rice', 'bread', 'juice', 'meat', 'lemonade', 'soup', 'pasta', 'salad', 'cheese', 'chocolate', 'tea', 'water', 'sweets', 'chips', 'noodles', 'grapes', 'chicken', 'game', 'teacher', 'orange', 'underground']);
 const IRREGULAR = new Set(['mouse', 'sheep', 'fish', 'child', 'man', 'woman', 'foot', 'tooth', 'person', 'goose', 'deer', 'glasses', 'jeans', 'shorts', 'shoes', 'socks', 'boots', 'gloves']);
 export function plural(t: string): string | null {
   if (IRREGULAR.has(t) || /(f|fe|o)$/.test(t)) return null;
@@ -251,8 +252,9 @@ export const mathKinds = (lv: number): string[] =>
   lv === 0 ? ['count'] : lv === 1 ? ['count', 'count', 'more'] : lv === 2 ? ['count', 'add', 'take', 'more', 'find'] : ['add', 'take', 'find', 'more', 'count', 'add'];
 
 export function mathsGame(ctx: Ctx): HTMLElement {
-  const lv = levelIndex();
+  const lv = labLevel('maths'); // harder or easier with the child
   const ROUNDS = 6;
+  let right = 0;
   const kinds = mathKinds(lv);
   const order = Array.from({ length: ROUNDS }, (_, i) => kinds[i % kinds.length]);
   const plan = lv === 0 ? order : shuffle(order);
@@ -271,7 +273,10 @@ export function mathsGame(ctx: Ctx): HTMLElement {
 
   const round = async (r: number) => {
     if (!ctx.alive()) return;
-    if (r >= ROUNDS) return finish(ctx, host, bix, 'maths', 'You are a maths star! Play again?');
+    if (r >= ROUNDS) {
+      labPlayed('maths', right, ROUNDS);
+      return finish(ctx, host, bix, 'maths', 'You are a maths star! Play again?');
+    }
     const kind = plan[r];
     const t = THINGS[rnd(0, kind === 'take' ? 10 : THINGS.length - 1)];
     const hear = hearButton();
@@ -355,6 +360,8 @@ export function mathsGame(ctx: Ctx): HTMLElement {
       }
       if (Number(p.dataset.n) === answer) {
         answered = true;
+        labRound('maths', !misses);
+        if (!misses) right++;
         sfx.success();
         p.classList.add('is-right');
         stage.querySelectorAll('.mt-item').forEach((x, i) => i >= answer && kind === 'take' && x.classList.add('is-gone'));

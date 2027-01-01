@@ -1,0 +1,92 @@
+{
+  "id": "l0-house",
+  "level": "L0",
+  "topic": "house",
+  "order": 22,
+  "title": "Knock, Knock!",
+  "titleVi": "Cốc cốc, nhà mình",
+  "icon": "🚪",
+  "color": "#e9c46a",
+  "intro": "Knock, knock! Come in!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "House block",
+    "style": "brick",
+    "color": "#e76f51"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Home",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "door",
+      "sentence": "Knock, knock! Open the door!"
+    },
+    {
+      "id": "window",
+      "sentence": "Peekaboo! Look in the window!"
+    },
+    {
+      "id": "chair",
+      "sentence": "Sit down! A chair!"
+    },
+    {
+      "id": "clock",
+      "sentence": "Tick, tock! A clock!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Knock on the door!",
+      "emoji": "🚪"
+    },
+    {
+      "say": "Sit on the chair!",
+      "emoji": "🪑"
+    },
+    {
+      "say": "Open the window!",
+      "emoji": "🪟"
+    }
+  ],
+  "chant": {
+    "title": "House Song",
+    "lines": [
+      {
+        "text": "Knock on the door, knock, knock, knock!",
+        "emoji": "🚪"
+      },
+      {
+        "text": "Hear the clock go tick, tick, tock!",
+        "emoji": "🕰️"
+      },
+      {
+        "text": "Look in the window, one, two, three!",
+        "emoji": "🪟"
+      },
+      {
+        "text": "Sit on a chair next to me!",
+        "emoji": "🪑"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Chơi ú òa sau cánh cửa: gõ \"Knock, knock!\", con mở cửa và chào.",
+    "say": "Open the door!"
+  },
+  "chat": {
+    "ask": "Can you hear a clock?",
+    "yes": "Tick, tock! Tick, tock!",
+    "no": "That's okay! I can say: tick, tock!"
+  }
+}

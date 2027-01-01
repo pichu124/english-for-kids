@@ -1,12 +1,12 @@
 import { Bix } from '../art/bix';
 import { islandSVG } from '../art/cube';
 import { hasPart2, unitsToShow, type Topic } from '../content';
-import { currentLevel } from '../lib/level';
+import { currentLevel, simpleHome } from '../lib/level';
 import { buildPrep, buildReview, PREP_ID, REVIEW_ID } from '../lib/review';
 import { fromHTML, h } from '../lib/dom';
 import { sfx } from '../lib/sfx';
 import { getState, today } from '../lib/storage';
-import { stopTodayRun, suggestedTopic, todayFinished } from '../lib/today';
+import { growingMap, stopTodayRun, suggestedTopic, todayFinished } from '../lib/today';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
 import type { Ctx, ScreenName } from '../router';
@@ -29,7 +29,8 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   }
   const s = getState();
   const level = currentLevel();
-  const topics = unitsToShow(level.id);
+  const simple = simpleHome(); // 3–5 years: Today, a few big buttons, a map that grows
+  const topics = simple ? growingMap(unitsToShow(level.id)) : unitsToShow(level.id);
   const name = s.childName.trim();
   const bix = new Bix({ size: 'md' }).setMood('hello');
   const hi = name ? `Hi, ${name}!` : 'Hi there!';
@@ -134,7 +135,14 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   const dock = h(
     'nav',
     { class: 'home-dock', 'aria-label': 'Menu' },
-    group(
+    simple ? group(
+      // a door opens when there is something behind it: after the first lesson, then more
+      lessonsDone() ? dockBtn('📚', 'Stories', 'stories', newStories > 0) : null,
+      dockBtn('🎮', 'Games', 'games'),
+      lessonsDone() >= 2 ? dockBtn('🧠', 'Brain Lab', 'lab') : null,
+      totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
+    ) : null,
+    simple ? null : group(
       dockBtn('📚', 'Stories', 'stories', newStories > 0),
       dockBtn('🎮', 'Games', 'games'),
       dockBtn('🧠', 'Brain Lab', 'lab'),
@@ -142,7 +150,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,
       Object.keys(s.words).length ? dockBtn('📖', 'My Words', 'book') : null,
     ),
-    group(
+    simple ? null : group(
       totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
       learningDays().length ? dockBtn('🌻', 'Garden', 'garden', gardenHasNew()) : null,
     ),
@@ -165,7 +173,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   const go = h('div', { class: 'home-go' }, todayBtn); // the one big thing to press, right beside Bix
   const el = h(
     'main',
-    { class: `home ${todayDone ? '' : 'is-today'}` },
+    { class: `home ${todayDone ? '' : 'is-today'} ${simple ? 'is-simple' : ''}` },
     h('header', { class: 'home-top' }, clothes
       ? h('button', { class: `home-bix ${newClothes > 0 ? 'is-new' : ''}`, 'aria-label': "Bix's clothes", onclick: () => (sfx.tap(), ctx.go('wardrobe')) }, bix.el, h('span', { class: 'home-bix-tag', 'aria-hidden': 'true' }, '👕'))
       : h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), go, whoButton(ctx), parentButton(ctx), h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name)),

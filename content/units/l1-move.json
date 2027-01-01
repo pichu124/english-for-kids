@@ -1,0 +1,100 @@
+{
+  "id": "l1-move",
+  "level": "L1",
+  "topic": "actions",
+  "order": 18,
+  "title": "I Can Do It!",
+  "titleVi": "Bé làm được",
+  "icon": "🏊",
+  "color": "#06d6a0",
+  "intro": "Look at me! I can jump! Can you?",
+  "playPrompt": "Show me: {word}!",
+  "block": {
+    "name": "Spring block",
+    "style": "rainbow",
+    "color": "#06d6a0"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "My Body",
+    "monHoc": "Physical Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "run",
+      "sentence": "I can run. Run, run, run!"
+    },
+    {
+      "id": "jump",
+      "sentence": "I can jump. Jump, jump, jump!"
+    },
+    {
+      "id": "swim",
+      "sentence": "I can swim. Swim, swim, swim!"
+    },
+    {
+      "id": "dance",
+      "sentence": "I can dance. Dance, dance, dance!"
+    },
+    {
+      "id": "sing",
+      "sentence": "I can sing. La, la, la!"
+    },
+    {
+      "id": "sleep",
+      "sentence": "I can sleep. Shh, shh, shh!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Swim, swim, swim!",
+      "emoji": "🏊"
+    },
+    {
+      "say": "Dance and clap!",
+      "emoji": "💃"
+    },
+    {
+      "say": "Jump up high!",
+      "emoji": "🦘"
+    }
+  ],
+  "chant": {
+    "title": "I Can!",
+    "lines": [
+      {
+        "text": "I can jump! I can jump!",
+        "emoji": "🦘"
+      },
+      {
+        "text": "So can you! So can you!",
+        "emoji": "👉"
+      },
+      {
+        "text": "I can sing and dance now! I can sing and dance now!",
+        "emoji": "💃"
+      },
+      {
+        "text": "Look at me! Look at me!",
+        "emoji": "👀"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Chơi \"I can\": bố mẹ nói \"I can jump!\" rồi nhảy, đến lượt con.",
+    "say": "Can you jump?"
+  },
+  "chat": {
+    "ask": "Can you swim?",
+    "yes": "Wow! Like a little fish!",
+    "no": "That's okay! You can learn!"
+  }
+}

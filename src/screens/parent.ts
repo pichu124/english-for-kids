@@ -1,7 +1,7 @@
 /** Parent area (Vietnamese). Gated behind a multiplication question. */
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
 import { isLearningDay, levelDone, levelDoneOn, levelProgress, unitBadge, weekReport } from '../lib/progress';
-import { currentLevel, setLevel } from '../lib/level';
+import { canSimpleHome, currentLevel, setLevel } from '../lib/level';
 import { levelForAge } from './welcome';
 import phonicsData from '../../content/phonics.json';
 import talkData from '../../content/talk.json';
@@ -412,6 +412,21 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
             (LEVELS.find((l) => l.id === cur)?.framework ?? '') +
             '. Sao và khối bé đã có ở bậc khác vẫn được giữ.',
         ),
+        ...(canSimpleHome(cur)
+          ? [h(
+              'div',
+              { class: 'p-home-kind' },
+              h('p', {}, h('b', {}, 'Màn hình chính của bé')),
+              h(
+                'div',
+                { class: 'p-seg' },
+                ([[true, 'Gọn, ít nút'], [false, 'Đủ mọi nút']] as const).map(([v, text]) =>
+                  h('button', { class: `p-seg-btn ${(getState().settings.simpleHome !== false) === v ? 'is-on' : ''}`, 'data-simple': String(v), onclick: () => (update((st) => (st.settings.simpleHome = v)), render()) }, text),
+                ),
+              ),
+              h('p', { class: 'p-muted' }, 'Gọn: nút Today thật to, vài nút lớn mở dần theo bài đã học, bản đồ chỉ hiện bài đã học và 2 bài kế tiếp. Ở bậc 3–5 tuổi, mỗi bài kéo dài 3 buổi trong Today: nghe, rồi chơi, rồi nói.'),
+            )]
+          : []),
         plCard,
       );
     };

@@ -1,0 +1,96 @@
+{
+  "id": "l1-day",
+  "level": "L1",
+  "topic": "routine",
+  "order": 25,
+  "title": "My Day",
+  "titleVi": "Một ngày của bé",
+  "icon": "⏰",
+  "color": "#ffb4a2",
+  "intro": "Wake up! It's a new day!",
+  "playPrompt": "Show me: {word}!",
+  "block": {
+    "name": "Sunrise block",
+    "style": "gold",
+    "color": "#ffb4a2"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "My Day",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "get-up",
+      "sentence": "I get up. Good morning!"
+    },
+    {
+      "id": "get-dressed",
+      "sentence": "I get dressed. Hat on!"
+    },
+    {
+      "id": "have-breakfast",
+      "sentence": "I have breakfast. Yum!"
+    },
+    {
+      "id": "go-to-school",
+      "sentence": "I go to school. Hello, teacher!"
+    },
+    {
+      "id": "go-to-bed",
+      "sentence": "I go to bed. Good night!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Stretch and wake up!",
+      "emoji": "🌞"
+    },
+    {
+      "say": "Brush your teeth!",
+      "emoji": "🪥"
+    },
+    {
+      "say": "Wave goodbye!",
+      "emoji": "👋"
+    }
+  ],
+  "chant": {
+    "title": "My Day",
+    "lines": [
+      {
+        "text": "I get up and jump, jump, jump!",
+        "emoji": "🌞"
+      },
+      {
+        "text": "Have my breakfast, yum, yum, yum!",
+        "emoji": "🥣"
+      },
+      {
+        "text": "Go to school and play, play, play!",
+        "emoji": "🏫"
+      },
+      {
+        "text": "Go to bed, it was a good day!",
+        "emoji": "🛏️"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Tối đến, cùng con kể lại một ngày: sáng làm gì, trưa làm gì.",
+    "say": "Time to get up!"
+  },
+  "chat": {
+    "ask": "Do you get up early?",
+    "yes": "Good morning, sunshine!",
+    "no": "That's okay! Sleep is good!"
+  }
+}

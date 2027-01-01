@@ -1,0 +1,93 @@
+{
+  "id": "l0-fruit",
+  "level": "L0",
+  "topic": "fruit",
+  "order": 13,
+  "title": "Sweet Fruit",
+  "titleVi": "Quả ngọt",
+  "icon": "🍓",
+  "color": "#ff8fab",
+  "intro": "Yum! Who likes fruit?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Berry block",
+    "style": "cake",
+    "color": "#ff8fab"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Food",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "strawberry",
+      "sentence": "Sweet and red! A strawberry!"
+    },
+    {
+      "id": "grapes",
+      "sentence": "Pop, pop! Yummy grapes!",
+      "play": "Where are the grapes?"
+    },
+    {
+      "id": "watermelon",
+      "sentence": "Big and green! A watermelon!"
+    },
+    {
+      "id": "pear",
+      "sentence": "Crunch, crunch! A pear!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Pick a strawberry!",
+      "emoji": "🍓"
+    },
+    {
+      "say": "Eat the grapes!",
+      "emoji": "🍇"
+    },
+    {
+      "say": "Rub your tummy!",
+      "emoji": "😋"
+    }
+  ],
+  "chant": {
+    "title": "Fruit Song",
+    "lines": [
+      {
+        "text": "I like grapes, yum, yum, yum!",
+        "emoji": "🍇"
+      },
+      {
+        "text": "I like pears, crunch, crunch, crunch!",
+        "emoji": "🍐"
+      },
+      {
+        "text": "Watermelon, drip, drip, drip!",
+        "emoji": "🍉"
+      },
+      {
+        "text": "Strawberry, in my tum!",
+        "emoji": "🍓"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Khi ăn hoa quả, cho con chọn giữa hai loại và gọi tên.",
+    "say": "Do you want a pear?"
+  },
+  "chat": {
+    "ask": "Do you like watermelon?",
+    "yes": "Yum! Me too!",
+    "no": "That's okay! Try a strawberry!"
+  }
+}

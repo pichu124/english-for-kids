@@ -68,6 +68,9 @@ export type DayLog = {
   circle?: { weather?: string; feel?: string };
 };
 
+/** step: harder (+) or easier (−) than the child's level `lv`; up: good plays in a row (src/lib/labstep.ts). */
+export type LabResult = { right: number; asked: number; lv?: number; step?: number; up?: number };
+
 export type State = {
   childName: string;
   settings: {
@@ -85,6 +88,8 @@ export type State = {
     level?: string;
     /** Music: 'off', 'chant' (default: only during chants) or 'all' (also soft background music). */
     music?: 'off' | 'chant' | 'all';
+    /** Home with few buttons: undefined = on for the two youngest levels. */
+    simpleHome?: boolean;
   };
   topics: Record<string, { completed: number; lastDone?: string; /** times part 2 (Read & Write) was finished */ readDone?: number }>;
   words: Record<string, WordStatus>;
@@ -111,7 +116,7 @@ export type State = {
   /** Adaptive difficulty: first-try results of recent picture rounds. */
   adapt?: { recent: boolean[] };
   /** Today's guided plan, and how many days it was finished. */
-  today?: { day: string; steps: { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; done?: boolean }[]; finished?: boolean };
+  today?: { day: string; steps: { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; visit?: 1 | 2 | 3; done?: boolean }[]; finished?: boolean };
   todayDays?: number;
   /** Starters practice tests: day and [right, asked] per part. */
   tests?: { day: string; level?: string; score: Partial<Record<'listening' | 'spelling' | 'writing' | 'reading', [number, number]>> }[];
@@ -126,8 +131,8 @@ export type State = {
   lastFree?: 'story' | 'game';
   /** The next free slot of Today is a Brain Lab activity (every other time). */
   labTurn?: boolean;
-  /** Brain Lab: rounds right at the first try / rounds played lately, by activity (for the parents). */
-  lab?: Record<string, { right: number; asked: number }>;
+  /** Brain Lab: rounds right at the first try / rounds played lately, by activity, and how hard it is now. */
+  lab?: Record<string, LabResult>;
   /** The picture of the last speaking practice (never the same one twice in a row). */
   lastScene?: string;
   storiesRead?: Record<string, number>;
@@ -347,6 +352,7 @@ export function sanitizeState(raw: unknown): State {
       level: typeof settings.level === 'string' && /^L[0-4]$/.test(settings.level) ? settings.level : undefined,
       music: ['off', 'chant', 'all'].includes(settings.music) ? settings.music : undefined,
       accent: settings.accent === 'en-GB' || settings.accent === 'en-US' ? settings.accent : undefined,
+      simpleHome: typeof settings.simpleHome === 'boolean' ? settings.simpleHome : undefined,
       recorded: typeof settings.recorded === 'boolean' ? settings.recorded : undefined,
     },
     topics: entries(p.topics, (x) => isObj(x) && (x.completed === undefined || typeof x.completed === 'number')),
@@ -388,7 +394,10 @@ export function sanitizeState(raw: unknown): State {
   for (const k of ['gameLast', 'talkLast'] as const) if (isObj(p[k])) s[k] = entries<string>(p[k], (d) => typeof d === 'string');
   keep('lastFree', (x) => x === 'story' || x === 'game');
   keep('labTurn', (x) => typeof x === 'boolean');
-  if (isObj(p.lab)) s.lab = entries<{ right: number; asked: number }>(p.lab, (x) => isObj(x) && typeof x.right === 'number' && typeof x.asked === 'number' && x.right >= 0 && x.asked >= x.right);
+  if (isObj(p.lab)) {
+    s.lab = entries<LabResult>(p.lab, (x) => isObj(x) && typeof x.right === 'number' && typeof x.asked === 'number' && x.right >= 0 && x.asked >= x.right);
+    for (const r of Object.values(s.lab)) for (const k of ['lv', 'step', 'up'] as const) if (r[k] !== undefined && !Number.isInteger(r[k])) delete r[k];
+  }
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');
   keep('levelHintHidden', (x) => typeof x === 'string');

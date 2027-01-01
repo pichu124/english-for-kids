@@ -1,0 +1,40 @@
+{
+  "id": "story-l1-house",
+  "unit": "l1-house",
+  "title": "Hide and Seek",
+  "icon": "🛋️",
+  "pages": [
+    {
+      "text": "Bix plays hide and seek with the cat.",
+      "scene": "🐱",
+      "bix": true
+    },
+    {
+      "text": "Is the cat on the sofa? No.",
+      "scene": "🛋️"
+    },
+    {
+      "text": "Is the cat in the bath? No.",
+      "scene": "🛁"
+    },
+    {
+      "text": "Is the cat under the bed? No.",
+      "scene": "🛏️"
+    },
+    {
+      "text": "Meow! The cat is at the window!",
+      "scene": "🐱🪟",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Where is the cat?",
+      "answer": "window"
+    },
+    {
+      "ask": "What is soft to sit on with Mum and Dad?",
+      "answer": "sofa"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "l0-party",
+  "level": "L0",
+  "topic": "fun",
+  "order": 23,
+  "title": "Party Time!",
+  "titleVi": "Tiệc vui",
+  "icon": "🎈",
+  "color": "#f72585",
+  "intro": "Hooray! It is party time!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Party block",
+    "style": "rainbow",
+    "color": "#f72585"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Celebrations",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "balloon",
+      "sentence": "Up, up, up! A balloon!"
+    },
+    {
+      "id": "present",
+      "sentence": "Ooh! Open the present!"
+    },
+    {
+      "id": "ice-cream",
+      "sentence": "Lick, lick! Ice cream!"
+    },
+    {
+      "id": "sweets",
+      "sentence": "Mmm! Yummy sweets!",
+      "play": "Where are the sweets?"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Blow up the balloon!",
+      "emoji": "🎈"
+    },
+    {
+      "say": "Open the present!",
+      "emoji": "🎁"
+    },
+    {
+      "say": "Lick the ice cream!",
+      "emoji": "🍦"
+    }
+  ],
+  "chant": {
+    "title": "Party Song",
+    "lines": [
+      {
+        "text": "My balloon goes up so high!",
+        "emoji": "🎈"
+      },
+      {
+        "text": "Up, up, up into the sky!",
+        "emoji": "☁️"
+      },
+      {
+        "text": "Here is a present just for you!",
+        "emoji": "🎁"
+      },
+      {
+        "text": "Ice cream for me and ice cream for you!",
+        "emoji": "🍦"
+      }
+    ],
+    "tune": "twinkle"
+  },
+  "parentTip": {
+    "vi": "Giấu một món đồ trong hộp, cho con mở và nói \"A present!\".",
+    "say": "Open the present!"
+  },
+  "chat": {
+    "ask": "Do you like parties?",
+    "yes": "Hooray! Party, party!",
+    "no": "That's okay! We can play!"
+  }
+}

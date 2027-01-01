@@ -1,0 +1,96 @@
+{
+  "id": "l1-bugs",
+  "level": "L1",
+  "topic": "nature",
+  "order": 21,
+  "title": "Little Bugs",
+  "titleVi": "Côn trùng tí hon",
+  "icon": "🐞",
+  "color": "#95d5b2",
+  "intro": "Look down! Little bugs in the grass!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Ladybird block",
+    "style": "grass",
+    "color": "#95d5b2"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Nature",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bee",
+      "sentence": "This is a bee. Buzz, buzz!"
+    },
+    {
+      "id": "butterfly",
+      "sentence": "This is a butterfly. Pretty wings!"
+    },
+    {
+      "id": "ant",
+      "sentence": "This is an ant. It is very small!"
+    },
+    {
+      "id": "spider",
+      "sentence": "This is a spider. It has eight legs!"
+    },
+    {
+      "id": "snail",
+      "sentence": "This is a snail. Slow, slow, slow!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Fly like a butterfly!",
+      "emoji": "🦋"
+    },
+    {
+      "say": "Walk slowly like a snail!",
+      "emoji": "🐌"
+    },
+    {
+      "say": "Buzz like a bee!",
+      "emoji": "🐝"
+    }
+  ],
+  "chant": {
+    "title": "Bug Chant",
+    "lines": [
+      {
+        "text": "The bee says buzz, buzz, buzz, buzz, buzz!",
+        "emoji": "🐝"
+      },
+      {
+        "text": "The butterfly goes flap, flap, flap!",
+        "emoji": "🦋"
+      },
+      {
+        "text": "The ant is small, run, run, run!",
+        "emoji": "🐜"
+      },
+      {
+        "text": "The snail is slow in the sun!",
+        "emoji": "🐌"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Ra sân tìm kiến và bướm, chỉ nhìn thôi, không bắt. Hỏi con thấy con gì.",
+    "say": "Can you see an ant?"
+  },
+  "chat": {
+    "ask": "Do you like butterflies?",
+    "yes": "Flap, flap! So pretty!",
+    "no": "That's okay! Snails are funny!"
+  }
+}

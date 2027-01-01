@@ -1,0 +1,94 @@
+{
+  "id": "l0-clothes",
+  "level": "L0",
+  "topic": "clothes",
+  "order": 10,
+  "title": "Hat On!",
+  "titleVi": "Đội mũ, đi giày",
+  "icon": "👒",
+  "color": "#f4a261",
+  "intro": "Let's get dressed! Hat on!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Button block",
+    "style": "plain",
+    "color": "#f4a261"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Clothes",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "hat",
+      "sentence": "Pop! A hat on my head!"
+    },
+    {
+      "id": "shoes",
+      "sentence": "Tap, tap! Two shoes!",
+      "play": "Where are the shoes?"
+    },
+    {
+      "id": "socks",
+      "sentence": "Wiggle your toes! Two socks!",
+      "play": "Where are the socks?"
+    },
+    {
+      "id": "t-shirt",
+      "sentence": "Arms up! A T-shirt!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Put on your hat!",
+      "emoji": "👒"
+    },
+    {
+      "say": "Put on your shoes!",
+      "emoji": "👟"
+    },
+    {
+      "say": "Arms up!",
+      "emoji": "🙌"
+    }
+  ],
+  "chant": {
+    "title": "Get Dressed",
+    "lines": [
+      {
+        "text": "Put your hat on, on, on, on!",
+        "emoji": "👒"
+      },
+      {
+        "text": "Put your socks on, on, on, on!",
+        "emoji": "🧦"
+      },
+      {
+        "text": "Put your shoes on, on, on, on!",
+        "emoji": "👟"
+      },
+      {
+        "text": "Now we all go out to play!",
+        "emoji": "🌳"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Lúc mặc đồ, gọi tên từng món bằng tiếng Anh. Con đưa đúng món là giỏi rồi.",
+    "say": "Where are your shoes?"
+  },
+  "chat": {
+    "ask": "Do you like hats?",
+    "yes": "Me too! I have a blue hat!",
+    "no": "That's okay! Your hair is nice!"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-sea",
+  "unit": "l0-sea",
+  "title": "Splash!",
+  "icon": "🐙",
+  "pages": [
+    {
+      "text": "Bix goes to the sea.",
+      "scene": "🌊",
+      "bix": true
+    },
+    {
+      "text": "Swish, swish! Hello, fish!",
+      "scene": "🐟"
+    },
+    {
+      "text": "Snap, snap! Hello, crab!",
+      "scene": "🦀"
+    },
+    {
+      "text": "Who is so big? The whale!",
+      "scene": "🐳"
+    },
+    {
+      "text": "Splash! Bix is wet! Ha ha!",
+      "scene": "💦",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Who goes snap, snap?",
+      "answer": "crab"
+    },
+    {
+      "ask": "Who is so big?",
+      "answer": "whale"
+    }
+  ]
+}

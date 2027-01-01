@@ -1,0 +1,100 @@
+{
+  "id": "l1-house",
+  "level": "L1",
+  "topic": "home",
+  "order": 16,
+  "title": "In My House",
+  "titleVi": "Trong nhà bé",
+  "icon": "🛋️",
+  "color": "#e07a5f",
+  "intro": "Come in! This is my house!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Roof block",
+    "style": "brick",
+    "color": "#e07a5f"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "My Home",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bed",
+      "sentence": "This is my bed. Good night!"
+    },
+    {
+      "id": "sofa",
+      "sentence": "This is a sofa. Sit with me!"
+    },
+    {
+      "id": "bath",
+      "sentence": "This is the bath. Splash!"
+    },
+    {
+      "id": "door",
+      "sentence": "This is the door. Knock, knock!"
+    },
+    {
+      "id": "window",
+      "sentence": "This is the window. Hello, sun!"
+    },
+    {
+      "id": "television",
+      "sentence": "This is the television. Sit back!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Open the door!",
+      "emoji": "🚪"
+    },
+    {
+      "say": "Sit on the sofa!",
+      "emoji": "🛋️"
+    },
+    {
+      "say": "Go to bed!",
+      "emoji": "🛏️"
+    }
+  ],
+  "chant": {
+    "title": "House Chant",
+    "lines": [
+      {
+        "text": "Bix has a house with a big, big door!",
+        "emoji": "🚪"
+      },
+      {
+        "text": "Knock, knock, knock, knock, knock!",
+        "emoji": "👊"
+      },
+      {
+        "text": "And in the house there is a bed!",
+        "emoji": "🛏️"
+      },
+      {
+        "text": "Sleep, sleep, sleep, sleep, sleep!",
+        "emoji": "😴"
+      }
+    ],
+    "tune": "oldmac"
+  },
+  "parentTip": {
+    "vi": "Cùng con dán giấy vẽ hình lên đồ vật trong nhà rồi đi gọi tên từng món.",
+    "say": "Where is the sofa?"
+  },
+  "chat": {
+    "ask": "Do you have a big bed?",
+    "yes": "Wow! Jump in! Good night!",
+    "no": "That's okay! Small beds are cosy!"
+  }
+}

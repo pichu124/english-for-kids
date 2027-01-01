@@ -242,7 +242,7 @@ function balloons(ctx: Ctx): HTMLElement {
 /** Topics whose pictures are things you can colour in (a list of what fits: a new topic is never coloured by accident). */
 const COLOURABLE = /^(animals\d?|farm|zoo|wild|sea|food\d?|fruit|meals|kitchen|toys\d?|clothes\d?|school|home\d?|house|rooms|transport\d?|travel|instruments|shapes|tales|holiday)$/;
 /** "Brown shoes!", not "A brown shoes!": shoes, trousers, scissors… */
-const isPlural = (w: Word) => /^(these|those) are\b|\bare (my|the)\b/i.test(w.sentence) || (/[^s]s$/.test(w.text) && !/^(bus|octopus|hippopotamus|dress)$/.test(w.text)) || /^(rice|milk|water|juice|bread|cheese|meat|soup|pasta|salt|sugar|butter|jam|honey|tea|coffee|chocolate|ice|fruit|flour|pepper|jewellery|clothes|money)$/.test(w.text);
+const isPlural = (w: Word) => /^(these|those) are\b|\bare (my|the)\b/i.test(w.sentence) || (/[^s]s$/.test(w.text) && !/^(bus|octopus|hippopotamus|dress)$/.test(w.text)) || /^(soap|rice|milk|water|juice|bread|cheese|meat|soup|pasta|salt|sugar|butter|jam|honey|tea|coffee|chocolate|ice|fruit|flour|pepper|jewellery|clothes|money)$/.test(w.text);
 
 function colour(ctx: Ctx): HTMLElement {
   const level = currentLevel();

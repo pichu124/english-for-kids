@@ -288,5 +288,165 @@
     "say": "Be a plane! Fly around the room!",
     "icon": "✈️",
     "vi": "Con giả làm máy bay, tàu hay trực thăng, bố mẹ đoán xem là gì."
+  },
+  "l0-hello": {
+    "say": "Say good night to Mum and Dad!",
+    "icon": "🌙",
+    "vi": "Trước khi đi ngủ, con vẫy tay và chào bố mẹ: Good night!"
+  },
+  "l0-clothes": {
+    "say": "Find your socks!",
+    "icon": "🧦",
+    "vi": "Con tìm đôi tất của mình rồi đưa cho bố mẹ."
+  },
+  "l0-farm": {
+    "say": "Say oink, oink to Mum or Dad!",
+    "icon": "🐷",
+    "vi": "Con kêu như con lợn cho bố mẹ đoán, rồi bố mẹ kêu như con cừu cho con đoán."
+  },
+  "l0-bedtime": {
+    "say": "Say good night to your teddy!",
+    "icon": "🧸",
+    "vi": "Con ôm gấu bông (hoặc gối) và nói: Good night!"
+  },
+  "l0-fruit": {
+    "say": "Find a red fruit!",
+    "icon": "🍓",
+    "vi": "Con cùng bố mẹ tìm một quả màu đỏ trong bếp hoặc trong tranh."
+  },
+  "l0-garden": {
+    "say": "Find a green leaf!",
+    "icon": "🍃",
+    "vi": "Con cùng bố mẹ tìm một chiếc lá xanh, ở chậu cây hoặc trong tranh."
+  },
+  "l0-bath": {
+    "say": "Find a soft towel!",
+    "icon": "✨",
+    "vi": "Con tìm chiếc khăn của mình rồi lau tay cùng bố mẹ."
+  },
+  "l0-move": {
+    "say": "Dance with Mum or Dad!",
+    "icon": "💃",
+    "vi": "Con rủ bố mẹ nhảy cùng. Ai nói \"Sleep!\" thì mọi người giả vờ ngủ."
+  },
+  "l0-numbers": {
+    "say": "Find three spoons!",
+    "icon": "🥄",
+    "vi": "Con lấy ba cái thìa và đếm: one, two, three."
+  },
+  "l0-big-small": {
+    "say": "Find a big shoe and a small shoe!",
+    "icon": "👟",
+    "vi": "Con đặt giày của bố mẹ cạnh giày của con: cái nào big, cái nào small?"
+  },
+  "l0-breakfast": {
+    "say": "Find the bread or the rice!",
+    "icon": "🍚",
+    "vi": "Con cùng bố mẹ tìm bánh mì hoặc cơm và nói tên."
+  },
+  "l0-sea": {
+    "say": "Draw a fish with Mum or Dad!",
+    "icon": "🐟",
+    "vi": "Con cùng bố mẹ vẽ một con cá rồi tô màu."
+  },
+  "l0-jungle": {
+    "say": "Walk like an elephant to Mum or Dad!",
+    "icon": "🐘",
+    "vi": "Con đi thật nặng như voi tới chỗ bố mẹ: stomp, stomp!"
+  },
+  "l0-house": {
+    "say": "Knock on a door! Knock, knock!",
+    "icon": "🚪",
+    "vi": "Con gõ cửa phòng, bố mẹ hỏi \"Who is it?\", con nói tên mình."
+  },
+  "l0-party": {
+    "say": "Give Mum or Dad a present!",
+    "icon": "🎁",
+    "vi": "Con gói một món đồ chơi trong khăn làm quà và tặng bố mẹ."
+  },
+  "l0-music": {
+    "say": "Make a drum with a box!",
+    "icon": "🥁",
+    "vi": "Con cùng bố mẹ gõ nhịp lên một cái hộp: nhanh, chậm, to, nhỏ."
+  },
+  "l0-pets": {
+    "say": "Hop like a rabbit to Mum or Dad!",
+    "icon": "🐰",
+    "vi": "Con nhảy như thỏ tới chỗ bố mẹ: hop, hop!"
+  },
+  "l1-toys": {
+    "say": "Show Mum or Dad your best toy!",
+    "icon": "🤖",
+    "vi": "Con khoe món đồ chơi con thích nhất và nói: This is my…"
+  },
+  "l1-weather": {
+    "say": "Look at the sky with Mum or Dad!",
+    "icon": "🌤️",
+    "vi": "Con nhìn trời qua cửa sổ và nói: sunny, cloudy hay windy?"
+  },
+  "l1-colours": {
+    "say": "Find something white!",
+    "icon": "🤍",
+    "vi": "Con tìm một món đồ màu trắng, rồi một món màu đen."
+  },
+  "l1-numbers2": {
+    "say": "Count ten fingers with Mum or Dad!",
+    "icon": "🔟",
+    "vi": "Con đếm mười ngón tay cùng bố mẹ: one, two, three… ten."
+  },
+  "l1-jobs": {
+    "say": "Be a doctor for your teddy!",
+    "icon": "🧸",
+    "vi": "Con làm bác sĩ khám cho gấu bông, bố mẹ làm người nhà của gấu."
+  },
+  "l1-house": {
+    "say": "Touch the door, the bed and a chair!",
+    "icon": "🚪",
+    "vi": "Bố mẹ gọi tên từng thứ trong nhà, con chạy tới chạm vào."
+  },
+  "l1-zoo": {
+    "say": "Be a zoo animal! Mum or Dad can guess!",
+    "icon": "🦁",
+    "vi": "Con làm một con vật ở sở thú, bố mẹ đoán tên bằng tiếng Anh."
+  },
+  "l1-move": {
+    "say": "Say: I can jump! Then jump!",
+    "icon": "🦘",
+    "vi": "Con nói I can jump! rồi nhảy. Sau đó đến lượt bố mẹ."
+  },
+  "l1-go": {
+    "say": "Find a bus or a bike in a book!",
+    "icon": "🚌",
+    "vi": "Con tìm hình xe buýt hoặc xe đạp trong sách, hoặc nhìn qua cửa sổ."
+  },
+  "l1-sea": {
+    "say": "Draw the sea with Mum or Dad!",
+    "icon": "🌊",
+    "vi": "Con cùng bố mẹ vẽ biển, thả vào đó cá, cua và bạch tuộc."
+  },
+  "l1-bugs": {
+    "say": "Walk slowly like a snail!",
+    "icon": "🐌",
+    "vi": "Con đi thật chậm như ốc sên tới chỗ bố mẹ, rồi bay như bướm trở về."
+  },
+  "l1-lunch": {
+    "say": "Tell Mum or Dad: I like noodles!",
+    "icon": "🍜",
+    "vi": "Con nói món mình thích: I like… Bố mẹ cũng nói món của mình."
+  },
+  "l1-places": {
+    "say": "Tell Mum or Dad: I like the park!",
+    "icon": "🌳",
+    "vi": "Con nói nơi con thích đi: I like the park, the beach hay the zoo?"
+  },
+  "l1-opposites": {
+    "say": "Find something big and something small!",
+    "icon": "🔍",
+    "vi": "Con tìm một món thật to và một món thật nhỏ trong phòng."
+  },
+  "l1-day": {
+    "say": "Brush your teeth with Mum or Dad!",
+    "icon": "🪥",
+    "vi": "Con cùng bố mẹ đánh răng, rồi nói: I go to bed. Good night!"
   }
 }

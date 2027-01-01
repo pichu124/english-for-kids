@@ -1,0 +1,100 @@
+{
+  "id": "l1-toys",
+  "level": "L1",
+  "topic": "toys",
+  "order": 11,
+  "title": "My Toys",
+  "titleVi": "Đồ chơi của bé",
+  "icon": "🪁",
+  "color": "#ffca3a",
+  "intro": "Let's open my toy box!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Toy block",
+    "style": "plain",
+    "color": "#ffca3a"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Toys",
+    "monHoc": "Communication and Language"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "kite",
+      "sentence": "This is my kite. It can fly!"
+    },
+    {
+      "id": "robot",
+      "sentence": "This is a robot. Beep, beep!"
+    },
+    {
+      "id": "doll",
+      "sentence": "This is my doll. Hello, doll!"
+    },
+    {
+      "id": "ball",
+      "sentence": "This is my ball. Kick, kick!"
+    },
+    {
+      "id": "bike",
+      "sentence": "This is my bike. Ride, ride!"
+    },
+    {
+      "id": "teddy",
+      "sentence": "This is my teddy. Hug, hug!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Walk like a robot!",
+      "emoji": "🤖"
+    },
+    {
+      "say": "Kick the ball!",
+      "emoji": "⚽"
+    },
+    {
+      "say": "Ride your bike!",
+      "emoji": "🚲"
+    }
+  ],
+  "chant": {
+    "title": "Toy Box",
+    "lines": [
+      {
+        "text": "I have a robot, beep, beep, beep!",
+        "emoji": "🤖"
+      },
+      {
+        "text": "I have a teddy, sleep, sleep, sleep!",
+        "emoji": "🧸"
+      },
+      {
+        "text": "I have a ball, kick, kick, kick!",
+        "emoji": "⚽"
+      },
+      {
+        "text": "I have a bike, quick, quick, quick!",
+        "emoji": "🚲"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Khi dọn đồ chơi, bố mẹ gọi tên, con bỏ món đó vào hộp.",
+    "say": "Put the ball in the box!"
+  },
+  "chat": {
+    "ask": "Do you have a kite?",
+    "yes": "Wow! Up, up in the sky!",
+    "no": "That's okay! Do you have a ball?"
+  }
+}

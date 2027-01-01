@@ -3,6 +3,7 @@ import { EXPERIMENTS } from '../lib/experiments';
 import { actsFor, playedAs, STRANDS, type Act } from '../lib/lab';
 import { LEVELS, levelsWithContent } from '../content';
 import { currentLevel } from '../lib/level';
+import { labStep } from '../lib/labstep';
 import { getState } from '../lib/storage';
 import type { Ctx } from '../router';
 
@@ -50,14 +51,15 @@ export function labField(ctx: Ctx): HTMLElement {
               .filter((a) => a.strand === s.id)
               .map((a) => {
                 const st = labState(a);
-                return h('li', { 'data-act': a.id }, h('b', { lang: 'en' }, a.title), ` (${a.vi}): `, played(a) ? `${played(a)} lượt` : 'chưa chơi', st ? h('span', { class: `p-lab-state is-${st}` }, ` ${STATE[st][0]} ${STATE[st][1]}`) : null);
+                const step = labStep(a.id, a.from);
+                return h('li', { 'data-act': a.id }, h('b', { lang: 'en' }, a.title), ` (${a.vi}): `, played(a) ? `${played(a)} lượt` : 'chưa chơi', st ? h('span', { class: `p-lab-state is-${st}` }, ` ${STATE[st][0]} ${STATE[st][1]}`) : null, step ? h('span', { class: 'p-lab-step' }, step > 0 ? ' ⬆️ đang khó hơn bậc' : ' ⬇️ đang dễ hơn bậc') : null);
               }),
             s.id === 'home' ? h('li', {}, h('b', { lang: 'en' }, 'Try it!'), ' (thí nghiệm nhỏ): ', getState().gamesPlayed?.['lab-try'] ? `${getState().gamesPlayed!['lab-try']} lượt` : 'chưa làm') : null,
           ),
         ),
       ),
     ),
-    h('p', { class: 'p-muted' }, 'Nhận xét tính theo số câu bé làm đúng ngay lần đầu trong khoảng 30 câu gần nhất, không phải điểm.'),
+    h('p', { class: 'p-muted' }, 'Nhận xét tính theo số câu bé làm đúng ngay lần đầu trong khoảng 30 câu gần nhất, không phải điểm. Bix tự chỉnh độ khó riêng từng trò: hai lượt liền làm tốt thì khó hơn một nấc, lượt nào thấy khó thì dễ lại ngay. Đổi bậc học thì mọi trò về đúng bậc mới.'),
     h('div', { class: 'p-row' }, level, h('button', { class: 'p-btn p-btn-main', 'data-ws': 'lab', onclick: () => ctx.go('worksheet', { kind: 'lab', level: level.value }) }, '🖨️ Phiếu toán & tư duy')),
     h(
       'details',

@@ -1,0 +1,92 @@
+{
+  "id": "l0-jungle",
+  "level": "L0",
+  "topic": "zoo",
+  "order": 21,
+  "title": "In the Jungle",
+  "titleVi": "Trong rừng rậm",
+  "icon": "🦁",
+  "color": "#70c1b3",
+  "intro": "Shh! Who is in the jungle?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Jungle block",
+    "style": "grass",
+    "color": "#2a9d8f"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Animals",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "lion",
+      "sentence": "Roar... roar! A lion!"
+    },
+    {
+      "id": "monkey",
+      "sentence": "Ooh ooh, aah aah! A monkey!"
+    },
+    {
+      "id": "elephant",
+      "sentence": "Stomp, stomp! An elephant!"
+    },
+    {
+      "id": "snake",
+      "sentence": "Sss... sss! A snake!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Roar like a lion!",
+      "emoji": "🦁"
+    },
+    {
+      "say": "Jump like a monkey!",
+      "emoji": "🐒"
+    },
+    {
+      "say": "Stomp like an elephant!",
+      "emoji": "🐘"
+    }
+  ],
+  "chant": {
+    "title": "Jungle Song",
+    "lines": [
+      {
+        "text": "The lion in the jungle goes roar, roar, roar!",
+        "emoji": "🦁"
+      },
+      {
+        "text": "The monkey in the tree goes ooh, ooh, ooh!",
+        "emoji": "🐒"
+      },
+      {
+        "text": "The elephant goes stomp, stomp, stomp!",
+        "emoji": "🐘"
+      },
+      {
+        "text": "The snake in the grass goes sss, sss, sss!",
+        "emoji": "🐍"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Cùng con đi như voi, nhảy như khỉ quanh nhà, vừa đi vừa nói tên con vật.",
+    "say": "Stomp like an elephant!"
+  },
+  "chat": {
+    "ask": "Do you like monkeys?",
+    "yes": "Ooh ooh, aah aah! Me too!",
+    "no": "That's okay! Elephants are nice!"
+  }
+}

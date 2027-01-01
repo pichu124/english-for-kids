@@ -1,0 +1,92 @@
+{
+  "id": "l0-farm",
+  "level": "L0",
+  "topic": "farm",
+  "order": 11,
+  "title": "Farm Friends",
+  "titleVi": "Bạn ở nông trại",
+  "icon": "🐷",
+  "color": "#8fd46b",
+  "intro": "Let's go to the farm! Who is there?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Hay block",
+    "style": "wood",
+    "color": "#e9c46a"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Animals",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "pig",
+      "sentence": "Oink... oink! A pig!"
+    },
+    {
+      "id": "sheep",
+      "sentence": "Baa... baa! A sheep!"
+    },
+    {
+      "id": "horse",
+      "sentence": "Neigh... neigh! A horse!"
+    },
+    {
+      "id": "chicken-bird",
+      "sentence": "Cluck... cluck! A chicken!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Oink like a pig!",
+      "emoji": "🐷"
+    },
+    {
+      "say": "Run like a horse!",
+      "emoji": "🐴"
+    },
+    {
+      "say": "Flap like a chicken!",
+      "emoji": "🐔"
+    }
+  ],
+  "chant": {
+    "title": "Farm Song",
+    "lines": [
+      {
+        "text": "The pig says oink, oink, oink, oink, oink!",
+        "emoji": "🐷"
+      },
+      {
+        "text": "The sheep says baa, baa, baa!",
+        "emoji": "🐑"
+      },
+      {
+        "text": "The horse says neigh, neigh, neigh, neigh, neigh!",
+        "emoji": "🐴"
+      },
+      {
+        "text": "The chicken says cluck, cluck, cluck!",
+        "emoji": "🐔"
+      }
+    ],
+    "tune": "oldmac"
+  },
+  "parentTip": {
+    "vi": "Bố mẹ kêu như con vật, con đoán tên. Rồi đổi vai cho con kêu.",
+    "say": "What says oink?"
+  },
+  "chat": {
+    "ask": "Do you like pigs?",
+    "yes": "Oink, oink! Me too!",
+    "no": "That's okay! Sheep are soft!"
+  }
+}

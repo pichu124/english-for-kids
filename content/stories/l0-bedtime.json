@@ -1,0 +1,40 @@
+{
+  "id": "story-l0-bedtime",
+  "unit": "l0-bedtime",
+  "title": "Good Night, Bix",
+  "icon": "🌙",
+  "pages": [
+    {
+      "text": "Yawn! Bix is tired.",
+      "scene": "🥱",
+      "bix": true
+    },
+    {
+      "text": "Here is the bed. Soft, soft!",
+      "scene": "🛏️"
+    },
+    {
+      "text": "Good night, moon!",
+      "scene": "🌙"
+    },
+    {
+      "text": "Good night, little star!",
+      "scene": "⭐"
+    },
+    {
+      "text": "Hug, hug! Good night, teddy!",
+      "scene": "🧸",
+      "bix": true
+    }
+  ],
+  "questions": [
+    {
+      "ask": "Soft, soft! Where does Bix sleep?",
+      "answer": "bed"
+    },
+    {
+      "ask": "Hug, hug! Who is it?",
+      "answer": "teddy"
+    }
+  ]
+}

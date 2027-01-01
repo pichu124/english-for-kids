@@ -1,0 +1,96 @@
+{
+  "id": "l1-places",
+  "level": "L1",
+  "topic": "places",
+  "order": 23,
+  "title": "Out and About",
+  "titleVi": "Đi chơi phố",
+  "icon": "🏖️",
+  "color": "#84dcc6",
+  "intro": "Put on your shoes! Let's go out!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Street block",
+    "style": "stone",
+    "color": "#84dcc6"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "My Town",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "park",
+      "sentence": "This is the park. Run and play!"
+    },
+    {
+      "id": "shop",
+      "sentence": "This is a shop. Buy an apple!"
+    },
+    {
+      "id": "school",
+      "sentence": "This is my school. Hello, friends!"
+    },
+    {
+      "id": "beach",
+      "sentence": "This is the beach. Sand and sea!"
+    },
+    {
+      "id": "zoo",
+      "sentence": "This is the zoo. Hello, lion!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Run in the park!",
+      "emoji": "🏃"
+    },
+    {
+      "say": "Dig in the sand!",
+      "emoji": "🏖️"
+    },
+    {
+      "say": "Wave to your friends!",
+      "emoji": "👋"
+    }
+  ],
+  "chant": {
+    "title": "Let Us Go",
+    "lines": [
+      {
+        "text": "Let's go to the park and play!",
+        "emoji": "🌳"
+      },
+      {
+        "text": "Let's go to the shop today!",
+        "emoji": "🏪"
+      },
+      {
+        "text": "Let's go to the beach and dig!",
+        "emoji": "🏖️"
+      },
+      {
+        "text": "At the zoo we see a pig!",
+        "emoji": "🐷"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Trước khi ra ngoài, nói với con sẽ đi đâu. Về nhà hỏi lại.",
+    "say": "We are going to the park!"
+  },
+  "chat": {
+    "ask": "Do you like the park?",
+    "yes": "Hooray! Run and play!",
+    "no": "That's okay! The beach is nice!"
+  }
+}

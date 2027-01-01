@@ -1,0 +1,101 @@
+{
+  "id": "l1-lunch",
+  "level": "L1",
+  "topic": "food2",
+  "order": 22,
+  "title": "Lunch Time!",
+  "titleVi": "Giờ ăn trưa",
+  "icon": "🍜",
+  "color": "#f6bd60",
+  "intro": "I'm hungry! What's for lunch?",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Noodle block",
+    "style": "cake",
+    "color": "#f6bd60"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Food",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "rice",
+      "sentence": "I like rice. Yummy rice!"
+    },
+    {
+      "id": "noodles",
+      "sentence": "I like noodles. Slurp, slurp!",
+      "play": "Where are the noodles?"
+    },
+    {
+      "id": "egg",
+      "sentence": "I like this egg. Crack, crack!"
+    },
+    {
+      "id": "bread",
+      "sentence": "I like bread. Warm bread!"
+    },
+    {
+      "id": "juice",
+      "sentence": "I like juice. Cold juice!"
+    },
+    {
+      "id": "soup",
+      "sentence": "I like soup. Hot soup!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Eat the noodles!",
+      "emoji": "🍜"
+    },
+    {
+      "say": "Blow on the hot soup!",
+      "emoji": "🍲"
+    },
+    {
+      "say": "Drink the juice!",
+      "emoji": "🧃"
+    }
+  ],
+  "chant": {
+    "title": "Lunch Chant",
+    "lines": [
+      {
+        "text": "Noodles, noodles, slurp, slurp, slurp!",
+        "emoji": "🍜"
+      },
+      {
+        "text": "Hot, hot soup, blow, blow, blow!",
+        "emoji": "🍲"
+      },
+      {
+        "text": "Rice and egg, yum, yum, yum!",
+        "emoji": "🍚"
+      },
+      {
+        "text": "Lunch is in my tum, tum, tum!",
+        "emoji": "😋"
+      }
+    ],
+    "tune": "london"
+  },
+  "parentTip": {
+    "vi": "Bữa trưa, hỏi con thích món nào. Dạy con nói \"I like…\".",
+    "say": "Do you like noodles?"
+  },
+  "chat": {
+    "ask": "Do you like noodles?",
+    "yes": "Slurp, slurp! Me too!",
+    "no": "That's okay! Rice is yummy!"
+  }
+}

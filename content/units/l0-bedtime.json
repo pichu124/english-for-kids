@@ -1,0 +1,95 @@
+{
+  "id": "l0-bedtime",
+  "level": "L0",
+  "topic": "home",
+  "order": 12,
+  "title": "Night, Night",
+  "titleVi": "Giờ đi ngủ",
+  "icon": "🌙",
+  "color": "#7b8cde",
+  "intro": "Shh! It is time for bed.",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Moon block",
+    "style": "plain",
+    "color": "#7b8cde"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Home",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bed",
+      "sentence": "Yawn! Time for bed!"
+    },
+    {
+      "id": "moon",
+      "sentence": "Shh! Look at the moon!"
+    },
+    {
+      "id": "star",
+      "sentence": "Twinkle, twinkle! A star!",
+      "image": {
+        "emoji": "⭐"
+      }
+    },
+    {
+      "id": "teddy",
+      "sentence": "Hug, hug! Good night, teddy!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Hug your teddy!",
+      "emoji": "🧸"
+    },
+    {
+      "say": "Close your eyes!",
+      "emoji": "😴"
+    },
+    {
+      "say": "Say good night!",
+      "emoji": "🌙"
+    }
+  ],
+  "chant": {
+    "title": "Good Night",
+    "lines": [
+      {
+        "text": "Good night, moon, and good night, star!",
+        "emoji": "🌙"
+      },
+      {
+        "text": "Good night, bus, and good night, car!",
+        "emoji": "🚗"
+      },
+      {
+        "text": "Good night, teddy, good night, bed!",
+        "emoji": "🧸"
+      },
+      {
+        "text": "Close your eyes and rest your head!",
+        "emoji": "😴"
+      }
+    ],
+    "tune": "twinkle"
+  },
+  "parentTip": {
+    "vi": "Trước khi ngủ, cùng con chúc ngủ ngon từng món đồ trong phòng.",
+    "say": "Good night, teddy!"
+  },
+  "chat": {
+    "ask": "Do you have a teddy?",
+    "yes": "Give teddy a big hug!",
+    "no": "That's okay! You can hug Mum!"
+  }
+}

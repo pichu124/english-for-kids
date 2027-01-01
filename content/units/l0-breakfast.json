@@ -1,0 +1,92 @@
+{
+  "id": "l0-breakfast",
+  "level": "L0",
+  "topic": "food",
+  "order": 19,
+  "title": "Good Morning, Egg!",
+  "titleVi": "Bữa sáng",
+  "icon": "🍳",
+  "color": "#ffd6a5",
+  "intro": "Good morning! I'm hungry!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Toast block",
+    "style": "cake",
+    "color": "#ffd6a5"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "Food",
+    "monHoc": "Personal, Social and Emotional Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "egg",
+      "sentence": "Crack, crack! An egg!"
+    },
+    {
+      "id": "bread",
+      "sentence": "Warm and soft! Yummy bread!"
+    },
+    {
+      "id": "rice",
+      "sentence": "Scoop, scoop! Yummy rice!"
+    },
+    {
+      "id": "juice",
+      "sentence": "Slurp, slurp! Cold juice!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Crack the egg!",
+      "emoji": "🥚"
+    },
+    {
+      "say": "Eat the rice!",
+      "emoji": "🍚"
+    },
+    {
+      "say": "Drink the juice!",
+      "emoji": "🧃"
+    }
+  ],
+  "chant": {
+    "title": "Breakfast Song",
+    "lines": [
+      {
+        "text": "Crack, crack, crack the egg!",
+        "emoji": "🥚"
+      },
+      {
+        "text": "Eat it, yum, yum, yum!",
+        "emoji": "😋"
+      },
+      {
+        "text": "Bread and rice and juice for me!",
+        "emoji": "🧃"
+      },
+      {
+        "text": "In my little tum!",
+        "emoji": "🍚"
+      }
+    ],
+    "tune": "row"
+  },
+  "parentTip": {
+    "vi": "Bữa sáng, chỉ từng món và hỏi con muốn gì. Con chỉ tay cũng là trả lời.",
+    "say": "Do you want an egg?"
+  },
+  "chat": {
+    "ask": "Do you like eggs?",
+    "yes": "Yum, yum! Me too!",
+    "no": "That's okay! Do you like rice?"
+  }
+}

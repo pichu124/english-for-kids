@@ -1,0 +1,96 @@
+{
+  "id": "l1-numbers2",
+  "level": "L1",
+  "topic": "numbers",
+  "order": 14,
+  "title": "Six to Ten",
+  "titleVi": "Từ sáu đến mười",
+  "icon": "🔟",
+  "color": "#ffe066",
+  "intro": "Can you count to ten? Let's go!",
+  "playPrompt": "Where is number {word}?",
+  "block": {
+    "name": "Counting block",
+    "style": "gold",
+    "color": "#ffe066"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Numbers",
+    "monHoc": "Mathematics"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "six",
+      "sentence": "Six! I can count to six."
+    },
+    {
+      "id": "seven",
+      "sentence": "Seven! I can see seven stars."
+    },
+    {
+      "id": "eight",
+      "sentence": "Eight! An octopus has eight arms."
+    },
+    {
+      "id": "nine",
+      "sentence": "Nine! Nearly ten, number nine!"
+    },
+    {
+      "id": "ten",
+      "sentence": "Ten! I have ten fingers."
+    }
+  ],
+  "actions": [
+    {
+      "say": "Clap six times!",
+      "emoji": "👏"
+    },
+    {
+      "say": "Show me ten fingers!",
+      "emoji": "🙌"
+    },
+    {
+      "say": "Jump seven times!",
+      "emoji": "🦘"
+    }
+  ],
+  "chant": {
+    "title": "Count to Ten",
+    "lines": [
+      {
+        "text": "Six, seven, eight, clap, clap, clap!",
+        "emoji": "👏"
+      },
+      {
+        "text": "Nine and ten, tap, tap, tap!",
+        "emoji": "🔟"
+      },
+      {
+        "text": "Count them all and count again!",
+        "emoji": "🔢"
+      },
+      {
+        "text": "I can count from one to ten!",
+        "emoji": "⭐"
+      }
+    ],
+    "tune": "mary"
+  },
+  "parentTip": {
+    "vi": "Đếm ngón tay, đếm bậc thang lên đến mười. Đếm sai thì đếm lại cùng con.",
+    "say": "How many fingers?"
+  },
+  "chat": {
+    "ask": "Can you count to ten?",
+    "yes": "Hooray! You are a counting star!",
+    "no": "That's okay! We can count together!"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "l1-go",
+  "level": "L1",
+  "topic": "transport",
+  "order": 19,
+  "title": "Beep, Beep, Go!",
+  "titleVi": "Xe cộ, tàu thuyền",
+  "icon": "🚂",
+  "color": "#4895ef",
+  "intro": "Beep, beep! Let's go!",
+  "playPrompt": "Where's the {word}?",
+  "block": {
+    "name": "Wheel block",
+    "style": "stone",
+    "color": "#4895ef"
+  },
+  "casa": {
+    "luaTuoi": "4-5",
+    "chuDe": "Transport",
+    "monHoc": "Understanding the World"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "bus",
+      "sentence": "This is a bus. Beep, beep!"
+    },
+    {
+      "id": "train",
+      "sentence": "This is a train. Choo, choo!"
+    },
+    {
+      "id": "truck",
+      "sentence": "This is a truck. It is big!"
+    },
+    {
+      "id": "boat",
+      "sentence": "This is a boat. Row, row!"
+    },
+    {
+      "id": "helicopter",
+      "sentence": "This is a helicopter. Up, up!"
+    },
+    {
+      "id": "motorbike",
+      "sentence": "This is a motorbike. Vroom!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Drive the bus!",
+      "emoji": "🚌"
+    },
+    {
+      "say": "Row the boat!",
+      "emoji": "🛶"
+    },
+    {
+      "say": "Fly the helicopter!",
+      "emoji": "🚁"
+    }
+  ],
+  "chant": {
+    "title": "Go, Go, Go!",
+    "lines": [
+      {
+        "text": "The big red bus goes beep, beep, beep, beep, beep!",
+        "emoji": "🚌"
+      },
+      {
+        "text": "The train goes choo, choo, choo!",
+        "emoji": "🚂"
+      },
+      {
+        "text": "The motorbike goes vroom, vroom, vroom, vroom, vroom!",
+        "emoji": "🏍️"
+      },
+      {
+        "text": "And we go too, too, too!",
+        "emoji": "🙋"
+      }
+    ],
+    "tune": "oldmac"
+  },
+  "parentTip": {
+    "vi": "Trên đường đi học, cùng con đếm xe buýt, xe máy.",
+    "say": "Can you see a bus?"
+  },
+  "chat": {
+    "ask": "Do you like trains?",
+    "yes": "Choo, choo! Me too!",
+    "no": "That's okay! Boats are fun!"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "l0-move",
+  "level": "L0",
+  "topic": "actions",
+  "order": 16,
+  "title": "Jump and Dance",
+  "titleVi": "Nhảy và múa",
+  "icon": "💃",
+  "color": "#ffadad",
+  "intro": "Stand up! Let's move!",
+  "playPrompt": "Show me: {word}!",
+  "block": {
+    "name": "Jump block",
+    "style": "rainbow",
+    "color": "#ffadad"
+  },
+  "casa": {
+    "luaTuoi": "3-4",
+    "chuDe": "My Body",
+    "monHoc": "Physical Development"
+  },
+  "steps": [
+    "listen",
+    "do-it",
+    "say",
+    "tap-picture",
+    "chant"
+  ],
+  "words": [
+    {
+      "id": "jump",
+      "sentence": "Up, up! Jump, jump, jump!"
+    },
+    {
+      "id": "run",
+      "sentence": "Fast, fast! Run, run, run!"
+    },
+    {
+      "id": "dance",
+      "sentence": "Shake, shake! Dance, dance, dance!"
+    },
+    {
+      "id": "sleep",
+      "sentence": "Shh, shh! Sleep, sleep, sleep!"
+    }
+  ],
+  "actions": [
+    {
+      "say": "Jump up!",
+      "emoji": "🦘"
+    },
+    {
+      "say": "Run, run, run!",
+      "emoji": "🏃"
+    },
+    {
+      "say": "Dance with me!",
+      "emoji": "💃"
+    }
+  ],
+  "chant": {
+    "title": "Move, Move!",
+    "lines": [
+      {
+        "text": "Run, run, run, run! Run, run, run, run!",
+        "emoji": "🏃"
+      },
+      {
+        "text": "Jump, jump, jump! Jump, jump, jump!",
+        "emoji": "🦘"
+      },
+      {
+        "text": "Dance with me now! Dance with me now!",
+        "emoji": "💃"
+      },
+      {
+        "text": "Go to sleep! Go to sleep!",
+        "emoji": "😴"
+      }
+    ],
+    "tune": "frere"
+  },
+  "parentTip": {
+    "vi": "Bố mẹ hô \"Jump!\", \"Run!\", \"Sleep!\" thật nhanh, con làm theo. Rồi để con hô cho bố mẹ làm.",
+    "say": "Jump, jump, jump!"
+  },
+  "chat": {
+    "ask": "Can you jump?",
+    "yes": "Jump, jump! Very high!",
+    "no": "That's okay! We can dance!"
+  }
+}
