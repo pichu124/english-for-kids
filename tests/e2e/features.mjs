@@ -33,7 +33,7 @@ const home = async () => {
 
 // ---------- A2: Word Book ----------
 await home();
-for (const d of ['My Words', 'My World', 'Bix', 'Garden']) if (await page.locator(`.dock-btn[aria-label="${d}"]`).count()) fail(`nothing inside yet: no ${d} door for a new child`);
+for (const d of ['My Words', 'My World', 'Garden']) if (await page.locator(`.dock-btn[aria-label="${d}"]`).count()) fail(`nothing inside yet: no ${d} door for a new child`);
 step('a new child sees no empty doors (My Words, My World, Bix, Garden come with the first lesson)');
 
 // Play the Animals unit: tap game picks right first time → stickers.
@@ -75,8 +75,8 @@ step(`after a lesson: ${got} stickers in the book, tap says the word`);
 // ---------- A3: Bix's wardrobe ----------
 // One lesson done above → the cap is unlocked; the dock shows NEW.
 await home();
-if (!(await page.locator('.dock-btn[aria-label="Bix"].is-new').count())) fail('dock should flag new clothes after the first lesson');
-await page.locator('.dock-btn[aria-label="Bix"]').click({ force: true });
+if (!(await page.locator('button.home-bix.is-new').count())) fail('Bix should flag new clothes after the first lesson');
+await page.locator('button.home-bix').click({ force: true });
 await page.waitForSelector('.wardrobe');
 if (await page.locator('.ward-item[data-item="crown"]:not(.is-locked)').count()) fail('crown needs 12 lessons');
 await page.locator('.ward-item[data-item="cap"]').click({ force: true });
@@ -86,7 +86,7 @@ if (s.outfit?.hat !== 'cap') fail('wearing the cap should be saved');
 if (shots) await page.screenshot({ path: `${shots}/wardrobe.png` });
 await home();
 if (!(await page.locator('.home-bix .bix.has-hat').count())) fail('Bix on the home screen should wear the cap');
-if (await page.locator('.dock-btn[aria-label="Bix"].is-new').count()) fail('NEW should go once the wardrobe was opened');
+if (await page.locator('button.home-bix.is-new').count()) fail('NEW should go once the wardrobe was opened');
 step('wardrobe: cap unlocked by 1 lesson, Bix wears it everywhere, crown still locked');
 
 // ---------- A4: Garden ----------

@@ -25,6 +25,12 @@ async function open(level, vp = { width: 1280, height: 800 }) {
   await page.waitForSelector('.games-list');
   return page;
 }
+/** Maths, Sort it! and What time? are on the shelves of the Brain Lab. */
+const openLab = async (page, act) => {
+  await page.locator('.btn-home').first().click({ force: true });
+  await page.locator('.dock-btn[aria-label="Brain Lab"]').click({ force: true });
+  await page.locator(`.lb-card[data-act="${act}"]`).click({ force: true });
+};
 const spoken = (page) => page.evaluate(() => window.__spoken.join(' | '));
 
 // which games each level gets
@@ -35,7 +41,7 @@ const spoken = (page) => page.evaluate(() => window.__spoken.join(' | '));
   const p1 = await open('L1');
   if (!(await p1.locator('[data-game="pairs"]').count()) || (await p1.locator('[data-game="tower"], [data-game="clock"]').count())) fail('4–5: only Which one?');
   await p1.close();
-  step('the new games appear by level (Which one? from 4–5, What time? and Tower from Starters)');
+  step('the new games appear by level (Which one? from 4–5, Tower from Starters)');
 }
 
 // Bix's Tower
@@ -67,7 +73,7 @@ const spoken = (page) => page.evaluate(() => window.__spoken.join(' | '));
 // What time is it? — o'clock for Starters, quarter past/to for Flyers
 for (const level of ['L2', 'L4']) {
   const page = await open(level);
-  await page.locator('[data-game="clock"]').click({ force: true });
+  await openLab(page, 'clock');
   const seen = [];
   for (let r = 0; r < 6; r++) {
     await page.waitForSelector('.ck-round');

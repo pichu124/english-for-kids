@@ -26,6 +26,7 @@ export const VIETNAMESE = /[ăâđêôơưĩũãõìòùỳạ-ỹ]/i;
 // A value is followed into the variables it uses (`say(line)` → `const line = …`, `${again}` → `again = …`).
 const SINKS = [
   [/\b(?:say|talk)\(/g, 0], // say(…), bix.talk(…), ui.talk(…)
+  [/\bnudge\(/g, 1], // nudge(p, 'Touch the arrows!') — lab.ts
   [/\bfinish\(/g, 4], // finish(ctx, host, bix, game, 'Super sorting! Play again?') — games2.ts
   [/\bprompt:\s*/g, -1], // micTurn(…, { prompt: 'Your turn! Tap and read.' }) — mic.ts
 ];
@@ -375,6 +376,12 @@ async function generate(src) {
   // "13 or 30?": the wrong buttons can be 21 or a ten up to 90
   for (const n of [21, 30, 40, 50, 60, 70, 80, 90]) add(`That's ${num(n)}. ${cap(num(n))}!`);
   for (let n = 1; n <= 20; n++) add(`${Array.from({ length: n }, (_, i) => cap(num(i + 1))).join(', ')}.`);
+  // Brain Lab (src/lib/lab.ts): every round, the child's sentences, the experiments
+  for (const l of (await import('/src/lib/lab.ts')).labLines()) add(l);
+  for (const d of ['up', 'down', 'left', 'right']) add(`Go ${d}!`);
+  for (let n = 1; n <= 50; n++) add(`${cap(num(n))}!`);
+  for (let n = 2; n <= 6; n++) add(`${num(n)} times!`);
+  for (const x of (await import('/src/lib/experiments.ts')).EXPERIMENTS) add([x.ask, ...x.steps.map((s) => s[1])].join(' '));
   // sorting
   for (const a of G3.CATS) {
     add(`${a.name}! The others are ${a.many}.`);

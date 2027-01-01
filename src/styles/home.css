@@ -85,3 +85,9 @@
   .home .island-star { right: 10%; }
   .home .island-pen { right: 8%; }
 }
+
+/* Bix's clothes: touch Bix */
+button.home-bix { min-width: 64px; position: relative; font: inherit; padding: 0; background: none; border: 0; text-align: left; }
+.home-bix-tag { position: absolute; right: -6px; bottom: 4px; width: 48px; height: 48px; display: grid; place-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 50%; font-size: 26px; line-height: 1; }
+.home-bix.is-new .home-bix-tag { background: #ffca3a; animation: pulse 1.2s ease-in-out infinite; }
+@media (orientation: landscape) and (max-height: 500px) { .home-bix-tag { width: 34px; height: 34px; font-size: 18px; border-width: 2px; } }

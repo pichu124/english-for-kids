@@ -62,6 +62,8 @@ export type DayLog = {
   sheetUnits?: string[];
   /** Other activities finished (stories, games, chats, Tell Bix!…): they make a day of learning too. */
   acts?: number;
+  /** Brain Lab activities finished (also counted in acts). */
+  lab?: number;
   /** Hello! (first step of Today): the weather and the feeling the child picked. */
   circle?: { weather?: string; feel?: string };
 };
@@ -122,6 +124,10 @@ export type State = {
   gameLast?: Record<string, string>;
   talkLast?: Record<string, string>;
   lastFree?: 'story' | 'game';
+  /** The next free slot of Today is a Brain Lab activity (every other time). */
+  labTurn?: boolean;
+  /** Brain Lab: rounds right at the first try / rounds played lately, by activity (for the parents). */
+  lab?: Record<string, { right: number; asked: number }>;
   /** The picture of the last speaking practice (never the same one twice in a row). */
   lastScene?: string;
   storiesRead?: Record<string, number>;
@@ -358,7 +364,7 @@ export function sanitizeState(raw: unknown): State {
   // day logs: every counter a number (a damaged file must not print "NaN minutes")
   for (const d of Object.values(s.days) as unknown as Record<string, unknown>[]) {
     for (const k of ['seconds', 'lessons', 'auto', 'parent', 'miss', 'noVoice'] as const) d[k] = num(d[k]);
-    for (const k of ['sounds', 'read', 'talk', 'duo', 'sheets', 'letters'] as const) if (d[k] !== undefined) d[k] = num(d[k]);
+    for (const k of ['sounds', 'read', 'talk', 'duo', 'sheets', 'letters', 'lab', 'acts'] as const) if (d[k] !== undefined) d[k] = num(d[k]);
     if (d.circle !== undefined) d.circle = isObj(d.circle) ? { weather: typeof d.circle.weather === 'string' ? d.circle.weather : undefined, feel: typeof d.circle.feel === 'string' ? d.circle.feel : undefined } : undefined;
     if (d.sheetUnits !== undefined) d.sheetUnits = Array.isArray(d.sheetUnits) ? d.sheetUnits.filter((x: unknown) => typeof x === 'string') : undefined;
   }
@@ -381,6 +387,8 @@ export function sanitizeState(raw: unknown): State {
   keep('storyLast', isObj);
   for (const k of ['gameLast', 'talkLast'] as const) if (isObj(p[k])) s[k] = entries<string>(p[k], (d) => typeof d === 'string');
   keep('lastFree', (x) => x === 'story' || x === 'game');
+  keep('labTurn', (x) => typeof x === 'boolean');
+  if (isObj(p.lab)) s.lab = entries<{ right: number; asked: number }>(p.lab, (x) => isObj(x) && typeof x.right === 'number' && typeof x.asked === 'number' && x.right >= 0 && x.asked >= x.right);
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');
   keep('levelHintHidden', (x) => typeof x === 'string');

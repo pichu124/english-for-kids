@@ -1,6 +1,6 @@
 import { Bix } from '../art/bix';
 import { describeKid, kidSVG, makeKids, PAINTS, type Kid } from '../art/kids';
-import { LEVELS, type Word } from '../content';
+import { type Word } from '../content';
 import { fromHTML, h, reducedMotion, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { countActivity, countGame, practicePool } from '../lib/progress';
@@ -16,7 +16,7 @@ import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
 import { duoScreen } from './duo';
 import { clockGame, pairsGame, tower, towerWords } from './games2';
-import { grammarGame, mathsGame, sortGame, sortPool } from './games3';
+import { grammarGame, mathsGame, sortGame } from './games3';
 import { songsScreen } from './songs';
 import { tellGame } from './tell';
 
@@ -58,14 +58,12 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
       h('span', { class: `game-pick-icon ${graphemes(icon) > 1 ? 'is-two' : ''}`, 'aria-hidden': 'true' }, icon),
       h('span', {}, label),
     );
-  // newer games, by level: Which one? (from 4–5 years), What time is it? and Bix's Tower (from Starters)
+  // newer games, by level: Which one? (from 4–5 years), Bix's Tower (from Starters).
+  // Maths, Sort it! and What time? are in the Brain Lab (lab.ts)
   const lvl = currentLevel().id;
   const extraGames = () => [
     lvl !== 'L0' ? card('pairs', '👂', 'Which one?') : null,
-    ['L2', 'L3', 'L4'].includes(lvl) ? card('clock', '🕐', 'What time?') : null,
     ['L2', 'L3', 'L4'].includes(lvl) && towerWords(lvl).length >= 4 ? card('tower', '🧱', "Bix's Tower") : null,
-    card('maths', '🔢', 'Maths'),
-    sortPool(LEVELS.findIndex((l) => l.id === lvl)).size >= 2 ? card('sort', '🧺', 'Sort it!') : null,
     ['L2', 'L3', 'L4'].includes(lvl) ? card('grammar', '🧩', 'Grammar') : null,
     lvl !== 'L4' ? card('tell', '🤖', 'Tell Bix!') : null,
     card('songs', '🎵', 'Songs'),

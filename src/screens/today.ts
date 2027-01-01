@@ -12,6 +12,7 @@ import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
 import { confetti, homeButton } from './widgets';
 import { sayNumber } from '../lib/numbers';
+import { actById } from '../lib/lab';
 import { lastLesson } from '../lib/memory';
 import { missionLine, missionOf, tonightCard } from './tonight';
 
@@ -37,6 +38,7 @@ function label(st: TodayStep): { icon: string; text: string; say: string } {
   }
   const [kind, id] = (st.id ?? '').split(':');
   if (kind === 'story') return { icon: '📚', text: storyById(id)?.title ?? 'Story', say: 'read a story' };
+  if (kind === 'lab' || actById(id ?? '')?.game) return { icon: '🧠', text: actById(id)?.title ?? 'Brain Lab', say: 'play in my Brain Lab' };
   if (kind === 'game') return { icon: '🎮', text: GAME_NAME[id] ?? 'Game', say: 'play a game' };
   return { icon: '🎲', text: 'Story or game', say: 'play' };
 }
@@ -91,6 +93,7 @@ export function todayScreen(ctx: Ctx): HTMLElement {
     update((s) => (s.today!.steps[i].id = fun));
     const [kind, id] = fun.split(':');
     if (kind === 'story') return ctx.go('story', { story: id });
+    if (kind === 'lab') return ctx.go('lab', { act: id });
     return ctx.go('games', { game: id });
   };
 

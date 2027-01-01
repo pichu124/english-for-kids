@@ -3,6 +3,7 @@ import { inSeason, seasonalUnits, storiesOfLevel, topicById, topics, topicsOfLev
 import { moveFor } from '../src/art/moves';
 import { buildReview, dueForGame, dueWords, INTERVALS, nameable, recordGame, recordReview } from '../src/lib/review';
 import { getState, update } from '../src/lib/storage';
+import { ACTS, playedAs } from '../src/lib/lab';
 import { resolveFun, speakingStep, storyToReread, suggestedTopic } from '../src/lib/today';
 import missions from '../content/missions.json';
 import talk from '../content/talk.json';
@@ -94,6 +95,21 @@ describe('Today', () => {
       s.storiesRead = { [st.id]: 3 };
     });
     expect(resolveFun(plan)).toMatch(/^game:/); // three times is enough
+  });
+  it('every other free slot is the Brain Lab, a new strand each time', () => {
+    update((s) => {
+      s.labTurn = true;
+      s.gameLast = {};
+    });
+    const strand = (id: string) => ACTS.find((a) => `lab:${a.id}` === id || `game:${a.id}` === id)!;
+    const got = ['2026-10-01', '2026-10-02', '2026-10-03'].map((d) => {
+      const a = strand(resolveFun(plan));
+      update((s) => void (s.gameLast![playedAs(a)] = d));
+      return a.strand;
+    });
+    expect(new Set(got)).toEqual(new Set(['think', 'maths', 'science'])); // never the ones that need a grown-up
+    update((s) => void (s.labTurn = false));
+    expect(ACTS.some((a) => resolveFun(plan) === `lab:${a.id}`)).toBe(false);
   });
   it('speaking practice on Tuesday and Friday only; Tell Bix! on Sunday', () => {
     update((s) => void (s.settings.level = 'L3'));

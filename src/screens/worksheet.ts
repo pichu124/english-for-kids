@@ -5,6 +5,7 @@ import { dayLog, update } from '../lib/storage';
 import { buildWorksheet, type Section } from '../lib/worksheet';
 import type { Ctx } from '../router';
 import { wordPicture } from './lesson/shared';
+import { labSheet } from './labsheet';
 import { bingoCards, wordCards } from './printcards';
 
 const ABC = 'ABCDEFGHIJ';
@@ -172,6 +173,7 @@ function keyBody(s: Section, topic: Topic): HTMLElement | null {
 export function worksheetScreen(ctx: Ctx): HTMLElement {
   const topic = topicById(ctx.params.unit ?? '');
   const back = () => ctx.go('parent', { back: 'worksheet' });
+  if (ctx.params.kind === 'lab') return labSheet(ctx.params.level ?? '', back);
   if (!topic) {
     queueMicrotask(back);
     return h('main');

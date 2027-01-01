@@ -17,6 +17,7 @@ import { sfx } from '../lib/sfx';
 import { limitReached, minutesToday } from '../lib/usage';
 import type { Ctx } from '../router';
 import { tipCard } from './tip';
+import { labField } from './labparent';
 import { skillsCard } from './skills';
 import { NEWER_EMOJI, bundledEmoji, emojiOk, recheckEmoji, wordEmoji } from '../lib/emoji';
 import { wordPicture } from './lesson/shared';
@@ -124,6 +125,7 @@ const JUMP: [string, string, string?][] = [
   ['p-skills', '4 kỹ năng: nghe, nói, đọc, viết', '📊 4 kỹ năng'],
   ['p-week', 'Tuần này', '📅 Tuần này'],
   ['p-level', 'Bậc học của bé', '🧭 Bậc học'],
+  ['p-lab', 'Brain Lab: toán, tư duy, khoa học', '🧠 Brain Lab'],
   ['p-sheets', 'Phiếu bài tập in', '🖨️ Phiếu in'],
   ['p-test', 'Thi thử', '🎓 Thi thử'],
   ['p-voice', 'Giọng đọc & micro', '🔊 Giọng & micro'],
@@ -157,6 +159,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     card('Tên bé', nameField(), h('p', { class: 'p-muted' }, 'Bix sẽ chào bé bằng tên này (“Hi, …!”). Nên dùng tên ngắn, không dấu để giọng đọc tiếng Anh đọc dễ nghe.')),
     card('Bậc học của bé', levelField()),
     card('Huy hiệu & giấy chứng nhận', certField()),
+    card('Brain Lab: toán, tư duy, khoa học', labField(ctx)),
     card('Phiếu bài tập in', worksheetField()),
     card('Âm, đọc to & trò chuyện', speakingField()),
     card('Thi thử', testField()),

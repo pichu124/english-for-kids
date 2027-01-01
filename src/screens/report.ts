@@ -4,6 +4,7 @@ import { getState } from '../lib/storage';
 import type { Ctx } from '../router';
 import { wordPicture } from './lesson/shared';
 import { currentLevel } from '../lib/level';
+import { labWeek } from './labparent';
 import { skillsCard } from './skills';
 
 const WD = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
@@ -57,6 +58,7 @@ export function reportScreen(ctx: Ctx): HTMLElement {
       h('h2', {}, '🔊 Âm, đọc to, tập viết & trò chuyện'),
       h('p', {}, said([[r.extra.sounds, 'học', 'nhóm âm'], [r.extra.read, 'tự đọc to', 'trang'], [r.extra.letters, 'tập viết', 'chữ'], [r.extra.talk, 'trò chuyện / luyện nói với Bix', 'lần']], 'Tuần này bé', 'Tuần này bé chưa luyện âm, đọc to, tập viết hay trò chuyện. Thử ABC → 🔊 Sounds hoặc ✏️ Write, nút 🎤 My turn trong truyện, hoặc 💬 Talk.')),
     ),
+    h('section', { class: 'rp-extra' }, h('h2', {}, '🧠 Toán, tư duy, khoa học bằng tiếng Anh'), h('p', {}, labWeek(r.extra.lab))),
     h(
       'section',
       { class: 'rp-extra' },

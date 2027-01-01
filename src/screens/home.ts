@@ -125,6 +125,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       h('span', {}, label),
     );
   const newStories = storiesOfLevel(level.id).filter((st) => storyOpen(st) && !getState().storiesRead?.[st.id]).length;
+  // Bix's clothes: touch Bix (a small T-shirt shows there is something to wear)
   const clothes = unlockedItems(lessonsDone()).length;
   const newClothes = clothes - (getState().outfitSeen ?? 0);
   // a door opens when there is something in the room: the first day shows few buttons
@@ -136,13 +137,13 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     group(
       dockBtn('📚', 'Stories', 'stories', newStories > 0),
       dockBtn('🎮', 'Games', 'games'),
+      dockBtn('🧠', 'Brain Lab', 'lab'),
       level.id !== 'L0' ? dockBtn('💬', 'Talk', 'talk') : null,
       level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,
       Object.keys(s.words).length ? dockBtn('📖', 'My Words', 'book') : null,
     ),
     group(
       totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
-      clothes ? dockBtn('👕', 'Bix', 'wardrobe', newClothes > 0) : null,
       learningDays().length ? dockBtn('🌻', 'Garden', 'garden', gardenHasNew()) : null,
     ),
   );
@@ -165,7 +166,9 @@ export function homeScreen(ctx: Ctx): HTMLElement {
   const el = h(
     'main',
     { class: `home ${todayDone ? '' : 'is-today'}` },
-    h('header', { class: 'home-top' }, h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), go, whoButton(ctx), parentButton(ctx), h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name)),
+    h('header', { class: 'home-top' }, clothes
+      ? h('button', { class: `home-bix ${newClothes > 0 ? 'is-new' : ''}`, 'aria-label': "Bix's clothes", onclick: () => (sfx.tap(), ctx.go('wardrobe')) }, bix.el, h('span', { class: 'home-bix-tag', 'aria-hidden': 'true' }, '👕'))
+      : h('div', { class: 'home-bix', onclick: () => void say(hi) }, bix.el), go, whoButton(ctx), parentButton(ctx), h('div', { class: 'home-level', 'aria-label': 'Level' }, level.name)),
     h('section', { class: `map map-n${Math.min(topics.length, 6)} ${islands.length >= 8 ? 'map-many' : ''}`, 'aria-label': 'Topics', style: `--n:${islands.length}` }, h('div', { class: 'map-path', 'aria-hidden': 'true' }), islands),
     dock,
   );

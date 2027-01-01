@@ -62,8 +62,8 @@ step('British/American voice: Bix speaks en-GB after choosing "Anh-Anh" (and say
 // the new games count in the four skills
 const listen = await page.locator('.sk-item[data-skill="listen"]').textContent();
 const write = await page.locator('.sk-item[data-skill="write"]').textContent();
-if (!/Which one\? 2 lượt, What time\? 1 lượt/.test(listen) || !/Bix's Tower: 3 lượt/.test(write)) fail('games in the skills: ' + listen + ' | ' + write);
-step('Which one? and What time? count for listening, Bix\'s Tower for writing');
+if (!/Which one\? 2 lượtBrain Lab \([^)]*\): 1 lượt/.test(listen) || !/Bix's Tower: 3 lượt/.test(write)) fail('games in the skills: ' + listen + ' | ' + write);
+step('Which one? and the Brain Lab (What time?) count for listening, Bix\'s Tower for writing');
 if (errors.length) fail('page errors: ' + errors.join(' | '));
 await browser.close();
 console.log('extras e2e ok');

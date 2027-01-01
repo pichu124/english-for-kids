@@ -6,6 +6,7 @@
 import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
 import { hasPart2, LEVELS, levelById, seasonalUnits, storiesOfLevel, topicsOfLevel, type Topic } from '../content';
+import { actsFor, isLabGame, playedAs } from './lab';
 import { currentLevel } from './level';
 import { buildReview } from './review';
 import { getState, today, update } from './storage';
@@ -89,6 +90,14 @@ export function storyToReread(): string | undefined {
 /** A story the child can read now and has not read yet (the lesson's own story first), else a game. */
 export function resolveFun(p: TodayPlan): string {
   const s = getState();
+  // every other time: maths, thinking or science in the Brain Lab, a different strand from last time
+  if (s.labTurn) {
+    const at = (a: { id: string; game?: boolean }) => s.gameLast?.[playedAs(a as never)] ?? '';
+    const acts = actsFor(Math.max(0, LEVELS.findIndex((l) => l.id === currentLevel().id))).filter((a) => a.strand !== 'home'); // those need a grown-up
+    const seen = (strand: string) => acts.filter((a) => a.strand === strand).reduce((m, a) => (at(a) > m ? at(a) : m), '');
+    const next = acts.reduce((a, b) => ((seen(b.strand) < seen(a.strand) || (b.strand === a.strand && at(b) < at(a))) ? b : a));
+    return next.game ? `game:${next.id}` : `lab:${next.id}`;
+  }
   const lesson = p.steps.find((x) => x.kind === 'lesson')?.id;
   const open = storiesOfLevel(currentLevel().id).filter((st) => (s.topics[st.unit]?.completed ?? 0) > 0 && !s.storiesRead?.[st.id]);
   const story = open.find((st) => st.unit === lesson) ?? open[0];
@@ -101,11 +110,10 @@ export function resolveFun(p: TodayPlan): string {
   const games = ['game:memory', 'game:balloons', 'game:colour'];
   if (lv === 'L0') games.push('game:tell');
   if (lv !== 'L0') games.push('game:pairs'); // words that sound alike (ship / sheep)
-  if (!['L0', 'L1'].includes(lv)) games.push('game:who', 'game:clock');
+  if (!['L0', 'L1'].includes(lv)) games.push('game:who');
   // the spelling game only once the child has done some Read & Write (not on day 1)
   if (!['L0', 'L1'].includes(lv) && (lv !== 'L2' || Object.values(s.topics).some((t) => (t.readDone ?? 0) > 0))) games.push('game:tower');
   if (lv === 'L4') games.push('game:riddle'); // Flyers words have definitions
-  games.push('game:maths', 'game:sort');
   if (!['L0', 'L1'].includes(lv)) games.push('game:grammar');
   // the one not played for longest (never played first), so the days are not all the same
   const last = (g: string) => s.gameLast?.[g.slice(5)] ?? '';
@@ -127,7 +135,11 @@ export function completeTodayStep(): void {
     if (s.today?.day !== today() || !s.today.steps[i]) return;
     const st = s.today.steps[i];
     st.done = true;
-    if (st.kind === 'fun' && st.id) s.lastFree = st.id.startsWith('story:') ? 'story' : 'game';
+    if (st.kind === 'fun' && st.id) {
+      const [kind, id] = st.id.split(':');
+      s.labTurn = kind !== 'lab' && !isLabGame(id);
+      if (s.labTurn) s.lastFree = kind === 'story' ? 'story' : 'game';
+    }
   });
   countDay();
 }

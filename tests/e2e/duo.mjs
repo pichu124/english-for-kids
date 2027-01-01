@@ -185,6 +185,7 @@ if (!process.env.DUO_VIEW) {
   step('quick tap: the unit\'s question ("Where is the …?"), early tap → "Who knows? Press the bell!", buzz → pick, a miss passes the turn, 6 rounds → Great team!');
 
   // Again restarts the same mode
+  await page.waitForTimeout(500); // the end card has finished popping in: its buttons stand still
   await page.locator('.duo-done button[aria-label="Play again"]').click({ force: true });
   await page.waitForSelector('.duo-tap .duo-pic');
   step('end: Again replays the same mode');

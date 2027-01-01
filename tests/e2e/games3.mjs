@@ -36,20 +36,26 @@ async function parentArea(page) {
   await page.click('.key-ok');
   await page.waitForSelector('.p-wrap .p-card');
 }
+/** Maths, Sort it! and What time? are on the shelves of the Brain Lab. */
+const openLab = async (page, act) => {
+  await page.locator('.btn-home').first().click({ force: true });
+  await page.locator('.dock-btn[aria-label="Brain Lab"]').click({ force: true });
+  await page.locator(`.lb-card[data-act="${act}"]`).click({ force: true });
+};
 const spoken = (page) => page.evaluate(() => window.__spoken.join(' | '));
 const lastSaid = (page) => page.evaluate(() => window.__spoken.at(-1) || '');
 
 // which games each level gets
 {
   const p0 = await open('L0');
-  if (!(await p0.locator('[data-game="maths"]').count()) || !(await p0.locator('[data-game="sort"]').count()) || (await p0.locator('[data-game="grammar"]').count())) fail('3–4: Maths and Sort it!, no Grammar');
+  if ((await p0.locator('[data-game="grammar"]').count())) fail('3–4: no Grammar');
   if (!(await p0.locator('[data-game="songs"]').count())) fail('Songs for everyone');
   await p0.close();
   const p2 = await open('L2');
   if (!(await p2.locator('[data-game="grammar"]').count())) fail('Starters: Grammar');
   await shot(p2, 'games-list');
   await p2.close();
-  step('Games: Maths, Sort it!, Songs for every level; Grammar from Starters');
+  step('Games: Songs for every level; Grammar from Starters');
 }
 
 // Grammar
@@ -88,7 +94,7 @@ for (const level of ['L2', 'L3', 'L4']) {
 // Maths
 for (const level of ['L0', 'L2', 'L3']) {
   const page = await open(level, level === 'L3' ? { vp: { width: 740, height: 360 } } : {});
-  await page.locator('[data-game="maths"]').click({ force: true });
+  await openLab(page, 'maths');
   const kinds = [];
   for (let r = 0; r < 6; r++) {
     await page.waitForSelector('.mt-round');
@@ -119,7 +125,7 @@ for (const level of ['L0', 'L2', 'L3']) {
 // Sort it!
 for (const level of ['L0', 'L2']) {
   const page = await open(level, level === 'L2' ? { vp: { width: 740, height: 360 } } : {});
-  await page.locator('[data-game="sort"]').click({ force: true });
+  await openLab(page, 'sort');
   for (let i = 0; i < 6; i++) {
     await page.waitForSelector('.so-word');
     await page.waitForTimeout(450);

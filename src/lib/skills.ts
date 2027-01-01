@@ -6,6 +6,7 @@
 import phonicsData from '../../content/phonics.json';
 import { definable, topicsOfLevel, writable, type Level, type Word } from '../content';
 import { testResults, TEST_PARTS } from './mocktest';
+import { isLabGame } from './lab';
 import { getState, wordKey } from './storage';
 
 export type SkillId = 'listen' | 'speak' | 'read' | 'write';
@@ -46,6 +47,7 @@ export function skillSummary(level: Level): Skill[] {
   };
   const days = Object.values(s.days);
   const played = (g: string) => s.gamesPlayed?.[g] ?? 0;
+  const labPlayed = Object.entries(s.gamesPlayed ?? {}).reduce((n, [g, k]) => (g === 'lab-try' || isLabGame(g) ? n + k : n), 0);
   const sum = (k: 'talk' | 'read' | 'sheets') => days.reduce((n, d) => n + (d[k] ?? 0), 0);
 
   // reading: the Read & Write parts of this level (Starters on), stories, phonics sets
@@ -71,10 +73,10 @@ export function skillSummary(level: Level): Skill[] {
       count: `${known}/${total} từ`,
       facts: [
         `Chọn đúng hình ngay lần đầu: ${known}/${total} từ của bậc${score('listening')}`,
-        ...(played('pairs') + played('clock') ? [`Trò nghe: Which one? ${played('pairs')} lượt, What time? ${played('clock')} lượt`] : []),
-        ...(played('maths') + played('sort') ? [`Maths: ${played('maths')} lượt · Sort it!: ${played('sort')} lượt`] : []),
+        ...(played('pairs') ? [`Trò nghe: Which one? ${played('pairs')} lượt`] : []),
+        ...(labPlayed ? [`Brain Lab (toán, tư duy, khoa học bằng tiếng Anh): ${labPlayed} lượt`] : []),
       ],
-      tip: 'Cho bé chơi Games (👂 Which one?, 🕐 What time?, bóng bay, Listen and Colour) và nghe truyện ở 📚 Stories.',
+      tip: 'Cho bé chơi Games (👂 Which one?, bóng bay, Listen and Colour), làm theo Bix ở 🧠 Brain Lab và nghe truyện ở 📚 Stories.',
     },
     {
       id: 'speak',

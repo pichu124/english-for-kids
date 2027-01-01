@@ -76,10 +76,11 @@ const STATE = { childName: 'Shin', settings: { dailyLimitMin: 0, rate: .8 }, top
       });
       if (m.length) report.push(`${vn} home map: ${m.length} islands cannot be reached (${m.slice(0, 3).join(', ')}…)`);
     }
-    for (const [btn, name] of [['My Words', 'book'], ['Bix', 'wardrobe'], ['Garden', 'garden'], ['Games', 'games'], ['Stories', 'stories'], ['My World', 'world'], ['Today', 'today'], ['Test', 'test'], ['ABC', 'abc']]) {
+    for (const [btn, name] of [['My Words', 'book'], ['Bix', 'wardrobe'], ['Garden', 'garden'], ['Games', 'games'], ['Stories', 'stories'], ['My World', 'world'], ['Today', 'today'], ['Test', 'test'], ['ABC', 'abc'], ['Brain Lab', 'lab']]) {
       await p.goto(base); await p.locator('.btn-play').click({ force: true }); await p.waitForSelector('.home');
-      await p.locator(btn === 'Today' ? '.home-today' : btn === 'Test' ? '.island-test' : `.dock-btn[aria-label="${btn}"]`).click({ force: true }); if (btn === 'Test') await p.waitForSelector('.test-q', { timeout: 15000 }); await check(name);
+      await p.locator(btn === 'Today' ? '.home-today' : btn === 'Bix' ? '.home-bix' : btn === 'Test' ? '.island-test' : `.dock-btn[aria-label="${btn}"]`).click({ force: true }); if (btn === 'Test') await p.waitForSelector('.test-q', { timeout: 15000 }); await check(name);
     }
+    await p.goto(base); await p.locator('.btn-play').click({ force: true }); await p.waitForSelector('.home'); await p.locator('.dock-btn[aria-label="ABC"]').click({ force: true });
     await p.locator('.abc-game-btn').click({ force: true }); await p.waitForSelector('.abc-choice'); await check('letter-game');
     try {
     await p.goto(base + '/'); await p.locator('.btn-play').click({ force: true }); await p.waitForSelector('.home');

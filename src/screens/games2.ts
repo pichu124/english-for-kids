@@ -12,6 +12,8 @@ import { pick, PRAISE, wordPicture } from './lesson/shared';
 import { confetti, homeButton } from './widgets';
 import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
+import { actById, isLabGame } from '../lib/lab';
+import { dayLog, update } from '../lib/storage';
 import { sayNumber } from '../lib/numbers';
 
 /**
@@ -24,7 +26,9 @@ import { sayNumber } from '../lib/numbers';
  */
 
 export function shell(ctx: Ctx, cls: string, title: string, body: HTMLElement, bix: Bix): HTMLElement {
-  const back = h('button', { class: 'btn btn-round btn-sun', 'aria-label': 'Games', onclick: () => (sfx.tap(), ctx.go('games')) }, '🎮');
+  // Maths, Sort it! and What time? are on the shelves of the Brain Lab
+  const lab = !!actById(ctx.params.game ?? '')?.game;
+  const back = h('button', { class: 'btn btn-round btn-sun', 'aria-label': lab ? 'Brain Lab' : 'Games', onclick: () => (sfx.tap(), ctx.go(lab ? 'lab' : 'games')) }, lab ? '🧠' : '🎮');
   return h(
     'main',
     { class: `game ${cls}` },
@@ -37,6 +41,7 @@ export function finish(ctx: Ctx, host: HTMLElement, bix: Bix, game: string, line
   host.classList.add('is-finished');
   countActivity();
   countGame(game);
+  if (isLabGame(game)) update(() => (dayLog().lab = (dayLog().lab ?? 0) + 1));
   sfx.reward();
   confetti(document.body, 40);
   bix.setMood('happy');
