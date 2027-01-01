@@ -72,7 +72,7 @@
   .home .map.map-many .island { margin-top: 0; }
   .home-dock { gap: 14px; padding-left: 8px; padding-right: 8px; }
   .dock-group { gap: 6px; }
-  .home .dock-btn { width: clamp(64px, 10.6vw, 110px); }
+  .home .dock-btn { width: clamp(64px, 9.2vw, 110px); }
 }
 /* the smallest phones: lower islands, so a two-line name still ends above the grass */
 @media (orientation: landscape) and (max-height: 360px) {

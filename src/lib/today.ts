@@ -86,11 +86,13 @@ export function todayPlan(): TodayPlan {
 /**
  * A speaking/reading moment for the day: the next phonics set for young readers (until all
  * sets are done), otherwise a chat with Bix not yet done, or the level's speaking practice.
- * Returns 'phonics:p2', 'chat:food', 'tell' or 'practice'; nothing for pre-readers (level 0).
+ * Returns 'phonics:p2', 'chat:food', 'tell', 'teach' or 'practice'; nothing for pre-readers (level 0).
  */
 export function speakingStep(levelId: string): string | undefined {
   const level = levelById(levelId);
   if (!level || levelId === 'L0') return undefined;
+  // Thursday: the child teaches Bix the words of these weeks
+  if (new Date().getDay() === 4) return 'teach';
   const s = getState();
   const idx = LEVELS.findIndex((l) => l.id === levelId);
   // Sunday: "Tell Bix!" — the child gives the commands and Bix does them
@@ -143,8 +145,8 @@ export function resolveFun(p: TodayPlan): string {
   const back = s.lastFree === 'story' ? undefined : storyToReread();
   if (back) return `story:${back}`;
   const lv = currentLevel().id;
-  const games = ['game:memory', 'game:balloons', 'game:colour'];
-  if (lv === 'L0') games.push('game:tell');
+  const games = ['game:magic', 'game:quest', 'game:memory', 'game:balloons', 'game:colour'];
+  if (lv === 'L0') games.push('game:tell', 'game:teach');
   if (lv !== 'L0') games.push('game:pairs'); // words that sound alike (ship / sheep)
   if (!['L0', 'L1'].includes(lv)) games.push('game:who');
   // the spelling game only once the child has done some Read & Write (not on day 1)

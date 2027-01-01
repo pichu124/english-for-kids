@@ -16,7 +16,7 @@ import { actById } from '../lib/lab';
 import { lastLesson } from '../lib/memory';
 import { missionLine, missionOf, tonightCard } from './tonight';
 
-const GAME_NAME: Record<string, string> = { memory: 'Memory', balloons: 'Balloons', colour: 'Colour', who: 'Who Is Who?', riddle: 'Riddles', pairs: 'Which one?', clock: 'What time?', tower: "Bix's Tower", maths: 'Maths', sort: 'Sort it!', grammar: 'Grammar', tell: 'Tell Bix!' };
+const GAME_NAME: Record<string, string> = { memory: 'Memory', balloons: 'Balloons', colour: 'Colour', who: 'Who Is Who?', riddle: 'Riddles', pairs: 'Which one?', clock: 'What time?', tower: "Bix's Tower", maths: 'Maths', sort: 'Sort it!', grammar: 'Grammar', tell: 'Tell Bix!', magic: 'Magic Words', teach: 'Teach Bix', quest: 'Adventures' };
 
 function label(st: TodayStep): { icon: string; text: string; say: string } {
   if (st.kind === 'hello') return { icon: '👋', text: 'Hello!', say: 'say hello' };
@@ -36,6 +36,7 @@ function label(st: TodayStep): { icon: string; text: string; say: string } {
       return { icon: c?.icon ?? '💬', text: c?.title ?? 'Talk', say: 'talk with me' };
     }
     if (k === 'tell') return { icon: '🤖', text: 'Tell Bix!', say: 'play a game' };
+    if (k === 'teach') return { icon: '🎓', text: 'Teach Bix', say: 'teach me some words' };
     return { icon: '🎓', text: 'Speaking practice', say: 'practise speaking' };
   }
   if (st.kind === 'grow') return { icon: '🌱', text: 'Grow it!', say: 'make a sentence grow' };
@@ -89,6 +90,7 @@ export function todayScreen(ctx: Ctx): HTMLElement {
     if (st.kind === 'talk') {
       const [k, id] = (st.id ?? '').split(':');
       if (k === 'phonics') return ctx.go('phonics', { set: id });
+      if (k === 'teach') return ctx.go('games', { game: 'teach' });
       if (k === 'tell') return ctx.go('games', { game: 'tell' });
       return ctx.go('talk', k === 'chat' ? { chat: id } : { mode: 'practice' });
     }

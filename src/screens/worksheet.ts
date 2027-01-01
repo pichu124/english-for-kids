@@ -8,7 +8,7 @@ import { wordPicture } from './lesson/shared';
 import { labSheet } from './labsheet';
 import { buildMine, myStory } from '../lib/mystory';
 import { currentLevel } from '../lib/level';
-import { bingoCards, storyBook, wordCards } from './printcards';
+import { bingoCards, storyBook, wordCards, magicCards } from './printcards';
 
 const ABC = 'ABCDEFGHIJ';
 const vn = (iso: string) => {
@@ -183,6 +183,7 @@ export function worksheetScreen(ctx: Ctx): HTMLElement {
     return h('main');
   }
   if (ctx.params.kind === 'cards') return wordCards(topic, back);
+  if (ctx.params.kind === 'magic') return magicCards(topic, back);
   if (ctx.params.kind === 'bingo') return bingoCards(topic, back);
   const ws = buildWorksheet(topic);
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('happy');

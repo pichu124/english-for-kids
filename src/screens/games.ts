@@ -18,6 +18,10 @@ import { duoScreen } from './duo';
 import { clockGame, pairsGame, tower, towerWords } from './games2';
 import { grammarGame, mathsGame, sortGame } from './games3';
 import { growGame } from './grow';
+import { cardsGame } from './cards';
+import { magicWords } from './magic';
+import { questGame } from './quest';
+import { teachGame } from './teach';
 import { songsScreen } from './songs';
 import { tellGame } from './tell';
 
@@ -50,6 +54,10 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
   if (game === 'sort') return sortGame(ctx);
   if (game === 'tell') return tellGame(ctx);
   if (game === 'grow') return growGame(ctx);
+  if (game === 'magic') return magicWords(ctx);
+  if (game === 'teach') return teachGame(ctx);
+  if (game === 'quest') return questGame(ctx);
+  if (game === 'cards') return cardsGame(ctx);
   if (game === 'songs') return songsScreen(ctx);
 
   const bix = new Bix({ size: 'md' }).setMood('hello');

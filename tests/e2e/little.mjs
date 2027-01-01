@@ -70,7 +70,7 @@ const first = (async () => {
   if (today.width < 300 || today.height < 100) fail('Today is the very big button: ' + JSON.stringify(today));
   step('first day at 3–4 years: a very big Today, one door, two islands');
   const shown = await open('L0', { state: { topics: { 'l0-animals': { completed: 3, lastDone: iso(-9) }, 'l0-colors': { completed: 1, lastDone: iso(0) } }, blocks: { inventory: { 'l0-animals': 3 }, placed: [], totalEarned: 3 }, words: { 'l0-animals/cat': { said: true, by: 'auto', tries: 1 } }, days: { [iso(-9)]: { seconds: 600, lessons: 1, auto: 1, parent: 0 } } } });
-  if ((await doors(shown)).join() !== 'Stories,Games,Brain Lab,My World') fail('doors open with the lessons, got ' + (await doors(shown)));
+  if ((await doors(shown)).join() !== 'Stories,Games,Magic,Brain Lab,My World') fail('doors open with the lessons, got ' + (await doors(shown)));
   if ((await islands(shown)).length !== 4) fail('the map: two done and the next two, got ' + (await islands(shown)));
   await shown.locator('.btn-parent').first().click({ force: true });
   const [a, b] = (await shown.locator('.gate-q').textContent()).match(/\d+/g).map(Number);

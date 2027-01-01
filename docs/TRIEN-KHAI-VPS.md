@@ -147,7 +147,7 @@ sudo systemctl reload caddy
 Tệp này đã được thử với đúng bản Caddy 2.6.2 của Ubuntu 24.04. Vì sao có các dòng trong đó:
 - `root * /var/www/bix-english`: liên kết tới bản đang chạy. Đổi bản là đổi liên kết, không phải sửa Caddy.
 - `encode zstd gzip`: chỉ nén chữ (html, js, css, json). Caddy 2.6 mặc định **không** nén mp3, hình, kiểu chữ, vì các tệp đó đã nén sẵn; đã thử: mp3 trả về không có `content-encoding`.
-- `Permissions-Policy … microphone=(self)`: cho trang dùng micro, chặn camera và vị trí.
+- `Permissions-Policy … microphone=(self)`: cho trang dùng micro; `camera=(self)`: cho trò Magic Cards đọc mã trên thẻ giấy (app chỉ mở camera khi bố mẹ đã bật); chặn vị trí.
 - `/`, `index.html`, `sw.js`, `catalog.json`, `audio/manifest.json` là **`no-cache`**: tên giữ nguyên mà nội dung đổi mỗi lần cập nhật. Thiếu dòng này, tablet có thể giữ bản cũ rất lâu. `no-cache` không có nghĩa là tải lại cả tệp: trình duyệt hỏi lại, không đổi thì máy chủ trả `304`, rất nhẹ.
 - `assets/*` cache một năm: tên tệp trong `assets/` đổi theo nội dung mỗi lần build, nên cache lâu không bao giờ ra bản cũ.
 - `audio/*.mp3` cache **một tuần**: tên tệp giọng đọc chưa chắc đổi theo nội dung, nên không cache vĩnh viễn. Trong app, giọng đọc còn được giữ trong bộ nhớ riêng của app (service worker) nên dùng được khi không có mạng. `Cross-Origin-Resource-Policy: same-origin`: trang khác không nhúng được tệp giọng đọc.

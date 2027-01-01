@@ -385,6 +385,8 @@ async function generate(src) {
   // growing sentences, the child's own stories
   for (const l of (await import('/src/lib/grow.ts')).growLines()) add(l);
   for (const l of (await import('/src/lib/mystory.ts')).myStoryLines()) add(l);
+  for (const l of (await import('/src/lib/magic.ts')).magicLines()) add(l);
+  for (const l of (await import('/src/lib/quest.ts')).questLines()) add(l);
   for (const l of Object.values((await import('/src/lib/bedtime.ts')).NIGHT_LINES)) add(l);
   // sorting
   for (const a of G3.CATS) {

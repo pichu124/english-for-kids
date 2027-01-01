@@ -29,6 +29,10 @@ export const NEWER_EMOJI: Record<string, string> = {
   '🩳': '', // shorts
   '🪀': '', // yo-yo
   '🪁': '', // kite
+  '🧽': '🧼', // sponge
+  '🧥': '👕', // coat
+  '🧗': '⛰️', // climbing
+  '🛷': '⛷️', // sledge
   '🪑': '💺', // chair
   '🪆': '🎎', // doll
   '🪞': '', // mirror

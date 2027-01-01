@@ -90,6 +90,8 @@ export type State = {
     music?: 'off' | 'chant' | 'all';
     /** Home with few buttons: undefined = on for the two youngest levels. */
     simpleHome?: boolean;
+    /** Magic cards may use the camera (off until a parent turns it on). */
+    camera?: boolean;
   };
   topics: Record<string, { completed: number; lastDone?: string; /** times part 2 (Read & Write) was finished */ readDone?: number }>;
   words: Record<string, WordStatus>;
@@ -133,6 +135,12 @@ export type State = {
   labTurn?: boolean;
   /** Brain Lab: rounds right at the first try / rounds played lately, by activity, and how hard it is now. */
   lab?: Record<string, LabResult>;
+  /** Pictures made with Magic Words (src/lib/magic.ts). */
+  pics?: { id: string; day: string; scene: import('./magic').Scene }[];
+  /** Words taught to Bix: how often, and the day he forgets (src/lib/teach.ts). */
+  taught?: Record<string, { n: number; due: string }>;
+  /** Adventures finished, by id (src/lib/quest.ts). */
+  quests?: Record<string, number>;
   /** Growing sentences: the next length of each, its day, and how often it was said in full (src/lib/grow.ts). */
   grow?: Record<string, { size: number; due: string; full?: number }>;
   /** Stories the child made: only the choices are kept (src/lib/mystory.ts). */
@@ -403,6 +411,9 @@ export function sanitizeState(raw: unknown): State {
     for (const r of Object.values(s.lab)) for (const k of ['lv', 'step', 'up'] as const) if (r[k] !== undefined && !Number.isInteger(r[k])) delete r[k];
   }
   if (isObj(p.grow)) s.grow = entries(p.grow, (x) => isObj(x) && Number.isInteger(x.size) && x.size >= 2 && x.size <= 4 && typeof x.due === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.due) && (x.full === undefined || Number.isInteger(x.full)));
+  if (Array.isArray(p.pics)) s.pics = p.pics.filter((x: unknown) => isObj(x) && /^pic-\d+$/.test(String(x.id)) && typeof x.day === 'string' && isObj(x.scene) && Array.isArray(x.scene.items) && x.scene.items.every((i: unknown) => isObj(i) && Number.isInteger(i.n) && typeof i.t === 'string')).slice(-12);
+  if (isObj(p.taught)) s.taught = entries(p.taught, (x) => isObj(x) && Number.isInteger(x.n) && x.n >= 1 && typeof x.due === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.due));
+  if (isObj(p.quests)) s.quests = entries<number>(p.quests, (n) => typeof n === 'number' && n >= 1);
   if (Array.isArray(p.mine)) s.mine = p.mine.filter((x: unknown) => isObj(x) && /^mine-\d+$/.test(String(x.id)) && ['who', 'where', 'what', 'end', 'day'].every((k) => typeof x[k] === 'string')).slice(-24);
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');

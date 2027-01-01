@@ -11,7 +11,7 @@ bix-english.duckdns.org, english.casadeibambini.edu.vn {
     encode zstd gzip
     file_server
 
-    header Permissions-Policy "microphone=(self), camera=(), geolocation=()"
+    header Permissions-Policy "microphone=(self), camera=(self), geolocation=()"
     header Referrer-Policy "no-referrer"
     header X-Content-Type-Options "nosniff"
     # Chỉ tải mã, kiểu chữ, hình từ chính trang này; không nhúng vào trang khác.

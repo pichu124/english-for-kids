@@ -1,4 +1,6 @@
 /** Parent area (Vietnamese). Gated behind a multiplication question. */
+import { QUESTS, questsDone } from '../lib/quest';
+import { wordsTaught } from '../lib/teach';
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
 import { isLearningDay, levelDone, levelDoneOn, levelProgress, unitBadge, weekReport } from '../lib/progress';
 import { canSimpleHome, currentLevel, setLevel } from '../lib/level';
@@ -258,6 +260,8 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       phonicsAllDone() ? h('button', { class: 'p-btn p-btn-sm', 'data-cert': 'phonics', onclick: () => ctx.go('certificate', { kind: 'phonics', from: 'parent' }) }, '🔊 Xem & in giấy "Sounds Star"') : h('p', { class: 'p-muted' }, 'Xong cả các nhóm âm sẽ có giấy "Sounds Star". Vào ABC → 🔊 Sounds.'),
       h('p', {}, h('b', {}, 'Bé tự đọc to: '), pages ? `${pages} trang (truyện và truyện phonics)` : 'chưa có trang nào. Trong truyện, bấm 🎤 My turn để bé tự đọc.'),
       h('p', {}, h('b', {}, 'Trò chuyện với Bix: '), chats.length ? chats.join(' · ') : 'chưa trò chuyện. Nút 💬 Talk ở màn hình chính.'),
+      h('p', {}, h('b', {}, 'Dạy Bix: '), wordsTaught() ? `bé đã dạy Bix ${wordsTaught()} từ` : 'chưa dạy từ nào. Nút ✨ Magic → Teach Bix.'),
+      h('p', {}, h('b', {}, 'Phiêu lưu bằng giọng nói: '), `${questsDone()}/${QUESTS.length} chuyến`),
       h('p', {}, h('b', {}, 'Luyện phần Nói: '), practice.length ? practice.join(' · ') : 'chưa luyện.'),
       h('p', { class: 'p-muted' }, 'Máy chỉ lưu số lần, không lưu giọng nói.'),
     );
@@ -288,6 +292,13 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h('button', { class: 'p-btn p-btn-main', 'data-ws': 'open', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value }) }, '📄 Mở phiếu'),
         h('button', { class: 'p-btn', 'data-ws': 'cards', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value, kind: 'cards' }) }, '🃏 Thẻ từ'),
         h('button', { class: 'p-btn', 'data-ws': 'bingo', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value, kind: 'bingo' }) }, '🎱 Bingo cả nhà'),
+        h('button', { class: 'p-btn', 'data-ws': 'magic', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value, kind: 'magic' }) }, '📷 Thẻ phép thuật'),
+      ),
+      h(
+        'label',
+        { class: 'p-row p-camera' },
+        h('input', { type: 'checkbox', checked: !!getState().settings.camera, onchange: (e: Event) => update((s) => void (s.settings.camera = (e.target as HTMLInputElement).checked)) }),
+        h('span', {}, 'Cho phép camera trong trò 📷 Magic Cards (bé giơ thẻ giấy, Bix đọc tên). Hình chỉ xử lý trên máy này, không lưu, không gửi.'),
       ),
       mine.length
         ? h('div', { class: 'p-row p-mine' }, h('span', {}, 'Truyện bé tự làm:'), mine.map((m) => h('button', { class: 'p-btn', 'data-ws': 'story', lang: 'en', onclick: () => ctx.go('worksheet', { kind: 'story', mine: m.id }) }, `📗 ${buildMine(m)!.title}`)))

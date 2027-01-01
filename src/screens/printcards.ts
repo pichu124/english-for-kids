@@ -1,6 +1,7 @@
 import { Bix } from '../art/bix';
 import { topicsOfLevel, type Story, type Topic, type Word } from '../content';
-import { h } from '../lib/dom';
+import { cardCode, codeSVG } from '../lib/cards';
+import { fromHTML, h } from '../lib/dom';
 import { fixEmoji } from '../lib/emoji';
 import { dayLog, today, update } from '../lib/storage';
 import { seededRandom, seededShuffle } from '../lib/worksheet';
@@ -85,6 +86,30 @@ export function wordCards(topic: Topic, back: () => void): HTMLElement {
     ),
   );
   return page('thẻ từ', `${words.length} thẻ · ${pages.length - 1} trang A4 + 1 trang gợi ý chơi`, back, `${topic.id}:cards`, pages);
+}
+
+/** Cards for the camera game (screens/cards.ts): picture, word and a square code, 6 per A4 page. */
+export function magicCards(topic: Topic, back: () => void): HTMLElement {
+  const words = wordsFor(topic);
+  const pages: HTMLElement[] = [];
+  for (let i = 0; i < words.length; i += 6)
+    pages.push(
+      h(
+        'article',
+        { class: 'ws-sheet pc-sheet', 'aria-label': 'Magic cards' },
+        h(
+          'div',
+          { class: 'pc-grid' },
+          words.slice(i, i + 6).map((w) => {
+            const code = h('div', {});
+            void codeSVG(cardCode(w)).then((svg) => code.replaceChildren(fromHTML(svg)));
+            return h('div', { class: 'pc-card qc-card', 'data-word': w.text, 'data-code': cardCode(w) }, h('div', { class: 'qc-top' }, h('div', { class: 'pc-pic' }, wordPicture(w)), code), cardText(w));
+          }),
+        ),
+        h('p', { class: 'pc-foot', lang: 'en' }, `Bix English · ${topic.icon} ${topic.title}`),
+      ),
+    );
+  return page('thẻ phép thuật', `${words.length} thẻ · ${pages.length} trang A4. Cắt theo đường nét đứt; giơ cả thẻ trước camera, cách máy khoảng 30–50 cm.`, back, `${topic.id}:magic`, pages);
 }
 
 /** Four different 3×3 bingo boards (2 per page) and a caller list. */

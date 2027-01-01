@@ -16,6 +16,7 @@ import './styles/duo.css';
 import './styles/games3.css';
 import './styles/lab.css';
 import './styles/make.css';
+import './styles/magic.css';
 import './styles/moves.css';
 import './styles/fit.css';
 import './styles/home.css';
@@ -35,6 +36,7 @@ import { circleScreen } from './screens/circle';
 import { placementScreen } from './screens/placement';
 import { labScreen } from './screens/lab';
 import { makeScreen } from './screens/make';
+import { magicScreen } from './screens/magic';
 import { sleepScreen } from './screens/sleep';
 import { setBackground } from './lib/music';
 import { Bix } from './art/bix';
@@ -93,6 +95,7 @@ register('placement', placementScreen);
 register('lab', labScreen);
 register('make', makeScreen);
 register('sleep', sleepScreen);
+register('magic', magicScreen);
 setOutfitSource(() => getState().outfit ?? {});
 
 // recorded lines (public/audio); a little later, quietly save them all for offline use
@@ -103,7 +106,7 @@ mount(document.getElementById('app')!);
 requestPersistence();
 initPWA();
 // free play: stopped as soon as today's time is up; activities (a lesson, a story…) finish first
-const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'lab', 'stories', 'abc'];
+const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'magic', 'lab', 'stories', 'abc'];
 startUsageClock(
   () => {
     const s = currentScreen();
@@ -120,7 +123,7 @@ startUsageClock(
 // (lessons have their own help; not while a story page is open, nor a microphone).
 setInterval(() => {
   const s = currentScreen() ?? '';
-  if (document.hidden || !['home', 'today', 'circle', 'games', 'lab', 'story', 'abc', 'phonics'].includes(s)) return;
+  if (document.hidden || !['home', 'today', 'circle', 'games', 'magic', 'lab', 'story', 'abc', 'phonics'].includes(s)) return;
   if (document.querySelector('.story-page, .mic-turn, .mem-grid, .chant-line, .is-finished, .game-done, .lb-round[data-v="hunt"], .lb-try')) return;
   repeatIfWaiting(12_000);
 }, 2000);
@@ -152,7 +155,7 @@ document.addEventListener('visibilitychange', () => {
 startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 'today', 'test', 'make'].includes(currentScreen() ?? ''), () => !!document.querySelector('.sleep.is-on'));
 // Soft background music (only if a parent turned it on) on the calm screens — never while
 // Bix teaches, reads a story or listens to the microphone.
-const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'lab', 'certificate'];
+const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'magic', 'lab', 'certificate'];
 // any child screen locks the parent area again (the gate asks next time)
 onNavigate((name) => name !== 'parent' && name !== 'report' && name !== 'worksheet' && name !== 'legal' && lockParent());
 onNavigate((name) => setBackground(MUSIC_SCREENS.includes(name) && !document.hidden));

@@ -114,7 +114,7 @@ describe('Today', () => {
   it('speaking practice on Tuesday and Friday only; Tell Bix! on Sunday', () => {
     update((s) => void (s.settings.level = 'L3'));
     const week = [4, 5, 6, 7, 8, 9, 10].map((d) => (vi.setSystemTime(new Date(2026, 9, d, 9)), speakingStep('L3')!.split(':')[0]));
-    expect(week).toEqual(['tell', 'chat', 'practice', 'chat', 'chat', 'practice', 'chat']);
+    expect(week).toEqual(['tell', 'chat', 'practice', 'chat', 'teach', 'practice', 'chat']);
   });
 });
 

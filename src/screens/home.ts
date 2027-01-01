@@ -139,12 +139,14 @@ export function homeScreen(ctx: Ctx): HTMLElement {
       // a door opens when there is something behind it: after the first lesson, then more
       lessonsDone() ? dockBtn('📚', 'Stories', 'stories', newStories > 0) : null,
       dockBtn('🎮', 'Games', 'games'),
+      lessonsDone() ? dockBtn('✨', 'Magic', 'magic') : null,
       lessonsDone() >= 2 ? dockBtn('🧠', 'Brain Lab', 'lab') : null,
       totalBlocks ? dockBtn(fixEmoji('🧱'), 'My World', 'world') : null,
     ) : null,
     simple ? null : group(
       dockBtn('📚', 'Stories', 'stories', newStories > 0),
       dockBtn('🎮', 'Games', 'games'),
+      dockBtn('✨', 'Magic', 'magic'),
       dockBtn('🧠', 'Brain Lab', 'lab'),
       level.id !== 'L0' ? dockBtn('💬', 'Talk', 'talk') : null,
       level.showText ? dockBtn('🔤', 'ABC', 'abc') : null,

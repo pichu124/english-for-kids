@@ -33,6 +33,7 @@ const PRIVACY: Section[] = [
       'Nhật ký học: số phút và số lượt học mỗi ngày, số lượt bé nói và máy có nghe được không, để bố mẹ xem báo cáo.',
       'Câu trả lời có/không của bé trong trò chuyện với Bix, để Bix nhắc lại cho vui.',
       'Ở bước 👋 Hello! mỗi ngày: thời tiết và cảm xúc bé chọn (vui, mệt, buồn, bực), để bố mẹ xem trong báo cáo tuần.',
+      'Tranh bé làm bằng lời nói trong Magic Words (app lưu các đồ vật trong tranh, không lưu giọng), các từ bé đã dạy Bix và chuyến phiêu lưu đã đi.',
       'Kết quả bài xếp bậc (số câu đúng ở mỗi bậc và bậc gợi ý).',
     ],
     'App không hỏi và không lưu tuổi chính xác, ngày sinh, trường, địa chỉ, ảnh hay số điện thoại. Ở màn chào, tuổi chỉ dùng để gợi ý bậc học; app chỉ lưu bậc học.',
@@ -46,9 +47,16 @@ const PRIVACY: Section[] = [
     [
       'App không ghi âm, không lưu âm thanh và không gửi bản ghi âm đi đâu.',
       'Khi bé bấm micro, trình duyệt gửi âm thanh tới dịch vụ nhận dạng giọng nói của nó để chuyển thành chữ: Chrome dùng dịch vụ của Google, Safari dùng dịch vụ của Apple. Việc này theo chính sách quyền riêng tư của Google hoặc Apple. App chỉ nhận lại phần chữ (ví dụ “dog”) để chấm ngay, và giữ lại trên máy này: bé đã nói được từ nào, cùng chữ ngắn máy nghe được ở lần nói gần nhất của từ đó (để bố mẹ xem trong Khu bố mẹ).',
-      'Giọng Bix là các tệp âm thanh đọc sẵn (giọng “Emma”, tạo trước bằng công cụ chuyển văn bản thành giọng nói), tải từ máy chủ của app như mọi phần khác của app: app không gửi gì của bé để tạo giọng. Khi có Wi-Fi (hoặc khi bố mẹ bấm “Tải giọng Bix”), app tải dần khoảng 120 MB giọng về máy để dùng được khi không có mạng.',
+      'Giọng Bix là các tệp âm thanh đọc sẵn (giọng “Emma”, tạo trước bằng công cụ chuyển văn bản thành giọng nói), tải từ máy chủ của app như mọi phần khác của app: app không gửi gì của bé để tạo giọng. Khi có Wi-Fi (hoặc khi bố mẹ bấm “Tải giọng Bix”), app tải dần khoảng 230 MB giọng về máy để dùng được khi không có mạng.',
       'Câu nào chưa có tệp đọc sẵn (ví dụ có tên của bé) thì giọng đọc của máy đọc. Nếu bố mẹ chọn một giọng có ghi “cần mạng”, chữ của câu đó (có thể gồm tên gọi của bé) được gửi tới dịch vụ đọc của trình duyệt qua Internet.',
       'Không có micro hoặc không muốn dùng micro: bố mẹ bấm “✓ Bé đã nói” để chấm, mọi bài vẫn học được.',
+    ],
+  ],
+  [
+    '3b. Camera (chỉ trong trò Magic Cards)',
+    [
+      'App không dùng camera, trừ trò Magic Cards, và chỉ sau khi bố mẹ bật “Cho phép camera” trong Khu bố mẹ.',
+      'Trong trò này, app tìm mã vuông in trên thẻ giấy trong hình từ camera. Việc đó làm ngay trên máy; từng hình được bỏ đi ngay, không lưu thành ảnh hay video và không gửi đi đâu. Camera tắt khi bé rời trò chơi hoặc rời app.',
     ],
   ],
   [

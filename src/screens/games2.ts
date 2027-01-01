@@ -26,10 +26,14 @@ import { sayNumber } from '../lib/numbers';
  *    the sounds Vietnamese children most often mix up (long/short vowels, last sounds, l/n, th).
  */
 
+/** These games are behind the doors of the Magic room (magic.ts). */
+export const MAGIC = ['magic', 'teach', 'quest', 'cards'];
+
 export function shell(ctx: Ctx, cls: string, title: string, body: HTMLElement, bix: Bix): HTMLElement {
   // Maths, Sort it! and What time? are on the shelves of the Brain Lab
   const lab = !!actById(ctx.params.game ?? '')?.game;
-  const back = h('button', { class: 'btn btn-round btn-sun', 'aria-label': lab ? 'Brain Lab' : 'Games', onclick: () => (sfx.tap(), ctx.go(lab ? 'lab' : 'games')) }, lab ? '🧠' : '🎮');
+  const magic = MAGIC.includes(ctx.params.game ?? '');
+  const back = h('button', { class: `btn btn-round ${magic ? 'btn-magic' : 'btn-sun'}`, 'aria-label': lab ? 'Brain Lab' : magic ? 'Magic' : 'Games', onclick: () => (sfx.tap(), ctx.params.game === 'quest' && ctx.params.id ? ctx.go('games', { game: 'quest' }) : ctx.go(lab ? 'lab' : magic ? 'magic' : 'games')) }, lab ? '🧠' : magic ? '✨' : '🎮');
   return h(
     'main',
     { class: `game ${cls}` },
