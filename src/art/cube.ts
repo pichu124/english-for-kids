@@ -20,6 +20,8 @@ export function islandSVG(grass: string): string {
       <polygon points="30,0 60,15 30,30 0,15" fill="${top}"/>
       <polygon points="0,15 30,30 30,58 0,43" fill="${left}"/>
       <polygon points="30,30 60,15 60,43 30,58" fill="${right}"/>
+      <polygon points="0,15 30,30 30,58 0,43" fill="url(#light-left)"/><polygon points="30,30 60,15 60,43 30,58" fill="url(#light-right)"/>
+      <polygon points="30,0 60,15 30,30 0,15" fill="url(#light-top)"/><polyline points="0,15 30,30 60,15" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6"/>
     </g>`;
   const g = grass;
   const gl = shade(grass, -0.12);

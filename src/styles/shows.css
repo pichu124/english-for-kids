@@ -35,6 +35,9 @@
 .sh-give { flex: none; display: flex; align-items: center; gap: 8px; min-height: 72px; padding: 8px 18px; font-size: clamp(17px, 3vmin, 26px); }
 .sh-give:disabled { opacity: .45; }
 .sh-give.is-hint { box-shadow: 0 0 0 7px #ffca3a; animation: pulse 1s ease-in-out infinite; }
+/* its place is kept while it is away: the bag must not move under a finger */
+.sh-mic { flex: none; width: 72px; }
+.sh-mic .mic-parent { display: none; } /* no microphone: the button beside it does the same */
 .sh-mic .mic-turn { margin: 0; gap: 0; }
 .sh-mic .mic-status { position: absolute; margin: 0; }
 .sh-mic .mic-btn { width: 72px; height: 72px; }
@@ -127,6 +130,7 @@
   .sh-counter { min-height: 64px; max-height: 76px; gap: 8px; }
   .sh-in { font-size: 30px; margin: -14px -17px; }
   .sh-give { min-height: 64px; font-size: 15px; padding: 4px 10px; }
+  .sh-mic { width: 64px; }
   .sh-mic .mic-btn { width: 64px; height: 64px; }
   .fm-frame { --h: min(calc(100vh - 118px), 48vw); gap: 4px; }
   .fm-caption { font-size: 17px; }

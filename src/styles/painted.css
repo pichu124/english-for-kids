@@ -1,0 +1,48 @@
+/* Painted pictures and the landscape behind the home map, the start screen and the shop street. */
+.painted { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.land { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.land ~ * { position: relative; }
+.land-hill, .land-far, .land-near { position: absolute; left: 0; right: 0; bottom: var(--floor, 0px); }
+.land-hill { left: -6%; right: -6%; height: 20vh; background: radial-gradient(60% 100% at 22% 100%, #9bdc78 98%, transparent), radial-gradient(56% 84% at 82% 100%, #8bd06c 98%, transparent); }
+.land-hill.is-far { height: 32vh; background: radial-gradient(44% 100% at 12% 100%, #bfe6c9 98%, transparent), radial-gradient(50% 78% at 55% 100%, #cdeed4 98%, transparent), radial-gradient(40% 96% at 94% 100%, #b4e0c2 98%, transparent); }
+.land .painted { position: absolute; left: var(--x); bottom: calc(var(--y) * 1vh); width: calc(var(--s) * 1.5vmin); height: auto; transform: translateX(-50%); filter: drop-shadow(0 .5vmin .3vmin rgba(40, 80, 40, .22)); }
+.land-far { bottom: calc(var(--floor, 0px) + 11vh); }
+.land-far .painted { opacity: .72; }
+.home { --floor: 118px; }
+/* quieter behind the islands and their names */
+.home .land-near .painted { width: calc(var(--s) * 1.05vmin); }
+.home .land-far .painted { opacity: .55; }
+.home .home-dock { background: linear-gradient(rgba(150, 220, 110, .55), rgba(96, 176, 70, .75)), url(/art/grass.webp) 0 0 / 360px; border-top: 0; box-shadow: inset 0 6px 0 rgba(255, 255, 255, .35), 0 -6px 14px rgba(40, 90, 40, .18); }
+.start .land-hill { height: 30vh; }
+.start .land-hill.is-far { height: 46vh; }
+.start .land-far { bottom: 18vh; }
+.start .land .painted { width: calc(var(--s) * 1.9vmin); }
+
+/* shop street */
+.sh-street { background: linear-gradient(#8fd2ff, #dff4ff 62%, #cfc8bd 62%, #b3aa9d); }
+.sh-street .land { --floor: 36%; }
+.sh-house { position: relative; display: block; width: 86%; }
+.sh-house .painted { height: auto; filter: drop-shadow(0 6px 4px rgba(40, 50, 60, .25)); }
+.sh-house b { position: absolute; right: -4%; bottom: -4%; font-size: clamp(34px, 9vmin, 84px); line-height: 1; filter: drop-shadow(0 3px 0 #fff); }
+.sh-face .painted { height: clamp(110px, 40vmin, 330px); width: auto; filter: drop-shadow(0 .6vmin .5vmin rgba(60, 50, 30, .25)); }
+
+/* films: painted things are as high as the emoji they stand for; softer light in every place */
+.fm-e .painted { height: 1.12em; width: auto; }
+.fm-shot::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; top: var(--line); background: url(/art/grass.webp) 0 0 / 46%; opacity: .5; mix-blend-mode: soft-light; }
+.fm-shot[data-set='lake']::before, .fm-shot[data-set='flood']::before { background-image: url(/art/water.webp); opacity: .8; }
+.fm-shot[data-set='snow']::before { background-image: url(/art/snow.webp); }
+.fm-shot[data-set='street']::before { background-image: url(/art/stones.webp); opacity: .8; }
+.fm-shot[data-set='kitchen']::before, .fm-shot[data-set='party']::before, .fm-shot[data-set='bedroom']::before, .fm-shot[data-set='darkroom']::before, .fm-shot[data-set='sky']::before { background: linear-gradient(rgba(0, 0, 0, .28), transparent 40%); }
+.fm-shot::after { content: ''; position: absolute; inset: 0; z-index: 20; background: radial-gradient(120% 110% at 50% 35%, transparent 60%, rgba(20, 15, 50, .28)); }
+.fm-shot[data-set='night'] .is-deco .painted { filter: brightness(.5) saturate(.8) hue-rotate(18deg); }
+.fm-shot[data-set='rain'] .is-deco .painted, .fm-shot[data-set='flood'] .is-deco .painted { filter: brightness(.82) saturate(.75); }
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .home { --floor: 77px; }
+  .sh-face .painted { height: 40vh; }
+  .sh-house { width: 62%; }
+  .sh-house b { font-size: 34px; }
+}
+
+/* clouds: brighter than the picture was painted */
+.fm-e .painted[src$='cloud.webp'] { filter: brightness(1.3); }

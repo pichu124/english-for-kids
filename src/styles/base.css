@@ -35,20 +35,20 @@ body {
 }
 #app { height: 100dvh; width: 100vw; position: relative; }
 
-/* pixel clouds */
+/* painted clouds */
 body::before, body::after {
   content: '';
   position: fixed;
-  width: 18vmin; height: 6vmin;
-  background: #fff;
-  opacity: .8;
-  box-shadow: 4vmin -3vmin 0 #fff, 9vmin -1vmin 0 #fff, 13vmin 0 0 #fff;
+  width: 24vmin; height: 24vmin;
+  background: url(/art/cloud.webp) center / contain no-repeat;
+  filter: brightness(1.35);
+  opacity: .85;
   pointer-events: none;
   z-index: 0;
   animation: cloud 60s linear infinite;
 }
-body::before { top: 8vh; left: -25vmin; }
-body::after { top: 22vh; left: -25vmin; animation-duration: 90s; animation-delay: -40s; transform: scale(.7); }
+body::before { top: -4vh; left: -25vmin; }
+body::after { top: 10vh; left: -25vmin; animation-duration: 90s; animation-delay: -40s; transform: scale(.7); }
 @keyframes cloud { to { translate: 140vw 0; } }
 
 .screen { position: relative; z-index: 1; height: 100%; width: 100%; }

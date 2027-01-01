@@ -1,5 +1,6 @@
 import { Bix } from '../art/bix';
 import { islandSVG } from '../art/cube';
+import { landscape } from '../art/painted';
 import { hasPart2, unitsToShow, type Topic } from '../content';
 import { currentLevel, simpleHome } from '../lib/level';
 import { buildPrep, buildReview, PREP_ID, REVIEW_ID } from '../lib/review';
@@ -182,6 +183,7 @@ export function homeScreen(ctx: Ctx): HTMLElement {
     h('section', { class: `map map-n${Math.min(topics.length, 6)} ${islands.length >= 8 ? 'map-many' : ''}`, 'aria-label': 'Topics', style: `--n:${islands.length}` }, h('div', { class: 'map-path', 'aria-hidden': 'true' }), islands),
     dock,
   );
+  el.prepend(landscape());
 
   // the map opens on the child's next island (review comes by itself in Today)
   requestAnimationFrame(() => (el.querySelector('.island.is-next') ?? el.querySelector('.island-review'))?.scrollIntoView({ inline: 'center', block: 'nearest' }));

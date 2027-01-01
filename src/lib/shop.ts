@@ -22,7 +22,6 @@ export const SHOPS: Shop[] = [
   { id: 'toy', title: 'Toy Shop', icon: '🧸', color: '#dbe8ff', goods: TOYS.flatMap(([t, icon]) => COLOURS.map((c): Good => ({ id: `${c} ${t}`, one: `${c} ${t}`, many: `${c} ${t}s`, icon, hue: c }))) },
 ];
 export const shopById = (id: string) => SHOPS.find((s) => s.id === id);
-export const CUSTOMERS = ['🐻', '🐰', '🐱', '🐸', '🐵', '🦊', '👵', '👴', '👧', '👦', '🐼', '🦁'];
 /** More than this of one thing does not fit into the bag. */
 export const MAX_OF = 5;
 

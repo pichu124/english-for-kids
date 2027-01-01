@@ -18,6 +18,7 @@ import './styles/lab.css';
 import './styles/make.css';
 import './styles/magic.css';
 import './styles/shows.css';
+import './styles/painted.css';
 import './styles/moves.css';
 import './styles/fit.css';
 import './styles/home.css';

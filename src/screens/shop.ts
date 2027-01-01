@@ -5,8 +5,9 @@ import { h, shuffle, wait } from '../lib/dom';
 import { fixEmoji } from '../lib/emoji';
 import { currentLevel } from '../lib/level';
 import { normalize } from '../lib/match';
-import { sfx } from '../lib/sfx';
-import { compare, CUSTOMERS, inBag, MAX_OF, orderFor, qty, shelfFor, SHOPS, shopById, shopDays, shopDone, shopOpen, type Good } from '../lib/shop';
+import { landscape, PEOPLE, painted } from '../art/painted';
+import { play, sfx } from '../lib/sfx';
+import { compare, inBag, MAX_OF, orderFor, qty, shelfFor, SHOPS, shopById, shopDays, shopDone, shopOpen, type Good } from '../lib/shop';
 import { dayLog, update } from '../lib/storage';
 import { say } from '../lib/tts';
 import type { Ctx } from '../router';
@@ -14,6 +15,8 @@ import { finish, shell } from './games2';
 import { micTurn, spoke } from './mic';
 
 const goodPic = (x: Good) => h('span', { class: 'sh-pic', 'data-hue': x.hue ?? '', 'aria-hidden': 'true' }, fixEmoji(x.icon));
+
+const SHOP_HOUSE = { fruit: 'house', cake: 'house2', toy: 'house3' };
 
 /** 🛒 The street with the shops: the next one opens after a good day in the one before. */
 function shopStreet(ctx: Ctx): HTMLElement {
@@ -24,13 +27,15 @@ function shopStreet(ctx: Ctx): HTMLElement {
     return h(
       'button',
       { class: `mg-door sh-door ${open ? '' : 'is-locked'}`, 'data-shop': s.id, 'aria-label': s.title, style: `--shop:${s.color}`, onclick: () => (open ? (sfx.tap(), ctx.go('games', { game: 'shop', id: s.id })) : (sfx.soft(), void say('First, work in the other shop!'))) },
-      h('span', { class: 'mg-door-icon', 'aria-hidden': 'true' }, open ? fixEmoji(s.icon) : '🔒'),
+      h('span', { class: 'sh-house', 'aria-hidden': 'true' }, painted(SHOP_HOUSE[s.id]), h('b', {}, open ? fixEmoji(s.icon) : '🔒')),
       h('span', {}, s.title),
       n ? h('span', { class: 'mg-badge', 'aria-hidden': 'true' }, `⭐ ${n}`) : null,
     );
   });
   setTimeout(() => ctx.alive() && void bix.talk('Which shop do we open today?', 'happy'), 300);
-  return shell(ctx, 'sh-street', 'My Shop', h('div', { class: 'sh-doors' }, cards), bix);
+  const street = shell(ctx, 'sh-street', 'My Shop', h('div', { class: 'sh-doors' }, cards), bix);
+  street.prepend(landscape());
+  return street;
 }
 
 /** One day in a shop: listen to the customer, fill the bag, "Here you are!". */
@@ -54,7 +59,7 @@ export function shopGame(ctx: Ctx): HTMLElement {
 
   const run = async () => {
     let spoken = 0;
-    const faces = shuffle(CUSTOMERS).slice(0, many);
+    const faces = shuffle(PEOPLE).slice(0, many);
     await bix.talk('The shop is open!', 'happy');
     for (const [i, face] of faces.entries()) {
       if (!ctx.alive()) return;
@@ -95,9 +100,10 @@ export function shopGame(ctx: Ctx): HTMLElement {
       );
       drawBag();
       host.dataset.want = JSON.stringify(order.want);
-      who.replaceChildren(h('span', { class: 'sh-face pop', 'aria-hidden': 'true' }, fixEmoji(face)));
+      who.replaceChildren(h('span', { class: 'sh-face pop', 'aria-hidden': 'true' }, painted(face)));
       words.textContent = order.lines.join(' ');
       who.onclick = () => (sfx.tap(), void ask());
+      play('door');
       await ask(true);
       // handed over by saying "Here you are!", or with the button
       for (;;) {
@@ -128,7 +134,7 @@ export function shopGame(ctx: Ctx): HTMLElement {
         await say(`Look in the bag again, please! ${order.lines.join(' ')}`);
       }
       give.disabled = true;
-      sfx.success();
+      play('coin');
       await bix.talk('Here you are!', 'happy');
       if (!ctx.alive()) return;
       // the whole order once more, in short: what went into the bag

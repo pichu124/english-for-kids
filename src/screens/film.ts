@@ -6,7 +6,9 @@ import { fixEmoji } from '../lib/emoji';
 import { endingsOf, FILMS, filmById, readCast, sawEnding, seenEndings, SETS, type Option, type Shot } from '../lib/film';
 import { currentLevel } from '../lib/level';
 import { levenshtein, normalize } from '../lib/match';
-import { sfx } from '../lib/sfx';
+import { ambience } from '../lib/ambience';
+import { PAINTED, painted } from '../art/painted';
+import { play, sfx, type SoundId } from '../lib/sfx';
 import { dayLog, update } from '../lib/storage';
 import type { Ctx } from '../router';
 import { finish, once, shell } from './games2';
@@ -42,11 +44,14 @@ export function shotView(s: Shot, bix: Bix): HTMLElement {
       return h(
         'div',
         { class: `fm-actor ${cls} ${moves ? 'is-moving' : ''} ${me ? 'is-bix' : ''}`, style: `--x:${a.x}%;--y:${a.y}%;--tx:${a.toX}%;--ty:${a.toY}%;--k:${a.k};z-index:${cls ? 1 : 2 + i}` },
-        h('div', { class: `${turn ? 'is-turned' : ''}` }, me ? bix.el : h('div', { class: 'fm-e', 'data-act': a.act }, fixEmoji(a.e))),
+        h('div', { class: `${turn ? 'is-turned' : ''}` }, me ? bix.el : h('div', { class: 'fm-e', 'data-act': a.act }, PAINTED[a.e] ? painted(PAINTED[a.e]) : fixEmoji(a.e))),
       );
     });
-  return h('div', { class: 'fm-shot', 'aria-hidden': 'true', style: `--sky:${set.sky};--ground:${set.ground};--line:${100 - set.line}%` }, put(set.deco, 'is-deco'), put(s.cast, ''));
+  return h('div', { class: 'fm-shot', 'data-set': s.set, 'aria-hidden': 'true', style: `--sky:${set.sky};--ground:${set.ground};--line:${100 - set.line}%` }, put(set.deco, 'is-deco'), put(s.cast, ''));
 }
+
+/** What is heard when this is in the picture (the first one that fits). */
+const SOUND_OF: Record<string, SoundId> = { '💥': 'boom', '💦': 'splash', '💧': 'drip', '🌧️': 'drip', '🎵': 'notes', '🎶': 'notes', '🚌': 'beep', '🌈': 'magic', '❤️': 'magic', '💡': 'pop', ':hop': 'hop' };
 
 export function filmGame(ctx: Ctx): HTMLElement {
   const film = filmById(ctx.params.id ?? '');
@@ -88,6 +93,7 @@ export function filmGame(ctx: Ctx): HTMLElement {
     return { o, voice: !!got.o && got.voice };
   };
 
+  ctx.onCleanup(() => ambience(null));
   const run = async () => {
     let spoken = 0;
     screen.append(h('div', { class: 'fm-title pop' }, h('span', { 'aria-hidden': 'true' }, fixEmoji(film.icon)), h('b', { lang: 'en' }, film.title)));
@@ -97,6 +103,9 @@ export function filmGame(ctx: Ctx): HTMLElement {
       const part = film.parts[id];
       for (const s of part.shots) {
         screen.replaceChildren(shotView(s, bix));
+        ambience(s.set);
+        const heard = Object.keys(SOUND_OF).find((e) => s.cast.includes(e));
+        if (heard) play(SOUND_OF[heard]);
         caption.textContent = s.say;
         // a shot is never shorter than its movement
         await Promise.all([bix.talk(s.say, 'idle'), wait(2000)]);
@@ -105,6 +114,7 @@ export function filmGame(ctx: Ctx): HTMLElement {
       }
       if (!part.ask) {
         bix.act(null);
+        ambience(null);
         sawEnding(film, id);
         const all = endingsOf(film);
         const seen = seenEndings(film);

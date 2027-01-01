@@ -1,3 +1,4 @@
+import { landscape } from '../art/painted';
 import { Bix } from '../art/bix';
 import { h } from '../lib/dom';
 import { sfx } from '../lib/sfx';
@@ -54,7 +55,8 @@ export function startScreen(ctx: Ctx): HTMLElement {
       : h('button', { class: 'btn btn-play', 'aria-label': 'Play', onclick: start }, h('span', { class: 'play-icon', 'aria-hidden': 'true' }));
   return h(
     'main',
-    {},
+    { class: 'start' },
+    landscape(),
     h('div', { class: 'start-wrap' }, bix.el, h('div', { class: 'start-side' }, h('h1', { class: 'logo' }, 'Bix', h('span', {}, 'English')), play)),
   );
 }

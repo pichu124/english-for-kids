@@ -26,6 +26,7 @@ function box(x: number, y: number, w: number, hgt: number, d: number, front: str
     <polygon points="${x},${y} ${x + d},${y - d} ${x + w + d},${y - d} ${x + w},${y}" style="fill:${top}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
     <polygon points="${x + w},${y} ${x + w + d},${y - d} ${x + w + d},${y + hgt - d} ${x + w},${y + hgt}" style="fill:${side}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
     <rect x="${x}" y="${y}" width="${w}" height="${hgt}" style="fill:${front}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+    <rect class="bix-light" x="${x + 1.5}" y="${y + 1.5}" width="${w - 3}" height="${hgt - 3}" fill="url(#light-front)"/>
   </g>`;
 }
 
