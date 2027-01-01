@@ -22,7 +22,7 @@ export function initPWA(): void {
         .then((reg) => {
           // An app left open for days still picks up updates: check when it comes back to the front.
           document.addEventListener('visibilitychange', () => {
-            if (document.visibilityState === 'visible' && navigator.onLine) reg.update().catch(() => {});
+            if (document.visibilityState === 'visible' && navigator.onLine) void reg?.update?.().catch(() => {});
           });
         })
         .catch((err) => console.warn('SW register failed', err));

@@ -7,6 +7,8 @@ const RULES: [RegExp, Move][] = [
   [/\bclose your eyes\b|\bpoint to your eyes?\b|\btouch your eyes?\b/i, 'eyes'],
   [/\btouch your ears?\b|\bon your head\b|\btouch your (head|hair)\b/i, 'ears'],
   [/\bopen your mouth\b/i, 'mouth'],
+  [/\bblow\b/i, 'mouth'],
+  [/\bunder your chin\b/i, 'hold'],
   [/\bshh\b/i, 'shh'],
   [/\beat\b|\bdrink\b|\bbite\b|\btummy\b/i, 'eat'],
   [/\bsad face\b/i, 'sad'],

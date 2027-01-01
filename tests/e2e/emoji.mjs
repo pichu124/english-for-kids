@@ -22,7 +22,8 @@ const parent = async () => {
   const [a, b] = (await page.locator('.gate-q').textContent()).match(/\d+/g).map(Number);
   for (const ch of String(a * b)) await page.click(`.key:text-is("${ch}")`);
   await page.click('.key-ok');
-  await page.waitForSelector('.p-emoji-grid');
+  await page.waitForSelector('.p-emoji-grid', { state: 'attached' });
+  await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true))); // the technical card is folded away
 };
 
 // This browser has a recent emoji font: everything is drawn.

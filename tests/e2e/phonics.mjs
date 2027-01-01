@@ -118,7 +118,8 @@ for (const [vp, prefix] of [[{ width: 1280, height: 800 }, 'ph'], [{ width: 640,
   if (shots) await page.screenshot({ path: `${shots}/story-myturn.png` });
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1')));
   if (st.readAloud?.['story-l2-home'] !== 1) fail('a page read aloud is counted');
-  // a misheard reading: "Try again!", never "wrong"
+  // a misheard reading: "Try again!", never "wrong" (▶ rests for a moment after a page appears: double taps)
+  await page.waitForTimeout(800);
   await page.locator('.story-next').click({ force: true });
   await page.evaluate(() => (window.__voice = 'miss'));
   await page.locator('.story-mine').click({ force: true });

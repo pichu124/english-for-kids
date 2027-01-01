@@ -102,14 +102,14 @@ async function playDescribe(page, { miss = false, onPhase } = {}) {
       if (await page.locator('.duo-pic, .duo-secret').count()) fail('you be bix: the hand-over screen hides everything');
       if (!/^Pass it to (Shin|Mum)!$/.test(await page.locator('.duo-hand-title').textContent())) fail('you be bix: "Pass it to …!"');
       if (onPhase) await onPhase('hand', hands.length);
-      await page.waitForTimeout(400); // let the pop-in finish (the button moves while it grows)
+      await page.waitForTimeout(600); // let the pop-in finish; the first half second ignores taps (double taps)
       await page.locator('.duo-ready').click({ force: true });
       await page.waitForFunction(() => !document.querySelector('.duo-hand'));
     } else if (await page.locator('.duo-secret').count()) {
       if (await page.locator('.duo-pic').count()) fail('you be bix: the secret screen shows only the one picture');
       secrets.push({ word: await page.locator('.duo-secret').getAttribute('data-word'), shown: await page.locator('.duo-secret-word').count(), def: await page.locator('.duo-def').count(), describer: hands.at(-1) });
       if (onPhase) await onPhase('secret', secrets.length);
-      await page.waitForTimeout(400);
+      await page.waitForTimeout(600);
       await page.locator('.duo-got').click({ force: true });
       await page.waitForSelector('.duo-hand');
     } else if (await page.locator('.duo-pic').count()) {

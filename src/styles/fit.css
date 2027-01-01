@@ -14,7 +14,7 @@
 }
 
 /* ---------- who is playing: up to four children, also with long names ---------- */
-.who-name { max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.who-name { max-width: 100%; white-space: normal; overflow-wrap: anywhere; line-height: 1.15; }
 @media (orientation: landscape) and (max-height: 500px) {
   .start-side:has(.who > :nth-child(3)) .logo { display: none; }
   .who:has(> :nth-child(3)) { max-width: 62vw; gap: 12px; }
@@ -31,7 +31,7 @@
 }
 
 /* ---------- home with two or more children: the "who" button is not in the menu's row ---------- */
-.home-top > .btn-who { position: absolute; top: 76px; right: 20px; margin: 0; z-index: 2; }
+.home-top > .btn-who { position: absolute; top: 10px; right: 140px; margin: 0; z-index: 2; }
 @media (orientation: landscape) and (min-height: 501px) {
   /* Bix's greeting stands above the menu, not over its pictures */
   .home-bix .bix-bubble { top: 0; z-index: 3; }
@@ -78,7 +78,7 @@
 
 /* games: the last column keeps clear of the edge; the map on a phone fades out beside Today */
 .games-body { padding-right: 2vmin; }
-.games-list:has(> :nth-child(7)) { max-width: none; }
+@media (min-height: 501px) { .games-list:has(> :nth-child(7)) { max-width: none; } }
 @media (orientation: landscape) and (max-height: 500px) {
   .home .map { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
   .song-name { font-size: 15px; line-height: 1.15; }
@@ -90,3 +90,5 @@
   .bg-pic { max-width: 100%; }
   .sk-compact .sk-head { flex-wrap: wrap; }
 }
+/* white 15px words on the green button: dark enough to read */
+.home-today { background: #1a8540; }

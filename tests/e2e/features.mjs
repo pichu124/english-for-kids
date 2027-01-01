@@ -149,7 +149,7 @@ await page.waitForSelector('.balloon');
 let shot = false;
 for (let i = 0; i < 200 && !(await page.locator('.game-done').count()); i++) {
   const said = (await page.evaluate(() => window.__spoken.at(-1) || '')).toLowerCase();
-  const m = said.match(/pop the (.+)!$/);
+  const m = said.match(/find "(.+)"!$/);
   if (m) {
     const b = page.locator(`.balloon:not(.is-popped)[aria-label="${m[1]}" i]`);
     if (await b.count()) {
@@ -183,7 +183,7 @@ await page.waitForFunction(() => /colour the .+ \w+!$/i.test(window.__spoken.at(
 }
 let cshot = false;
 for (let i = 0; i < 120 && !(await page.locator('.game-done').count()); i++) {
-  const said = (await page.evaluate(() => window.__spoken.at(-1) || ''));
+  const said = (await page.evaluate(() => window.__spoken.filter((t) => /colour the/i.test(t)).at(-1) || '')); // after a miss Bix says only what is left to find
   const m = said.match(/colour the (.+) (\w+)!$/i);
   if (m) {
     const t = page.locator(`.paint-tile:not(.is-painted)[aria-label="${m[1]}" i]`);
@@ -254,7 +254,7 @@ await page.locator('.story-word[aria-label="pond"]').click({ force: true });
 await page.waitForTimeout(200);
 if ((await page.evaluate(() => window.__spoken.at(-1))) !== 'pond' || (await page.evaluate(() => window.__spoken.length)) <= nBefore) fail('tapping a word should say it');
 if (shots) await page.screenshot({ path: `${shots}/story-page.png` });
-for (let i = 0; i < 5; i++) { await page.locator('.story-next').click({ force: true }); await page.waitForTimeout(150); }
+for (let i = 0; i < 5; i++) { await page.waitForTimeout(750); await page.locator('.story-next').click({ force: true }); }
 await page.waitForSelector('.story-quiz');
 for (let i = 0; i < 100 && !(await page.locator('.story-end').count()); i++) {
   const said = (await page.evaluate(() => window.__spoken.at(-1) || '')).toLowerCase();

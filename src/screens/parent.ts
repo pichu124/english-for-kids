@@ -441,6 +441,9 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const ok = h('span', { class: 'p-saved', hidden: true }, '✓ Đã lưu');
     input.addEventListener('input', () => {
       update((st) => (st.childName = input.value.trim()));
+      // the list of children on this page shows the new name at once
+      const row = document.querySelector('.p-kid.is-active .p-kid-name');
+      if (row) row.textContent = input.value.trim() || 'Bé (chưa đặt tên)';
       ok.hidden = false;
     });
     const hear = h('button', { class: 'p-btn', onclick: () => void say(`Hi, ${input.value.trim() || 'there'}!`) }, '🔊 Nghe Bix chào');

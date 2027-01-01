@@ -251,7 +251,7 @@ function colour(ctx: Ctx): HTMLElement {
   const names = PAINTS.map((p) => p.name);
   // Things to colour: never a colour word or a colour block (that would give the answer away).
   // Only things you can colour in: a picture of an object or animal, not a month, season, time or feeling.
-  const colourable = (w: Word) => !!(w.image.emoji || w.image.icon === 'doll') && !names.includes(w.text.toLowerCase()) && !/\s/.test(w.text) && COLOURABLE.test((w as Word & { topic?: string }).topic ?? '');
+  const colourable = (w: Word) => w.image.emoji !== '🛂' && !!(w.image.emoji || w.image.icon === 'doll') && !names.includes(w.text.toLowerCase()) && !/\s/.test(w.text) && COLOURABLE.test((w as Word & { topic?: string }).topic ?? '');
   const learned = practicePool(level.id, 10).filter(colourable);
   const due = dueForGame(level.id, 2, colourable);
   const rest = shuffle(learned.length >= 4 ? learned : practicePool(level.id, 60).filter(colourable));

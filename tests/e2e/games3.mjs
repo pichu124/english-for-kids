@@ -139,7 +139,7 @@ for (const level of ['L0', 'L2']) {
       await page.waitForTimeout(450);
       if (i === 0) await shot(page, 'odd-phone');
       await page.locator(`.so-odd[data-word="${ans}"]`).click();
-      await page.waitForFunction((a) => window.__spoken.some((t) => t.includes(`The ${a} is different`)), ans);
+      await page.waitForFunction((a) => window.__spoken.some((t) => t.toLowerCase().includes(`${a}! that one is different`)), ans);
       if (i < 2) await page.waitForFunction((a) => document.querySelector('.so-round')?.getAttribute('data-answer') !== a, ans, { timeout: 8000 });
     }
   }

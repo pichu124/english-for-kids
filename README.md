@@ -172,6 +172,9 @@ Câu ngắn, thì hiện tại, gọi nhân vật là "Bix" (không dùng he/she
 - **🎤 What's this?** (bước 8–10 giây trong bài học, từ 4–5 tuổi, `src/screens/lesson/recall.ts`): chỉ có hình, bé tự nói từ cũ mà không nghe Bix nói trước. Khu bố mẹ đếm số từ bé tự nói được.
 - **Nói cả câu**: trong Talk, bé chọn "Blue" thì Bix nói "My favourite colour is blue!"; mỗi cuộc có một lần bé nói theo cả câu (trường `full` và `echo` trong `content/talk.json`).
 - **🧑‍🏫 Tell Bix!** (Games, `src/screens/tell.ts`): bé làm cô giáo, ra lệnh "Jump!", "Go to sleep!" thì Bix làm theo.
+- **Chịu được đời thật** (`tests/e2e/robust.mjs`): mở hai cửa sổ vẫn giữ tiến độ của cả hai; mạng yếu thì giọng máy nói thay ngay; bài học dở trong ngày học tiếp từ phần đang dở; máy bật qua đêm thì sáng ra chơi được; ẩn app thì Bix im; khôi phục nhầm có nút lấy lại. Trẻ không chạm gì 12 giây, Bix nhắc lại câu cuối một lần.
+- **Vừa màn hình** (`src/styles/fit.css`, nạp cuối cùng): các chỉnh sửa bố cục cho tablet thấp và điện thoại.
+- **Âm phonics** (`scripts/phonics-sounds.py`): mười âm như /s/, /f/, /l/ tạo riêng từ ký hiệu âm, chạy lại sau mỗi lần thu toàn bộ giọng.
 - **Bix cử động** (`src/art/moves.ts`, `src/styles/moves.css`): Bix tự làm động tác của câu lệnh (vỗ tay, chạm mũi, ngủ…), đoán từ chữ trong câu.
 - **🔎 Nhiệm vụ nhỏ** (`content/missions.json`): học xong Hôm nay, Bix giao một việc ngoài màn hình ("Find something red! Show Mum or Dad!"), kèm dòng tiếng Việt.
 - **🏮 Bài theo mùa**: thêm `"season": "tet"` vào bài. Bài Tết (bậc 0 và 1) chỉ hiện quanh Tết Âm lịch; từ đã học vẫn được ôn quanh năm.
