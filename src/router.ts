@@ -72,7 +72,8 @@ export function go(name: ScreenName, params: Record<string, string> = {}): void 
   window.scrollTo(0, 0);
   // Android back button: screens other than home get a history entry, so "back"
   // returns to the home map instead of closing the app.
-  if (name !== 'home' && name !== 'start' && name !== 'welcome' && name !== 'inapp' && !history.state?.bix) {
+  // Home has one too: a child pressing back twice by mistake stays in the app (see popstate).
+  if (name !== 'start' && name !== 'welcome' && name !== 'inapp' && !history.state?.bix) {
     try {
       history.pushState({ bix: 1 }, '');
     } catch {
@@ -82,11 +83,30 @@ export function go(name: ScreenName, params: Record<string, string> = {}): void 
   listeners.forEach((l) => l(name));
 }
 
+// The second tap of a double tap must not press what the new screen shows in the same place (▶ Play → an island).
+let changedAt = 0;
+onNavigate(() => (changedAt = Date.now()));
+document.addEventListener(
+  'click',
+  (e) => {
+    if (e.detail < 2 || Date.now() - changedAt > 450) return;
+    e.stopPropagation();
+    e.preventDefault();
+  },
+  true,
+);
+
 window.addEventListener('popstate', () => {
+  if (current?.name === 'home') {
+    // a second back within two seconds leaves the app; later, back is caught again
+    setTimeout(() => current?.name === 'home' && !history.state?.bix && history.pushState({ bix: 1 }, ''), 2000);
+    return;
+  }
   // (the parents' first-run welcome stays put: it must end on the Play screen, which starts the day)
-  if (!current || current.name === 'home' || current.name === 'start' || current.name === 'welcome' || current.name === 'inapp') return;
+  if (!current || current.name === 'start' || current.name === 'welcome' || current.name === 'inapp') return;
   // pages opened from the parent area go back there (without the maths question again)
   if (current.name === 'report' || current.name === 'worksheet' || (current.name === 'legal' && current.params.from === 'parent')) return go('parent', { back: current.name });
+  if (current.name === 'certificate' && current.params.from === 'parent') return go('parent', { back: 'certificate' });
   if (current.name === 'legal') return go(current.params.from === 'welcome' ? 'welcome' : 'start');
   go('home');
 });

@@ -3,6 +3,7 @@ import data from '../../content/phonics.json';
 import { h, shuffle } from '../lib/dom';
 import { fixEmoji } from '../lib/emoji';
 import { readScore, tokenHits, wordHits } from '../lib/readcheck';
+import { hintAfter } from '../lib/adapt';
 import { sfx } from '../lib/sfx';
 import { dayLog, getState, update } from '../lib/storage';
 import { say } from '../lib/tts';
@@ -160,7 +161,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
       stage.replaceChildren(h('div', { class: 'ph-find', 'data-answer': target.s }, h('div', { class: 'ph-tiles' }, tiles), again));
       const prompt = `Find… ${target.say}!`;
       void say(prompt);
-      for (;;) {
+      for (let misses = 0; ; ) {
         const t = await tap([...tiles, again]);
         if (!alive()) return;
         if (t === again) {
@@ -175,6 +176,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
         }
         sfx.soft();
         wiggle(t);
+        if (++misses >= hintAfter()) tiles.find((x) => x.dataset.sound === target.s)?.classList.add('is-hint');
         void say(`Try again! ${prompt}`);
       }
     }
@@ -199,7 +201,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
         if (alive()) await say('What word is it?');
       };
       void sayBlend();
-      for (;;) {
+      for (let misses = 0; ; ) {
         const t = await tap([...pics, blend]);
         if (!alive()) return;
         if (t === blend) {
@@ -215,6 +217,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
         }
         sfx.soft();
         wiggle(t);
+        if (++misses >= hintAfter()) pics.find((x) => x.dataset.word === w.w)?.classList.add('is-hint');
         void say('Try again! Listen.');
       }
     }
@@ -230,6 +233,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
       const hear = h('button', { class: 'btn btn-round btn-sun btn-ear', 'aria-label': 'Listen' }, h('span', { class: 'icon-speaker' }));
       stage.replaceChildren(h('div', { class: 'ph-build', 'data-word': w.w, 'data-parts': w.parts.join(',') }, h('div', { class: 'ph-build-top' }, h('div', { class: 'ph-pic is-big', 'aria-hidden': 'true' }, fixEmoji(w.emoji)), hear), h('div', { class: 'ph-slots' }, slots), h('div', { class: 'ph-tiles' }, tiles)));
       void say(`Make the word… ${w.w}!`);
+      let misses = 0;
       for (let k = 0; k < w.parts.length; ) {
         const t = await tap([...tiles.filter((x) => !x.classList.contains('is-used')), hear]);
         if (!alive()) return;
@@ -239,6 +243,8 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
         }
         if (t.dataset.sound === w.parts[k]) {
           sfx.pop();
+          misses = 0;
+          tiles.forEach((x) => x.classList.remove('is-hint'));
           t.classList.add('is-used');
           slots[k].textContent = w.parts[k];
           slots[k].classList.add('is-filled');
@@ -247,6 +253,7 @@ function lesson(ctx: Ctx, idx: number): HTMLElement {
         } else {
           sfx.soft();
           wiggle(t);
+          if (++misses >= hintAfter()) tiles.find((x) => !x.classList.contains('is-used') && x.dataset.sound === w.parts[k])?.classList.add('is-hint');
         }
       }
       sfx.success();
@@ -304,7 +311,7 @@ async function readBook(ctx: Ctx, stage: HTMLElement, book: Book, tap: <T extend
       const tokens = page.text.split(/\s+/);
       const mark = (alts: string[]) => tokenHits(tokens, alts).forEach((hit, j) => words[j]?.classList.toggle('is-read', !!hit));
       // the child's turn first; "Read to me" is always there
-      const turn = micTurn(ctx, area, { expect: page.text, check: (alts) => readScore(wordHits(page.text, alts)) >= 0.6, onHeard: mark, prompt: page === book.pages[0] ? 'Can you read it? Tap the microphone!' : undefined });
+      const turn = micTurn(ctx, area, { expect: page.text, check: (alts) => readScore(wordHits(page.text, alts)) >= 0.6, onHeard: mark, next, prompt: page === book.pages[0] ? 'Can you read it? Tap the microphone!' : undefined });
       void turn.then((r) => {
         if (!alive()) return;
         if (r.result === 'ok' || r.result === 'parent') {

@@ -106,9 +106,9 @@
       {
         "q": "What did the sister do?",
         "options": [
-          "skiing",
-          "ice skating",
-          "snowboarding"
+          "She went skiing.",
+          "She went ice skating.",
+          "She went snowboarding."
         ],
         "answer": 1
       },

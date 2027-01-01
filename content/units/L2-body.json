@@ -55,7 +55,7 @@
     "title": "Move Your Body",
     "lines": [
       {
-        "text": "Wave your arm, wave, wave, wave!",
+        "text": "Wave your hand, wave, wave, wave!",
         "emoji": "👋"
       },
       {
@@ -79,7 +79,7 @@
   },
   "chat": {
     "ask": "Can you wave your hand?",
-    "yes": "Hello, hello! Great waving!",
+    "yes": "Hello, hello! Well done!",
     "no": "Let's try! Wave, wave!"
   }
 }

@@ -1,6 +1,6 @@
 /** Parent area (Vietnamese). Gated behind a multiplication question. */
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
-import { isLearningDay, levelDone, levelProgress, unitBadge, weekReport } from '../lib/progress';
+import { isLearningDay, levelDone, levelDoneOn, levelProgress, unitBadge, weekReport } from '../lib/progress';
 import { currentLevel, setLevel } from '../lib/level';
 import { levelForAge } from './welcome';
 import phonicsData from '../../content/phonics.json';
@@ -10,7 +10,7 @@ import { h } from '../lib/dom';
 import { browserAdvice, browserLabel } from '../lib/env';
 import { listenOnce, recognitionSupported } from '../lib/listen';
 import { canInstall, isInstalled, offlineReady, onInstallChange, promptInstall } from '../lib/pwa';
-import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, markBackedUp, restoreBackup, storageProblem, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
+import { addProfile, backupDue, checkBackup, exportBackup, lastBackup, lessonsIn, markBackedUp, restoreBackup, undoCopy, storageProblem, type Backup, MAX_PROFILES, profileAnimal, profiles, removeProfile, switchProfile, getState, resetProgress, save, SR_MODE_LABEL, SR_MODES, today, update, wordKey, type DayLog, type SrMode } from '../lib/storage';
 import { allVoices, englishVoices, hasAccent, lastSpeech, pickVoice, say, ttsSupported } from '../lib/tts';
 import { onWifi, prefetchVoice, recordedCount, voiceCachedCount, voiceDownloadChosen } from '../lib/voice';
 import { sfx } from '../lib/sfx';
@@ -31,6 +31,11 @@ let unlockedAt = 0;
 /** Leaving the parent area for the child's side locks it again. */
 export const lockParent = () => (unlockedAt = 0);
 
+/** The worksheet last chosen here, so coming back from one sheet keeps the same lesson. */
+const sheetPick: { level?: string; unit?: string } = {};
+/** Day the level was finished or its mock test last taken. */
+const lastLevelDay = (id: string) => [levelDoneOn(id), ...(getState().tests ?? []).filter((t) => (t.level ?? 'L2') === id).map((t) => t.day)].reduce((a, b) => (b > a ? b : a), '');
+
 export function parentScreen(ctx: Ctx): HTMLElement {
   const root = h('main', { class: 'parent' });
   const show = () => {
@@ -39,7 +44,7 @@ export function parentScreen(ctx: Ctx): HTMLElement {
   };
   // Coming back from the weekly report or a worksheet shortly after unlocking: no second question
   // (a short window, and only once: a report left open on the tablet must not open the parent area to a child).
-  if ((ctx.params.back === 'report' || ctx.params.back === 'worksheet' || ctx.params.back === 'legal') && Date.now() - unlockedAt < 3 * 60 * 1000) show();
+  if (['report', 'worksheet', 'legal', 'certificate'].includes(ctx.params.back ?? '') && Date.now() - unlockedAt < 3 * 60 * 1000) show();
   else root.appendChild(gate(ctx, show));
   return root;
 }
@@ -83,18 +88,34 @@ function gate(ctx: Ctx, onPass: () => void): HTMLElement {
     shown.textContent = typed || '…';
   };
   fresh();
+  // a small child who opened this by accident: nothing happens here, so back to the child's home
+  let touched = Date.now();
+  const note = () => (touched = Date.now());
+  document.addEventListener('pointerdown', note);
+  document.addEventListener('keydown', note);
+  const away = setInterval(() => {
+    if (!box.isConnected && Date.now() - touched > 1000) return stop();
+    if (Date.now() - touched > 30_000 && Date.now() > gateLockedUntil) ctx.go('home');
+  }, 1000);
+  const stop = () => {
+    clearInterval(away);
+    document.removeEventListener('pointerdown', note);
+    document.removeEventListener('keydown', note);
+  };
+  ctx.onCleanup(stop);
   const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', 'OK'].map((k) =>
     h('button', { class: `key ${k === 'OK' ? 'key-ok' : ''}`, onclick: () => press(k) }, k),
   );
-  return h(
+  const box = h(
     'div',
     { class: 'gate' },
-    h('button', { class: 'p-back', onclick: () => ctx.go('home') }, '← Quay lại cho bé'),
+    h('button', { class: 'btn btn-good gate-home', 'aria-label': 'Quay lại cho bé', onclick: () => ctx.go('home') }, h('span', { class: 'icon-home', style: 'width:40px', 'aria-hidden': 'true' })),
     hint,
     q,
     shown,
     h('div', { class: 'keypad' }, keys),
   );
+  return box;
 }
 
 // ---------------------------------------------------------------- panel
@@ -145,7 +166,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     card('Giới hạn thời gian mỗi ngày', limitField()),
     card('Nhật ký 14 ngày', logTable(), h('p', { class: 'p-muted' }, `Độ khó trò chọn hình: ${ADJUST_LABEL[String(adjustment()) as '0']}. App tự điều chỉnh theo khoảng 12 lượt gần nhất.`)),
     card('Từ bé đã nói theo Bix', h('details', { class: 'p-details' }, h('summary', {}, 'Xem danh sách từng bài (từ, nghĩa, máy nghe được gì)'), wordsList())),
-    card('Kiểm tra hình', emojiField()),
+    card('Kiểm tra hình', h('details', { class: 'p-tech' }, h('summary', {}, 'Mở khi hình trên máy hiện ra ô vuông hay dấu hỏi'), emojiField())),
     card('Cài ứng dụng & hướng dẫn', installHelp()),
     card('Quyền riêng tư', privacy()),
     card('Xoá tiến độ', resetField()),
@@ -241,14 +262,16 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
   /** Printable worksheet for one unit: pick the level and the unit, then open the A4 page. */
   function worksheetField() {
     const levels = levelsWithContent();
-    const cur = currentLevel().id;
+    const cur = sheetPick.level ?? currentLevel().id;
     const lvSel = h('select', { class: 'p-input p-ws-level', 'aria-label': 'Bậc' }, levels.map((l) => h('option', { value: l.id, selected: l.id === cur }, l.nameVi))) as HTMLSelectElement;
     const unitSel = h('select', { class: 'p-input p-ws-unit', 'aria-label': 'Bài' }) as HTMLSelectElement;
     const fill = () => {
-      const pick = defaultUnit(lvSel.value)?.id;
+      const pick = topics.some((t) => t.id === sheetPick.unit && t.level === lvSel.value) ? sheetPick.unit : defaultUnit(lvSel.value)?.id;
       unitSel.replaceChildren(...topics.filter((t) => t.level === lvSel.value).map((t) => h('option', { value: t.id, selected: t.id === pick }, `${t.icon} ${t.title} · ${t.titleVi}`)));
     };
-    lvSel.addEventListener('change', fill);
+    const keep = () => ((sheetPick.level = lvSel.value), (sheetPick.unit = unitSel.value));
+    lvSel.addEventListener('change', () => (fill(), keep()));
+    unitSel.addEventListener('change', keep);
     fill();
     return h(
       'div',
@@ -350,7 +373,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         'div',
         { class: 'p-hint p-placement' },
         // an older placement result that the level-up banner has overtaken is not repeated here
-        pl && levelUpReason(cur) && LEVELS.findIndex((l) => l.id === pl.level) <= LEVELS.findIndex((l) => l.id === cur) ? null :
+        pl && levelUpReason(cur) && pl.day < lastLevelDay(cur) && LEVELS.findIndex((l) => l.id === pl.level) <= LEVELS.findIndex((l) => l.id === cur) ? null :
         h('p', {}, pl ? (pl.level === cur ? `✓ ${pl.text} Bé đang học đúng bậc này.` : pl.text) : 'Chưa chắc bé hợp bậc nào? Cho bé làm bài xếp bậc khoảng 3 phút: bé nghe một từ rồi chạm vào hình đúng; từ bậc Starters có thêm câu đọc chữ. Bé không bị báo đúng/sai, kết quả hiện ở đây.'),
         h(
           'div',
@@ -382,7 +405,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h(
           'p',
           { class: 'p-muted' },
-          'Màn hình chính chỉ hiện các bài của bậc đang chọn. Bậc 0 không hiện chữ (bé chưa biết đọc) và chỉ cho chọn giữa 3 hình. Khung đối chiếu: ' +
+          'Màn hình chính chỉ hiện các bài của bậc đang chọn. Bậc 0 không hiện chữ (bé chưa biết đọc) và chỉ cho chọn giữa 3 hình. Tương đương: ' +
             (LEVELS.find((l) => l.id === cur)?.framework ?? '') +
             '. Sao và khối bé đã có ở bậc khác vẫn được giữ.',
         ),
@@ -454,7 +477,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
             return h('span', { class: `p-emoji ${ok ? '' : 'is-bad'}`, 'data-emoji': e, title: ok ? 'hiện được' : 'không hiện được' }, ok ? e : wordEmoji(e) ?? (alt || 'Aa'), h('small', {}, ok ? '✓' : '→'));
           }),
         ),
-        h('p', { class: 'p-muted' }, 'Hình nào trên máy bé hiện ra ô vuông hay dấu hỏi, bố mẹ chụp màn hình gửi lại để sửa. Bấm "Xem tất cả hình" để soát các hình của bài học.'),
+        h('p', { class: 'p-muted' }, 'Hình nào trên máy bé hiện ra ô vuông hay dấu hỏi, bố mẹ hãy cập nhật Chrome rồi bấm “Kiểm tra lại”. Bấm "Xem tất cả hình" để soát các hình của bài học.'),
         h('div', { class: 'p-row' }, showAll, h('button', { class: 'p-btn p-btn-sm', onclick: () => (recheckEmoji(), render()) }, '🔄 Kiểm tra lại')),
         all,
       );
@@ -517,14 +540,29 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
             await navigator.share({ files: [makeFile()], title: 'Sao lưu Bix English' });
             done();
             say('✓ Đã gửi file sao lưu.');
-          } catch {
-            /* the parent closed the share sheet */
+          } catch (e) {
+            // closing the share sheet is fine; anything else must be told
+            if ((e as Error)?.name !== 'AbortError') say('Máy không gửi được file này. Hãy bấm “Tải file sao lưu” rồi gửi file đó.', false);
           }
         });
       }
     } catch {
       /* no file sharing on this browser */
     }
+
+    /** Redraw the page, then show this line under the backup buttons. */
+    const told = (text: string) => {
+      rerender();
+      setTimeout(() => {
+        const m = document.querySelector('.p-backup-msg');
+        if (m) m.textContent = text;
+      }, 0);
+    };
+    // the progress before the last restore is kept on this device: one button takes it back
+    const old = undoCopy();
+    const undo = old && old.index.ids.some((id) => lessonsIn(old.profiles[id]) > 0)
+      ? h('button', { class: 'p-btn', 'data-backup': 'undo', onclick: () => (restoreBackup(old) ? told('✓ Đã lấy lại tiến độ trước khi khôi phục.') : say('Máy hết chỗ lưu nên chưa lấy lại được.', false)) }, '↩ Lấy lại tiến độ trước lần khôi phục vừa rồi')
+      : null;
 
     // Restore: pick a file → show what is in it → confirm twice → replace.
     const input = h('input', { type: 'file', accept: '.json,application/json', class: 'p-file', 'aria-label': 'Chọn file sao lưu' }) as HTMLInputElement;
@@ -534,6 +572,8 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       const f = input.files?.[0];
       input.value = '';
       if (!f) return;
+      msg.hidden = true;
+      preview.hidden = true;
       let data: unknown;
       try {
         data = JSON.parse(await f.text());
@@ -545,9 +585,12 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       const b = data as Backup;
       const kids = b.index.ids.map((id, i) => {
         const p = b.profiles[id];
-        const lessons = Object.values(p.topics).reduce((n, t) => n + (typeof t?.completed === 'number' ? t.completed : 0), 0);
-        return `${p.childName || `Bé ${i + 1}`} (${lessons} lượt học)`;
+        return `${p.childName || `Bé ${i + 1}`} (${lessonsIn(p)} lượt học)`;
       });
+      const mine = exportBackup();
+      const here = mine.index.ids.map((id, i) => `${mine.profiles[id].childName || `Bé ${i + 1}`} (${lessonsIn(mine.profiles[id])} lượt học)`);
+      const sum = (x: Backup) => x.index.ids.reduce((n, id) => n + lessonsIn(x.profiles[id]), 0);
+      const ahead = sum(mine) > sum(b);
       let armed = false;
       const go = h('button', { class: 'p-btn p-btn-danger', 'data-backup': 'confirm' }, 'Thay tiến độ trên máy này bằng file');
       go.addEventListener('click', () => {
@@ -557,16 +600,14 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
           setTimeout(() => ((armed = false), (go.textContent = 'Thay tiến độ trên máy này bằng file')), 5000);
           return;
         }
-        restoreBackup(b);
-        rerender();
-        setTimeout(() => {
-          const m = document.querySelector('.p-backup-msg');
-          if (m) m.textContent = '✓ Đã khôi phục tiến độ từ file.';
-        }, 0);
+        if (!restoreBackup(b)) return say('Máy hết chỗ lưu nên CHƯA khôi phục được; tiến độ cũ vẫn giữ nguyên. Hãy xoá bớt dữ liệu web khác trên máy rồi thử lại.', false);
+        told('✓ Đã khôi phục tiến độ từ file.');
       });
       preview.hidden = false;
       preview.replaceChildren(
         h('p', {}, `File sao lưu${Number.isNaN(new Date(b.exportedAt).getTime()) ? '' : ` ngày ${new Date(b.exportedAt).toLocaleDateString('vi-VN')}`}: ${kids.join(', ')}.`),
+        h('p', {}, `Trên máy này đang có: ${here.join(', ')}.`),
+        ...(ahead ? [h('p', { class: 'p-notice p-notice-bad' }, '⚠️ Máy này đang học được nhiều hơn file. Khôi phục sẽ quay về tiến độ cũ hơn.')] : []),
         h('p', { class: 'p-muted' }, 'Khôi phục sẽ thay toàn bộ tiến độ hiện có trên máy này (mọi bé) bằng nội dung trong file.'),
         h('div', { class: 'p-row' }, go, h('button', { class: 'p-btn', onclick: () => (preview.hidden = true) }, 'Huỷ')),
       );
@@ -577,7 +618,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       {},
       h('p', { class: 'p-muted' }, 'Tiến độ chỉ lưu trên máy này. Thỉnh thoảng hãy sao lưu ra file để không mất khi xoá dữ liệu trình duyệt hay đổi máy. File có tên bé, tiến độ học và vài chữ ngắn máy nghe được khi bé nói (dòng "máy nghe"), không có giọng nói; hãy giữ nó như ảnh của gia đình.'),
       status,
-      h('div', { class: 'p-row' }, download, share, pick, input),
+      h('div', { class: 'p-row' }, download, share, pick, input, undo),
       preview,
       msg,
       h('p', { class: 'p-saved p-backup-msg' }),
@@ -616,11 +657,12 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const add = h('button', { class: 'p-btn', 'aria-label': 'Thêm bé' }, '+ Thêm bé');
     add.addEventListener('click', () => {
       if (!input.value.trim()) {
-        input.placeholder = 'Nhập tên bé trước';
+        input.placeholder = 'Hãy nhập tên bé';
         input.focus();
         return;
       }
       if (!age.value) {
+        age.options[0].textContent = 'Chọn tuổi của bé';
         age.focus();
         age.classList.add('shake');
         return;
@@ -733,7 +775,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const rows = lastDays(14).map((d) => {
       const l: DayLog | undefined = s.days[d];
       const [, m, day] = d.split('-');
-      const cells = l ? [Math.floor(l.seconds / 60), l.lessons, l.auto, l.parent, l.miss, l.noVoice] : ['', '', '', '', '', ''];
+      const cells = l ? [Math.round(l.seconds / 60), l.lessons, l.auto, l.parent, l.miss, l.noVoice] : ['', '', '', '', '', ''];
       return h('tr', { class: l ? '' : 'is-empty' }, h('td', {}, `${day}/${m}`), cells.map((c) => h('td', {}, String(c))));
     });
     return h(
@@ -745,14 +787,14 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h(
           'table',
           { class: 'p-table' },
-          h('thead', {}, h('tr', {}, ['Ngày', 'Phút', 'Bài xong', 'Máy nghe đúng', 'Bố mẹ chấm đúng', 'Chưa được', 'Không thu được giọng'].map((x) => h('th', {}, x)))),
+          h('thead', {}, h('tr', {}, ['Ngày', 'Phút', 'Bài xong', 'Máy nghe đúng', 'Bố mẹ chấm đúng', 'Chưa được', 'Micro không hoạt động'].map((x) => h('th', {}, x)))),
           h('tbody', {}, rows.reverse()),
         ),
       ),
       h(
         'p',
         { class: 'p-muted' },
-        'Mỗi lượt bé bấm micro được ghi một lần. “Chưa được”: máy nghe thấy nhưng không khớp từ. “Không thu được giọng”: máy không hỗ trợ, chưa cho quyền micro, hoặc mất mạng. Nếu “Bố mẹ chấm đúng” cao hơn hẳn “Máy nghe đúng”, nghĩa là nhận dạng chưa nghe tốt giọng bé.',
+        'Mỗi lượt bé bấm micro được ghi một lần. “Chưa được”: máy nghe thấy nhưng không khớp từ. “Micro không hoạt động”: máy không hỗ trợ, chưa cho quyền micro, hoặc mất mạng. Nếu “Bố mẹ chấm đúng” cao hơn hẳn “Máy nghe đúng”, nghĩa là máy chưa nghe tốt giọng bé.',
       ),
     );
   }
@@ -828,7 +870,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
                 class: `p-seg-btn ${a === cur ? 'is-on' : ''}`,
                 'data-accent': a,
                 onclick: () => {
-                  update((st) => ((st.settings.accent = a), (st.settings.voiceURI = undefined)));
+                  update((st) => ((st.settings.accent = a), (st.settings.voiceURI = undefined), (st.settings.recorded = a === 'en-US')));
                   renderAccent();
                   fillVoices();
                   void say('Hello! This is a dog.');
@@ -924,7 +966,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       'div',
       { class: 'p-mic-out' },
       h('div', {}, `Đang mở bằng: ${browserLabel()}.`),
-      h('div', {}, `HTTPS: ${window.isSecureContext ? 'có ✓' : 'KHÔNG — micro sẽ bị chặn'} · Nhận giọng nói: ${recognitionSupported() ? 'có ✓' : 'không có'}`),
+      h('div', {}, `Kết nối an toàn: ${window.isSecureContext ? 'có ✓' : 'KHÔNG — micro sẽ bị chặn'} · Nhận giọng nói: ${recognitionSupported() ? 'có ✓' : 'không có'}`),
       advice ? h('div', { class: 'p-warn' }, `⚠️ ${advice}`) : null,
     );
     const micOut = h('div', { class: 'p-mic-out' }, 'Bấm “Thử micro”, cho phép micro nếu được hỏi, rồi nói một từ tiếng Anh (ví dụ “dog”).');
@@ -1079,7 +1121,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
               : `✗ ${o.status}${o.trace.error ? ` (${o.trace.error})` : ''}`;
         rows.push(line(`Lần ${i + 1} — ${label}: ${result}`, o.status === 'heard' ? '' : 'p-warn'));
       }
-      advOut.replaceChildren(...rows, line('Chụp màn hình này gửi người làm app.'));
+      advOut.replaceChildren(...rows, line('Nếu cả 4 lần đều không nghe được, hãy kiểm tra quyền micro của Chrome hoặc thử máy khác.'));
       advBtn.removeAttribute('disabled');
     });
 
@@ -1097,7 +1139,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       envInfo,
       micCount(),
       h('div', { class: 'p-row' }, micBtn, micOut),
-      h('div', { class: 'p-row' }, advBtn, advOut),
+      h('details', { class: 'p-tech' }, h('summary', {}, 'Micro vẫn không nghe được? Thử kỹ hơn'), h('div', { class: 'p-row' }, advBtn, advOut)),
     );
   }
 
@@ -1116,7 +1158,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
     const refresh = async () => {
       btn.hidden = !canInstall();
       const ready = await offlineReady();
-      status.textContent = (isInstalled() ? '✓ Đang chạy như ứng dụng đã cài. ' : '') + (ready ? '✓ Đã sẵn sàng chạy offline.' : 'Chưa sẵn sàng offline (mở app một lần khi có mạng).');
+      status.textContent = (isInstalled() ? '✓ Đang chạy như ứng dụng đã cài. ' : '') + (ready ? '✓ Dùng được khi không có mạng.' : 'Chưa dùng được khi mất mạng (mở app một lần khi có mạng).');
     };
     void refresh();
     const off = onInstallChange(() => void refresh());
@@ -1132,7 +1174,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h('li', {}, 'Mở trang web bằng Chrome trên tablet, đợi trang tải xong.'),
         h('li', {}, 'Bấm ⋮ (góc trên phải) → “Thêm vào màn hình chính” / “Cài đặt ứng dụng”. Biểu tượng Bix sẽ hiện trên màn hình chính.'),
         h('li', {}, 'Lần đầu bé bấm micro, Chrome hỏi quyền micro → chọn “Cho phép”.'),
-        h('li', {}, 'Bài học, hình và giọng đọc chạy offline. Riêng phần nghe bé nói cần Internet; khi mất mạng, bố mẹ dùng 2 nút “Bé nói đúng / Thử lại”.'),
+        h('li', {}, 'Bài học, hình và giọng đọc dùng được khi không có mạng (giọng Bix: sau khi đã tải về máy). Riêng phần nghe bé nói cần Internet; khi mất mạng, bố mẹ dùng 2 nút “Bé nói đúng / Thử lại”.'),
         h('li', {}, 'Nếu giọng đọc nghe lạ: Cài đặt Android → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → chọn Google, tải giọng English (US).'),
         h('li', {}, 'Mẹo: mỗi ngày 1 bài, ngồi cạnh bé 2–3 ngày đầu. Bé có thể học lại bài cũ để nhận thêm khối.'),
       ),
@@ -1146,7 +1188,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       h('li', {}, 'Không có tài khoản, không quảng cáo, không công cụ thống kê bên thứ ba.'),
       h('li', {}, 'Tiến độ, tên bé và nhật ký chỉ lưu trong trình duyệt của máy này (localStorage).'),
       h('li', {}, 'App không ghi âm và không lưu âm thanh. Khi bé bấm micro, Chrome tự gửi âm thanh tới dịch vụ nhận dạng giọng nói của Google để chuyển thành chữ; app chỉ giữ lại chữ (ví dụ “dog”) để bố mẹ xem.'),
-      h('li', {}, 'Khi đọc to (🎤 My turn) và trò chuyện với Bix (💬 Talk), chữ máy nghe được chỉ dùng để chấm ngay rồi bỏ; app chỉ đếm số lần. Bix không hỏi tên, trường hay bạn của bé.'),
+      h('li', {}, 'Khi đọc to (🎤 My turn) và trò chuyện với Bix (💬 Talk), chữ máy nghe được chỉ dùng để chấm ngay rồi bỏ; app chỉ đếm số lần. Bix không hỏi họ tên, địa chỉ, tên trường hay tên bạn của bé.'),
       h(
         'li',
         { class: 'p-row' },

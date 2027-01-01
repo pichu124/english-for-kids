@@ -6,7 +6,7 @@ import { fixEmoji } from '../lib/emoji';
 import { currentLevel } from '../lib/level';
 import { matchSpeech, normalize } from '../lib/match';
 import { sfx } from '../lib/sfx';
-import { dayLog, getState, update } from '../lib/storage';
+import { dayLog, getState, today, update } from '../lib/storage';
 import { limitReached } from '../lib/usage';
 import type { Ctx } from '../router';
 import { pick, PRAISE } from './lesson/shared';
@@ -141,6 +141,7 @@ function chatScreen(ctx: Ctx, chat: Chat): HTMLElement {
     }
     if (!ctx.alive()) return;
     update((s) => {
+      s.talkLast = { ...(s.talkLast ?? {}), [`chat-${chat.id}`]: today() };
       s.talk = { ...(s.talk ?? {}), [`chat-${chat.id}`]: (s.talk?.[`chat-${chat.id}`] ?? 0) + 1 };
       const d = dayLog();
       if (talked) d.talk = (d.talk ?? 0) + 1; // the parents' count: only when the child spoke

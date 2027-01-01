@@ -103,7 +103,26 @@ export function stopRecording(): void {
 }
 
 /** How long a recording may take to start before the speech engine says the line instead (slow network). */
-const START_TIMEOUT_MS = 4000;
+const START_TIMEOUT_MS = 2500;
+/** After one recording did not come in time (Wi-Fi without Internet): for two minutes only recordings saved on
+ *  this device are played, the phone's voice says the rest at once. */
+let slowUntil = 0;
+async function savedHere(file: string): Promise<boolean> {
+  try {
+    return !!(await caches.match(file));
+  } catch {
+    return false;
+  }
+}
+/** Played before the service worker was ready (the very first visit): fetched again once it is, so they work offline. */
+const early = new Set<string>();
+if (typeof navigator !== 'undefined')
+  navigator.serviceWorker?.addEventListener?.('controllerchange', async () => {
+    for (const f of [...early]) {
+      early.delete(f);
+      await fetch(f).catch(() => undefined);
+    }
+  });
 
 function playOne(file: string, rate: number, onStart?: (seconds: number) => void): Promise<boolean> {
   stopRecording();
@@ -126,6 +145,7 @@ function playOne(file: string, rate: number, onStart?: (seconds: number) => void
       } catch {
         /* ignore */
       }
+      slowUntil = Date.now() + 120_000;
       finish(false); // not started in time: the engine says it
     }, START_TIMEOUT_MS);
     // the speed slider (0.8 = normal) also slows recordings down a little
@@ -133,6 +153,7 @@ function playOne(file: string, rate: number, onStart?: (seconds: number) => void
     a.onplaying = () => {
       if (!mine()) return;
       clearTimeout(startTimer);
+      if (!navigator.serviceWorker?.controller) early.add(file);
       const secs = Number.isFinite(a.duration) && a.duration > 0 ? a.duration / speed : 0;
       onStart?.(secs);
       // in case "ended" never comes (the tab went to the background…)
@@ -150,6 +171,8 @@ function playOne(file: string, rate: number, onStart?: (seconds: number) => void
 /** Play the files one after the other; false if a file could not be played (fall back to the engine). */
 export async function playRecordings(files: string[], rate: number, alive: () => boolean, onStart?: (seconds: number) => void): Promise<boolean> {
   for (const f of files) {
+    if (!alive()) return true;
+    if (Date.now() < slowUntil && !(await savedHere(f))) return false;
     if (!alive()) return true;
     const ok = await playOne(f, rate, onStart);
     if (!alive()) return true;

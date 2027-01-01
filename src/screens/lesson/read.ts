@@ -2,6 +2,7 @@ import type { Word } from '../../content';
 import { choicesFor, hintAfter, recordTap } from '../../lib/adapt';
 import { h, shuffle } from '../../lib/dom';
 import { markKnown, noteSlip } from '../../lib/progress';
+import { recordIfDue } from '../../lib/review';
 import { wordKey } from '../../lib/storage';
 import { sfx } from '../../lib/sfx';
 import { say } from '../../lib/tts';
@@ -50,6 +51,7 @@ export async function runRead(ui: LessonUI): Promise<void> {
         const alone = misses === 0 && !heard;
         if (alone) markKnown(ui.topic.id, target.id);
         if (misses > 0) noteSlip(wordKey(ui.topic.id, target.id));
+        recordIfDue(wordKey(ui.topic.id, target.id), alone);
         recordTap(alone);
         await ui.talk(`${pick(PRAISE)} ${target.text}!`, 'happy');
         await ui.pause(300);

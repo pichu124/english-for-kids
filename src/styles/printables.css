@@ -129,8 +129,8 @@
 /* A4 portrait (named page, so the certificate's landscape page does not apply). */
 @page worksheet { size: A4 portrait; margin: 10mm; }
 @media print {
-  html:has(.screen-worksheet), body:has(.screen-worksheet), body:has(.screen-worksheet) #app, .screen-worksheet { height: auto !important; overflow: visible !important; background: #fff !important; }
-  body:has(.screen-worksheet)::before, body:has(.screen-worksheet)::after { display: none !important; }
+  html:has(.screen-worksheet, .screen-report, .screen-legal), body:has(.screen-worksheet, .screen-report, .screen-legal), body:has(.screen-worksheet, .screen-report, .screen-legal) #app, .screen-worksheet, .screen-report, .screen-legal { height: auto !important; overflow: visible !important; background: #fff !important; }
+  body:has(.screen-worksheet, .screen-report, .screen-legal)::before, body:has(.screen-worksheet, .screen-report, .screen-legal)::after { display: none !important; }
   .ws-actions { display: none !important; }
   .ws-page { padding: 0; gap: 0; display: block; }
   .ws-sheet { page: worksheet; width: 100%; padding: 0; border-radius: 0; box-shadow: none; }

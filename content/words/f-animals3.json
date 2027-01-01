@@ -43,7 +43,7 @@
         "dinosaurs",
         "dinasaur"
       ],
-      "def": "These very big animals lived a very long time ago."
+      "def": "This very big animal lived a very long time ago."
     },
     {
       "id": "insect",
@@ -57,7 +57,7 @@
       "accept": [
         "insects"
       ],
-      "def": "A ladybird or an ant is this. It is a small animal with six legs."
+      "def": "A ladybird is one of these. It is a small animal with six legs."
     },
     {
       "id": "octopus",

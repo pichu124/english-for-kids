@@ -775,7 +775,7 @@
           "pages": [
             {
               "text": "Max has a jug of jam.",
-              "emoji": "🧒🍯"
+              "emoji": "🧒🫙"
             },
             {
               "text": "Yum, yum, yum!",
@@ -787,11 +787,11 @@
             },
             {
               "text": "The bug sits on the jam.",
-              "emoji": "🐝🍯"
+              "emoji": "🐝🫙"
             },
             {
               "text": "Max and the bug get jam!",
-              "emoji": "🧒🐝🍯"
+              "emoji": "🧒🐝🫙"
             }
           ]
         }
@@ -1195,8 +1195,8 @@
         {
           "s": "ur",
           "say": "er",
-          "word": "burger",
-          "emoji": "🍔"
+          "word": "nurse",
+          "emoji": "👩‍⚕️"
         }
       ],
       "words": [
@@ -1282,7 +1282,7 @@
             "oi",
             "l"
           ],
-          "emoji": "♨️"
+          "emoji": "🍲"
         }
       ],
       "reader": {

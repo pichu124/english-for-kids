@@ -72,14 +72,14 @@ export function reportScreen(ctx: Ctx): HTMLElement {
           r.feelings.some((f) => f.feel === 'sad' || f.feel === 'angry') ? h('p', { class: 'rp-muted' }, 'Có ngày bé chọn buồn hoặc bực. Bix chỉ an ủi và cùng bé hít thở, không hỏi thêm. Bố mẹ có thể nhẹ nhàng hỏi: "Hôm đó có chuyện gì không con?"') : null,
         )
       : null,
-    h('section', {}, h('h2', {}, '⭐ Từ mới tuần này'), r.newWords.length ? h('div', { class: 'rp-words' }, r.newWords.slice(0, 24).map(chip)) : h('p', { class: 'rp-muted' }, 'Tuần này chưa có từ mới. Mỗi ngày một bài ngắn là đủ.')),
+    h('section', {}, h('h2', {}, '⭐ Từ mới tuần này'), r.newWords.length ? h('div', { class: 'rp-words' }, r.newWords.slice(0, 24).map(chip), r.newWords.length > 24 ? h('span', { class: 'rp-muted' }, `… và ${r.newWords.length - 24} từ nữa`) : '') : h('p', { class: 'rp-muted' }, 'Tuần này chưa có từ mới. Mỗi ngày một bài ngắn là đủ.')),
     h(
       'section',
       {},
       h('h2', {}, '🔁 Từ nên chơi lại'),
       r.practise.length
         ? h('div', { class: 'rp-words' }, r.practise.map(chip))
-        : h('p', { class: 'rp-muted' }, 'Tuần này bé chọn đúng ngay hầu hết các từ.'),
+        : h('p', { class: 'rp-muted' }, r.learnedDays ? 'Tuần này bé chọn đúng ngay hầu hết các từ.' : 'Tuần này bé chưa học.'),
       r.practise.length ? h('p', { class: 'rp-muted' }, 'Bé từng phải thử lại với các từ này. Chỉ đồ vật thật hoặc tranh và hỏi bằng tiếng Anh, ví dụ "Where is the …?". App cũng sẽ đưa chúng vào phần ôn.') : null,
     ),
     tips.length

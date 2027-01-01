@@ -128,6 +128,8 @@ export function todayScreen(ctx: Ctx): HTMLElement {
 
 /** "▶ Next" for the end of an activity started from Today (lesson, review, story, game). */
 export function todayNextButton(ctx: Ctx): HTMLElement {
+  // the activity is over when this button appears: leaving by 🏠 or the back button keeps the tick
+  completeTodayStep();
   return h(
     'button',
     {
@@ -135,7 +137,6 @@ export function todayNextButton(ctx: Ctx): HTMLElement {
       'aria-label': 'Next',
       onclick: () => {
         sfx.tap();
-        completeTodayStep();
         ctx.go('today');
       },
     },

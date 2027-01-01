@@ -3,6 +3,7 @@ import { playPromptFor, topicsOfLevel, type Level, type Word } from '../content'
 import { h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { practicePool } from '../lib/progress';
+import { onePerWordAndPicture } from '../lib/review';
 import { sfx } from '../lib/sfx';
 import { dayLog, getState, profileAnimal, profiles, update, updateProfile } from '../lib/storage';
 import { todayRunning } from '../lib/today';
@@ -121,7 +122,7 @@ const wiggle = (el: HTMLElement) => {
 
 /** 6 target words, no word twice in a row, with 3 other pictures for each round. */
 function roundWords(level: Level, from?: Word[]): { pool: Word[]; order: Word[] } {
-  const pool = from ?? practicePool(level.id, 8);
+  const pool = onePerWordAndPicture(from ?? practicePool(level.id, 12), (w) => w);
   let order: Word[] = [];
   while (order.length < ROUNDS && pool.length) {
     for (const w of shuffle(pool)) if (pool.length < 2 || order[order.length - 1]?.text !== w.text) order.push(w);
@@ -367,8 +368,9 @@ function youBeBix(ctx: Ctx): HTMLElement {
     setTurn(players, to);
     delete stage.dataset.answer;
     const ready = h('button', { class: 'btn btn-good duo-ready', 'aria-label': "I'm ready!" }, "👍 I'm ready!");
+    const shownAt = Date.now();
     ready.addEventListener('click', () => {
-      if (!ctx.alive()) return;
+      if (!ctx.alive() || Date.now() - shownAt < 500) return; // the second tap of a double tap
       sfx.tap();
       next();
     });
@@ -405,8 +407,9 @@ function youBeBix(ctx: Ctx): HTMLElement {
   const secret = (target: Word, describer: Player, guesser: Player) => {
     const showWord = level.showText || describer.n === 2;
     const got = h('button', { class: 'btn btn-sun duo-got', 'aria-label': 'Got it!' }, '🤫 Got it!');
+    const shownAt = Date.now();
     got.addEventListener('click', () => {
-      if (!ctx.alive()) return;
+      if (!ctx.alive() || Date.now() - shownAt < 500) return; // a double tap on "I'm ready!" must not hide the secret at once
       sfx.tap();
       handOver(guesser, describer, `${describer.name}, give clues!`, `${guesser.name}, listen to ${describer.name}! Find it!`, () => guess(target, describer, guesser));
     });

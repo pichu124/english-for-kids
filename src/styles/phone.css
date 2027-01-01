@@ -254,7 +254,7 @@
   #app:has(.parent-bar) .speak { transform: scale(.74); transform-origin: center top; margin-bottom: -14vh; }
   /* parent gate: question on the left, the whole keypad on the right */
   .gate { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 28px; row-gap: 4px; padding: 8px 16px; }
-  .gate > :not(.keypad):not(.p-back) { grid-column: 1; justify-self: center; }
+  .gate > :not(.keypad):not(.gate-home) { grid-column: 1; justify-self: center; }
   .gate .keypad { grid-column: 2; grid-row: 1 / span 3; grid-template-columns: repeat(3, 64px); gap: 8px; }
   .gate .key { height: 54px; font-size: 24px; }
   .gate-q { font-size: 34px; }

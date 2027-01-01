@@ -4,7 +4,7 @@
  * letters traced and worksheets. Nothing new is recorded for this.
  */
 import phonicsData from '../../content/phonics.json';
-import { topicsOfLevel, type Level } from '../content';
+import { definable, topicsOfLevel, writable, type Level, type Word } from '../content';
 import { testResults, TEST_PARTS } from './mocktest';
 import { getState, wordKey } from './storage';
 
@@ -35,6 +35,9 @@ export function skillSummary(level: Level): Skill[] {
   const alone = ws.filter((w) => w?.alone).length;
   const spelled = ws.filter((w) => w?.spelled).length;
   const total = keys.length;
+  // words this level asks the child to write (Movers: type the word; Flyers: from its definition)
+  const canWrite = (w: Word) => (level.id === 'L4' ? definable(w) : level.id === 'L3' ? writable(w) : true);
+  const toWrite = units.flatMap((t) => t.words.filter(canWrite)).length;
   const tests = testResults(level.id);
   const last = tests[tests.length - 1];
   const score = (p: 'listening' | 'reading' | 'writing' | 'spelling') => {
@@ -57,7 +60,7 @@ export function skillSummary(level: Level): Skill[] {
   // writing: words spelled (Starters on), letters traced
   const traced = Object.keys(s.traced ?? {}).filter((k) => k.length === 1 && /[a-zA-Z]/.test(k)).length;
   const writes = TEST_PARTS[level.id]?.includes('writing') ? 'writing' : 'spelling';
-  const writeShare = level.reading?.length ? (pct(spelled, total) * 2 + pct(traced, 52)) / 3 : pct(traced, 52);
+  const writeShare = level.reading?.length ? (pct(spelled, toWrite) * 2 + pct(traced, 52)) / 3 : pct(traced, 52);
 
   const all: Skill[] = [
     {
@@ -100,9 +103,9 @@ export function skillSummary(level: Level): Skill[] {
       icon: '✏️',
       name: 'Viết',
       share: writeShare,
-      count: level.reading?.length ? `${spelled}/${total} từ` : `${traced}/52 chữ cái`,
+      count: level.reading?.length ? `${Math.min(spelled, toWrite)}/${toWrite} từ` : `${traced}/52 chữ cái`,
       facts: [
-        level.reading?.length ? `Đánh vần / viết đúng: ${spelled}/${total} từ${score(writes)}` : 'Bậc này chưa viết từ: bé tập tô chữ trước.',
+        level.reading?.length ? `Đánh vần / viết đúng: ${Math.min(spelled, toWrite)}/${toWrite} từ${score(writes)}` : 'Bậc này chưa viết từ: bé tập tô chữ trước.',
         `Tô chữ: ${traced}/52 chữ cái · phiếu đã in: ${sum('sheets')}${played('tower') ? ` · Bix's Tower: ${played('tower')} lượt` : ''}`,
       ],
       tip: "Cho bé tập tô ở ABC → ✏️ Write, chơi 🧱 Bix's Tower, và in một phiếu bài tập để viết bằng bút chì.",

@@ -21,9 +21,7 @@
       "text": "jump",
       "vi": "nhảy",
       "topic": "actions",
-      "image": {
-        "emoji": "🤸"
-      },
+      "image": {"icon": "jump"},
       "sentence": "I can jump. Jump, jump, jump!",
       "accept": [
         "jumps",

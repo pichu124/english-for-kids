@@ -3,6 +3,7 @@ import { LEVELS, topics, topicsOfLevel, type Word } from '../content';
 import { h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { isLearned } from '../lib/progress';
+import { hintAfter } from '../lib/adapt';
 import { sfx } from '../lib/sfx';
 import { getState, wordKey } from '../lib/storage';
 import { say } from '../lib/tts';
@@ -243,7 +244,7 @@ export const THINGS: Thing[] = [
 ];
 export const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 export const some = (n: number, t: Thing) => `${numWord(n)} ${n === 1 ? t.one : t.many}`;
-export const goesAway = (k: number, t: Thing) => (t.away.startsWith('Bix') ? `${t.away} ${numWord(k)}!` : `${cap(numWord(k))} ${t.away}!`);
+export const goesAway = (k: number, t: Thing) => (t.away.startsWith('Bix') ? `${t.away} ${numWord(k)}!` : `${cap(numWord(k))} ${k === 1 ? t.away.replace(/^(\w+)/, (v) => (v === 'fly' ? 'flies' : `${v}s`)) : t.away}!`); // One frog jumps away! Two jump away!
 
 /** Kinds of question by level: count (3–4 years) … add, take away, 13 or 30? (Movers on). */
 export const mathKinds = (lv: number): string[] =>
@@ -282,6 +283,7 @@ export function mathsGame(ctx: Ctx): HTMLElement {
     let scene: HTMLElement;
     let afterShow: (() => Promise<void>) | null = null;
     let answered = false;
+    let misses = 0;
 
     if (kind === 'count') {
       answer = rnd(lv === 0 ? 1 : 2, lv >= 2 ? 12 : max);
@@ -325,7 +327,7 @@ export function mathsGame(ctx: Ctx): HTMLElement {
       const right = h('button', { class: 'mt-pick pop', 'data-n': String(b), 'aria-label': String(b) }, group(t.e, b, 'is-small'));
       scene = h('div', { class: 'mt-picks' }, left, right);
       options = [left, right];
-      prompt = `Which has more ${t.many}?`;
+      prompt = `Which picture has more ${t.many}?`;
       praise = `${cap(numWord(answer))} is more than ${numWord(Math.min(a, b))}!`;
       again = 'Count them!';
     } else {
@@ -363,6 +365,7 @@ export function mathsGame(ctx: Ctx): HTMLElement {
       }
       sfx.soft();
       shake(p);
+      if (++misses >= hintAfter()) options.find((x) => Number(x.dataset.n) === answer)?.classList.add('is-hint');
       const n = Number(p.dataset.n);
       void bix.talk(kind === 'find' ? `That's ${numWord(n)}. Listen… ${numWord(answer)}!` : `Hmm… ${again}`, 'encourage', 'Try again!');
     }
@@ -383,7 +386,7 @@ export const CATS: Cat[] = [
   { id: 'food', icon: '🍽️', name: 'Food', many: 'food and drinks', topics: ['food', 'food2', 'food3', 'food4', 'fruit', 'meals'] },
   { id: 'clothes', icon: '👕', name: 'Clothes', many: 'clothes', topics: ['clothes', 'clothes2', 'clothes3'] },
   { id: 'toys', icon: '🧸', name: 'Toys', many: 'toys', topics: ['toys', 'toys2'] },
-  { id: 'transport', icon: '🚦', name: 'Transport', many: 'transport', topics: ['transport', 'transport3'] },
+  { id: 'transport', icon: '🚦', name: 'Transport', many: 'kinds of transport', topics: ['transport', 'transport3'] },
   { id: 'body', icon: '🧍', name: 'Body', many: 'parts of the body', topics: ['body', 'body2'] },
   { id: 'colours', icon: '🎨', name: 'Colours', many: 'colours', topics: ['colors', 'colours2'] },
   { id: 'numbers', icon: '🔢', name: 'Numbers', many: 'numbers', topics: ['numbers', 'numbers2'] },
@@ -438,6 +441,7 @@ export function sortGame(ctx: Ctx): HTMLElement {
       if (!ctx.alive()) return;
       const right = pool.get(A)!.includes(w) ? bA : bB;
       spot.replaceChildren(h('div', { class: 'so-word pop', 'data-word': w.text, 'data-cat': right.dataset.cat }, wordPicture(w)));
+      let misses = 0;
       const prompt = `${w.text}! ${A.name} or ${B.name}?`;
       void bix.talk(prompt, 'idle', `${A.icon} or ${B.icon}?`);
       for (;;) {
@@ -449,6 +453,7 @@ export function sortGame(ctx: Ctx): HTMLElement {
           continue;
         }
         if (t === right) {
+          right.classList.remove('is-hint');
           sfx.success();
           const c = t === bA ? A : B;
           t.querySelector('.so-in')!.appendChild(h('span', { class: 'so-mini pop' }, wordPicture(w)));
@@ -459,6 +464,7 @@ export function sortGame(ctx: Ctx): HTMLElement {
         }
         sfx.soft();
         shake(t);
+        if (++misses >= hintAfter()) right.classList.add('is-hint');
         void bix.talk(`Hmm… ${w.text}. Look again!`, 'encourage', 'Try again!');
       }
     }
@@ -470,6 +476,7 @@ export function sortGame(ctx: Ctx): HTMLElement {
     const opts = shuffle([...three, odd]).map((w) => h('button', { class: 'so-odd pop', 'data-word': w.text, 'aria-label': w.text }, wordPicture(w)));
     const hear = hearButton();
     stage.replaceChildren(h('div', { class: 'so-round', 'data-phase': 'odd', 'data-answer': odd.text }, h('div', { class: 'so-odds' }, opts), hear));
+    let misses = 0;
     const prompt = 'Which one is different?';
     void bix.talk(prompt, 'idle', 'Which one is different? 🤔');
     for (;;) {
@@ -484,12 +491,13 @@ export function sortGame(ctx: Ctx): HTMLElement {
         sfx.success();
         t.classList.add('is-right');
         bar.children[r++]?.classList.add('on');
-        await bix.talk(`${pick(PRAISE)} The ${odd.text} is different! The others are ${main.many}.`, 'happy', `${other.icon} ✓`);
+        await bix.talk(`${pick(PRAISE)} ${cap(odd.text)}! That one is different. The others are ${main.many}.`, 'happy', `${other.icon} ✓`);
         break;
       }
       sfx.soft();
       shake(t);
-      void bix.talk(`The ${t.dataset.word} goes with the others. Look again!`, 'encourage', 'Try again!');
+      if (++misses >= hintAfter()) opts.find((o) => o.dataset.word === odd.text)?.classList.add('is-hint');
+      void bix.talk(`${cap(t.dataset.word!)}? That one goes with the others. Look again!`, 'encourage', 'Try again!');
     }
   };
 

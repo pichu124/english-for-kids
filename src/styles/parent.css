@@ -218,3 +218,8 @@ a.p-btn { display: inline-flex; align-items: center; justify-content: center; te
 .lg-list { margin: 4px 0 4px 1.2em; display: flex; flex-direction: column; gap: 4px; }
 .wl-link { font: inherit; color: var(--primary-dark, #4b3fd1); background: none; border: none; padding: 6px 2px; text-decoration: underline; cursor: pointer; min-height: 32px; }
 @media print { .lg-wrap .p-head { display: none; } }
+
+.p-tech summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; color: var(--ink-soft); }
+.p-tech summary::before { content: '▸'; margin-right: 8px; }
+.p-tech[open] summary::before { content: '▾'; }
+.rotate-parent { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); }

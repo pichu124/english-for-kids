@@ -31,7 +31,7 @@ export function levelToCelebrate(level: Level): boolean {
   const list = topicsOfLevel(level.id);
   return list.length > 0 && list.every((t) => (s.topics[t.id]?.completed ?? 0) > 0) && !(s.celebrated ?? []).includes(level.id);
 }
-export const markCelebrated = (level: Level) => update((s) => (s.celebrated = [...(s.celebrated ?? []), level.id]));
+export const markCelebrated = (level: Level) => update((s) => ((s.celebrated = [...(s.celebrated ?? []), level.id]), (s.celebratedOn = { ...s.celebratedOn, [level.id]: today() })));
 
 /** One chat question a day, about a unit the child has done, not asked in the last week. */
 export function chatToday(): Topic | null {

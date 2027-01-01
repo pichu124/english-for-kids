@@ -78,9 +78,7 @@
       "text": "sports centre",
       "vi": "trung tâm thể thao",
       "topic": "town2",
-      "image": {
-        "emoji": "🏟️"
-      },
+      "image": {"emoji": "🏀🏊"},
       "sentence": "I play basketball at the sports centre.",
       "accept": [
         "sports center",

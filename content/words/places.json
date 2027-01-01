@@ -6,9 +6,7 @@
       "text": "park",
       "vi": "công viên",
       "topic": "places",
-      "image": {
-        "emoji": "🏞️"
-      },
+      "image": {"icon": "park"},
       "sentence": "This is the park. I play in the park.",
       "accept": [
         "parks",
@@ -77,9 +75,7 @@
       "text": "street",
       "vi": "đường phố",
       "topic": "places",
-      "image": {
-        "emoji": "🛣️"
-      },
+      "image": {"icon": "street"},
       "sentence": "This is my street. Look at the cars!",
       "accept": [
         "streets",

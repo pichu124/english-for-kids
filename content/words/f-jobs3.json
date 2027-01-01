@@ -35,9 +35,7 @@
       "text": "mechanic",
       "vi": "thợ sửa xe",
       "topic": "jobs3",
-      "image": {
-        "emoji": "🔧"
-      },
+      "image": {"emoji": "👨‍🔧"},
       "sentence": "The mechanic repaired our car.",
       "accept": [
         "mechanics",

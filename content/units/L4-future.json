@@ -39,7 +39,7 @@
   },
   "chat": {
     "ask": "Would you like a robot at home?",
-    "yes": "Me too! It will tidy my room!",
+    "yes": "Me too! It can tidy my room!",
     "no": "Okay! You can tidy your room yourself!"
   },
   "gaps": [
@@ -80,9 +80,9 @@
       {
         "q": "What job will the writer have?",
         "options": [
-          "doctor",
-          "scientist",
-          "pilot"
+          "a doctor",
+          "a scientist",
+          "a pilot"
         ],
         "answer": 1
       },

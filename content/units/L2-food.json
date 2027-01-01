@@ -7,7 +7,7 @@
   "titleVi": "Đồ ăn",
   "icon": "🍎",
   "color": "#b8e05a",
-  "intro": "Yummy! Let's learn food!",
+  "intro": "Yummy! Let's learn food words!",
   "playPrompt": "Where is the {word}?",
   "block": {
     "name": "Cake block",

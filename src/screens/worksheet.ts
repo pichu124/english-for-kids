@@ -17,7 +17,7 @@ const vn = (iso: string) => {
 const TITLES: Record<Section['kind'], [string, string]> = {
   colour: ['Colour the pictures.', 'Bé tô màu bức tranh lớn, có thể tô theo hình mẫu nhỏ.'],
   same: ['Match the same pictures.', 'Bé nối hai hình giống nhau.'],
-  circle: ['Listen and circle.', 'Bố mẹ đọc to từng dòng (xem trang đáp án), bé khoanh hình Bix nói.'],
+  circle: ['Listen and circle.', 'Bố mẹ đọc to từng dòng (xem trang đáp án), bé khoanh hình bố mẹ đọc.'],
   match: ['Look and match.', 'Bé nối hình với chữ.'],
   trace: ['Trace and write.', 'Bé tô theo nét chấm, rồi tự viết lại trên dòng bên cạnh.'],
   write: ['Look and write.', 'Nhìn hình, viết từ vào ô, mỗi ô một chữ cái.'],

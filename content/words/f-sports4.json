@@ -13,7 +13,7 @@
       "accept": [
         "teams"
       ],
-      "def": "A group of people who play a sport together."
+      "def": "This is a group of people who play a sport together."
     },
     {
       "id": "goal",
@@ -34,9 +34,7 @@
       "text": "winner",
       "vi": "người thắng cuộc",
       "topic": "sports4",
-      "image": {
-        "emoji": "🏆"
-      },
+      "image": {"emoji": "🙋🏆"},
       "sentence": "The winner of the race got a cup.",
       "accept": [
         "winners",

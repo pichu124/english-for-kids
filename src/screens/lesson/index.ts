@@ -3,9 +3,9 @@ import { gapCount, hasPart2, levelById, partSteps, sentenceCount, topicById, typ
 import { h } from '../../lib/dom';
 import { limitReached } from '../../lib/usage';
 import { currentLevel } from '../../lib/level';
-import { buildPrep, buildReview, PREP_ID, recordReview, REVIEW_ID } from '../../lib/review';
-import { markKnown, noteSlip } from '../../lib/progress';
-import { today, update, wordKey } from '../../lib/storage';
+import { buildPrep, buildReview, PREP_ID, recordIfDue, recordReview, REVIEW_ID } from '../../lib/review';
+import { markKnown, noteSlip, unSlip } from '../../lib/progress';
+import { getState, today, update, wordKey } from '../../lib/storage';
 import { runReviewReward } from './reward';
 import type { Ctx } from '../../router';
 import { homeButton } from '../widgets';
@@ -72,7 +72,11 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
     onPlayResult: (w, firstTry) => {
       const key = review ? review.keys.get(w.id) ?? '' : wordKey(topic.id, w.id);
       if (!firstTry) noteSlip(key);
-      if (review) recordReview(key, firstTry);
+      if (ctx.params.topic === PREP_ID) {
+        // extra practice: never pushes the review far into the future; right first time = one slip less
+        recordIfDue(key, firstTry);
+        if (firstTry) unSlip(key);
+      } else if (review) recordReview(key, firstTry);
       else if (firstTry) markKnown(topic.id, w.id);
     },
     onAlone: (w) => update((s) => ((s.words[review?.keys.get(w.id) ?? wordKey(topic.id, w.id)] ??= { said: false, tries: 0 }).alone = today())),
@@ -87,12 +91,23 @@ export function lessonScreen(ctx: Ctx): HTMLElement {
     try {
       await ui.pause(300);
       const RUN: Record<StepType, (u: typeof ui) => Promise<void>> = { listen: runListen, say: runSpeak, 'tap-picture': runPlay, 'do-it': runDoIt, chant: runChant, read: runRead, spell: runSpell, sentence: runSentence, write: runWrite, text: runText, gap: runGap, define: runDefine, recall: runRecall };
+      // left half-way today (time was up, the tablet was closed): go on from that step
+      const key = `${topic.id}#${part}`;
+      const at = getState().lessonAt;
+      const from = !review && at?.key === key && at.day === today() && at.step < steps.length ? at.step : 0;
+      if (from) {
+        done = steps.slice(0, from).reduce((n, s) => n + STEP_UNITS[s], 0) - 1;
+        ui.tick();
+      }
       for (const [i, step] of steps.entries()) {
+        if (i < from) continue;
+        if (!review && i) update((s) => void (s.lessonAt = { key, step: i, day: today() }));
         ui.setStep(i);
-        if (i) stage.replaceChildren(); // the last card of the step before must not look tappable
+        if (i > from) stage.replaceChildren(); // the last card of the step before must not look tappable
         await RUN[step](ui);
       }
       ui.setStep(steps.length);
+      if (!review) update((s) => void delete s.lessonAt);
       await (review ? runReviewReward(ui) : runReward(ui, part));
     } catch (e) {
       if (!(e instanceof Aborted)) console.error(e);

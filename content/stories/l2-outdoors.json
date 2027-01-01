@@ -34,8 +34,8 @@
   ],
   "questions": [
     {
-      "ask": "Where does Bix swim?",
-      "answer": "sea"
+      "ask": "Bix is sleeping. What is over Bix?",
+      "answer": "tree"
     },
     {
       "ask": "What is pink?",

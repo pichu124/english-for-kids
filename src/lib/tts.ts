@@ -143,8 +143,38 @@ function slowRepeat(text: string): boolean {
   return again;
 }
 
+/** The last whole sentence Bix said and when it ended (a question waiting for the child). */
+let waiting = { text: '', ended: Infinity };
+/** Nobody has touched anything since Bix spoke: say that line once more (src/main.ts decides when). */
+export function repeatIfWaiting(ms: number): boolean {
+  const { text, ended } = waiting;
+  if (Date.now() - Math.max(ended, lastTap.t) < ms) return false;
+  void say(text, { rate: getState().settings.rate ?? 0.8 }).then(() => (waiting.ended = Infinity)); // once, not for ever
+  return true;
+}
+
 export function say(text: string, opts: SayOpts = {}): Promise<void> {
+  const line = say1(text, opts);
+  const mine = generation;
+  // single words ("red", "cat!") are not what the child is waiting to be asked
+  if (text.trim().split(/\s+/).length >= 3) waiting = { text, ended: Infinity };
+  void line.then(() => mine === generation && (waiting.ended = Date.now()));
+  return line;
+}
+/** Resolves when the app is on the screen again. */
+const visible = () =>
+  new Promise<void>((resolve) => {
+    const on = () => {
+      if (document.hidden) return;
+      document.removeEventListener('visibilitychange', on);
+      resolve();
+    };
+    document.addEventListener('visibilitychange', on);
+  });
+function say1(text: string, opts: SayOpts): Promise<void> {
   const myGen = ++generation;
+  // the app is in the background: the line waits (only the last one asked for is said)
+  if (typeof document !== 'undefined' && document.hidden) return visible().then(() => (myGen === generation ? say1(text, opts) : undefined));
   stopRecording(); // never two voices at once
   if (opts.rate === undefined && slowRepeat(text)) opts = { ...opts, rate: Math.max(0.45, (getState().settings.rate ?? 0.8) * 0.65) };
   // a real person's recording of this line (or of its parts), when there is one (src/lib/voice.ts)

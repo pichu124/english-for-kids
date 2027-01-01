@@ -6,11 +6,11 @@ import type { Ctx } from '../router';
  * first-run welcome) and by link: https://…/?legal=privacy or ?legal=terms (for app stores).
  * Keep them true to what the app does; update UPDATED when the text changes.
  */
-const UPDATED = '22/12/2026';
+const UPDATED = '01/01/2027';
 /** Contact for parents (privacy questions, deleting data, problems). Fill in before publishing. */
 export const CONTACT_EMAIL = '';
 const contact = () =>
-  CONTACT_EMAIL ? `Mọi câu hỏi về quyền riêng tư hoặc điều khoản, xin gửi về: ${CONTACT_EMAIL}.` : 'Mọi câu hỏi về quyền riêng tư hoặc điều khoản, xin liên hệ người phát hành app qua kênh nơi bạn tải app.';
+  CONTACT_EMAIL ? `Mọi câu hỏi về quyền riêng tư hoặc điều khoản, xin gửi về: ${CONTACT_EMAIL}.` : 'Mọi câu hỏi về quyền riêng tư hoặc điều khoản, xin liên hệ người phát hành app đã gửi cho bạn đường dẫn mở app (người quản lý trang web này).';
 
 type Section = [title: string, ...paragraphs: (string | string[])[]];
 
@@ -27,7 +27,7 @@ const PRIVACY: Section[] = [
     '1. App lưu gì, lưu ở đâu',
     'App lưu các thông tin sau trong bộ nhớ của trình duyệt trên máy (localStorage). Thông tin không được gửi về máy chủ nào của chúng tôi:',
     [
-      'Tên gọi ở nhà của bé, nếu bố mẹ nhập (không bắt buộc). Tên dùng cho lời chào và giấy khen.',
+      'Tên gọi ở nhà của bé, nếu bố mẹ nhập (không bắt buộc). Tên dùng cho lời chào và giấy chứng nhận.',
       'Bậc học, cài đặt (giờ học mỗi ngày, tốc độ đọc, nhạc, micro).',
       'Tiến độ: bài đã học, từ đã nói hoặc chọn đúng, chữ đã tập viết, kết quả thi thử, sticker và đồ của Bix.',
       'Nhật ký học: số phút và số lượt học mỗi ngày, số lượt bé nói và máy có nghe được không, để bố mẹ xem báo cáo.',
@@ -69,7 +69,7 @@ const PRIVACY: Section[] = [
     [
       'Xem: Khu bố mẹ có tiến độ, nhật ký, báo cáo tuần và các từ bé đã nói được.',
       'Sửa: đổi tên gọi, bậc học và cài đặt trong Khu bố mẹ.',
-      'Xoá: Khu bố mẹ → Xoá tiến độ, hoặc xoá dữ liệu trang web trong cài đặt của trình duyệt. Gỡ app cũng xoá dữ liệu trên máy.',
+      'Xoá: Khu bố mẹ → Xoá tiến độ, hoặc xoá dữ liệu trang web trong cài đặt của trình duyệt. Chỉ gỡ biểu tượng app thì dữ liệu có thể vẫn còn trong trình duyệt.',
       'Mang đi: Khu bố mẹ → Sao lưu, để chuyển tiến độ sang máy khác.',
     ],
   ],
@@ -77,7 +77,7 @@ const PRIVACY: Section[] = [
     '7. Máy chủ phát app',
     'Khi tải app lần đầu hoặc cập nhật, máy chủ web có thể ghi nhật ký kỹ thuật thông thường (địa chỉ IP, thời gian, loại trình duyệt), như với mọi trang web. Nhật ký này không chứa dữ liệu học của bé và không dùng để nhận diện bé. Sau khi tải xong, app chạy được cả khi không có mạng.',
   ],
-  ['8. Thay đổi chính sách', 'Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo. Thay đổi lớn sẽ được báo trong app.'],
+  ['8. Thay đổi chính sách', 'Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo.'],
   ['9. Liên hệ', contact()],
 ];
 
@@ -85,13 +85,13 @@ const TERMS: Section[] = [
   ['1. Đồng ý điều khoản', 'Khi dùng Bix English, bạn đồng ý với các điều khoản này. Bố mẹ hoặc người giám hộ đồng ý thay cho bé; ở trường, nhà trường cần có sự đồng ý của bố mẹ trước khi cho bé dùng.'],
   [
     '2. Mục đích',
-    'Bix English là app học tiếng Anh cho trẻ em, dùng cho gia đình và lớp học. App bổ trợ, không thay thế thầy cô hay việc học ở trường.',
+    'Bix English là app học tiếng Anh cho trẻ em, dùng cho gia đình và nhóm nhỏ ở lớp (tối đa 4 bé trên một máy). App bổ trợ, không thay thế thầy cô hay việc học ở trường.',
   ],
   [
     '3. Nội dung bài học',
     [
       'Bài học được soạn theo khung trình độ Cambridge Young Learners (Starters, Movers, Flyers). Bix English không liên kết với Cambridge và không được Cambridge chứng nhận.',
-      'Bài thi thử chỉ để luyện tập, không phải bài thi chính thức. Giấy khen trong app là kỷ niệm của gia đình hay lớp học, không phải chứng chỉ.',
+      'Bài thi thử chỉ để luyện tập, không phải bài thi chính thức. Giấy chứng nhận trong app là kỷ niệm của gia đình hay lớp học, không phải chứng chỉ.',
       'Nhận dạng giọng nói của máy có thể nghe nhầm. App chấm dễ tính và không bao giờ nói bé “sai”; khi cần, bố mẹ chấm thay.',
     ],
   ],

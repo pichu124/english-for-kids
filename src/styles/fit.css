@@ -1,0 +1,92 @@
+/* Loaded last: fits found by looking at every screen at tablet (1280×800, 1024×600) and phone sizes. */
+
+/* ---------- chant: ✓ is always on the screen ---------- */
+/* (as on phones: it sits in the corner of the stage, not under the lines) */
+.stage:has(.chant) { position: relative; }
+@media (min-height: 501px) {
+  .chant { gap: 1.2vmin; padding-right: clamp(110px, 18vmin, 156px); }
+  .chant-drum { font-size: clamp(40px, 7vmin, 64px); }
+  .chant-title { font-size: clamp(24px, 4.2vmin, 38px); }
+  .chant-lines { gap: .9vmin; }
+  .chant-line { padding: .5vmin 2vmin; }
+  .btn-chant-done { position: absolute; right: 2vmin; bottom: 3vmin; }
+  .chant-lines:has(> :nth-child(7)) .chant-line { font-size: clamp(18px, 3.3vmin, 30px); }
+}
+
+/* ---------- who is playing: up to four children, also with long names ---------- */
+.who-name { max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (orientation: landscape) and (max-height: 500px) {
+  .start-side:has(.who > :nth-child(3)) .logo { display: none; }
+  .who:has(> :nth-child(3)) { max-width: 62vw; gap: 12px; }
+  .who:has(> :nth-child(3)) .who-btn { width: min(44%, 200px); padding: 6px 8px; font-size: 18px; }
+  .who:has(> :nth-child(3)) .who-animal { font-size: 52px; }
+}
+
+/* ---------- time to rest: nothing cut off at the top ---------- */
+.rest { justify-content: safe center; overflow-y: auto; padding: 12px; touch-action: pan-y; }
+@media (orientation: landscape) and (max-height: 720px) {
+  .rest { gap: 10px; }
+  .rest-wrap { margin-top: 24px; }
+  .rest-wrap .bix-svg { height: clamp(130px, 38vh, 260px); }
+}
+
+/* ---------- home with two or more children: the "who" button is not in the menu's row ---------- */
+.home-top > .btn-who { position: absolute; top: 76px; right: 20px; margin: 0; z-index: 2; }
+@media (orientation: landscape) and (min-height: 501px) {
+  /* Bix's greeting stands above the menu, not over its pictures */
+  .home-bix .bix-bubble { top: 0; z-index: 3; }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .home-top > .btn-who { top: 4px; right: 120px; min-height: 44px; min-width: 64px; font-size: 24px; }
+}
+
+/* ---------- parents' pages on an upright phone ---------- */
+@media (max-width: 700px) {
+  .sk-compact .sk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pc-pic { max-width: 100%; }
+@media screen and (max-width: 600px) {
+  .pc-grid { grid-auto-rows: 210px; }
+  .pc-pic { width: 120px; height: 120px; }
+  .pc-pic .pic { font-size: 92px; }
+  .pc-word { font-size: 28px; text-align: center; overflow-wrap: anywhere; }
+  .bg-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- speech bubbles beside or above, never over a picture or Bix's eyes ---------- */
+@media (orientation: landscape) and (max-height: 640px) {
+  .games-bix .bix-bubble, .ward-bix .bix-bubble { display: none; }
+}
+@media (orientation: landscape) and (min-height: 501px) {
+  .lesson-bix .bix-bubble { max-width: 25vw; left: 12%; top: auto; bottom: 88%; }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .lesson-bix .bix-bubble, .test-bix .bix-bubble, .today-bix .bix-bubble { top: auto; bottom: 100%; left: 8%; }
+}
+
+/* ---------- bigger things to touch and read ---------- */
+@media (min-height: 501px) {
+  .wr-key { width: clamp(58px, 9.6vmin, 76px); height: clamp(60px, 10vmin, 80px); }
+  .crayon { min-height: 64px; }
+  .dock-btn { font-size: clamp(15px, 2.2vmin, 18px); }
+}
+.story-book { padding-left: calc(clamp(150px, 26vmin, 220px) * .1 + 6px); }
+@media (min-width: 1100px) { .songs-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); } }
+.p-table tr.is-empty td { color: #6b7489; }
+.p-btn-main { background: #5646c9; }
+
+/* games: the last column keeps clear of the edge; the map on a phone fades out beside Today */
+.games-body { padding-right: 2vmin; }
+.games-list:has(> :nth-child(7)) { max-width: none; }
+@media (orientation: landscape) and (max-height: 500px) {
+  .home .map { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+  .song-name { font-size: 15px; line-height: 1.15; }
+}
+
+.bg-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media screen and (max-width: 600px) {
+  .bg-word { font-size: 15px; }
+  .bg-pic { max-width: 100%; }
+  .sk-compact .sk-head { flex-wrap: wrap; }
+}

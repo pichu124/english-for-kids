@@ -4,7 +4,7 @@
   "topic": "town",
   "order": 3,
   "title": "In Town",
-  "titleVi": "Ở thị trấn",
+  "titleVi": "Trong thị trấn",
   "icon": "🏙️",
   "color": "#b8c0ff",
   "intro": "Let's go to town!",
@@ -55,7 +55,7 @@
     "tune": "london"
   },
   "parentTip": {
-    "vi": "Đi qua thị trấn cùng con, chỉ bệnh viện, siêu thị và hỏi \"Where is the library?\".",
+    "vi": "Khi ra phố cùng con, chỉ bệnh viện, siêu thị và hỏi \"Where is the library?\".",
     "say": "Where is the supermarket?"
   },
   "chat": {

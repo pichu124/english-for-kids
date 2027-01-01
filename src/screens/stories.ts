@@ -107,6 +107,7 @@ export function storyScreen(ctx: Ctx): HTMLElement {
   const showPage = () => {
     const p = story.pages[page];
     [...dots.children].forEach((d, i) => d.classList.toggle('on', i <= page));
+    const shownAt = Date.now();
     const words = p.text.split(/\s+/).map((tok) => {
       const clean = tok.replace(/^[^\w']+|[^\w']+$/g, '');
       const b = h('button', { class: 'story-word', 'aria-label': clean || tok }, tok);
@@ -123,7 +124,14 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     const bix = p.bix ? new Bix({ size: 'sm', bubble: false }).setMood(page === story.pages.length - 1 ? 'happy' : 'hello') : null;
     const again = h('button', { class: 'btn btn-round btn-sun btn-ear', 'aria-label': 'Read again', onclick: () => (sfx.tap(), turn?.pause(), void readPage(words, p.text)) }, h('span', { class: 'icon-speaker' }));
     const prev = h('button', { class: 'btn btn-round story-nav', 'aria-label': 'Back', disabled: page === 0, onclick: () => (sfx.tap(), page--, showPage()) }, '◀');
-    const next = h('button', { class: 'btn btn-round btn-good story-nav story-next', 'aria-label': 'Next', onclick: () => (sfx.tap(), page++, page < story.pages.length ? showPage() : void quiz()) }, '▶');
+    const next = h('button', { class: 'btn btn-round btn-good story-nav story-next', 'aria-label': 'Next', onclick: () => {
+      // quick taps on the same place must not turn pages nobody has seen or heard
+      if (Date.now() - shownAt < 700) return;
+      sfx.tap();
+      page++;
+      if (page < story.pages.length) showPage();
+      else void quiz();
+    } }, '▶');
     // Reading aloud by themselves (readers from Starters up): the words they say turn green.
     const canRead = level.showText && level.id !== 'L0' && level.id !== 'L1';
     const mine = canRead ? h('button', { class: 'btn btn-accent story-mine', 'aria-label': 'My turn' }, '🎤 My turn') : null;
@@ -139,6 +147,7 @@ export function storyScreen(ctx: Ctx): HTMLElement {
         check: (alts) => readScore(wordHits(p.text, alts)) >= 0.6,
         onHeard: (alts) => tokenHits(tokens, alts).forEach((hit, j) => words[j]?.classList.toggle('is-read', !!hit)),
         prompt: 'Your turn! Tap and read.',
+        next, // the page's own ▶
       });
       // the mic sits where "My turn" was, before ▶
       const box = controls.querySelector('.mic-turn');
@@ -188,11 +197,15 @@ export function storyScreen(ctx: Ctx): HTMLElement {
       again.onclick = () => (sfx.tap(), void bix.talk(q.ask, 'idle'));
       await bix.talk(qi === 0 ? `Let's see! ${q.ask}` : q.ask, 'idle', q.ask);
       let misses = 0;
+      let answered = false;
       const right = await new Promise<HTMLElement>((resolve) => {
         for (const c of cards) {
           c.addEventListener('click', () => {
-            if (!ctx.alive()) return;
-            if (c.dataset.id === q.answer.id) return resolve(c);
+            if (!ctx.alive() || answered) return; // tapping on while Bix praises is not a mistake
+            if (c.dataset.id === q.answer.id) {
+              answered = true;
+              return resolve(c);
+            }
             sfx.soft();
             misses++;
             c.classList.remove('shake');

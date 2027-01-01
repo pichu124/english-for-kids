@@ -22,6 +22,7 @@ function ac(): AudioContext | null {
 }
 
 function tone(freq: number, start: number, dur: number, type: OscillatorType = 'sine', vol = 0.18) {
+  if (document.hidden) return;
   const c = ac();
   if (!c) return;
   const t0 = c.currentTime + start;
@@ -47,6 +48,10 @@ export const sfx = {
     } catch {
       /* ignore */
     }
+  },
+  /** Back after pause() (only if sound was already on). */
+  resume() {
+    if (ctx) ac();
   },
   /** Call once from a tap so later sounds are allowed. */
   unlock() {

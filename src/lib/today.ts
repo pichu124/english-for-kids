@@ -68,7 +68,8 @@ export function speakingStep(levelId: string): string | undefined {
   const wd = new Date().getDay();
   if (practice && (wd === 2 || wd === 5 || !chats.length)) return 'practice';
   const fresh = chats.find((c) => !s.talk?.[`chat-${c.id}`]);
-  const pick = fresh ?? chats[Number(today().slice(-2)) % Math.max(1, chats.length)];
+  // all done once: the one not done for longest
+  const pick = fresh ?? [...chats].sort((a, b) => String(s.talkLast?.[`chat-${a.id}`] ?? '').localeCompare(String(s.talkLast?.[`chat-${b.id}`] ?? '')))[0];
   return pick ? `chat:${pick.id}` : practice ? 'practice' : undefined;
 }
 
@@ -106,7 +107,9 @@ export function resolveFun(p: TodayPlan): string {
   if (lv === 'L4') games.push('game:riddle'); // Flyers words have definitions
   games.push('game:maths', 'game:sort');
   if (!['L0', 'L1'].includes(lv)) games.push('game:grammar');
-  return games[Number(today().slice(-2)) % games.length];
+  // the one not played for longest (never played first), so the days are not all the same
+  const last = (g: string) => s.gameLast?.[g.slice(5)] ?? '';
+  return games.reduce((a, b) => (last(b) < last(a) ? b : a));
 }
 
 // The step being played right now (only while the child came from the Today screen).
@@ -126,15 +129,25 @@ export function completeTodayStep(): void {
     st.done = true;
     if (st.kind === 'fun' && st.id) s.lastFree = st.id.startsWith('story:') ? 'story' : 'game';
   });
+  countDay();
 }
 
-/** All steps ticked: the day is done (counted once). */
-export function finishToday(): boolean {
+/** All steps ticked: the day is done (counted once, as soon as the last activity ends: the time limit may
+ *  show the rest screen before the child is back on Today). */
+let celebrate = false;
+function countDay(): void {
   const p = getState().today;
-  if (!p || p.day !== today() || p.finished || p.steps.some((x) => !x.done)) return false;
+  if (!p || p.day !== today() || p.finished || p.steps.some((x) => !x.done)) return;
   update((s) => {
     s.today!.finished = true;
     s.todayDays = (s.todayDays ?? 0) + 1;
   });
-  return true;
+  celebrate = true;
+}
+/** Just finished? True once: the Today screen celebrates. */
+export function finishToday(): boolean {
+  countDay();
+  const now = celebrate;
+  celebrate = false;
+  return now;
 }

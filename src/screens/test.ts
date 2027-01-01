@@ -6,6 +6,7 @@ import { spellOut } from '../lib/letters';
 import { buildTest, passed, saveResult, shields, TEST_NAME, TEST_PARTS, type Part, type Question, type Score } from '../lib/mocktest';
 import { currentLevel } from '../lib/level';
 import { letterName } from '../lib/letters';
+import { countActivity } from '../lib/progress';
 import { sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
@@ -92,10 +93,14 @@ export function testScreen(ctx: Ctx): HTMLElement {
       stage.replaceChildren(h('div', { class: 'test-q write', 'data-answer': word }, h('div', { class: 'spell-top' }, q.def ? h('p', { class: 'def-card', lang: 'en' }, q.def) : h('div', { class: 'read-pic spell-pic' }, wordPicture(q.target))), h('div', { class: `spell-slots ${word.length > 6 ? 'is-long' : ''}` }, boxes), h('div', { class: 'wr-keys' }, keys)));
       if (q.def) void say(q.def);
       let slips = 0;
+      let typed = { key: '', at: 0 };
       for (let i = 0; i < word.length; ) {
         const k = await choose(keys);
         if (!ctx.alive()) return false;
+        // a finger that bounced on the letter just typed is not a mistake
+        if (k.dataset.key !== word[i] && k.dataset.key === typed.key && Date.now() - typed.at < 350) continue;
         if (k.dataset.key === word[i]) {
+          typed = { key: word[i], at: Date.now() };
           boxes[i].textContent = word[i];
           boxes[i].classList.add('is-filled');
           void say(letterName(word[i]));
@@ -136,6 +141,7 @@ export function testScreen(ctx: Ctx): HTMLElement {
 
   const finish = async () => {
     saveResult(score, level);
+    countActivity(); // a day with a test is a day of learning (garden, report)
     dots.querySelectorAll('span').forEach((d) => d.classList.add('on'));
     const ok = passed(score);
     const rows = parts.map((p) => {

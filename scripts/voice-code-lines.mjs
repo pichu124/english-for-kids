@@ -218,7 +218,7 @@ async function generate(src) {
         add(C.askFor(w, lv.id));
         add(`Say: ${w.text}!`);
         add(`${w.text}!`);
-        add(`Pop the ${w.text}!`);
+        add(`Find "${w.text}"!`);
         add(`What's the word? ${w.text}! Find the letters!`);
       }
     }
@@ -358,7 +358,7 @@ async function generate(src) {
 
   // maths (games3.ts mathsGame): the things, counting, add, take away, which has more, find the number
   for (const t of G3.THINGS) {
-    add(`How many ${t.many}? How many ${t.many} now? Which has more ${t.many}?`);
+    add(`How many ${t.many}? How many ${t.many} now? Which picture has more ${t.many}?`);
     for (let n = 1; n <= 20; n++) add(`${cap(G3.some(n, t))}!`);
     for (let k = 1; k <= 10; k++) if (t.away) add(G3.goesAway(k, t));
   }
@@ -381,7 +381,7 @@ async function generate(src) {
     for (const b of G3.CATS) if (a !== b) add(`${a.name} or ${b.name}? Let's sort! ${a.name} here, ${b.name} there!`);
   }
   for (let lv = 0; lv < C.LEVELS.length; lv++)
-    for (const words of G3.sortPool(lv).values()) for (const w of words) add(`The ${w.text} is different! The ${w.text} goes with the others. ${w.text}.`);
+    for (const words of G3.sortPool(lv).values()) for (const w of words) add(`${w.text}! That one is different. ${w.text}? That one goes with the others. ${w.text}.`);
   // counts Bix says (garden, stickers, Today streak, Bix's Tower), as the code says them (src/lib/numbers.ts)
   const { sayNumber } = await import('/src/lib/numbers.ts');
   for (let n = 1; n <= 99; n++) {

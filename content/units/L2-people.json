@@ -20,8 +20,14 @@
     "monHoc": "Communication and Language"
   },
   "words": [
-    "boy",
-    "girl",
+    {
+      "id": "boy",
+      "play": "Where is one boy?"
+    },
+    {
+      "id": "girl",
+      "play": "Where is one girl?"
+    },
     {
       "id": "man",
       "sentence": "This is a man. He is nice."
@@ -29,19 +35,19 @@
     "woman",
     {
       "id": "friend",
-      "play": "Where is my friend?"
+      "play": "Two friends! Where are they?"
     },
     {
       "id": "children",
-      "play": "Where are the children?"
+      "play": "Three children! Where are they?"
     }
   ],
   "parentTip": {
     "vi": "Xem truyện tranh, chỉ vào bé trai, bé gái và hỏi con.",
-    "say": "Is she a girl?"
+    "say": "Is this a girl?"
   },
   "chat": {
-    "ask": "Do you have a friend?",
+    "ask": "Have you got a friend?",
     "yes": "Friends are great!",
     "no": "I am your friend!"
   }

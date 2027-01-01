@@ -7,10 +7,10 @@
   --card: #ffffff;
   --primary: #7b6cf6;
   --primary-dark: #5a4bd6;
-  --accent: #ff7a00;
-  --accent-dark: #c95f00;
-  --good: #2fbf62;
-  --good-dark: #1f8f47;
+  --accent: #d95f00; /* white text on it: 3.7:1 */
+  --accent-dark: #a34600;
+  --good: #1f9a4b; /* white text on it: 3.7:1 */
+  --good-dark: #157038;
   --sun: #ffca3a;
   --sun-dark: #d9a300;
   --pink: #ff6b9a;

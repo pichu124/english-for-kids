@@ -1,6 +1,7 @@
 import { spellable, type Word } from '../../content';
 import { h, shuffle } from '../../lib/dom';
 import { markSpelled, noteSlip } from '../../lib/progress';
+import { recordIfDue } from '../../lib/review';
 import { wordKey } from '../../lib/storage';
 import { sfx } from '../../lib/sfx';
 import { say } from '../../lib/tts';
@@ -83,6 +84,7 @@ export async function runSpell(ui: LessonUI): Promise<void> {
     actOut(pic, target);
     if (slips === 0) markSpelled(ui.topic.id, target.id);
     else noteSlip(wordKey(ui.topic.id, target.id));
+    recordIfDue(wordKey(ui.topic.id, target.id), slips === 0);
     await ui.pause(250);
     await ui.talk(`${spellOut(word)}. ${target.text}! ${pick(PRAISE)}`, 'happy', `${target.text}! ⭐`);
     await ui.pause(300);

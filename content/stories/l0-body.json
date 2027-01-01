@@ -10,7 +10,7 @@
       "bix": true
     },
     {
-      "text": "Wash your hands. Rub, rub!",
+      "text": "Wash your hands. Clap, clap!",
       "scene": "👐"
     },
     {
@@ -29,7 +29,7 @@
   ],
   "questions": [
     {
-      "ask": "What do we clap?",
+      "ask": "Clap, clap! What is it?",
       "answer": "hands"
     },
     {

@@ -89,7 +89,7 @@
   },
   "chat": {
     "ask": "Can you clap your hands?",
-    "yes": "Clap, clap! Great clapping!",
+    "yes": "Clap, clap! Well done!",
     "no": "That's okay! I can clap for you!"
   }
 }

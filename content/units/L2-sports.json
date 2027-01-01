@@ -36,15 +36,15 @@
   ],
   "actions": [
     {
-      "say": "Kick the football!",
+      "say": "Let's pretend! Kick the football!",
       "emoji": "⚽"
     },
     {
-      "say": "Throw the basketball!",
+      "say": "Let's pretend! Throw the basketball!",
       "emoji": "🏀"
     },
     {
-      "say": "Hit the tennis ball!",
+      "say": "Let's pretend! Hit the tennis ball!",
       "emoji": "🎾"
     }
   ],

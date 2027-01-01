@@ -17,7 +17,7 @@
     {
       "id": "boots",
       "text": "boots",
-      "vi": "đôi ủng",
+      "vi": "đôi bốt, ủng",
       "topic": "clothes2",
       "image": {
         "emoji": "👢"
@@ -45,7 +45,7 @@
     {
       "id": "shorts",
       "text": "shorts",
-      "vi": "quần đùi",
+      "vi": "quần soóc",
       "topic": "clothes2",
       "image": {
         "emoji": "🩳"

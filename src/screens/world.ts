@@ -244,15 +244,17 @@ export function worldScreen(ctx: Ctx): HTMLElement {
         return;
       }
       if (c && !occupied(c.x, c.y, p)) {
-        update(() => {
-          p.x = c.x;
-          p.y = c.y;
+        // looked up by id: another window may have saved meanwhile, and `p` is then an old copy
+        update((s) => {
+          const q = s.blocks.placed.find((x) => x.id === p.id);
+          if (q) Object.assign(q, { x: c.x, y: c.y });
         });
         sfx.place();
       } else if (!c) {
         // dragged off the world → back to the tray
         update((s) => {
-          s.blocks.placed = s.blocks.placed.filter((q) => q !== p);
+          if (!s.blocks.placed.some((q) => q.id === p.id)) return;
+          s.blocks.placed = s.blocks.placed.filter((q) => q.id !== p.id);
           s.blocks.inventory[p.type] = (s.blocks.inventory[p.type] ?? 0) + 1;
         });
         sfx.soft();

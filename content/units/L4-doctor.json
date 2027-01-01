@@ -67,7 +67,7 @@
       ]
     },
     {
-      "s": "You've got a ___. You shouldn't look at your computer.",
+      "s": "My head hurts. I've got a ___.",
       "answer": "headache",
       "options": [
         "earache",

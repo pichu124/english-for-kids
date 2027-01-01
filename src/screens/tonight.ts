@@ -31,7 +31,7 @@ export function tonightCard(t: Topic | undefined): HTMLElement | null {
           h('div', {}, h('b', { lang: 'en' }, missionLine(m)), h('p', { class: 'tonight-tip' }, m.vi)),
         )
       : null,
-    h('p', { class: 'tonight-head' }, h('b', {}, `Bố mẹ ơi, tối nay ${ask ? 'hỏi' : 'nói với'} con:`), h('small', {}, ` ${t.icon} ${t.titleVi}`)),
+    h('p', { class: 'tonight-head' }, h('b', {}, `Bố mẹ ơi, ${ask ? 'hỏi con câu này' : 'nói với con câu này'} nhé:`), h('small', {}, ` ${t.icon} ${t.titleVi}`)),
     h(
       'p',
       { class: 'tonight-say' },

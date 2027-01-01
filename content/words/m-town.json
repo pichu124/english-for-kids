@@ -60,7 +60,7 @@
     {
       "id": "bus-stop",
       "text": "bus stop",
-      "vi": "bến xe buýt",
+      "vi": "trạm xe buýt, điểm dừng xe buýt",
       "topic": "town",
       "image": {
         "emoji": "🚏"

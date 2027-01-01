@@ -20,9 +20,7 @@
       "text": "thirsty",
       "vi": "khát",
       "topic": "feelings2",
-      "image": {
-        "emoji": "🚰"
-      },
+      "image": {"emoji": "🥵🥤"},
       "sentence": "I'm thirsty. Can I have some water?",
       "accept": [
         "thirstie",

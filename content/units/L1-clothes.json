@@ -52,15 +52,15 @@
   ],
   "actions": [
     {
-      "say": "Put on your hat!",
+      "say": "Let's pretend! Put on your hat!",
       "emoji": "👒"
     },
     {
-      "say": "Take off your shoes!",
+      "say": "Let's pretend! Take off your shoes!",
       "emoji": "👟"
     },
     {
-      "say": "Zip up your jacket!",
+      "say": "Let's pretend! Zip up your jacket!",
       "emoji": "🧥"
     }
   ],

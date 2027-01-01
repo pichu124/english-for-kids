@@ -61,7 +61,7 @@ export function songsScreen(ctx: Ctx): HTMLElement {
           void bix.talk(`Finish ${topic.title} to sing this song!`, 'encourage', `🔒 ${topic.icon}`);
         },
       },
-      h('span', { class: 'song-icon', 'aria-hidden': 'true' }, open ? topic.icon : '🔒'),
+      h('span', { class: 'song-icon', 'aria-hidden': 'true' }, open ? topic.icon : `🔒${topic.icon}`),
       h('span', { class: 'song-name', lang: 'en' }, topic.chant!.title),
     ),
   );

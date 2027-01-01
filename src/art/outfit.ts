@@ -52,6 +52,16 @@ export const ITEMS: Item[] = [
   { id: 'wizard', slot: 'hat', name: 'a wizard hat', icon: '🧙', at: 26,
     svg: `<ellipse cx="100" cy="50" rx="66" ry="12" fill="#5a4bd6" ${S}/><path d="M64 48 L104 -6 Q114 -10 120 0 L112 4 L136 48 Z" fill="#7b6cf6" ${S}/>${star(96, 26, 8, '#ffd166')}${star(118, 38, 5, '#ffd166')}` },
   { id: 'purple', slot: 'color', name: 'purple', icon: '🟪', at: 30, colors: ['#9b5de5', '#c39bf2', '#7438c4'] },
+  // for children who have been here for months
+  { id: 'explorer', slot: 'hat', name: 'an explorer hat', icon: '🤠', at: 40,
+    svg: `<ellipse cx="100" cy="52" rx="82" ry="12" fill="#c9a26b" ${S}/><path d="M56 50 Q54 12 84 12 Q100 20 116 12 Q146 12 144 50 Z" fill="#c9a26b" ${S}/><path d="M56 44 Q100 54 144 44 V50 Q100 60 56 50 Z" fill="#6b4226" ${S}/>` },
+  { id: 'starneck', slot: 'neck', name: 'a star necklace', icon: '⭐', at: 50,
+    svg: `<path d="M62 152 Q96 190 130 152" fill="none" ${S}/><path d="M62 152 Q96 190 130 152" fill="none" stroke="#ffd166" stroke-width="2"/>${star(96, 182, 16, '#ffd166')}` },
+  { id: 'orange', slot: 'color', name: 'orange', icon: '🟧', at: 65, colors: ['#ff924c', '#ffc08f', '#d96a20'] },
+  { id: 'flower', slot: 'hand', name: 'a flower', icon: '🌼', at: 80,
+    svg: `<path d="M166 200 V150" stroke="#4a9a2e" stroke-width="5" stroke-linecap="round"/><path d="M166 182 Q182 178 184 166 Q170 168 166 182 Z" fill="#6cc04a" ${S}/>${[0, 72, 144, 216, 288].map((a) => `<circle cx="${(166 + 13 * Math.cos((a * Math.PI) / 180)).toFixed(1)}" cy="${(136 + 13 * Math.sin((a * Math.PI) / 180)).toFixed(1)}" r="9" fill="#fff" ${S}/>`).join('')}<circle cx="166" cy="136" r="8" fill="#ffd166" ${S}/>` },
+  { id: 'rainbowhat', slot: 'hat', name: 'a rainbow hat', icon: '🌈', at: 100,
+    svg: `<path d="M44 54 Q44 8 100 8 Q156 8 156 54 Z" fill="#ef476f" ${S}/><path d="M60 54 Q60 22 100 22 Q140 22 140 54 Z" fill="#ffd166"/><path d="M74 54 Q74 34 100 34 Q126 34 126 54 Z" fill="#6cc04a"/><path d="M87 54 Q87 44 100 44 Q113 44 113 54 Z" fill="#4cc9f0"/><rect x="38" y="50" width="124" height="12" rx="6" fill="#9b5de5" ${S}/>` },
 ];
 
 export const SLOTS: Slot[] = ['hat', 'neck', 'hand', 'color'];

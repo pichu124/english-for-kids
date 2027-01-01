@@ -3,9 +3,9 @@ import { describeKid, kidSVG, makeKids, PAINTS, type Kid } from '../art/kids';
 import { LEVELS, type Word } from '../content';
 import { fromHTML, h, reducedMotion, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
-import { countActivity, practicePool } from '../lib/progress';
+import { countActivity, countGame, practicePool } from '../lib/progress';
 import { dueForGame, onePerWordAndPicture, recordGame } from '../lib/review';
-import { choicesFor } from '../lib/adapt';
+import { choicesFor, hintAfter } from '../lib/adapt';
 import { sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
@@ -92,6 +92,7 @@ function shell(ctx: Ctx, cls: string, title: string, body: HTMLElement, bix: Bix
 function finish(ctx: Ctx, host: HTMLElement, bix: Bix, game: string): void {
   host.classList.add('is-finished');
   countActivity();
+  countGame(game);
   sfx.reward();
   confetti(document.body, 40);
   bix.setMood('happy');
@@ -105,7 +106,7 @@ function finish(ctx: Ctx, host: HTMLElement, bix: Bix, game: string): void {
 function memory(ctx: Ctx): HTMLElement {
   const level = currentLevel();
   const pairs = level.id === 'L0' ? 3 : level.id === 'L1' ? 4 : 6;
-  const words = shuffle(practicePool(level.id, pairs)).slice(0, pairs);
+  const words = onePerWordAndPicture(shuffle(practicePool(level.id, pairs + 4)), (w) => w).slice(0, pairs);
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('idle');
   const grid = h('div', { class: `mem-grid mem-${words.length * 2}` });
   const host = h('div', { class: 'game-body' }, grid);
@@ -168,7 +169,7 @@ const BALLOON_COLORS = ['#ef476f', '#4cc9f0', '#ffd166', '#06d6a0', '#9b5de5', '
 function balloons(ctx: Ctx): HTMLElement {
   const level = currentLevel();
   const n = Math.max(3, choicesFor(level, 6));
-  const pool = practicePool(level.id, 6);
+  const pool = onePerWordAndPicture(practicePool(level.id, 10), (w) => w);
   const ROUNDS = 5;
   const bix = new Bix({ size: 'sm', bubble: false }).setMood('idle');
   const sky = h('div', { class: `balloon-sky ${reducedMotion() ? 'is-still' : ''}` });
@@ -192,9 +193,10 @@ function balloons(ctx: Ctx): HTMLElement {
     }
     const target = order[r];
     const others = shuffle(pool.filter((w) => w.text !== target.text)).slice(0, n - 1);
-    const prompt = `Pop the ${target.text}!`;
+    const prompt = `Find "${target.text}"!`;
     let done = false;
     let missed = false;
+    let misses = 0;
     const items = shuffle([target, ...others]).map((w, i, all) => {
       const b = h(
         'button',
@@ -213,6 +215,7 @@ function balloons(ctx: Ctx): HTMLElement {
           void b.offsetWidth;
           b.classList.add('shake');
           missed = true;
+          if (++misses >= hintAfter()) items.find((x) => x.dataset.word === target.text)?.classList.add('is-hint');
           void say(`Try again! ${prompt}`);
           return;
         }
@@ -238,13 +241,17 @@ function balloons(ctx: Ctx): HTMLElement {
 
 /* ---------- Colour: "Colour the dog blue!" — pick the crayon, then tap the thing ---------- */
 
+/** Topics whose pictures are things you can colour in (a list of what fits: a new topic is never coloured by accident). */
+const COLOURABLE = /^(animals\d?|farm|zoo|wild|sea|food\d?|fruit|meals|kitchen|toys\d?|clothes\d?|school|home\d?|house|rooms|transport\d?|travel|instruments|shapes|tales|holiday)$/;
+/** "Brown shoes!", not "A brown shoes!": shoes, trousers, scissors… */
+const isPlural = (w: Word) => /^(these|those) are\b|\bare (my|the)\b/i.test(w.sentence) || (/[^s]s$/.test(w.text) && !/^(bus|octopus|hippopotamus|dress)$/.test(w.text)) || /^(rice|milk|water|juice|bread|cheese|meat|soup|pasta|salt|sugar|butter|jam|honey|tea|coffee|chocolate|ice|fruit|flour|pepper|jewellery|clothes|money)$/.test(w.text);
+
 function colour(ctx: Ctx): HTMLElement {
   const level = currentLevel();
   const names = PAINTS.map((p) => p.name);
   // Things to colour: never a colour word or a colour block (that would give the answer away).
   // Only things you can colour in: a picture of an object or animal, not a month, season, time or feeling.
-  const ABSTRACT = /^(months|seasons|time|time2|days|weather|weather2|weather3|feelings|feelings3|actions|adjectives|numbers|numbers2|positions|directions|where|routine|adverbs|compare|superlatives|past|past2|past3|was|ever|future|offers|move|hello|subjects)$/;
-  const colourable = (w: Word) => !!w.image.emoji && !w.image.color && !names.includes(w.text.toLowerCase()) && !/\s/.test(w.text) && !ABSTRACT.test((w as Word & { topic?: string }).topic ?? '');
+  const colourable = (w: Word) => !!(w.image.emoji || w.image.icon === 'doll') && !names.includes(w.text.toLowerCase()) && !/\s/.test(w.text) && COLOURABLE.test((w as Word & { topic?: string }).topic ?? '');
   const learned = practicePool(level.id, 10).filter(colourable);
   const due = dueForGame(level.id, 2, colourable);
   const rest = shuffle(learned.length >= 4 ? learned : practicePool(level.id, 60).filter(colourable));
@@ -266,6 +273,14 @@ function colour(ctx: Ctx): HTMLElement {
     el.classList.add('shake');
   };
 
+  let tries = 0;
+  /** After two misses the right crayon glows, then (crayon in hand) the right picture. */
+  const glow = () => {
+    const help = tries >= hintAfter() && r < ROUNDS;
+    crayons.forEach((c, i) => c.classList.toggle('is-hint', help && brush !== paints[r] && PAINTS[i] === paints[r]));
+    tiles.forEach((t, i) => t.classList.toggle('is-hint', help && brush === paints[r] && things[i] === things[r]));
+  };
+
   const crayons = PAINTS.map((p) => {
     const b = h('button', { class: 'crayon', 'aria-label': p.name, 'data-colour': p.name, style: `--c:${p.c}` }, h('span', { class: 'crayon-tip', 'aria-hidden': 'true' }));
     b.addEventListener('click', () => {
@@ -273,6 +288,7 @@ function colour(ctx: Ctx): HTMLElement {
       sfx.tap();
       brush = p;
       for (const c of crayons) c.classList.toggle('is-on', c === b);
+      glow();
       void say(p.name);
     });
     return b;
@@ -288,14 +304,25 @@ function colour(ctx: Ctx): HTMLElement {
         void say(`Pick a colour! ${prompt()}`);
         return;
       }
-      if (w !== things[r] || brush !== paints[r]) {
-        if (w !== things[r]) missed = true;
+      const rightThing = w === things[r];
+      if (!rightThing || brush !== paints[r]) {
+        if (!rightThing) missed = true;
+        tries++;
         sfx.soft();
         wiggle(t);
-        void say(`Try again! ${prompt()}`);
+        // the part that was right stays; Bix says only what is left to find
+        if (brush === paints[r]) void say(`Try again! ${things[r].text}!`);
+        else {
+          brush = null;
+          for (const c of crayons) c.classList.remove('is-on');
+          void say(rightThing ? `Try again! ${paints[r].name}!` : `Try again! ${prompt()}`);
+        }
+        glow();
         return;
       }
       busy = true;
+      tries = 0;
+      glow();
       sfx.pop();
       recordGame(level.id, w, !missed);
       missed = false;
@@ -303,7 +330,7 @@ function colour(ctx: Ctx): HTMLElement {
       t.classList.add('is-painted');
       stars.children[r]?.classList.add('on');
       bix.setMood('happy');
-      await say(`${pick(PRAISE)} A ${brush.name} ${w.text}!`);
+      await say(`${pick(PRAISE)} ${isPlural(w) ? '' : `${/^[aeiou]/.test(brush.name) ? 'An' : 'A'} `}${isPlural(w) ? brush.name[0].toUpperCase() + brush.name.slice(1) : brush.name} ${w.text}!`);
       if (!ctx.alive()) return;
       bix.setMood('idle');
       r++;
@@ -345,6 +372,7 @@ function whoIsWho(ctx: Ctx): HTMLElement {
   let r = 0;
   let busy = false;
 
+  let misses = 0;
   const describe = (k: Kid) => describeKid(k, simple);
 
   const buttons = kids.map((k) => {
@@ -363,11 +391,14 @@ function whoIsWho(ctx: Ctx): HTMLElement {
         b.classList.remove('shake');
         void b.offsetWidth;
         b.classList.add('shake');
+        if (++misses >= hintAfter()) buttons.find((x) => x.dataset.name === want.name)?.classList.add('is-hint');
         void say(`Try again! ${describe(want)}`);
         return;
       }
       busy = true;
       sfx.pop();
+      misses = 0;
+      b.classList.remove('is-hint');
       tag.textContent = k.name;
       b.classList.add('is-named');
       stars.children[r]?.classList.add('on');

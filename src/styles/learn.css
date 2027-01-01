@@ -222,3 +222,8 @@
   .talk-find { font-size: 18px; min-height: 40px; padding: 2px 12px; }
   .talk-task-find { gap: 2px; }
 }
+
+/* help after two misses: the answer glows (never a dead end for a small child) */
+.mt-num.is-hint, .mt-pick.is-hint, .so-basket.is-hint, .so-odd.is-hint, .ph-tile.is-hint, .ph-tile-pick.is-hint, .ph-pic.is-hint, .paint-tile.is-hint { box-shadow: 0 0 0 7px #ffca3a; animation: pulse 1s ease-in-out infinite; }
+.balloon.is-hint .balloon-pic, .crayon.is-hint, .kid.is-hint { border-radius: 24px; outline: 6px solid #ffca3a; outline-offset: 3px; }
+.gate-home { position: absolute; top: 12px; left: 12px; min-width: 64px; min-height: 64px; }

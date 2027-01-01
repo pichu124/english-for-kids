@@ -81,6 +81,8 @@ export function gardenScreen(ctx: Ctx): HTMLElement {
 
   setTimeout(() => {
     if (!ctx.alive()) return;
+    // the new plant may be below the edge of the screen
+    plots.find((p) => p.classList.contains('is-fresh'))?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     if (isNew) void bix.talk('Look! A new plant! You learned today!', 'happy', 'A new plant!');
     else if (n) void bix.talk(`Your garden has ${sayNumber(n)} ${n === 1 ? 'plant' : 'plants'}!`, 'happy');
     else void bix.talk('Finish a lesson to plant your first flower!', 'idle', 'Plant a flower!');

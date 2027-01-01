@@ -18,7 +18,7 @@
     {
       "id": "storm",
       "text": "storm",
-      "vi": "cơn bão",
+      "vi": "cơn dông, bão",
       "topic": "weather2",
       "image": {
         "emoji": "⛈️"
@@ -50,9 +50,7 @@
       "text": "thunder",
       "vi": "tiếng sấm",
       "topic": "weather2",
-      "image": {
-        "emoji": "🌩️"
-      },
+      "image": {"emoji": "🌩️👂"},
       "sentence": "The thunder was very loud!",
       "accept": [
         "thunders"

@@ -90,7 +90,7 @@
     "vi": "Con tìm một cây bút màu rồi khoe bố mẹ."
   },
   "l1-fruit": {
-    "say": "Find a fruit in the kitchen!",
+    "say": "Find some fruit in the kitchen!",
     "icon": "🍎",
     "vi": "Con cùng bố mẹ tìm một loại quả trong bếp và nói tên."
   },
@@ -230,7 +230,7 @@
     "vi": "Con tìm một thứ to và một thứ nhỏ."
   },
   "l2-sports": {
-    "say": "Dance like a football star!",
+    "say": "Show me a sport! Mum or Dad, what is it?",
     "icon": "⚽",
     "vi": "Con làm động tác một môn thể thao, bố mẹ đoán tên."
   },
@@ -238,5 +238,55 @@
     "say": "Dance with Mum or Dad!",
     "icon": "💃",
     "vi": "Bố mẹ nhảy cùng con một phút nhé: Let's dance!"
+  },
+  "l2-places": {
+    "say": "Draw a park with trees and a slide!",
+    "icon": "🖍️",
+    "vi": "Con vẽ công viên có cây và cầu trượt, rồi chỉ và nói: park, tree, slide…"
+  },
+  "l2-outdoors": {
+    "say": "Look through the window! What can you see?",
+    "icon": "🌳",
+    "vi": "Con nhìn qua cửa sổ và nói tên những gì thấy được: tree, flower, sun…"
+  },
+  "l2-numbers2": {
+    "say": "Count from eleven to twenty!",
+    "icon": "🔢",
+    "vi": "Con đếm từ 11 đến 20 bằng tiếng Anh cho bố mẹ nghe."
+  },
+  "l2-transport": {
+    "say": "Look for a bus, a car and a bike!",
+    "icon": "🚌",
+    "vi": "Khi ra đường cùng bố mẹ, con tìm xe buýt, ô tô và xe đạp rồi nói tên."
+  },
+  "l2-people": {
+    "say": "Show me a family photo! Who is it?",
+    "icon": "📷",
+    "vi": "Con mở ảnh gia đình, chỉ từng người và nói: a man, a woman, a boy, a girl."
+  },
+  "l2-howmany": {
+    "say": "How many spoons? Count them!",
+    "icon": "🥄",
+    "vi": "Con đếm số thìa trong bếp bằng tiếng Anh."
+  },
+  "l2-like": {
+    "say": "Ask Mum or Dad: do you like bananas?",
+    "icon": "🍌",
+    "vi": "Con hỏi bố mẹ \"Do you like…?\" với ba món ăn."
+  },
+  "l2-gotit": {
+    "say": "Show me a toy! Say: I have got a…",
+    "icon": "🧸",
+    "vi": "Con cầm một món đồ chơi và nói: I have got a…"
+  },
+  "l2-who": {
+    "say": "Who is this? Point to your family!",
+    "icon": "👨‍👩‍👧",
+    "vi": "Con chỉ từng người trong nhà và nói: This is my…"
+  },
+  "l2-vehicles": {
+    "say": "Be a plane! Fly around the room!",
+    "icon": "✈️",
+    "vi": "Con giả làm máy bay, tàu hay trực thăng, bố mẹ đoán xem là gì."
   }
 }

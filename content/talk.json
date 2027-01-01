@@ -239,7 +239,7 @@
                 "mummy"
               ],
               "reply": "Your mum! How lovely!",
-              "full": "My mum is in my family!"
+              "full": "My mum!"
             },
             {
               "say": "dad",
@@ -249,7 +249,7 @@
                 "daddy"
               ],
               "reply": "Your dad! How lovely!",
-              "full": "My dad is in my family!"
+              "full": "My dad!"
             },
             {
               "say": "grandma",
@@ -259,7 +259,7 @@
                 "granny"
               ],
               "reply": "Your grandma! How lovely!",
-              "full": "My grandma is in my family!"
+              "full": "My grandma!"
             },
             {
               "say": "grandpa",
@@ -269,7 +269,7 @@
                 "grandad"
               ],
               "reply": "Your grandpa! How lovely!",
-              "full": "My grandpa is in my family!"
+              "full": "My grandpa!"
             }
           ],
           "fallback": "Families are lovely!",
@@ -1906,7 +1906,7 @@
           "fallback": "Oh dear!"
         },
         {
-          "bix": "What can I do, doctor?",
+          "bix": "What should I do, doctor?",
           "type": "choice",
           "options": [
             {
@@ -1918,7 +1918,7 @@
                 "rest"
               ],
               "reply": "Good idea! I can sleep in my bed.",
-              "full": "You can go to bed!"
+              "full": "You should go to bed!"
             },
             {
               "say": "drink water",
@@ -1928,7 +1928,7 @@
                 "drink"
               ],
               "reply": "Good idea! Water is good for me.",
-              "full": "You can drink water!"
+              "full": "You should drink water!"
             },
             {
               "say": "eat soup",
@@ -1938,14 +1938,14 @@
                 "eat"
               ],
               "reply": "Good idea! Hot soup is yummy!",
-              "full": "You can eat soup!"
+              "full": "You should eat soup!"
             }
           ],
           "fallback": "Good idea! Thank you, doctor!",
           "echo": true
         },
         {
-          "bix": "Now I feel better! Can you say \"Get well soon\"?",
+          "bix": "I'm in bed now. Can you say \"Get well soon\"?",
           "type": "any",
           "reply": "Thank you, doctor! I feel much better now!"
         },
@@ -2792,10 +2792,8 @@
         "What's your favourite colour?",
         "Have you got a pet?",
         "What's your favourite food?",
-        "What's your name?",
         "Can you swim?",
-        "What's your favourite toy?",
-        "Who do you play with?"
+        "What's your favourite toy?"
       ]
     },
     "L3": {

@@ -14,6 +14,8 @@ export const KEPT_BOX = 4;
 const MAX_OLD = 3;
 export const REVIEW_ID = 'review';
 const MAX_WORDS = 6;
+/** Many words are waiting (after a holiday, or late in a level): a longer session, so the pile goes down. */
+const MAX_MANY = 10;
 export const MIN_WORDS = 3;
 
 function addDays(date: string, n: number): string {
@@ -69,9 +71,9 @@ const MAX_RECALL = 3;
 /** "What's this?" has one clear answer: a thing in a picture (not a feeling, an action, a place word). */
 export const nameable = (w: Word) => /^this is (a|an|my|the) /i.test(w.sentence) && !!(w.image.emoji || w.image.icon) && !w.image.scene;
 
-type Due = { key: string; topic: Topic; word: Word; due: string };
+type Due = { key: string; topic: Topic; word: Word; due: string; box: number };
 
-/** Words whose review is due, oldest first: this level's, then those of the levels below. */
+/** Words whose review is due, the least known first (then oldest): this level's, then those of the levels below. */
 export function dueWords(level: LevelId): Due[] {
   const s = getState();
   const rank = (l: string) => LEVELS.findIndex((x) => x.id === l);
@@ -82,9 +84,9 @@ export function dueWords(level: LevelId): Due[] {
     const t = topicById(tid);
     if (!t || rank(t.level) > rank(level)) continue;
     const w = t?.words.find((x) => x.id === wid);
-    if (t && w) out.push({ key, topic: t, word: w, due: r.due });
+    if (t && w) out.push({ key, topic: t, word: w, due: r.due, box: r.box });
   }
-  return out.sort((a, b) => Number(a.topic.level !== level) - Number(b.topic.level !== level) || a.due.localeCompare(b.due));
+  return out.sort((a, b) => Number(a.topic.level !== level) - Number(b.topic.level !== level) || a.box - b.box || a.due.localeCompare(b.due));
 }
 
 /**
@@ -97,8 +99,9 @@ export function buildReview(level: LevelId): { topic: Topic; keys: Map<string, s
   // words can share a spelling (orange the colour / the fruit) or a picture (mum / woman 👩)
   // — both options would then be right
   const all = onePerWordAndPicture(due, (d) => d.word);
+  const size = all.length >= MAX_MANY * 2 && level !== 'L0' ? MAX_MANY : MAX_WORDS;
   const old = all.filter((d) => d.topic.level !== level).slice(0, MAX_OLD);
-  const pickd = [...all.filter((d) => d.topic.level === level).slice(0, MAX_WORDS - old.length), ...old];
+  const pickd = [...all.filter((d) => d.topic.level === level).slice(0, size - old.length), ...old];
   if (pickd.length < MIN_WORDS) return null;
   const keys = new Map(pickd.map((d) => [d.word.id, d.key]));
   // words remembered for a while: the child says them alone first ("What's this?"), picture only.
@@ -173,6 +176,11 @@ export function buildPrep(level: LevelId): { topic: Topic; keys: Map<string, str
 /** For the games: words due for review come first (at most `n`), so playing is also remembering. */
 export function dueForGame(level: LevelId, n: number, fits: (w: Word) => boolean = () => true): Word[] {
   return onePerWordAndPicture(dueWords(level).filter((d) => fits(d.word)), (d) => d.word).slice(0, n).map((d) => d.word);
+}
+/** Answered somewhere else than in the review (Practice, Read & Write): counts when it was due, never earlier. */
+export function recordIfDue(key: string, firstTry: boolean): void {
+  const r = getState().review[key];
+  if (r && r.due <= today()) recordReview(key, firstTry);
 }
 /** A word found in a game: counts as its review when it was due (nothing happens otherwise). */
 export function recordGame(level: LevelId, w: Word, firstTry: boolean): void {

@@ -40,7 +40,7 @@ export function inAppScreen(ctx: Ctx): HTMLElement {
         'div',
         { class: 'wl-card pop', 'data-step': 'inapp' },
         h('h1', { class: 'wl-title' }, `Mở bằng ${browser} để bé nói được`),
-        h('p', { class: 'wl-lead' }, 'Trang đang mở bên trong Zalo hoặc Messenger. Ở đây micro không chạy và tiến độ của bé có thể bị mất.'),
+        h('p', { class: 'wl-lead' }, 'Trang đang mở bên trong Zalo, Facebook hoặc Messenger. Ở đây micro không chạy và tiến độ của bé có thể bị mất.'),
         isIOS
           ? h('ol', { class: 'p-steps' }, h('li', {}, 'Bấm nút ⋯ hoặc biểu tượng la bàn ở góc màn hình.'), h('li', {}, 'Chọn “Mở bằng Safari”.'), h('li', {}, 'Không thấy? Chép link rồi dán vào Safari.'))
           : null,

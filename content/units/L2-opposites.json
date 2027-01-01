@@ -26,9 +26,18 @@
       "play": "Which animal is small?"
     },
     "long",
-    "old",
-    "young",
-    "beautiful"
+    {
+      "id": "old",
+      "play": "Who is old?"
+    },
+    {
+      "id": "young",
+      "play": "Who is young?"
+    },
+    {
+      "id": "beautiful",
+      "play": "The flower is beautiful. Where is it?"
+    }
   ],
   "steps": [
     "listen",

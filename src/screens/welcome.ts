@@ -27,6 +27,8 @@ export function levelForAge(age: number): string {
 }
 
 const AGES = [3, 4, 5, 6, 7, 8, 9, 10];
+/** What a parent ticked or chose, kept while they read the privacy policy and come back. */
+const kept: { consent: boolean; age: number | null; limit: number } = { consent: false, age: null, limit: 15 };
 const LIMITS: [number, string][] = [
   [10, '10 phút'],
   [15, '15 phút'],
@@ -48,7 +50,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
   const dots = h('div', { class: 'wl-dots', 'aria-hidden': 'true' }, [0, 1, 2, 3].map(() => h('span')));
   const el = h('main', { class: 'welcome', lang: 'vi' }, h('div', { class: 'wl-side' }, bix.el, dots), body);
 
-  let age: number | null = null;
+  let age: number | null = kept.age;
   const finish = () => {
     markWelcomed();
     ctx.go('start');
@@ -101,7 +103,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
         { class: 'wl-points' },
         h('li', {}, '🎮 Bé tự chơi được: nghe, nhắc lại, chạm hình, đọc truyện. Bix không bao giờ chê “sai”.'),
         h('li', {}, '📚 Bài học từ mức 3 tuổi đến trình độ Starters, Movers, Flyers (theo khung Cambridge; app không liên kết với Cambridge).'),
-        h('li', {}, '🔒 Không quảng cáo, không gửi dữ liệu của bé đi đâu: tên và tiến độ chỉ lưu trên máy này. (Khi bé nói vào micro, trình duyệt gửi tiếng nói tới dịch vụ nhận giọng nói của Google/Apple để đổi thành chữ.)'),
+        h('li', {}, '🔒 Không quảng cáo, tên và tiến độ của bé chỉ lưu trên máy này. Riêng tiếng nói của bé khi bấm micro được trình duyệt gửi tới dịch vụ của Google/Apple để đổi thành chữ.'),
       ),
       h('p', { class: 'p-muted' }, 'Cài đặt mất khoảng 1 phút. Mọi thứ đều đổi lại được trong khu bố mẹ.'),
       h(
@@ -117,11 +119,12 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
       nav(() => (consent.checked ? child() : askConsent()), 'Bắt đầu ▶'),
     );
   // Children's data needs a parent's consent (Decree 13/2023): asked once, before the name is saved.
-  const consent = h('input', { type: 'checkbox', 'data-wl': 'consent' }) as HTMLInputElement;
+  const consent = h('input', { type: 'checkbox', 'data-wl': 'consent', checked: kept.consent, onchange: () => (kept.consent = consent.checked) }) as HTMLInputElement;
   const askConsent = () => {
     consentRow.classList.remove('shake');
     void consentRow.offsetWidth;
     consentRow.classList.add('shake', 'is-needed');
+    consentRow.scrollIntoView({ block: 'center', behavior: 'smooth' }); // it may be under the bottom bar on a sideways phone
   };
   const consentRow = h('label', { class: 'wl-consent' }, consent, h('span', {}, 'Tôi là bố/mẹ hoặc người giám hộ của bé (hoặc nhà trường đã được bố mẹ đồng ý), và đồng ý với chính sách quyền riêng tư.'));
   // a family moving to a new phone, or a browser that lost its data: bring the progress back first
@@ -147,7 +150,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
         restoreRow.replaceChildren(`⚠️ ${problem} `, h('button', { class: 'wl-link', onclick: () => restoreFile() }, 'Chọn file khác'));
         return;
       }
-      restoreBackup(data as Backup);
+      if (!restoreBackup(data as Backup)) return restoreRow.replaceChildren('⚠️ Máy hết chỗ lưu nên chưa khôi phục được. Hãy xoá bớt dữ liệu web khác trên máy rồi thử lại.');
       markWelcomed();
       location.replace('/'); // start again with the restored children
     });
@@ -161,12 +164,12 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
       'div',
       { class: 'p-seg wl-ages' },
       AGES.map((a) =>
-        h('button', { class: 'p-seg-btn', 'data-age': String(a), onclick: (e: Event) => ((age = a), ages.classList.remove('shake'), ages.querySelectorAll('.p-seg-btn').forEach((b) => b.classList.toggle('is-on', b === e.currentTarget))) }, a === 10 ? '10+' : String(a)),
+        h('button', { class: `p-seg-btn ${a === age ? 'is-on' : ''}`, 'data-age': String(a), onclick: (e: Event) => ((age = kept.age = a), ages.classList.remove('shake'), ages.querySelectorAll('.p-seg-btn').forEach((b) => b.classList.toggle('is-on', b === e.currentTarget))) }, a === 10 ? '10+' : String(a)),
       ),
     );
-    let pick = 15;
+    let pick = kept.limit;
     const seg = h('div', { class: 'p-seg' });
-    const render = () => seg.replaceChildren(...LIMITS.map(([m, label]) => h('button', { class: `p-seg-btn ${m === pick ? 'is-on' : ''}`, 'data-limit': String(m), onclick: () => ((pick = m), render()) }, label)));
+    const render = () => seg.replaceChildren(...LIMITS.map(([m, label]) => h('button', { class: `p-seg-btn ${m === pick ? 'is-on' : ''}`, 'data-limit': String(m), onclick: () => ((pick = kept.limit = m), render()) }, label)));
     render();
     const go = () => {
       sfx.tap();
@@ -223,7 +226,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
             class: `p-seg-btn ${a === age ? 'is-on' : ''}`,
             'data-age': String(a),
             onclick: (e: Event) => {
-              age = a;
+              age = kept.age = a;
               ages.querySelectorAll('.p-seg-btn').forEach((b) => b.classList.toggle('is-on', b === e.currentTarget));
               setLevel(levelForAge(a));
               showLevel();
@@ -240,7 +243,7 @@ export function welcomeScreen(ctx: Ctx): HTMLElement {
     card(
       1,
       'Bé tên gì, mấy tuổi?',
-      h('label', { class: 'wl-field' }, h('span', {}, 'Tên của bé (không bắt buộc, dùng trên giấy khen và lời chào)'), name),
+      h('label', { class: 'wl-field' }, h('span', {}, 'Tên của bé (không bắt buộc, dùng trên giấy chứng nhận và lời chào)'), name),
       h('div', { class: 'wl-field' }, h('span', {}, 'Tuổi'), ages),
       levelBox,
       nav(() => (save(), time())),

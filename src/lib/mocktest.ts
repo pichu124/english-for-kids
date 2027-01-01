@@ -29,6 +29,14 @@ export const PASS = 0.8;
 
 export type Item = { topic: Topic; word: Word };
 const article = (x: string) => (/^[aeiou]/i.test(x) ? 'an' : 'a');
+/** Movers/Flyers yes-no: a sentence about what the picture shows. Not a command or advice ("Turn left!"), not
+ *  something about the child ("I've got…"), and not units whose pictures only hint at the sentence (went / bigger / always). */
+const NOT_A_STATEMENT = /^(I've|You've|You are|You can|Turn|Go|Be|Put|Take|Let's|Look|Don't)\b/;
+const HINT_ONLY = new Set(['past', 'past2', 'past3', 'was', 'ever', 'offers', 'adverbs', 'directions', 'routine', 'superlatives', 'compare', 'subjects', 'city']);
+export const truthAble = (it: Item) => buildable(it.word) && sentenceEnd(it.word) === '.' && !NOT_A_STATEMENT.test(firstSentence(it.word)) && !HINT_ONLY.has(it.topic.topic);
+/** Words whose one picture gives the word itself (🏃 could be run, ran, faster…): typed with no other help. */
+const NOT_FROM_PICTURE = new Set(['past', 'past2', 'past3', 'was', 'ever', 'compare', 'superlatives', 'adverbs']);
+export const typeable = (it: Item) => writable(it.word) && it.word.text.length <= 7 && !NOT_FROM_PICTURE.has(it.topic.topic);
 const picturable = (w: Word) => !!(w.image.emoji || w.image.color);
 
 /** Words of the level with a picture, learned ones first, one per spelling. */
@@ -92,7 +100,7 @@ export function buildTest(level = 'L2'): Question[] {
     // Flyers "read and write": a definition, then type the word.
     for (const it of take((x) => definable(x.word) && x.word.text.length <= 10, 3)) qs.push({ part: 'writing', kind: 'type-word', target: it.word, def: it.word.def });
   } else if (movers) {
-    for (const it of take((x) => writable(x.word) && x.word.text.length <= 7, 3)) qs.push({ part: 'writing', kind: 'type-word', target: it.word });
+    for (const it of take(typeable, 3)) qs.push({ part: 'writing', kind: 'type-word', target: it.word });
   } else {
     const short = (w: Word) => spellable(w, 5);
     for (const it of take((x) => short(x.word), 3)) {
@@ -101,9 +109,9 @@ export function buildTest(level = 'L2'): Question[] {
   }
   if (movers) {
     // Movers: a picture and a whole sentence — its own (yes) or another word's (no).
-    for (const it of take((x) => buildable(x.word), 3)) {
+    for (const it of take(truthAble, 3)) {
       // the other word's sentence must not also describe this picture ("Grandma drinks a cup of tea." under tea)
-      const other = distractors(it, all, 1, (w) => buildable(w) && !mentions(firstSentence(w), it.word.text))[0];
+      const other = distractors(it, all.filter(truthAble), 1, (w) => buildable(w) && sentenceEnd(w) === '.' && !NOT_A_STATEMENT.test(firstSentence(w)) && !mentions(firstSentence(w), it.word.text))[0];
       const truth = !other || Math.random() < 0.5;
       const w = truth ? it.word : other;
       qs.push({ part: 'reading', kind: 'yes-no', shown: it.word, sentence: `${firstSentence(w)}${sentenceEnd(w)}`, truth });

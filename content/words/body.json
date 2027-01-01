@@ -20,9 +20,7 @@
       "text": "ears",
       "vi": "đôi tai",
       "topic": "body",
-      "image": {
-        "emoji": "👂"
-      },
+      "image": {"emoji": "👂👂"},
       "sentence": "These are my ears. I can hear.",
       "accept": [
         "ear",
@@ -78,9 +76,7 @@
       "text": "feet",
       "vi": "đôi bàn chân",
       "topic": "body",
-      "image": {
-        "emoji": "🦶"
-      },
+      "image": {"emoji": "🦶🦶"},
       "sentence": "These are my feet. I can jump.",
       "accept": [
         "foot",

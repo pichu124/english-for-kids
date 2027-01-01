@@ -3,6 +3,7 @@ import { recordTap } from '../../lib/adapt';
 import { h, shuffle } from '../../lib/dom';
 import { letterName } from '../../lib/letters';
 import { markSpelled, noteSlip } from '../../lib/progress';
+import { recordIfDue } from '../../lib/review';
 import { sfx } from '../../lib/sfx';
 import { wordKey } from '../../lib/storage';
 import { say } from '../../lib/tts';
@@ -51,6 +52,7 @@ async function typeWords(ui: LessonUI, list: Word[], show: (w: Word) => { shown:
     if (cls === 'define') void say(hearText);
     let slips = 0;
     let here = 0;
+    let typed = { key: '', at: 0 };
     for (let i = 0; i < word.length; ) {
       const tapped = await ui.tapAny<HTMLElement>([...allKeys, hear]);
       if (tapped === hear) {
@@ -59,7 +61,9 @@ async function typeWords(ui: LessonUI, list: Word[], show: (w: Word) => { shown:
         continue;
       }
       const c = tapped.dataset.key!;
+      if (c !== word[i] && c === typed.key && Date.now() - typed.at < 350) continue; // a finger that bounced, not a mistake
       if (c === word[i]) {
+        typed = { key: c, at: Date.now() };
         sfx.pop();
         allKeys.forEach((k) => k.classList.remove('is-hint'));
         boxes[i].textContent = c;
@@ -84,6 +88,7 @@ async function typeWords(ui: LessonUI, list: Word[], show: (w: Word) => { shown:
     recordTap(slips === 0);
     if (slips === 0) markSpelled(ui.topic.id, target.id);
     else noteSlip(wordKey(ui.topic.id, target.id));
+    recordIfDue(wordKey(ui.topic.id, target.id), slips === 0);
     await ui.talk(`${target.text}! ${pick(PRAISE)}`, 'happy', `${target.text}! ⭐`);
     await ui.pause(300);
     ui.tick();

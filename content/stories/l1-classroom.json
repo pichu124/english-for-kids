@@ -10,7 +10,7 @@
       "bix": true
     },
     {
-      "text": "Hello! says the teacher. Come in, Bix!",
+      "text": "\"Hello!\" says the teacher. \"Come in, Bix!\"",
       "scene": "👩‍🏫👋",
       "bix": true
     },
@@ -25,7 +25,7 @@
       "bix": true
     },
     {
-      "text": "Look, teacher! It is for you!",
+      "text": "\"Look, teacher! It is for you!\"",
       "scene": "🖼️❤️",
       "bix": true
     }
@@ -36,7 +36,7 @@
       "answer": "crayon"
     },
     {
-      "ask": "Where does Bix sit?",
+      "ask": "What does Bix sit on?",
       "answer": "chair"
     }
   ]

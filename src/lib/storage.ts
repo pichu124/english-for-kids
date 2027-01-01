@@ -105,6 +105,7 @@ export type State = {
   chats?: Record<string, string>;
   chatAnswers?: Record<string, 'yes' | 'no'>;
   celebrated?: string[];
+  celebratedOn?: Record<string, string>;
   /** Adaptive difficulty: first-try results of recent picture rounds. */
   adapt?: { recent: boolean[] };
   /** Today's guided plan, and how many days it was finished. */
@@ -117,6 +118,9 @@ export type State = {
   /** Stories read to the end, by story id. */
 /** Day each story was last read to the end; what the free slot of Today was last time without a new story. */
   storyLast?: Record<string, string>;
+  /** Day each game / chat was last played (Today picks the one not seen for longest). */
+  gameLast?: Record<string, string>;
+  talkLast?: Record<string, string>;
   lastFree?: 'story' | 'game';
   /** The picture of the last speaking practice (never the same one twice in a row). */
   lastScene?: string;
@@ -127,6 +131,8 @@ export type State = {
   phonics?: Record<string, number>;
   /** Phonics set left halfway: the step to come back to (1 find … 4 read). */
   phonicsStep?: Record<string, number>;
+  /** The lesson left half-way today: it goes on from this step. */
+  lessonAt?: { key: string; step: number; day: string };
   /** Pages the child read aloud by themselves (story id or phonics reader → count). */
   readAloud?: Record<string, number>;
   /** Games finished, by game id (pairs, clock, tower …), for the four skills. */
@@ -201,7 +207,25 @@ export function markWelcomed(): void {
 }
 
 let index: ProfileIndex = readIndex();
+/** What this page last read or wrote: anything else in storage was written by another tab (or the installed app). */
+let raw: string | null = null;
 let state: State = load();
+
+/** Take over what another tab saved since, so that two open tabs never overwrite each other's progress. */
+function sync(): void {
+  try {
+    const now = localStorage.getItem(keyFor(index.active));
+    if (now !== null && now !== raw) state = load();
+  } catch {
+    /* storage blocked: this page's memory is all there is */
+  }
+}
+/** The list of children as it is now; this page stays with its own child while that child exists. */
+function syncIndex(): void {
+  const now = readIndex();
+  index = { active: now.ids.includes(index.active) ? index.active : now.active, ids: now.ids };
+}
+if (typeof window !== 'undefined') window.addEventListener?.('storage', sync);
 
 export type Profile = { id: string; name: string; active: boolean };
 /** Each child gets an animal, so pre-readers can find their own button. */
@@ -222,7 +246,9 @@ export function profiles(): Profile[] {
 }
 
 export function switchProfile(id: string): void {
+  syncIndex();
   if (!index.ids.includes(id) || id === index.active) return;
+  sync();
   save();
   index.active = id;
   writeIndex();
@@ -231,6 +257,7 @@ export function switchProfile(id: string): void {
 
 /** Add a child; device settings (voice, microphone mode, level, time limit) are copied from the current one. */
 export function addProfile(name: string): string | null {
+  syncIndex();
   if (index.ids.length >= MAX_PROFILES) return null;
   let n = 2;
   while (index.ids.includes(`p${n}`)) n++;
@@ -249,6 +276,7 @@ export function addProfile(name: string): string | null {
 }
 
 export function removeProfile(id: string): void {
+  syncIndex();
   if (index.ids.length <= 1 || !index.ids.includes(id)) return;
   if (id === index.active) switchProfile(index.ids.find((x) => x !== id)!);
   index.ids = index.ids.filter((x) => x !== id);
@@ -263,10 +291,16 @@ export function removeProfile(id: string): void {
 function load(): State {
   const base = defaultState();
   try {
-    const raw = localStorage.getItem(keyFor(index.active));
+    raw = localStorage.getItem(keyFor(index.active));
     if (!raw) return base;
     return sanitizeState(JSON.parse(raw));
   } catch {
+    // unreadable: a copy is kept aside before it is written over (a person may still save something from it)
+    try {
+      if (raw && !localStorage.getItem('efk.damaged')) localStorage.setItem('efk.damaged', raw);
+    } catch {
+      /* no room */
+    }
     return base;
   }
 }
@@ -337,6 +371,7 @@ export function sanitizeState(raw: unknown): State {
   keep('chats', isObj);
   keep('chatAnswers', isObj);
   keep('celebrated', Array.isArray);
+  if (isObj(p.celebratedOn)) s.celebratedOn = entries<string>(p.celebratedOn, (x) => typeof x === 'string' && /^\d{4}-\d\d-\d\d$/.test(x));
   keep('adapt', (x) => isObj(x) && Array.isArray(x.recent));
   keep('today', (x) => isObj(x) && typeof x.day === 'string' && Array.isArray(x.steps) && x.steps.every(isObj));
   keep('todayDays', (x) => typeof x === 'number');
@@ -344,12 +379,14 @@ export function sanitizeState(raw: unknown): State {
   keep('letters', isObj);
   keep('storiesRead', isObj);
   keep('storyLast', isObj);
+  for (const k of ['gameLast', 'talkLast'] as const) if (isObj(p[k])) s[k] = entries<string>(p[k], (d) => typeof d === 'string');
   keep('lastFree', (x) => x === 'story' || x === 'game');
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');
   keep('levelHintHidden', (x) => typeof x === 'string');
   keep('placement', (x) => isObj(x) && typeof x.day === 'string' && typeof x.level === 'string' && isObj(x.score));
   if (isObj(p.phonics)) s.phonics = entries<number>(p.phonics, (n) => typeof n === 'number' && n >= 0);
+  if (isObj(p.lessonAt) && typeof p.lessonAt.key === 'string' && Number.isInteger(p.lessonAt.step) && typeof p.lessonAt.day === 'string') s.lessonAt = { key: p.lessonAt.key, step: p.lessonAt.step, day: p.lessonAt.day };
   if (isObj(p.phonicsStep)) s.phonicsStep = entries<number>(p.phonicsStep, (n) => typeof n === 'number' && n >= 1 && n <= 4 && Number.isInteger(n));
   if (isObj(p.readAloud)) s.readAloud = entries<number>(p.readAloud, (n) => typeof n === 'number' && n >= 0);
   if (isObj(p.gamesPlayed)) s.gamesPlayed = entries<number>(p.gamesPlayed, (n) => typeof n === 'number' && n >= 0);
@@ -368,7 +405,9 @@ export const storageProblem = () => saveFailed;
 
 export function save(): void {
   try {
-    localStorage.setItem(keyFor(index.active), JSON.stringify(state));
+    const now = JSON.stringify(state);
+    localStorage.setItem(keyFor(index.active), now);
+    raw = now;
     saveFailed = false;
   } catch {
     // storage full or blocked — keep going in memory, and tell the parents (parent area, start screen)
@@ -377,6 +416,7 @@ export function save(): void {
 }
 
 export function update(fn: (s: State) => void): void {
+  sync();
   fn(state);
   save();
 }
@@ -399,6 +439,7 @@ export function today(): string {
 }
 
 export function dayLog(date = today()): DayLog {
+  sync();
   if (!state.days[date]) {
     state.days[date] = { seconds: 0, lessons: 0, auto: 0, parent: 0, miss: 0, noVoice: 0 };
   }
@@ -449,6 +490,8 @@ export type Backup = {
 };
 
 export function exportBackup(): Backup {
+  syncIndex();
+  sync();
   save();
   const profiles: Record<string, State> = {};
   for (const id of index.ids) {
@@ -480,26 +523,42 @@ export function checkBackup(b: unknown): string | null {
 }
 
 /** Replace everything on this device with the backup (after checkBackup passed). */
-export function restoreBackup(b: Backup): void {
-  for (const id of index.ids) {
-    try {
-      if (!b.index.ids.includes(id)) localStorage.removeItem(keyFor(id));
-    } catch {
-      /* ignore */
-    }
-  }
-  for (const id of b.index.ids) {
-    try {
-      // cleaned before it is written: a damaged or hand-edited file keeps only well-formed progress
-      localStorage.setItem(keyFor(id), JSON.stringify(sanitizeState(b.profiles[id])));
-    } catch {
-      /* storage full — the reload below shows what was written */
-    }
+export function restoreBackup(b: Backup): boolean {
+  const undo = JSON.stringify(exportBackup());
+  const before = index.ids.map((id) => [id, localStorage.getItem(keyFor(id))] as const);
+  try {
+    localStorage.removeItem(UNDO_KEY);
+    for (const id of index.ids) if (!b.index.ids.includes(id)) localStorage.removeItem(keyFor(id));
+    // cleaned before it is written: a damaged or hand-edited file keeps only well-formed progress
+    for (const id of b.index.ids) localStorage.setItem(keyFor(id), JSON.stringify(sanitizeState(b.profiles[id])));
+  } catch {
+    // no room: everything back as it was, and the parent is told
+    for (const id of b.index.ids) localStorage.removeItem(keyFor(id));
+    for (const [id, v] of before) if (v !== null) localStorage.setItem(keyFor(id), v);
+    return false;
   }
   index = { active: b.index.active, ids: [...b.index.ids] };
   writeIndex();
   state = load();
+  try {
+    localStorage.setItem(UNDO_KEY, undo); // "↩ Lấy lại" in the parent area; left out when there is no room
+  } catch {
+    /* no room for the spare copy */
+  }
+  return true;
 }
+/** The progress this device had before the last restore, if it was kept. */
+const UNDO_KEY = 'efk.undo';
+export function undoCopy(): Backup | null {
+  try {
+    const b = JSON.parse(localStorage.getItem(UNDO_KEY) ?? 'null');
+    return b && checkBackup(b) === null ? b : null;
+  } catch {
+    return null;
+  }
+}
+/** Lessons finished in a saved progress (to compare a file with this device). */
+export const lessonsIn = (p: Pick<State, 'topics'>) => Object.values(p.topics).reduce((n, t) => n + (typeof t?.completed === 'number' ? t.completed : 0), 0);
 
 export function lastBackup(): string | null {
   try {

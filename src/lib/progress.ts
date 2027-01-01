@@ -20,6 +20,15 @@ export function noteSlip(key: string): void {
   });
 }
 
+/** Right first time in "Practice": the word is a little less tricky (and leaves the list one day). */
+export function unSlip(key: string): void {
+  if (!getState().words[key]?.slips) return;
+  update((s) => {
+    const ws = s.words[key];
+    ws.slips = Math.max(0, (ws.slips ?? 0) - 1);
+  });
+}
+
 export function markSpelled(topicId: string, wordId: string): void {
   update((s) => {
     const ws = (s.words[wordKey(topicId, wordId)] ??= { said: false, tries: 0 });
@@ -60,6 +69,13 @@ export function lessonsDone(): number {
 export const isLearningDay = (d?: DayLog) => !!d && (d.lessons ?? 0) + (d.acts ?? 0) + (d.sounds ?? 0) + (d.read ?? 0) + (d.talk ?? 0) + (d.duo ?? 0) + (d.letters ?? 0) > 0;
 /** A story, a game or another small activity was finished today. */
 export const countActivity = () => update(() => (dayLog().acts = (dayLog().acts ?? 0) + 1));
+
+/** One more round of this game (the Skills page counts them; Today picks the one not played for longest). */
+export const countGame = (game: string) =>
+  update((s) => {
+    s.gamesPlayed = { ...(s.gamesPlayed ?? {}), [game]: (s.gamesPlayed?.[game] ?? 0) + 1 };
+    s.gameLast = { ...(s.gameLast ?? {}), [game]: today() };
+  });
 
 /** Distinct days of learning (the garden grows one plant for each). */
 export function learningDays(): string[] {
@@ -119,6 +135,8 @@ export const levelDone = (level: string) => {
 /** Day the last unit of a level was finished (the certificate date). */
 export function levelDoneOn(level: string): string {
   const s = getState();
+  // playing a unit again later does not move the date
+  if (s.celebratedOn?.[level]) return s.celebratedOn[level];
   return topicsOfLevel(level).reduce((d, t) => ((s.topics[t.id]?.lastDone ?? '') > d ? s.topics[t.id].lastDone! : d), '');
 }
 
@@ -176,7 +194,7 @@ export function weekReport(): WeekReport {
     to: list[6],
     days,
     learnedDays: days.filter((d) => d.learned).length,
-    minutes: days.reduce((n, d) => n + d.minutes, 0),
+    minutes: Math.round(list.reduce((n, day) => n + (s.days[day]?.seconds ?? 0), 0) / 60),
     lessons: days.reduce((n, d) => n + d.lessons, 0),
     newWords,
     feelings: list.filter((d) => s.days[d]?.circle?.feel).map((d) => ({ day: d, feel: s.days[d].circle!.feel, weather: s.days[d].circle!.weather })),

@@ -27,7 +27,7 @@ export type MicTurn = Promise<MicResult> & {
  * Nothing is recorded or stored: only the recognizer's text reaches `check`.
  */
 const IDLE_MS = 10000;
-export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; check: (alts: string[]) => boolean; tries?: number; timeoutMs?: number; onHeard?: (alts: string[]) => void; /** said when the turn opens, e.g. "Your turn! Tap and read." (the mic glows until tapped) */ prompt?: string; /** the child does nothing for ten seconds: Bix asks once more */ again?: () => void }): MicTurn {
+export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; check: (alts: string[]) => boolean; tries?: number; timeoutMs?: number; onHeard?: (alts: string[]) => void; /** said when the turn opens, e.g. "Your turn! Tap and read." (the mic glows until tapped) */ prompt?: string; /** the child does nothing for ten seconds: Bix asks once more */ again?: () => void; /** the screen has its own ▶: it glows instead of a second, identical one appearing */ next?: HTMLElement }): MicTurn {
   const tries = opts.tries ?? 2;
   let finished = false;
   let listening = false;
@@ -67,10 +67,12 @@ export function micTurn(ctx: Ctx, host: HTMLElement, opts: { expect: string; che
     const skip = h('button', { class: 'p-btn mic-parent-skip', onclick: () => (sfx.tap(), done('skip')) }, 'Bỏ qua');
     parentRow.replaceChildren(h('span', { class: 'mic-parent-msg' }, why), ok, skip);
     parentRow.hidden = false;
+    if (opts.next) return void opts.next.classList.add('is-hint');
     next.hidden = false;
     next.classList.add('is-hint');
   };
   const showNext = () => {
+    if (opts.next) return void opts.next.classList.add('is-hint');
     next.hidden = false;
     next.classList.add('pop');
   };

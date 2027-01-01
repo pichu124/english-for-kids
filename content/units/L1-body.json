@@ -8,7 +8,7 @@
   "icon": "🙋",
   "color": "#8fd46b",
   "intro": "Look at me! Let's learn about my body!",
-  "playPrompt": "Show me your {word}!",
+  "playPrompt": "Where's the {word}?",
   "block": {
     "name": "Wood block",
     "style": "wood",
@@ -20,12 +20,24 @@
     "monHoc": "Communication and Language"
   },
   "words": [
-    "eyes",
-    "ears",
+    {
+      "id": "eyes",
+      "play": "Where are the eyes?"
+    },
+    {
+      "id": "ears",
+      "play": "Where are the ears?"
+    },
     "nose",
     "mouth",
-    "hands",
-    "feet"
+    {
+      "id": "hands",
+      "play": "Where are the hands?"
+    },
+    {
+      "id": "feet",
+      "play": "Where are the feet?"
+    }
   ],
   "steps": [
     "listen",

@@ -76,9 +76,7 @@
       "text": "glass",
       "vi": "thủy tinh",
       "topic": "materials",
-      "image": {
-        "emoji": "🥛"
-      },
+      "image": {"emoji": "🪟"},
       "sentence": "Be careful! The glass can break.",
       "accept": [],
       "def": "You can see through this. Windows are made of it."

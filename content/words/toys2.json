@@ -6,9 +6,7 @@
       "text": "doll",
       "vi": "búp bê",
       "topic": "toys2",
-      "image": {
-        "emoji": "🪆"
-      },
+      "image": {"icon": "doll"},
       "sentence": "This is my doll. She is pretty.",
       "accept": [
         "dolls",

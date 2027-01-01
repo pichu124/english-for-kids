@@ -15,12 +15,16 @@ import './styles/printables.css';
 import './styles/duo.css';
 import './styles/games3.css';
 import './styles/moves.css';
+import './styles/fit.css';
 
 import { readDeepLink } from './lib/level';
 import { initPWA } from './lib/pwa';
-import { profiles, requestPersistence } from './lib/storage';
+import { profiles, requestPersistence, today } from './lib/storage';
 import { loadVoice, prefetchVoice } from './lib/voice';
 import { startUsageClock } from './lib/usage';
+import { cancelListening } from './lib/listen';
+import { sfx } from './lib/sfx';
+import { repeatIfWaiting, stopSpeaking } from './lib/tts';
 import { sinceTouch, startWakeLock } from './lib/wake';
 import { todayRunning } from './lib/today';
 import { currentScreen, go, mount, onNavigate, register } from './router';
@@ -100,9 +104,40 @@ startUsageClock(
     const s = currentScreen() ?? '';
     // never in the middle of today's path (the last game of Today still earns its star), and not while
     // the child is busy with a block or a card: up to a minute more
-    if (left <= 0 && FREE_PLAY.includes(s) && !todayRunning() && (left <= -60 || sinceTouch() > 4000)) return go('rest');
+    if (left <= 0 && FREE_PLAY.includes(s) && !todayRunning() && !(left > -180 && document.querySelector('.today-next')) && (left <= -60 || sinceTouch() > 4000)) return go('rest');
   },
 );
+// A small child who sits and waits: after 12 quiet seconds Bix says the last line once more
+// (lessons have their own help; not while a story page is open, nor a microphone).
+setInterval(() => {
+  const s = currentScreen() ?? '';
+  if (document.hidden || !['home', 'today', 'circle', 'games', 'story', 'abc', 'phonics'].includes(s)) return;
+  if (document.querySelector('.story-page, .mic-turn, .mem-grid, .chant-line, .is-finished, .game-done')) return;
+  repeatIfWaiting(12_000);
+}, 2000);
+// A new day while the app is open (a tablet left on overnight): the rest screen ends, and home
+// and Today show the new day.
+{
+  let day = today();
+  const check = () => {
+    if (document.hidden || day === today()) return;
+    day = today();
+    const s = currentScreen();
+    if (s === 'rest') go('start');
+    else if (s === 'home' || s === 'today') go(s);
+  };
+  document.addEventListener('visibilitychange', check);
+  setInterval(check, 60_000);
+}
+// Hidden (another app, screen off): Bix stops talking and listening; the next line waits for the child
+// to be back (src/lib/tts.ts), and so does the music.
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    stopSpeaking();
+    cancelListening();
+    sfx.pause();
+  } else sfx.resume();
+});
 // the screen stays on while Bix teaches
 startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 'today', 'test'].includes(currentScreen() ?? ''));
 // Soft background music (only if a parent turned it on) on the calm screens — never while
@@ -130,10 +165,11 @@ document.addEventListener('visibilitychange', () => setBackground(!document.hidd
       bix.el,
       h('div', { class: 'rotate-phone', 'aria-hidden': 'true' }, '📱'),
       h('p', { class: 'rotate-en' }, 'Turn me sideways!'),
-      h('p', { class: 'rotate-vi', lang: 'vi' }, 'Xoay ngang điện thoại để bé học nhé'),
+      h('p', { class: 'rotate-vi', lang: 'vi' }, 'Xoay ngang điện thoại để bé học nhé. Không xoay được? Vuốt từ trên màn hình xuống rồi bật “Tự động xoay”.'),
+      h('button', { class: 'p-btn rotate-parent', lang: 'vi', onclick: () => go('parent') }, '🔒 Khu bố mẹ'),
     ),
   );
-  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'inapp' || name === 'legal'));
+  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'certificate' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'inapp' || name === 'legal'));
 }
 // a link to the privacy policy or terms (app store listing) opens that page first
 const legal = legalFromLink();

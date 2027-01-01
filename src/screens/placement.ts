@@ -28,6 +28,8 @@ export function placementWords(levelId: string): Word[] {
   const seen = new Set<string>();
   const out: Word[] = [];
   for (const t of topicsOfLevel(levelId)) {
+    // went, bigger, always…: the picture only hints at the word, a new child cannot tell
+    if (/^(past\d?|was|ever|compare|superlatives|adverbs)$/.test(t.topic)) continue;
     for (const w of t.words) {
       const pic = JSON.stringify(w.image);
       if (before.has(w.text.toLowerCase()) || seen.has(w.text.toLowerCase()) || seen.has(pic) || w.image.text || w.image.clock) continue;
@@ -143,7 +145,7 @@ export function placementScreen(ctx: Ctx): HTMLElement {
 }
 
 /** Parent-area lines about the placement result (Vietnamese). */
-export function placementSummary(): { level: string; text: string } | null {
+export function placementSummary(): { day: string; level: string; text: string } | null {
   const p = getState().placement;
   if (!p) return null;
   const nameOf = (id: string) => LEVELS.find((x) => x.id === id)?.name ?? id;
@@ -152,6 +154,6 @@ export function placementSummary(): { level: string; text: string } | null {
   const hard = tried.filter((l) => p.score[l][0] < 3).map((l) => `${nameOf(l)} ${p.score[l][0]}/${p.score[l][1]}`);
   const day = p.day.split('-').reverse().slice(0, 2).join('/');
   const name = LEVELS.find((l) => l.id === p.level)?.nameVi ?? p.level;
-  const why = [easy.length ? `bé nắm chắc từ ${easy.join(', ')}` : '', hard.length ? `từ ${hard.join(', ')} còn mới` : ''].filter(Boolean).join('; ');
-  return { level: p.level, text: `Kết quả bài xếp bậc ${day}: ${why || 'chưa đủ câu'} → nên học ${name}.` };
+  const why = [easy.length ? `làm đúng nhiều ở bậc ${easy.join(', ')}` : '', hard.length ? `còn mới ở bậc ${hard.join(', ')}` : ''].filter(Boolean).join('; ');
+  return { day: p.day, level: p.level, text: `Kết quả bài xếp bậc ${day}: ${why || 'chưa đủ câu'} → nên học ${name}.` };
 }
