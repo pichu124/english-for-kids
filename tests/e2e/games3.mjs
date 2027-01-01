@@ -18,7 +18,7 @@ async function open(level, { vp = { width: 1280, height: 800 }, state = {}, game
   page.on('pageerror', (e) => errors.push(e.message));
   await page.addInitScript(FAKES);
   await page.addInitScript(([lv, extra]) => {
-    if (!localStorage.getItem('efk.v1')) localStorage.setItem('efk.v1', JSON.stringify({ childName: 'Shin', settings: { dailyLimitMin: 0, rate: 0.8, level: lv }, topics: {}, words: {}, blocks: { inventory: {}, placed: [], totalEarned: 0 }, days: {}, bonus: {}, review: {}, ...extra }));
+    if (!localStorage.getItem('efk.v1')) localStorage.setItem('efk.v1', JSON.stringify({ childName: 'Shin', settings: { dailyLimitMin: 0, rate: 0.8, level: lv, simpleHome: false }, topics: {}, words: {}, blocks: { inventory: {}, placed: [], totalEarned: 0 }, days: {}, bonus: {}, review: {}, ...extra }));
   }, [level, state]);
   await page.goto(base);
   await page.locator('.btn-play').click({ force: true });

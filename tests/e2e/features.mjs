@@ -1,6 +1,6 @@
 /** Engagement features (Word Book, wardrobe, garden, mini-games, stories). node tests/e2e/features.mjs [baseUrl] [shotDir] */
 import { createRequire } from 'node:module';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const base = (process.argv[2] || 'http://localhost:4173/').replace(/\/$/, '');
@@ -24,7 +24,7 @@ await page.addInitScript(() => {
   };
 });
 const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('efk.v1') || '{}'));
-const setState = (fn) => page.evaluate(`(() => { const s = JSON.parse(localStorage.getItem('efk.v1')); (${fn})(s); localStorage.setItem('efk.v1', JSON.stringify(s)); })()`);
+const setState = (fn, arg) => page.evaluate(`(() => { const s = JSON.parse(localStorage.getItem('efk.v1')); (${fn})(s, ${JSON.stringify(arg) ?? 'undefined'}); localStorage.setItem('efk.v1', JSON.stringify(s)); })()`);
 const home = async () => {
   await page.goto(base);
   await page.locator('.btn-play').click({ force: true });
@@ -330,10 +330,12 @@ await page.reload();
 s = await state();
 if (s.chatAnswers?.animals !== 'yes') fail('the answer should be remembered');
 // All Little Bix islands done → a one-time celebration.
-await setState((st) => {
-  for (const id of ['l0-animals', 'l0-colors', 'l0-food', 'l0-toys', 'l0-weather', 'l0-transport', 'l0-body', 'l0-family']) st.topics[id] = { completed: 1, lastDone: '2026-01-02' };
+const dir = new URL('../../content/units/', import.meta.url);
+const littleBix = readdirSync(dir).map((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8'))).filter((u) => u.level === 'L0' && !u.season).map((u) => u.id);
+await setState((st, ids) => {
+  for (const id of ids) st.topics[id] = { completed: 1, lastDone: '2026-01-02' };
   st.settings.level = 'L0';
-});
+}, littleBix);
 await page.evaluate(() => (window.__spoken.length = 0));
 await home();
 await page.waitForTimeout(800);
@@ -376,7 +378,7 @@ if (shots) await page.screenshot({ path: `${shots}/badges.png` });
 await page.locator('.trophy[data-level="L0"]').click({ force: true });
 await page.waitForSelector('.cert');
 const certText = await page.locator('.cert').textContent();
-if (!certText.includes('Su') || !certText.includes('Little Bix') || !certText.includes('8 islands')) fail('certificate text: ' + certText);
+if (!certText.includes('Su') || !certText.includes('Little Bix') || !certText.includes(`${littleBix.length} islands`)) fail('certificate text: ' + certText);
 await page.evaluate(() => (window.print = () => (window.__printed = true)));
 await page.locator('.cert-print').click({ force: true });
 if (!(await page.evaluate(() => window.__printed))) fail('print button should open printing');

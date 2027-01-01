@@ -37,7 +37,8 @@ export function certificateScreen(ctx: Ctx): HTMLElement {
     return h('main');
   }
   const name = getState().childName.trim() || 'Our Super Learner';
-  const units = topicsOfLevel(level.id);
+  // earned before new units were added to the level: the islands the child did then
+  const units = topicsOfLevel(level.id).filter((t) => (getState().topics[t.id]?.completed ?? 0) > 0);
   const bix = new Bix({ size: 'md', bubble: false }).setMood('happy');
   const look = LEVEL_LOOK[level.id];
 
