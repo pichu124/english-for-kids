@@ -4,6 +4,7 @@ import { h, shuffle, wait } from '../lib/dom';
 import { currentLevel } from '../lib/level';
 import { countActivity, markKnown } from '../lib/progress';
 import { choicesFor, hintAfter, recordTap } from '../lib/adapt';
+import { canRecord } from '../lib/recorder';
 import { sfx } from '../lib/sfx';
 import { dayLog, getState, today, update } from '../lib/storage';
 import { say, stopSpeaking } from '../lib/tts';
@@ -252,7 +253,9 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     confetti(document.body, 40);
     const again = h('button', { class: 'btn btn-sun', 'aria-label': 'Read again', onclick: () => (sfx.tap(), ctx.go('story', own ? { mine: story.id } : { story: story.id })) }, '🔁 Again');
     const shelf = h('button', { class: 'btn btn-good', 'aria-label': 'Stories', onclick: () => (sfx.tap(), ctx.go('stories')) }, '📚 Stories');
-    const actions = todayRunning() ? [todayNextButton(ctx)] : [again, shelf];
+    // read it into the microphone, then watch it with one's own voice
+    const voice = canRecord() ? h('button', { class: 'btn btn-accent story-dub', 'aria-label': 'My voice', onclick: () => (sfx.tap(), ctx.go('dub', own ? { mine: story.id } : { story: story.id })) }, '🎙️ My voice') : null;
+    const actions = todayRunning() ? [todayNextButton(ctx)] : [again, voice, shelf];
     stage.replaceChildren(h('div', { class: 'story-end pop' }, h('div', { class: 'review-star' }, '🌟'), h('div', { class: 'reward-name' }, 'The End'), h('div', { class: 'reward-actions' }, actions)));
     void say('The end! Great reading!');
   };

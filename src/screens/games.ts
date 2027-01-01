@@ -10,6 +10,9 @@ import { sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
 import type { Ctx } from '../router';
+import { echoGame } from './echo';
+import { filmGame } from './film';
+import { shopGame } from './shop';
 import { actOut, graphemes, pick, PRAISE, wordPicture } from './lesson/shared';
 import { confetti, homeButton } from './widgets';
 import { todayRunning } from '../lib/today';
@@ -58,6 +61,9 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
   if (game === 'teach') return teachGame(ctx);
   if (game === 'quest') return questGame(ctx);
   if (game === 'cards') return cardsGame(ctx);
+  if (game === 'shop') return shopGame(ctx);
+  if (game === 'film') return filmGame(ctx);
+  if (game === 'echo') return echoGame(ctx);
   if (game === 'songs') return songsScreen(ctx);
 
   const bix = new Bix({ size: 'md' }).setMood('hello');
@@ -77,6 +83,7 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
     ['L2', 'L3', 'L4'].includes(lvl) && towerWords(lvl).length >= 4 ? card('tower', '🧱', "Bix's Tower") : null,
     ['L2', 'L3', 'L4'].includes(lvl) ? card('grammar', '🧩', 'Grammar') : null,
     lvl !== 'L4' ? card('tell', '🤖', 'Tell Bix!') : null,
+    card('echo', '🦜', 'Echo'),
     card('songs', '🎵', 'Songs'),
   ];
   setTimeout(() => ctx.alive() && void bix.talk('Pick a game!', 'happy'), 300);

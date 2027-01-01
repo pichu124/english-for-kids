@@ -387,6 +387,10 @@ async function generate(src) {
   for (const l of (await import('/src/lib/mystory.ts')).myStoryLines()) add(l);
   for (const l of (await import('/src/lib/magic.ts')).magicLines()) add(l);
   for (const l of (await import('/src/lib/quest.ts')).questLines()) add(l);
+  for (const l of (await import('/src/lib/shop.ts')).shopLines()) add(l);
+  for (const l of (await import('/src/lib/film.ts')).filmLines()) add(l);
+  const echo = await import('/src/screens/echo.ts');
+  [echo.ECHO_HOW, echo.DUB_HOW].forEach(add);
   for (const l of Object.values((await import('/src/lib/bedtime.ts')).NIGHT_LINES)) add(l);
   // sorting
   for (const a of G3.CATS) {

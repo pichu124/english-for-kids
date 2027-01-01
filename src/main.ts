@@ -17,6 +17,7 @@ import './styles/games3.css';
 import './styles/lab.css';
 import './styles/make.css';
 import './styles/magic.css';
+import './styles/shows.css';
 import './styles/moves.css';
 import './styles/fit.css';
 import './styles/home.css';
@@ -36,7 +37,9 @@ import { circleScreen } from './screens/circle';
 import { placementScreen } from './screens/placement';
 import { labScreen } from './screens/lab';
 import { makeScreen } from './screens/make';
+import { dyes } from './art/dye';
 import { magicScreen } from './screens/magic';
+import { dubScreen } from './screens/echo';
 import { sleepScreen } from './screens/sleep';
 import { setBackground } from './lib/music';
 import { Bix } from './art/bix';
@@ -96,12 +99,14 @@ register('lab', labScreen);
 register('make', makeScreen);
 register('sleep', sleepScreen);
 register('magic', magicScreen);
+register('dub', dubScreen);
 setOutfitSource(() => getState().outfit ?? {});
 
 // recorded lines (public/audio); a little later, quietly save them all for offline use
 // the voice for offline use: a few minutes after opening (spread out, so a whole class does not start at once)
 void loadVoice().then(() => setTimeout(() => void prefetchVoice(), 60000 + Math.random() * 240000));
 readDeepLink(); // before the first screen: a teacher's link skips the parents' welcome
+document.body.append(dyes());
 mount(document.getElementById('app')!);
 requestPersistence();
 initPWA();
@@ -110,7 +115,7 @@ const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'magi
 startUsageClock(
   () => {
     const s = currentScreen();
-    return !!s && [...FREE_PLAY, 'lesson', 'story', 'today', 'test', 'phonics', 'talk', 'circle', 'certificate', 'make'].includes(s);
+    return !!s && [...FREE_PLAY, 'lesson', 'story', 'today', 'test', 'phonics', 'talk', 'circle', 'certificate', 'make', 'dub'].includes(s);
   },
   (left) => {
     const s = currentScreen() ?? '';
@@ -124,7 +129,7 @@ startUsageClock(
 setInterval(() => {
   const s = currentScreen() ?? '';
   if (document.hidden || !['home', 'today', 'circle', 'games', 'magic', 'lab', 'story', 'abc', 'phonics'].includes(s)) return;
-  if (document.querySelector('.story-page, .mic-turn, .mem-grid, .chant-line, .is-finished, .game-done, .lb-round[data-v="hunt"], .lb-try')) return;
+  if (document.querySelector('.story-page, .mic-turn, .ec-keys, .mem-grid, .chant-line, .is-finished, .game-done, .lb-round[data-v="hunt"], .lb-try')) return;
   repeatIfWaiting(12_000);
 }, 2000);
 // A new day while the app is open (a tablet left on overnight): the rest screen ends, and home

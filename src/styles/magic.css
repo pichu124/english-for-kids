@@ -21,16 +21,16 @@
 .mg-item.is-new .mg-pic { animation: mg-in .7s cubic-bezier(.2, 1.5, .4, 1) both; }
 @keyframes mg-in { from { scale: 0; rotate: -25deg; } to { scale: 1; rotate: 0deg; } }
 .mg-act { position: absolute; right: -28%; top: -24%; font-size: .5em; }
-[data-hue='red'] { --f: grayscale(1) sepia(1) saturate(12) hue-rotate(-58deg) brightness(.85); --c: #e5342f; }
-[data-hue='blue'] { --f: grayscale(1) brightness(.85) sepia(1) saturate(8) hue-rotate(178deg); --c: #2f7fe6; }
-[data-hue='green'] { --f: grayscale(1) sepia(1) saturate(5) hue-rotate(70deg); --c: #3fae46; }
-[data-hue='yellow'] { --f: grayscale(1) sepia(1) saturate(7) hue-rotate(14deg) brightness(1.35); --c: #ffd60a; }
-[data-hue='orange'] { --f: grayscale(1) sepia(1) saturate(10) hue-rotate(-40deg); --c: #ff922b; }
-[data-hue='pink'] { --f: grayscale(1) brightness(1.15) sepia(1) saturate(4) hue-rotate(285deg); --c: #ff8fc4; }
-[data-hue='purple'] { --f: grayscale(1) brightness(.8) sepia(1) saturate(6) hue-rotate(212deg); --c: #8b45d6; }
-[data-hue='black'] { --f: grayscale(1) brightness(.42); --c: #262626; }
-[data-hue='white'] { --f: grayscale(1) brightness(1.5) contrast(.8); --c: #fff; }
-[data-hue='brown'] { --f: grayscale(1) sepia(1) saturate(2.6) hue-rotate(-12deg) brightness(.62); --c: #8a5a35; }
+[data-hue='red'] { --f: url(#dye-red); --c: #e5342f; }
+[data-hue='blue'] { --f: url(#dye-blue); --c: #2f7fe6; }
+[data-hue='green'] { --f: url(#dye-green); --c: #3fae46; }
+[data-hue='yellow'] { --f: url(#dye-yellow); --c: #ffd60a; }
+[data-hue='orange'] { --f: url(#dye-orange); --c: #ff922b; }
+[data-hue='pink'] { --f: url(#dye-pink); --c: #ff8fc4; }
+[data-hue='purple'] { --f: url(#dye-purple); --c: #8b45d6; }
+[data-hue='black'] { --f: url(#dye-black); --c: #262626; }
+[data-hue='white'] { --f: url(#dye-white); --c: #fff; }
+[data-hue='brown'] { --f: url(#dye-brown); --c: #8a5a35; }
 .mg-pic[data-hue]:not([data-hue='']) { filter: var(--f); }
 .mg-item[data-act='sleeping'] .mg-pic { rotate: -75deg; }
 .mg-item[data-act='jumping'] .mg-pic { animation: gw-jump .9s ease-in-out infinite; }

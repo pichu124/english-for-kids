@@ -18,7 +18,7 @@ const errors = [];
   await page.goto(base + '/?legal=privacy');
   await page.waitForSelector('[data-legal="privacy"] h1');
   const text = await page.locator('.lg-doc').textContent();
-  for (const must of ['Không quảng cáo', 'không ghi âm', 'Google', 'Xoá tiến độ', 'localStorage']) if (!text.includes(must)) fail(`privacy policy mentions "${must}"`);
+  for (const must of ['Không quảng cáo', 'không gửi bản ghi âm', 'bộ nhớ tạm', 'Google', 'Xoá tiến độ', 'localStorage']) if (!text.includes(must)) fail(`privacy policy mentions "${must}"`);
   await page.locator('[data-doc="terms"]').click();
   await page.waitForSelector('[data-legal="terms"]');
   if (!(await page.locator('.lg-doc').textContent()).includes('không liên kết với Cambridge')) fail('terms: not affiliated with Cambridge');

@@ -141,6 +141,10 @@ export type State = {
   taught?: Record<string, { n: number; due: string }>;
   /** Adventures finished, by id (src/lib/quest.ts). */
   quests?: Record<string, number>;
+  /** Good days in each shop, by id (src/lib/shop.ts). */
+  shops?: Record<string, number>;
+  /** Endings found in each film (src/lib/film.ts). */
+  films?: Record<string, string[]>;
   /** Growing sentences: the next length of each, its day, and how often it was said in full (src/lib/grow.ts). */
   grow?: Record<string, { size: number; due: string; full?: number }>;
   /** Stories the child made: only the choices are kept (src/lib/mystory.ts). */
@@ -414,6 +418,8 @@ export function sanitizeState(raw: unknown): State {
   if (Array.isArray(p.pics)) s.pics = p.pics.filter((x: unknown) => isObj(x) && /^pic-\d+$/.test(String(x.id)) && typeof x.day === 'string' && isObj(x.scene) && Array.isArray(x.scene.items) && x.scene.items.every((i: unknown) => isObj(i) && Number.isInteger(i.n) && typeof i.t === 'string')).slice(-12);
   if (isObj(p.taught)) s.taught = entries(p.taught, (x) => isObj(x) && Number.isInteger(x.n) && x.n >= 1 && typeof x.due === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.due));
   if (isObj(p.quests)) s.quests = entries<number>(p.quests, (n) => typeof n === 'number' && n >= 1);
+  if (isObj(p.shops)) s.shops = entries<number>(p.shops, (n) => typeof n === 'number' && n >= 1);
+  if (isObj(p.films)) s.films = entries<string[]>(p.films, (x) => Array.isArray(x) && x.every((e) => typeof e === 'string'));
   if (Array.isArray(p.mine)) s.mine = p.mine.filter((x: unknown) => isObj(x) && /^mine-\d+$/.test(String(x.id)) && ['who', 'where', 'what', 'end', 'day'].every((k) => typeof x[k] === 'string')).slice(-24);
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');

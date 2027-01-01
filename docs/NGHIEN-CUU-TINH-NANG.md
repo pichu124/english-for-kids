@@ -180,7 +180,7 @@ Một nghiên cứu năm 2021 chấm điểm 100 app trẻ em được tải nhi
 - [x] 🎵 Songs: hộp nhạc bài vè; thêm 25 bài vè (L0, L1 và 15 bài Starters), tổng 32.
 - [x] 🧺 Sort it!: xếp vào giỏ và tìm hình khác loại.
 - [x] Rà lại nội dung mới (12 truyện, 25 vè, 549 nghĩa tiếng Việt) và sửa; thêm 29 bài vè cho Starters, Movers, Flyers (tổng 61); 8 cuộc trò chuyện mới (tổng 19); kệ 📚 Little Books với 16 truyện phonics mới.
-- [ ] Nghe lại giọng mình (bé nói xong được nghe lại): cần thu âm tạm trong máy, phải sửa câu "App không ghi âm" — bố mẹ quyết định.
+- [x] Nghe lại giọng mình: 🦜 Echo và 🎙️ My voice. Chỉ giữ trong bộ nhớ tạm, rời màn hình là mất; câu ở trang Quyền riêng tư đã ghi rõ.
 
 ### Đợt P (thêm hứng thú và nhớ lâu, 22/12/2026)
 - [x] Sửa chỗ hỏng: nút bị che trên điện thoại, nút phần thưởng không ăn khi Bix đang nói, trang mở trong Zalo, link cô giáo gửi.

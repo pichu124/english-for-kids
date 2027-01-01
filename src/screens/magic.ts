@@ -4,6 +4,8 @@ import { fixEmoji } from '../lib/emoji';
 import { currentLevel } from '../lib/level';
 import { ASK, chipsFor, DOES, grant, layout, MAX_ITEMS, nameLine, nextAsk, pics, savePic, SKIES, thing, understand, type Ask, type Scene, type Wish } from '../lib/magic';
 import { QUESTS, questOpen } from '../lib/quest';
+import { endingsOf, FILMS, seenEndings } from '../lib/film';
+import { SHOPS, shopDays } from '../lib/shop';
 import { sfx } from '../lib/sfx';
 import { dayLog, getState, update } from '../lib/storage';
 import { wordsTaught } from '../lib/teach';
@@ -40,7 +42,7 @@ export function magicScreen(ctx: Ctx): HTMLElement {
       'div',
       { class: 'mg-hall' },
       h('div', { class: 'mg-bix' }, bix.el),
-      h('div', { class: 'mg-doors' }, door('magic', '✨', 'Magic Words'), door('teach', '🎓', 'Teach Bix', n ? `🧠 ${n}` : ''), door('quest', '🗺️', 'Adventures', `${QUESTS.filter((q) => getState().quests?.[q.id]).length}/${QUESTS.length}`), door('cards', '📷', 'Magic Cards')),
+      h('div', { class: 'mg-doors' }, door('magic', '✨', 'Magic Words'), door('teach', '🎓', 'Teach Bix', n ? `🧠 ${n}` : ''), door('quest', '🗺️', 'Adventures', `${QUESTS.filter((q) => getState().quests?.[q.id]).length}/${QUESTS.length}`), door('shop', '🛒', 'My Shop', `${SHOPS.filter((x) => shopDays(x.id)).length}/${SHOPS.length}`), door('film', '🎬', 'Bix Films', `${FILMS.reduce((n, f) => n + seenEndings(f).length, 0)}/${FILMS.reduce((n, f) => n + endingsOf(f).length, 0)}`), door('cards', '📷', 'Magic Cards')),
     ),
     mine.length
       ? h(

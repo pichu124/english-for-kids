@@ -16,7 +16,7 @@ import { actById } from '../lib/lab';
 import { lastLesson } from '../lib/memory';
 import { missionLine, missionOf, tonightCard } from './tonight';
 
-const GAME_NAME: Record<string, string> = { memory: 'Memory', balloons: 'Balloons', colour: 'Colour', who: 'Who Is Who?', riddle: 'Riddles', pairs: 'Which one?', clock: 'What time?', tower: "Bix's Tower", maths: 'Maths', sort: 'Sort it!', grammar: 'Grammar', tell: 'Tell Bix!', magic: 'Magic Words', teach: 'Teach Bix', quest: 'Adventures' };
+const GAME_NAME: Record<string, string> = { memory: 'Memory', balloons: 'Balloons', colour: 'Colour', who: 'Who Is Who?', riddle: 'Riddles', pairs: 'Which one?', clock: 'What time?', tower: "Bix's Tower", maths: 'Maths', sort: 'Sort it!', grammar: 'Grammar', tell: 'Tell Bix!', magic: 'Magic Words', teach: 'Teach Bix', quest: 'Adventures', shop: 'My Shop', film: 'Bix Films', echo: 'Echo' };
 
 function label(st: TodayStep): { icon: string; text: string; say: string } {
   if (st.kind === 'hello') return { icon: '👋', text: 'Hello!', say: 'say hello' };

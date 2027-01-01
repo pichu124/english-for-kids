@@ -145,7 +145,7 @@ export function resolveFun(p: TodayPlan): string {
   const back = s.lastFree === 'story' ? undefined : storyToReread();
   if (back) return `story:${back}`;
   const lv = currentLevel().id;
-  const games = ['game:magic', 'game:quest', 'game:memory', 'game:balloons', 'game:colour'];
+  const games = ['game:magic', 'game:quest', 'game:film', 'game:shop', 'game:memory', 'game:balloons', 'game:colour'];
   if (lv === 'L0') games.push('game:tell', 'game:teach');
   if (lv !== 'L0') games.push('game:pairs'); // words that sound alike (ship / sheep)
   if (!['L0', 'L1'].includes(lv)) games.push('game:who');

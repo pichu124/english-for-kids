@@ -1,4 +1,6 @@
 /** Parent area (Vietnamese). Gated behind a multiplication question. */
+import { endingsOf, FILMS, seenEndings } from '../lib/film';
+import { SHOPS, shopDays } from '../lib/shop';
 import { QUESTS, questsDone } from '../lib/quest';
 import { wordsTaught } from '../lib/teach';
 import { LEVELS, levelById, levelsWithContent, topics, topicsOfLevel } from '../content';
@@ -262,6 +264,8 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       h('p', {}, h('b', {}, 'Trò chuyện với Bix: '), chats.length ? chats.join(' · ') : 'chưa trò chuyện. Nút 💬 Talk ở màn hình chính.'),
       h('p', {}, h('b', {}, 'Dạy Bix: '), wordsTaught() ? `bé đã dạy Bix ${wordsTaught()} từ` : 'chưa dạy từ nào. Nút ✨ Magic → Teach Bix.'),
       h('p', {}, h('b', {}, 'Phiêu lưu bằng giọng nói: '), `${questsDone()}/${QUESTS.length} chuyến`),
+      h('p', {}, h('b', {}, 'Tiệm của bé: '), SHOPS.some((x) => shopDays(x.id)) ? SHOPS.filter((x) => shopDays(x.id)).map((x) => `${x.icon} ${shopDays(x.id)} buổi`).join(' · ') : 'chưa mở tiệm nào. Nút ✨ Magic → My Shop.'),
+      h('p', {}, h('b', {}, 'Phim của Bix: '), `đã tìm được ${FILMS.reduce((n, f) => n + seenEndings(f).length, 0)}/${FILMS.reduce((n, f) => n + endingsOf(f).length, 0)} kết thúc`),
       h('p', {}, h('b', {}, 'Luyện phần Nói: '), practice.length ? practice.join(' · ') : 'chưa luyện.'),
       h('p', { class: 'p-muted' }, 'Máy chỉ lưu số lần, không lưu giọng nói.'),
     );
@@ -1224,7 +1228,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
       { class: 'p-steps' },
       h('li', {}, 'Không có tài khoản, không quảng cáo, không công cụ thống kê bên thứ ba.'),
       h('li', {}, 'Tiến độ, tên bé và nhật ký chỉ lưu trong trình duyệt của máy này (localStorage).'),
-      h('li', {}, 'App không ghi âm và không lưu âm thanh. Khi bé bấm micro, Chrome tự gửi âm thanh tới dịch vụ nhận dạng giọng nói của Google để chuyển thành chữ; app chỉ giữ lại chữ (ví dụ “dog”) để bố mẹ xem.'),
+      h('li', {}, 'App không lưu và không gửi bản ghi âm (trò Echo và My voice chỉ giữ giọng bé trong bộ nhớ tạm để bé nghe lại, rời màn hình là mất). Khi bé bấm micro, Chrome tự gửi âm thanh tới dịch vụ nhận dạng giọng nói của Google để chuyển thành chữ; app chỉ giữ lại chữ (ví dụ “dog”) để bố mẹ xem.'),
       h('li', {}, 'Khi đọc to (🎤 My turn) và trò chuyện với Bix (💬 Talk), chữ máy nghe được chỉ dùng để chấm ngay rồi bỏ; app chỉ đếm số lần. Bix không hỏi họ tên, địa chỉ, tên trường hay tên bạn của bé.'),
       h(
         'li',

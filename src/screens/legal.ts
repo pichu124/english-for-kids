@@ -20,7 +20,7 @@ const PRIVACY: Section[] = [
     [
       'Không cần tài khoản. Không quảng cáo. Không dùng công cụ thống kê hay theo dõi của bên thứ ba.',
       'Mọi tiến độ học của bé chỉ lưu trên chính máy này. Chúng tôi không có máy chủ lưu dữ liệu của bé và không bán hay chia sẻ dữ liệu cho ai.',
-      'App không ghi âm. Khi bé nói vào micro, trình duyệt dùng dịch vụ nhận dạng giọng nói của nó để chuyển thành chữ (xem mục 3).',
+      'App không lưu và không gửi bản ghi âm nào. Khi bé nói vào micro, trình duyệt dùng dịch vụ nhận dạng giọng nói của nó để chuyển thành chữ (xem mục 3).',
     ],
   ],
   [
@@ -45,7 +45,8 @@ const PRIVACY: Section[] = [
   [
     '3. Micro và giọng nói',
     [
-      'App không ghi âm, không lưu âm thanh và không gửi bản ghi âm đi đâu.',
+      'App không lưu và không gửi bản ghi âm đi đâu.',
+      'Trong trò Echo và nút “My voice” ở cuối truyện, bé nói rồi nghe lại ngay giọng mình. Giọng bé lúc đó chỉ nằm trong bộ nhớ tạm của màn hình đang mở: không ghi thành tệp, không gửi đi, và mất khi bé rời màn hình hoặc đóng app.',
       'Khi bé bấm micro, trình duyệt gửi âm thanh tới dịch vụ nhận dạng giọng nói của nó để chuyển thành chữ: Chrome dùng dịch vụ của Google, Safari dùng dịch vụ của Apple. Việc này theo chính sách quyền riêng tư của Google hoặc Apple. App chỉ nhận lại phần chữ (ví dụ “dog”) để chấm ngay, và giữ lại trên máy này: bé đã nói được từ nào, cùng chữ ngắn máy nghe được ở lần nói gần nhất của từ đó (để bố mẹ xem trong Khu bố mẹ).',
       'Giọng Bix là các tệp âm thanh đọc sẵn (giọng “Emma”, tạo trước bằng công cụ chuyển văn bản thành giọng nói), tải từ máy chủ của app như mọi phần khác của app: app không gửi gì của bé để tạo giọng. Khi có Wi-Fi (hoặc khi bố mẹ bấm “Tải giọng Bix”), app tải dần khoảng 230 MB giọng về máy để dùng được khi không có mạng.',
       'Câu nào chưa có tệp đọc sẵn (ví dụ có tên của bé) thì giọng đọc của máy đọc. Nếu bố mẹ chọn một giọng có ghi “cần mạng”, chữ của câu đó (có thể gồm tên gọi của bé) được gửi tới dịch vụ đọc của trình duyệt qua Internet.',
