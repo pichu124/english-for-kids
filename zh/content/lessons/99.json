@@ -19,8 +19,8 @@
  "dialogue": [
   {
    "who": "A",
-   "zh": "听说你暂停学习了一段时间，现在怎么样？",
-   "py": "tīng shuō nǐ zàn tíng xué xí le yí duàn shí jiān xiàn zài zěn me yàng",
+   "zh": "听说你暂停了一段时间的学习，现在怎么样？",
+   "py": "tīng shuō nǐ zàn tíng le yí duàn shí jiān de xué xí xiàn zài zěn me yàng",
    "vi": "Nghe nói em tạm dừng học một thời gian, giờ thế nào rồi?"
   },
   {

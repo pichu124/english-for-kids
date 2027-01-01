@@ -196,6 +196,16 @@ describe('forgotten words', () => {
   });
 });
 
+describe('mock tests', () => {
+  it('bring another talk and story while there are some left', () => {
+    for (const level of [1, 2, 3, 4]) {
+      const ids = () => paper(level).flatMap((q) => [q.talk?.id, q.reading?.id]).filter(Boolean);
+      const a = new Set(ids()), b = ids();
+      expect(b.some((x) => a.has(x)), `HSK ${level}`).toBe(false);
+    }
+  });
+});
+
 describe('reviews', () => {
   it('has a question of every kind for every word, with the answer among the options', () => {
     for (const w of words) for (const k of ['nghia', 'nghe', 'chu', 'thanh'] as const) {

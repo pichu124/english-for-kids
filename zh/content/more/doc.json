@@ -252,8 +252,8 @@
     "q": "Bác sĩ khuyên gì?",
     "options": [
      "Uống nước, nghỉ ngơi",
-     "Uống thuốc",
-     "Nằm viện"
+     "Uống thuốc và ở nhà",
+     "Nằm viện vài ngày"
     ]
    },
    {
@@ -318,8 +318,8 @@
     "q": "Người kể thường đi làm bằng gì?",
     "options": [
      "Tàu điện ngầm",
-     "Taxi",
-     "Đi bộ"
+     "Xe taxi của bạn",
+     "Đi bộ một mình"
     ]
    },
    {
@@ -1878,8 +1878,8 @@
     "q": "Bà học bằng cách nào?",
     "options": [
      "Ghi từng bước vào sổ và vẽ hình",
-     "Xem video dạy trên mạng",
-     "Đi học một lớp ở gần nhà"
+     "Xem video dạy trên mạng mỗi tối",
+     "Đi học một lớp buổi tối ở gần nhà"
     ]
    },
    {
@@ -1894,8 +1894,8 @@
     "q": "Bà học xong những gì sau ba tháng?",
     "options": [
      "Đi chợ và gửi chuyện cười bằng điện thoại",
-     "Viết chữ và vẽ hình trên máy tính",
-     "Tự sửa điện thoại và máy tính"
+     "Viết chữ và vẽ hình trên máy tính cũ",
+     "Tự sửa điện thoại và máy tính ở nhà"
     ]
    }
   ],

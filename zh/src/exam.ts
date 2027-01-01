@@ -27,6 +27,16 @@ function near(d: { zh: string; vi: string }, lines: { zh: string; vi: string }[]
   const best = shuffle(lines.filter((x) => x.vi !== d.vi)).map((x) => ({ vi: x.vi, n: score(x) })).sort((a, b) => b.n - a.n).slice(0, 10);
   return others(d.vi, best.map((x) => x.vi), 3);
 }
+/** Talks and stories of the last papers, so that the next paper brings others while there are others. */
+const USED = 'tiengtrung.de';
+let used: string[] = [];
+function fresh<T extends { id: string }>(list: T[], n: number): T[] {
+  try { const v = JSON.parse(localStorage.getItem(USED) ?? 'null'); if (Array.isArray(v)) used = v; } catch { /* nothing kept here */ }
+  const out = shuffle(list).sort((a, b) => used.lastIndexOf(a.id) - used.lastIndexOf(b.id)).slice(0, n);
+  used = [...used.filter((x) => !out.some((o) => o.id === x)), ...out.map((o) => o.id)].slice(-60);
+  try { localStorage.setItem(USED, JSON.stringify(used)); } catch { /* same */ }
+  return out;
+}
 const opts = (right: string, wrong: string[], zh = false) => shuffle([right, ...wrong]).map((value) => ({ value, zh }));
 
 export function paper(level: number): Item[] {
@@ -34,14 +44,14 @@ export function paper(level: number): Item[] {
   const lines = mine.flatMap((l: Lesson) => l.dialogue.map((d) => ({ ...d, v: l.cast[d.who].v }))).filter((d) => hanOf(d.zh).length > 3);
   const pick = shuffle(lines).slice(0, 5), told = new Set(pick.map((d) => hanOf(d.zh).join('')));
   const heard: Item[] = pick.map((d) => ({ part: 'Nghe', ask: 'Câu bạn nghe nghĩa là gì?', line: { zh: d.zh, v: d.v }, zh: d.zh, vi: d.vi, answer: d.vi, options: opts(d.vi, near(d, lines)) }));
-  const talk: Item[] = shuffle(talks.filter((t) => levelOf(t.after) === level)).slice(0, 2).flatMap((t) => t.quiz.map((q): Item => ({ part: 'Nghe', ask: q.q, talk: t, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
+  const talk: Item[] = fresh(talks.filter((t) => levelOf(t.after) === level), 2).flatMap((t) => t.quiz.map((q): Item => ({ part: 'Nghe', ask: q.q, talk: t, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
   const vocab: Item[] = shuffle(words.filter((w) => mine.some((l) => l.id === w.lesson) && !w.group)).slice(0, 4).map((w) => {
     const q = wordQuestion(w, 'nghia', words);
     return { part: 'Đọc', ask: 'Từ này nghĩa là gì?', zh: w.zh, answer: w.vi, options: shuffle(q.options.map((o) => ({ value: words.find((x) => x.zh === o.value)!.vi }))) };
   });
   const gaps: Item[] = shuffle(mine.flatMap((l) => l.grammar.quiz.filter((q) => q.q.includes('___') && !q.plain && q.options.every((o) => hanOf(o).length)))).slice(0, 6)
     .map((q) => ({ part: 'Đọc', ask: 'Chọn từ điền vào chỗ trống', zh: q.q, vi: q.vi, answer: q.answer, options: opts(q.answer, q.options.filter((o) => o !== q.answer), true) }));
-  const text: Item[] = shuffle(readings.filter((r) => levelOf(r.after) === level)).slice(0, 1).flatMap((r) => r.quiz.map((q): Item => ({ part: 'Đọc', ask: q.q, reading: r, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
+  const text: Item[] = fresh(readings.filter((r) => levelOf(r.after) === level), 1).flatMap((r) => r.quiz.map((q): Item => ({ part: 'Đọc', ask: q.q, reading: r, answer: q.options[0], options: opts(q.options[0], q.options.slice(1)) })));
   const order: Item[] = shuffle(mine.flatMap((l) => l.order).filter((o) => !told.has(hanOf(o.parts.join('')).join('')))).slice(0, 4).map((o) => {
     const flat = (s: string) => hanOf(s).join('');
     return { part: 'Viết', ask: 'Xếp thành câu đúng', vi: o.vi, answer: o.parts.join('') + o.end, pieces: shuffle(o.parts), ok: [o.parts.join(''), ...(o.alt ?? [])].map(flat), end: o.end };

@@ -528,8 +528,8 @@
     "q": "Vì sao Vương Minh không nghe máy?",
     "options": [
      "Để quên điện thoại ở nhà",
-     "Đang họp",
-     "Máy hết pin"
+     "Đang họp, không tiện nghe",
+     "Điện thoại hết pin"
     ]
    },
    {
@@ -544,8 +544,8 @@
     "q": "Ý Tiểu Mỹ ở câu cuối là gì?",
     "options": [
      "Rất gần, chắc chắn kịp",
-     "Không kịp đâu",
-     "Đi suất khác"
+     "Xa quá, không kịp đâu",
+     "Nên đổi sang suất khác"
     ]
    }
   ],
@@ -649,8 +649,8 @@
     "q": "Cuối cùng anh Lý chọn gì?",
     "options": [
      "Mời vợ đi nghe hát",
-     "Mua quần áo",
-     "Đi bơi"
+     "Mua quần áo cho vợ",
+     "Cùng vợ đi bơi"
     ]
    }
   ],
@@ -1391,16 +1391,16 @@
     "q": "Vì sao anh Lý không muốn đi dịp Tết?",
     "options": [
      "Vé đắt, khách sạn kín",
-     "Con phải học",
-     "Thời tiết xấu"
+     "Con phải đi học thêm",
+     "Thời tiết xấu, mưa nhiều"
     ]
    },
    {
     "q": "Họ quyết định đi khi nào?",
     "options": [
      "Một cuối tuần tháng ba",
-     "Dịp Tết",
-     "Nghỉ hè"
+     "Mấy ngày Tết",
+     "Kỳ nghỉ hè của con"
     ]
    },
    {
