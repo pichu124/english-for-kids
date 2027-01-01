@@ -6,7 +6,9 @@ import { buildWorksheet, type Section } from '../lib/worksheet';
 import type { Ctx } from '../router';
 import { wordPicture } from './lesson/shared';
 import { labSheet } from './labsheet';
-import { bingoCards, wordCards } from './printcards';
+import { buildMine, myStory } from '../lib/mystory';
+import { currentLevel } from '../lib/level';
+import { bingoCards, storyBook, wordCards } from './printcards';
 
 const ABC = 'ABCDEFGHIJ';
 const vn = (iso: string) => {
@@ -174,6 +176,8 @@ export function worksheetScreen(ctx: Ctx): HTMLElement {
   const topic = topicById(ctx.params.unit ?? '');
   const back = () => ctx.go('parent', { back: 'worksheet' });
   if (ctx.params.kind === 'lab') return labSheet(ctx.params.level ?? '', back);
+  const made = ctx.params.kind === 'story' ? myStory(ctx.params.mine ?? '') : undefined;
+  if (made) return storyBook(buildMine(made, currentLevel().id)!, back);
   if (!topic) {
     queueMicrotask(back);
     return h('main');

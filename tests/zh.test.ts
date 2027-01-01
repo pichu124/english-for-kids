@@ -213,7 +213,7 @@ describe('reviews', () => {
       expect(v.filter((x) => x === q.answer).length, `${w.zh} ${k}`).toBe(1);
       expect(new Set(v).size, `${w.zh} ${k}`).toBe(4);
     }
-  });
+  }, 30_000); // every word × 4: several seconds on a slow computer
   it('offers only words already met as wrong answers', () => {
     reset();
     finish('bai-1'); finish('bai-2');

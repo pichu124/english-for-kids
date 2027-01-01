@@ -15,6 +15,7 @@ import './styles/printables.css';
 import './styles/duo.css';
 import './styles/games3.css';
 import './styles/lab.css';
+import './styles/make.css';
 import './styles/moves.css';
 import './styles/fit.css';
 import './styles/home.css';
@@ -33,6 +34,8 @@ import { currentScreen, go, mount, onNavigate, register } from './router';
 import { circleScreen } from './screens/circle';
 import { placementScreen } from './screens/placement';
 import { labScreen } from './screens/lab';
+import { makeScreen } from './screens/make';
+import { sleepScreen } from './screens/sleep';
 import { setBackground } from './lib/music';
 import { Bix } from './art/bix';
 import { h } from './lib/dom';
@@ -88,6 +91,8 @@ register('legal', legalScreen);
 register('circle', circleScreen);
 register('placement', placementScreen);
 register('lab', labScreen);
+register('make', makeScreen);
+register('sleep', sleepScreen);
 setOutfitSource(() => getState().outfit ?? {});
 
 // recorded lines (public/audio); a little later, quietly save them all for offline use
@@ -102,7 +107,7 @@ const FREE_PLAY = ['home', 'world', 'book', 'wardrobe', 'garden', 'games', 'lab'
 startUsageClock(
   () => {
     const s = currentScreen();
-    return !!s && [...FREE_PLAY, 'lesson', 'story', 'today', 'test', 'phonics', 'talk', 'circle', 'certificate'].includes(s);
+    return !!s && [...FREE_PLAY, 'lesson', 'story', 'today', 'test', 'phonics', 'talk', 'circle', 'certificate', 'make'].includes(s);
   },
   (left) => {
     const s = currentScreen() ?? '';
@@ -136,6 +141,7 @@ setInterval(() => {
 // Hidden (another app, screen off): Bix stops talking and listening; the next line waits for the child
 // to be back (src/lib/tts.ts), and so does the music.
 document.addEventListener('visibilitychange', () => {
+  if (currentScreen() === 'sleep') return; // Bedtime goes on in the dark
   if (document.hidden) {
     stopSpeaking();
     cancelListening();
@@ -143,7 +149,7 @@ document.addEventListener('visibilitychange', () => {
   } else sfx.resume();
 });
 // the screen stays on while Bix teaches
-startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 'today', 'test'].includes(currentScreen() ?? ''));
+startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 'today', 'test', 'make'].includes(currentScreen() ?? ''), () => !!document.querySelector('.sleep.is-on'));
 // Soft background music (only if a parent turned it on) on the calm screens — never while
 // Bix teaches, reads a story or listens to the microphone.
 const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'lab', 'certificate'];
@@ -173,7 +179,7 @@ document.addEventListener('visibilitychange', () => setBackground(!document.hidd
       h('button', { class: 'p-btn rotate-parent', lang: 'vi', onclick: () => go('parent') }, '🔒 Khu bố mẹ'),
     ),
   );
-  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'certificate' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'inapp' || name === 'legal'));
+  onNavigate((name) => document.body.classList.toggle('allow-portrait', name === 'parent' || name === 'certificate' || name === 'rest' || name === 'report' || name === 'worksheet' || name === 'welcome' || name === 'inapp' || name === 'legal' || name === 'sleep'));
 }
 // a link to the privacy policy or terms (app store listing) opens that page first
 const legal = legalFromLink();

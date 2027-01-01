@@ -382,6 +382,10 @@ async function generate(src) {
   for (let n = 1; n <= 50; n++) add(`${cap(num(n))}!`);
   for (let n = 2; n <= 6; n++) add(`${num(n)} times!`);
   for (const x of (await import('/src/lib/experiments.ts')).EXPERIMENTS) add([x.ask, ...x.steps.map((s) => s[1])].join(' '));
+  // growing sentences, the child's own stories
+  for (const l of (await import('/src/lib/grow.ts')).growLines()) add(l);
+  for (const l of (await import('/src/lib/mystory.ts')).myStoryLines()) add(l);
+  for (const l of Object.values((await import('/src/lib/bedtime.ts')).NIGHT_LINES)) add(l);
   // sorting
   for (const a of G3.CATS) {
     add(`${a.name}! The others are ${a.many}.`);

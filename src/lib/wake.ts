@@ -31,9 +31,9 @@ function letGo(): void {
   void l?.release().catch(() => undefined);
 }
 
-/** `teaching()`: is the child on a screen where Bix talks for a while? */
-export function startWakeLock(teaching: () => boolean): void {
+/** `teaching()`: is the child on a screen where Bix talks for a while? `always()`: keep it on without a touch (Bedtime, which ends by itself). */
+export function startWakeLock(teaching: () => boolean, always: () => boolean = () => false): void {
   const touch = () => (lastTouch = Date.now());
   for (const e of ['pointerdown', 'pointermove', 'keydown']) document.addEventListener(e, touch, { passive: true, capture: true });
-  setInterval(() => (teaching() && !document.hidden && sinceTouch() < IDLE_MS ? void hold() : letGo()), 4000);
+  setInterval(() => (!document.hidden && (always() || (teaching() && sinceTouch() < IDLE_MS)) ? void hold() : letGo()), 4000);
 }

@@ -89,6 +89,13 @@ export function voicePlan(text: string): VoicePart[] | null {
  * once after a tap keeps the right to play.
  */
 let el: HTMLAudioElement | null = null;
+/** How loud recordings are (Bedtime gets softer and softer). iPhones keep their own volume. */
+let volume = 1;
+export const voiceVolume = () => volume;
+export function setVoiceVolume(v: number): void {
+  volume = Math.min(1, Math.max(0, v));
+  if (el) el.volume = volume;
+}
 let finishCurrent: ((played: boolean) => void) | null = null;
 /** Stop the recording that is playing, if any. */
 export function stopRecording(): void {
@@ -161,6 +168,7 @@ function playOne(file: string, rate: number, onStart?: (seconds: number) => void
     };
     a.onended = () => mine() && finish(true);
     a.onerror = () => mine() && finish(false);
+    a.volume = volume;
     a.src = file;
     a.defaultPlaybackRate = a.playbackRate = speed;
     a.preservesPitch = true;

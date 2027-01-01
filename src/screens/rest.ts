@@ -23,6 +23,7 @@ export function restScreen(ctx: Ctx): HTMLElement {
     whoButton(ctx),
     h('div', { class: 'rest-wrap' }, bix.el),
     tonightCard(lastLesson()?.topic),
+    h('button', { class: 'btn rest-night', 'aria-label': 'Bedtime', onclick: () => ctx.go('sleep') }, '🌙 ', h('span', { lang: 'vi' }, 'Nghe kể chuyện')),
     h('p', { class: 'parent-note' }, 'Hết giờ học hôm nay. Bố mẹ có thể thêm giờ trong khu vực bố mẹ.'),
   );
 }

@@ -116,7 +116,7 @@ export type State = {
   /** Adaptive difficulty: first-try results of recent picture rounds. */
   adapt?: { recent: boolean[] };
   /** Today's guided plan, and how many days it was finished. */
-  today?: { day: string; steps: { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; visit?: 1 | 2 | 3; done?: boolean }[]; finished?: boolean };
+  today?: { day: string; steps: { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'grow' | 'fun'; id?: string; part?: 1 | 2; visit?: 1 | 2 | 3; done?: boolean }[]; finished?: boolean };
   todayDays?: number;
   /** Starters practice tests: day and [right, asked] per part. */
   tests?: { day: string; level?: string; score: Partial<Record<'listening' | 'spelling' | 'writing' | 'reading', [number, number]>> }[];
@@ -133,6 +133,10 @@ export type State = {
   labTurn?: boolean;
   /** Brain Lab: rounds right at the first try / rounds played lately, by activity, and how hard it is now. */
   lab?: Record<string, LabResult>;
+  /** Growing sentences: the next length of each, its day, and how often it was said in full (src/lib/grow.ts). */
+  grow?: Record<string, { size: number; due: string; full?: number }>;
+  /** Stories the child made: only the choices are kept (src/lib/mystory.ts). */
+  mine?: { id: string; who: string; where: string; what: string; end: string; long?: boolean; day: string }[];
   /** The picture of the last speaking practice (never the same one twice in a row). */
   lastScene?: string;
   storiesRead?: Record<string, number>;
@@ -398,6 +402,8 @@ export function sanitizeState(raw: unknown): State {
     s.lab = entries<LabResult>(p.lab, (x) => isObj(x) && typeof x.right === 'number' && typeof x.asked === 'number' && x.right >= 0 && x.asked >= x.right);
     for (const r of Object.values(s.lab)) for (const k of ['lv', 'step', 'up'] as const) if (r[k] !== undefined && !Number.isInteger(r[k])) delete r[k];
   }
+  if (isObj(p.grow)) s.grow = entries(p.grow, (x) => isObj(x) && Number.isInteger(x.size) && x.size >= 2 && x.size <= 4 && typeof x.due === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.due) && (x.full === undefined || Number.isInteger(x.full)));
+  if (Array.isArray(p.mine)) s.mine = p.mine.filter((x: unknown) => isObj(x) && /^mine-\d+$/.test(String(x.id)) && ['who', 'where', 'what', 'end', 'day'].every((k) => typeof x[k] === 'string')).slice(-24);
   keep('lastScene', (x) => typeof x === 'string');
   keep('gardenSeen', (x) => typeof x === 'string');
   keep('levelHintHidden', (x) => typeof x === 'string');

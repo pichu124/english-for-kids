@@ -1,5 +1,7 @@
-import { topicsOfLevel, type Topic, type Word } from '../content';
+import { Bix } from '../art/bix';
+import { topicsOfLevel, type Story, type Topic, type Word } from '../content';
 import { h } from '../lib/dom';
+import { fixEmoji } from '../lib/emoji';
 import { dayLog, today, update } from '../lib/storage';
 import { seededRandom, seededShuffle } from '../lib/worksheet';
 import { wordPicture } from './lesson/shared';
@@ -120,4 +122,17 @@ export function bingoCards(topic: Topic, back: () => void): HTMLElement {
     caller,
   ];
   return page('Bingo', `4 bảng Bingo (2 trang) + 1 trang cách chơi · ${words.length} từ`, back, `${topic.id}:bingo`, sheets);
+}
+
+/** A story the child made, as a little book: two A4 pages of four parts to cut out and staple. */
+export function storyBook(story: Story, back: () => void): HTMLElement {
+  const part = (cls: string, n: number, ...kids: HTMLElement[]) => h('div', { class: `sb-part ${cls}` }, ...kids, n ? h('span', { class: 'sb-num' }, String(n)) : null);
+  const pic = (e: string, bix = false) => h('div', { class: 'sb-scene', 'aria-hidden': 'true' }, fixEmoji(e), bix ? new Bix({ size: 'sm', bubble: false }).setMood('happy').el : null);
+  const parts = [
+    part('is-cover', 0, h('div', { class: 'sb-title', lang: 'en' }, story.title), pic(story.icon), h('p', { class: 'sb-by', lang: 'en' }, 'by ', h('span', { class: 'ws-line' }))),
+    ...story.pages.map((p, i) => part('', i + 1, pic(p.scene, p.bix), h('p', { class: 'sb-text', lang: 'en' }, p.text))),
+    part('is-draw', 0, h('p', { class: 'sb-text', lang: 'en' }, 'The End'), h('div', { class: 'sb-draw' }), h('p', { class: 'sb-hint', lang: 'vi' }, 'Bé vẽ cảnh mình thích nhất')),
+  ];
+  const sheets = [parts.slice(0, 4), parts.slice(4)].map((four) => h('article', { class: 'ws-sheet pc-sheet', 'aria-label': 'Story book' }, h('div', { class: 'sb-grid' }, four)));
+  return page('truyện', '2 trang A4. Cắt theo đường nét đứt, xếp bìa lên trên rồi bấm ghim cạnh trái.', back, `${story.id}:story`, sheets);
 }

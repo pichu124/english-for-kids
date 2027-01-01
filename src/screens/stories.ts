@@ -14,6 +14,8 @@ import { limitReached } from '../lib/usage';
 import type { Ctx } from '../router';
 import { actOut, pick, PRAISE, wordCard } from './lesson/shared';
 import { confetti, homeButton } from './widgets';
+import { fixEmoji } from '../lib/emoji';
+import { buildMine, myStories, myStory } from '../lib/mystory';
 import { todayRunning } from '../lib/today';
 import { todayNextButton } from './today';
 
@@ -46,6 +48,12 @@ export function storiesScreen(ctx: Ctx): HTMLElement {
     });
     return b;
   });
+  // the child's own books: first the one that makes a new story, then the newest
+  const make = h('button', { class: 'story-book story-make', 'aria-label': 'Make a story', onclick: () => (sfx.tap(), ctx.go('make')) }, h('span', { class: 'story-cover', 'aria-hidden': 'true' }, '✏️'), h('span', { class: 'story-title' }, 'Make a story'));
+  const mine = myStories().reverse().map((m) => {
+    const b = buildMine(m, currentLevel().id)!;
+    return h('button', { class: 'story-book story-mine-book', 'aria-label': b.title, 'data-mine': m.id, onclick: () => (sfx.tap(), ctx.go('story', { mine: m.id })) }, h('span', { class: 'story-cover', 'aria-hidden': 'true' }, fixEmoji(b.icon)), h('span', { class: 'story-title' }, b.title));
+  });
   setTimeout(() => {
     if (!ctx.alive()) return;
     if (!list.length) void bix.talk('Stories are coming soon!', 'idle');
@@ -55,23 +63,25 @@ export function storiesScreen(ctx: Ctx): HTMLElement {
   return h(
     'main',
     { class: 'stories' },
-    h('header', { class: 'book-top' }, homeButton(ctx), h('h1', { class: 'world-title' }, 'Stories'), h('div', { class: 'stories-bix' }, bix.el)),
-    h('div', { class: 'story-shelf' }, books),
+    h('header', { class: 'book-top' }, homeButton(ctx), h('h1', { class: 'world-title' }, 'Stories'), h('button', { class: 'btn btn-round night-door', 'aria-label': 'Bedtime', onclick: () => (sfx.tap(), ctx.go('sleep')) }, '🌙'), h('div', { class: 'stories-bix' }, bix.el)),
+    h('div', { class: 'story-shelf' }, make, mine.slice(0, 2), books, mine.slice(2)),
   );
 }
 
 /** Read one story: Bix reads each page, every word can be tapped, then 2 picture questions. */
 export function storyScreen(ctx: Ctx): HTMLElement {
-  const story = storyById(ctx.params.story ?? '');
+  // one of the child's own stories (src/lib/mystory.ts), or one from the shelf
+  const own = ctx.params.mine ? myStory(ctx.params.mine) : undefined;
+  const story = own ? buildMine(own, currentLevel().id) : storyById(ctx.params.story ?? '');
   if (!story || limitReached()) {
     queueMicrotask(() => ctx.go(story ? 'rest' : 'stories'));
     return h('main');
   }
-  const unit = topicById(story.unit)!;
-  const level = levelById(unit.level)!;
+  const unit = topicById(story.unit);
+  const level = levelById(unit?.level ?? currentLevel().id)!;
   let page = 0;
   /** Third time with this book: the child reads each page, Bix only helps (🔊). */
-  const mineFirst = (getState().storiesRead?.[story.id] ?? 0) >= 2;
+  const mineFirst = !own && (getState().storiesRead?.[story.id] ?? 0) >= 2;
 
   const stage = h('section', { class: 'story-stage' });
   const dots = h('div', { class: 'story-dots', 'aria-hidden': 'true' }, story.pages.map(() => h('span')));
@@ -133,7 +143,7 @@ export function storyScreen(ctx: Ctx): HTMLElement {
       else void quiz();
     } }, '▶');
     // Reading aloud by themselves (readers from Starters up): the words they say turn green.
-    const canRead = level.showText && level.id !== 'L0' && level.id !== 'L1';
+    const canRead = own || level.showText && level.id !== 'L0' && level.id !== 'L1';
     const mine = canRead ? h('button', { class: 'btn btn-accent story-mine', 'aria-label': 'My turn' }, '🎤 My turn') : null;
     const controls = h('div', { class: 'story-controls' }, prev, again, mine, next);
     mine?.addEventListener('click', async () => {
@@ -177,10 +187,11 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     turn?.cancel(); // a page turn ends any reading turn on the previous page
     turn = null;
     if (mineFirst && mine) mine.click();
-    else void readPage(words, p.text);
+    else void readPage(words, p.text).then(() => own && mine?.isConnected && mine.classList.add('is-hint')); // their own story: say it too
   };
 
   const quiz = async () => {
+    if (!unit) return end(); // the child's own story has no questions
     const bix = new Bix({ size: 'sm', bubble: false }).setMood('happy');
     for (const [qi, q] of story.questions.entries()) {
       if (!ctx.alive()) return;
@@ -239,7 +250,7 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     });
     sfx.reward();
     confetti(document.body, 40);
-    const again = h('button', { class: 'btn btn-sun', 'aria-label': 'Read again', onclick: () => (sfx.tap(), ctx.go('story', { story: story.id })) }, '🔁 Again');
+    const again = h('button', { class: 'btn btn-sun', 'aria-label': 'Read again', onclick: () => (sfx.tap(), ctx.go('story', own ? { mine: story.id } : { story: story.id })) }, '🔁 Again');
     const shelf = h('button', { class: 'btn btn-good', 'aria-label': 'Stories', onclick: () => (sfx.tap(), ctx.go('stories')) }, '📚 Stories');
     const actions = todayRunning() ? [todayNextButton(ctx)] : [again, shelf];
     stage.replaceChildren(h('div', { class: 'story-end pop' }, h('div', { class: 'review-star' }, '🌟'), h('div', { class: 'reward-name' }, 'The End'), h('div', { class: 'reward-actions' }, actions)));

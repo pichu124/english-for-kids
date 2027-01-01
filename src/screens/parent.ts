@@ -25,6 +25,7 @@ import { MUSIC_LABEL, musicMode, playTune, type MusicMode, type Player } from '.
 import { TUNES } from '../lib/tunes';
 import { ADJUST_LABEL, adjustment } from '../lib/adapt';
 import { PART_LABEL, passed, shields, testResults, TEST_NAME, TEST_PARTS, type Part } from '../lib/mocktest';
+import { buildMine, myStories } from '../lib/mystory';
 import { defaultUnit } from '../lib/worksheet';
 import { levelUpReason, placementSummary } from './placement';
 
@@ -264,6 +265,7 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
 
   /** Printable worksheet for one unit: pick the level and the unit, then open the A4 page. */
   function worksheetField() {
+    const mine = myStories().reverse().slice(0, 6);
     const levels = levelsWithContent();
     const cur = sheetPick.level ?? currentLevel().id;
     const lvSel = h('select', { class: 'p-input p-ws-level', 'aria-label': 'Bậc' }, levels.map((l) => h('option', { value: l.id, selected: l.id === cur }, l.nameVi))) as HTMLSelectElement;
@@ -287,6 +289,9 @@ function panel(ctx: Ctx, rerender: () => void): HTMLElement {
         h('button', { class: 'p-btn', 'data-ws': 'cards', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value, kind: 'cards' }) }, '🃏 Thẻ từ'),
         h('button', { class: 'p-btn', 'data-ws': 'bingo', onclick: () => unitSel.value && ctx.go('worksheet', { unit: unitSel.value, kind: 'bingo' }) }, '🎱 Bingo cả nhà'),
       ),
+      mine.length
+        ? h('div', { class: 'p-row p-mine' }, h('span', {}, 'Truyện bé tự làm:'), mine.map((m) => h('button', { class: 'p-btn', 'data-ws': 'story', lang: 'en', onclick: () => ctx.go('worksheet', { kind: 'story', mine: m.id }) }, `📗 ${buildMine(m)!.title}`)))
+        : null,
       h(
         'p',
         { class: 'p-muted' },

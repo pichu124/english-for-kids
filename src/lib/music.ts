@@ -17,7 +17,7 @@ const ROOT: Record<string, number> = { C: 48, D: 50, E: 52, F: 53, G: 43, A: 45,
 export type Player = { stop(): void; tune: Tune };
 
 /** Start a tune looping. `vol` 0–1 (keep it low under speech); `onBeat` fires on every beat. */
-export function playTune(tune: Tune, opts: { vol?: number; onBeat?: () => void; loops?: number } = {}): Player | null {
+export function playTune(tune: Tune, opts: { vol?: number; onBeat?: () => void; loops?: number; /** no drum ticks (Bedtime) */ quiet?: boolean } = {}): Player | null {
   const ctx = audioContext();
   if (!ctx) return null;
   const master = ctx.createGain();
@@ -34,7 +34,7 @@ export function playTune(tune: Tune, opts: { vol?: number; onBeat?: () => void; 
   const events: Ev[] = [
     ...notes.map((n) => ({ at: n.at, kind: 'note' as const, midi: n.midi, units: n.units })),
     ...chords.map((c, i) => ({ at: i * tune.chordEvery, kind: 'bass' as const, midi: ROOT[c[0]] ?? 48, units: tune.chordEvery })),
-    ...Array.from({ length: Math.ceil(length / tune.beatEvery) }, (_, i) => ({ at: i * tune.beatEvery, kind: 'tick' as const, accent: i % 2 === 0 })),
+    ...Array.from({ length: opts.quiet ? 0 : Math.ceil(length / tune.beatEvery) }, (_, i) => ({ at: i * tune.beatEvery, kind: 'tick' as const, accent: i % 2 === 0 })),
   ].sort((a, b) => a.at - b.at);
 
   const voice = (type: OscillatorType, f: number, t0: number, dur: number, vol: number) => {

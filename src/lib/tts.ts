@@ -1,6 +1,6 @@
 /** Text-to-speech via the browser's speechSynthesis (en-US). */
 import { getState } from './storage';
-import { playRecordings, stopRecording, voicePlan, type VoicePart } from './voice';
+import { voiceVolume, playRecordings, stopRecording, voicePlan, type VoicePart } from './voice';
 
 const synth: SpeechSynthesis | undefined =
   typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : undefined;
@@ -161,6 +161,9 @@ export function say(text: string, opts: SayOpts = {}): Promise<void> {
   void line.then(() => mine === generation && (waiting.ended = Date.now()));
   return line;
 }
+/** Bedtime goes on when the phone's screen goes dark (everything else waits for the child to be back). */
+let inBackground = false;
+export const playInBackground = (on: boolean) => (inBackground = on);
 /** Resolves when the app is on the screen again. */
 const visible = () =>
   new Promise<void>((resolve) => {
@@ -174,7 +177,7 @@ const visible = () =>
 function say1(text: string, opts: SayOpts): Promise<void> {
   const myGen = ++generation;
   // the app is in the background: the line waits (only the last one asked for is said)
-  if (typeof document !== 'undefined' && document.hidden) return visible().then(() => (myGen === generation ? say1(text, opts) : undefined));
+  if (typeof document !== 'undefined' && document.hidden && !inBackground) return visible().then(() => (myGen === generation ? say1(text, opts) : undefined));
   stopRecording(); // never two voices at once
   if (opts.rate === undefined && slowRepeat(text)) opts = { ...opts, rate: Math.max(0.45, (getState().settings.rate ?? 0.8) * 0.65) };
   // a real person's recording of this line (or of its parts), when there is one (src/lib/voice.ts)
@@ -246,6 +249,7 @@ function speakEngine(text: string, opts: SayOpts, myGen: number): Promise<void> 
       u.lang = accent();
       u.rate = rate;
       u.pitch = opts.pitch ?? 1.1;
+      u.volume = voiceVolume();
       try {
         const v = pickVoice();
         if (v) u.voice = v;

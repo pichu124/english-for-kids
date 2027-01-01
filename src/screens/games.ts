@@ -17,6 +17,7 @@ import { todayNextButton } from './today';
 import { duoScreen } from './duo';
 import { clockGame, pairsGame, tower, towerWords } from './games2';
 import { grammarGame, mathsGame, sortGame } from './games3';
+import { growGame } from './grow';
 import { songsScreen } from './songs';
 import { tellGame } from './tell';
 
@@ -48,6 +49,7 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
   if (game === 'maths') return mathsGame(ctx);
   if (game === 'sort') return sortGame(ctx);
   if (game === 'tell') return tellGame(ctx);
+  if (game === 'grow') return growGame(ctx);
   if (game === 'songs') return songsScreen(ctx);
 
   const bix = new Bix({ size: 'md' }).setMood('hello');
@@ -62,6 +64,7 @@ export function gamesScreen(ctx: Ctx): HTMLElement {
   // Maths, Sort it! and What time? are in the Brain Lab (lab.ts)
   const lvl = currentLevel().id;
   const extraGames = () => [
+    card('grow', '🌱', 'Grow it!'),
     lvl !== 'L0' ? card('pairs', '👂', 'Which one?') : null,
     ['L2', 'L3', 'L4'].includes(lvl) && towerWords(lvl).length >= 4 ? card('tower', '🧱', "Bix's Tower") : null,
     ['L2', 'L3', 'L4'].includes(lvl) ? card('grammar', '🧩', 'Grammar') : null,

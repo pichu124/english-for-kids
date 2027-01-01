@@ -38,6 +38,7 @@ function label(st: TodayStep): { icon: string; text: string; say: string } {
     if (k === 'tell') return { icon: '🤖', text: 'Tell Bix!', say: 'play a game' };
     return { icon: '🎓', text: 'Speaking practice', say: 'practise speaking' };
   }
+  if (st.kind === 'grow') return { icon: '🌱', text: 'Grow it!', say: 'make a sentence grow' };
   const [kind, id] = (st.id ?? '').split(':');
   if (kind === 'story') return { icon: '📚', text: storyById(id)?.title ?? 'Story', say: 'read a story' };
   if (kind === 'lab' || actById(id ?? '')?.game) return { icon: '🧠', text: actById(id)?.title ?? 'Brain Lab', say: 'play in my Brain Lab' };
@@ -91,6 +92,7 @@ export function todayScreen(ctx: Ctx): HTMLElement {
       if (k === 'tell') return ctx.go('games', { game: 'tell' });
       return ctx.go('talk', k === 'chat' ? { chat: id } : { mode: 'practice' });
     }
+    if (st.kind === 'grow') return ctx.go('games', { game: 'grow' });
     const fun = st.id ?? resolveFun(plan);
     update((s) => (s.today!.steps[i].id = fun));
     const [kind, id] = fun.split(':');

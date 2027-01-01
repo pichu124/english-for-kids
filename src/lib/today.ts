@@ -7,6 +7,7 @@ import phonics from '../../content/phonics.json';
 import talk from '../../content/talk.json';
 import { hasPart2, LEVELS, levelById, seasonalUnits, storiesOfLevel, topicsOfLevel, type StepType, type Topic } from '../content';
 import { actsFor, isLabGame, playedAs } from './lab';
+import { growDay } from './grow';
 import { currentLevel } from './level';
 import { buildReview } from './review';
 import { getState, today, update } from './storage';
@@ -16,7 +17,7 @@ export type Visit = 1 | 2 | 3;
 export const VISIT_STEPS: Record<Visit, StepType[]> = { 1: ['listen', 'do-it', 'chant'], 2: ['peek', 'tap-picture', 'do-it'], 3: ['say', 'tap-picture', 'chant'] };
 export const inVisits = (levelId: string) => levelId === 'L0' || levelId === 'L1';
 
-export type TodayStep = { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'fun'; id?: string; part?: 1 | 2; visit?: Visit; done?: boolean };
+export type TodayStep = { kind: 'hello' | 'review' | 'lesson' | 'talk' | 'grow' | 'fun'; id?: string; part?: 1 | 2; visit?: Visit; done?: boolean };
 export type TodayPlan = { day: string; steps: TodayStep[]; finished?: boolean };
 
 /** First unit not done yet, else the one practised least. */
@@ -72,8 +73,10 @@ export function todayPlan(): TodayPlan {
   if (little) steps.push({ kind: 'lesson', id: little.topic.id, ...(little.visit ? { visit: little.visit } : {}) });
   else if (toRead) steps.push({ kind: 'lesson', id: toRead.id, part: 2 });
   else if (t) steps.push({ kind: 'lesson', id: t.id });
+  // every third day the speaking moment is growing sentences (src/lib/grow.ts), so the day is no longer
   const speak = speakingStep(level);
-  if (speak) steps.push({ kind: 'talk', id: speak });
+  if (growDay()) steps.push({ kind: 'grow' });
+  else if (speak) steps.push({ kind: 'talk', id: speak });
   steps.push({ kind: 'fun' });
   const plan = { day: today(), steps };
   update((st) => (st.today = plan));
