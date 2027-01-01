@@ -17,7 +17,7 @@ export type ScreenFn = (ctx: Ctx) => HTMLElement;
 const registry = new Map<ScreenName, ScreenFn>();
 let current: { name: ScreenName; params: Record<string, string>; cleanups: (() => void)[]; alive: boolean } | null = null;
 let root: HTMLElement;
-const listeners: ((name: ScreenName) => void)[] = [];
+const listeners: ((name: ScreenName, params: Record<string, string>) => void)[] = [];
 
 export function register(name: ScreenName, fn: ScreenFn): void {
   registry.set(name, fn);
@@ -31,7 +31,7 @@ export function currentScreen(): ScreenName | null {
   return current?.name ?? null;
 }
 
-export function onNavigate(fn: (name: ScreenName) => void): void {
+export function onNavigate(fn: (name: ScreenName, params: Record<string, string>) => void): void {
   listeners.push(fn);
 }
 
@@ -80,7 +80,7 @@ export function go(name: ScreenName, params: Record<string, string> = {}): void 
       /* ignore */
     }
   }
-  listeners.forEach((l) => l(name));
+  listeners.forEach((l) => l(name, params));
 }
 
 // The second tap of a double tap must not press what the new screen shows in the same place (▶ Play → an island).

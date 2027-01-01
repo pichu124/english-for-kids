@@ -6,7 +6,7 @@ import { currentLevel } from '../lib/level';
 import { countActivity, countGame, practicePool } from '../lib/progress';
 import { dueForGame, onePerWordAndPicture, recordGame } from '../lib/review';
 import { choicesFor, hintAfter } from '../lib/adapt';
-import { sfx } from '../lib/sfx';
+import { play, sfx } from '../lib/sfx';
 import { say } from '../lib/tts';
 import { limitReached } from '../lib/usage';
 import type { Ctx } from '../router';
@@ -140,7 +140,7 @@ function memory(ctx: Ctx): HTMLElement {
     );
     c.addEventListener('click', async () => {
       if (busy || c.classList.contains('is-up') || !ctx.alive()) return;
-      sfx.tap();
+      play('page');
       c.classList.add('is-up');
       c.setAttribute('aria-label', w.text);
       void say(w.text);

@@ -68,6 +68,7 @@ import { welcomeScreen } from './screens/welcome';
 import { inAppScreen } from './screens/inapp';
 import { inAppBrowser } from './lib/env';
 import { legalFromLink, legalScreen } from './screens/legal';
+import { placeOf, showPlace } from './art/scene';
 import { setOutfitSource } from './art/bix';
 import { getState } from './lib/storage';
 
@@ -164,6 +165,7 @@ startWakeLock(() => ['lesson', 'story', 'games', 'phonics', 'talk', 'circle', 't
 const MUSIC_SCREENS = ['home', 'world', 'book', 'wardrobe', 'garden', 'stories', 'games', 'magic', 'lab', 'certificate'];
 // any child screen locks the parent area again (the gate asks next time)
 onNavigate((name) => name !== 'parent' && name !== 'report' && name !== 'worksheet' && name !== 'legal' && lockParent());
+onNavigate((name, params) => showPlace(placeOf(name, params)));
 onNavigate((name) => setBackground(MUSIC_SCREENS.includes(name) && !document.hidden));
 document.addEventListener('visibilitychange', () => setBackground(!document.hidden && MUSIC_SCREENS.includes(currentScreen() ?? '')));
 // Several children on one device: back after 10 minutes away → "who is playing?" (the next child

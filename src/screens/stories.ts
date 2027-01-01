@@ -5,7 +5,8 @@ import { currentLevel } from '../lib/level';
 import { countActivity, markKnown } from '../lib/progress';
 import { choicesFor, hintAfter, recordTap } from '../lib/adapt';
 import { canRecord } from '../lib/recorder';
-import { sfx } from '../lib/sfx';
+import { storyPlace } from '../art/scene';
+import { play, sfx } from '../lib/sfx';
 import { dayLog, getState, today, update } from '../lib/storage';
 import { say, stopSpeaking } from '../lib/tts';
 import { readScore, tokenHits, wordHits } from '../lib/readcheck';
@@ -134,11 +135,11 @@ export function storyScreen(ctx: Ctx): HTMLElement {
     });
     const bix = p.bix ? new Bix({ size: 'sm', bubble: false }).setMood(page === story.pages.length - 1 ? 'happy' : 'hello') : null;
     const again = h('button', { class: 'btn btn-round btn-sun btn-ear', 'aria-label': 'Read again', onclick: () => (sfx.tap(), turn?.pause(), void readPage(words, p.text)) }, h('span', { class: 'icon-speaker' }));
-    const prev = h('button', { class: 'btn btn-round story-nav', 'aria-label': 'Back', disabled: page === 0, onclick: () => (sfx.tap(), page--, showPage()) }, '◀');
+    const prev = h('button', { class: 'btn btn-round story-nav', 'aria-label': 'Back', disabled: page === 0, onclick: () => (play('page'), page--, showPage()) }, '◀');
     const next = h('button', { class: 'btn btn-round btn-good story-nav story-next', 'aria-label': 'Next', onclick: () => {
       // quick taps on the same place must not turn pages nobody has seen or heard
       if (Date.now() - shownAt < 700) return;
-      sfx.tap();
+      play('page');
       page++;
       if (page < story.pages.length) showPage();
       else void quiz();
@@ -182,7 +183,7 @@ export function storyScreen(ctx: Ctx): HTMLElement {
       }
     });
     stage.replaceChildren(
-      h('div', { class: 'story-page pop' }, h('div', { class: 'story-scene' }, bix ? h('div', { class: 'story-bix' }, bix.el) : null, h('span', { class: 'story-emoji', 'aria-hidden': 'true' }, p.scene)), h('p', { class: 'story-text', lang: 'en' }, words)),
+      h('div', { class: 'story-page pop' }, h('div', { class: 'story-scene', 'data-place': storyPlace(p.scene) }, bix ? h('div', { class: 'story-bix' }, bix.el) : null, h('span', { class: 'story-emoji', 'aria-hidden': 'true' }, p.scene)), h('p', { class: 'story-text', lang: 'en' }, words)),
       controls,
     );
     turn?.cancel(); // a page turn ends any reading turn on the previous page

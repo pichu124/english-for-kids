@@ -1,3 +1,4 @@
+import { storyPlace } from '../art/scene';
 import { Bix } from '../art/bix';
 import { h, shuffle, wait } from '../lib/dom';
 import { fixEmoji } from '../lib/emoji';
@@ -172,7 +173,7 @@ export function dubScreen(ctx: Ctx): HTMLElement {
     const p = story.pages[i];
     [...dots.children].forEach((d, k) => d.classList.toggle('on', k <= i));
     const bix = p.bix ? new Bix({ size: 'sm', bubble: false }).setMood('happy') : null;
-    return h('div', { class: 'story-page pop' }, h('div', { class: 'story-scene' }, bix ? h('div', { class: 'story-bix' }, bix.el) : null, h('span', { class: 'story-emoji', 'aria-hidden': 'true' }, fixEmoji(p.scene))), level.showText ? h('p', { class: 'story-text', lang: 'en' }, p.text) : null);
+    return h('div', { class: 'story-page pop' }, h('div', { class: 'story-scene', 'data-place': storyPlace(p.scene) }, bix ? h('div', { class: 'story-bix' }, bix.el) : null, h('span', { class: 'story-emoji', 'aria-hidden': 'true' }, fixEmoji(p.scene))), level.showText ? h('p', { class: 'story-text', lang: 'en' }, p.text) : null);
   };
   const takes: (Take | undefined)[] = [];
 

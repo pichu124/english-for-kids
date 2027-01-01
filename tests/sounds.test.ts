@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { PAINTED, PEOPLE } from '../src/art/painted';
+import { placeOf, storyPlace, THINGS } from '../src/art/scene';
 import { RECIPES } from '../src/lib/sfx';
 import { createSeededRng, loudness, renderSound, type SoundRecipe } from '../src/lib/synth';
 
@@ -20,7 +21,17 @@ describe('sounds the app makes', () => {
 });
 const files = Object.keys(import.meta.glob('../public/art/*.webp', { query: '?url', import: 'default' }));
 describe('painted pictures', () => {
+  it('each screen has its place; parents\' pages and screens with their own picture have none', () => {
+    expect(placeOf('lesson', { topic: 'l3-sea' })).toBe('sea');
+    expect(placeOf('lesson', { topic: 'l4-seasons' })).toBe('meadow');
+    expect(placeOf('lesson', { topic: 'l0-tet' })).toBe('tet');
+    expect(placeOf('lesson', { topic: 'l2-numbers' })).toBe('meadow');
+    for (const s of ['home', 'start', 'parent', 'report', 'worksheet', 'legal', 'sleep', 'certificate']) expect(placeOf(s), s).toBeNull();
+    expect(placeOf('games', { game: 'film' })).toBeNull();
+    expect(storyPlace('🐟💧')).toBe('sea');
+    expect(storyPlace('🛏️')).toBe('room');
+  });
   it('every one that is used is there', () => {
-    for (const n of [...Object.values(PAINTED), ...PEOPLE, 'house', 'house3', 'blossom', 'bush', 'mushroom', 'grass', 'water', 'snow', 'stones']) expect(files, n).toContain(`../public/art/${n}.webp`);
+    for (const n of [...Object.values(PAINTED), ...PEOPLE, 'house', 'house3', 'blossom', 'bush', 'mushroom', 'grass', 'water', 'snow', 'stones', ...Object.values(THINGS).flatMap((t) => [...t.far, ...t.near].map(([n]) => n))]) expect(files, n).toContain(`../public/art/${n}.webp`);
   });
 });

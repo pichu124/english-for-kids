@@ -30,6 +30,8 @@ export const RECIPES = {
   /** the bell over a shop door */
   door: { level: -29, room: 0.25, parts: [bell(1568, 0, 0.7, 0.5, 0.5), bell(1319, 0.11, 0.9, 0.5, 0.5), bell(1568, 0.25, 0.6, 0.2, 0.5)] },
   coin: { level: -29, room: 0.1, climb: [0, 2, 4, 5, 7], parts: [{ kind: 'body', material: 'metal', hz: 1650, sec: 0.2, gain: 0.5, bright: 0.5 }, { kind: 'body', material: 'metal', hz: 2210, sec: 0.32, gain: 0.5, delay: 0.055, bright: 0.5 }] },
+  /** a page or a card turned over */
+  page: { level: -31, spread: 1, room: 0.1, parts: [{ kind: 'noise', filter: 'band', from: 1500, to: 4600, sec: 0.16, gain: 1, attack: 0.05, q: 0.7 }, { kind: 'noise', filter: 'high', from: 3000, to: 2200, sec: 0.07, gain: 0.4, delay: 0.13 }] },
   // what happens in a film
   splash: { level: -29, spread: 1, room: 0.25, parts: [{ kind: 'noise', filter: 'band', from: 500, to: 2100, sec: 0.2, gain: 0.8, attack: 0.06, q: 0.8 }, { kind: 'noise', filter: 'low', from: 3400, to: 400, sec: 0.5, gain: 1, delay: 0.1, flutter: { hz: 17, depth: 0.4 } }, { kind: 'grains', material: 'glass', count: 12, span: 0.45, hz: [600, 1700], sec: 0.05, gain: 0.2, delay: 0.12, bright: 0.2 }] },
   drip: { level: -33, spread: 2, room: 0.4, parts: [{ kind: 'tone', wave: 'sine', from: 900, to: 1500, sec: 0.07, gain: 1 }, { kind: 'tone', wave: 'sine', from: 700, to: 1250, sec: 0.07, gain: 0.7, delay: 0.24 }, { kind: 'tone', wave: 'sine', from: 1000, to: 1700, sec: 0.07, gain: 0.8, delay: 0.5 }] },

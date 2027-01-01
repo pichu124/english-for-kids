@@ -46,3 +46,40 @@
 
 /* clouds: brighter than the picture was painted */
 .fm-e .painted[src$='cloud.webp'] { filter: brightness(1.3); }
+
+/* ---------- the painted place behind every screen (src/art/scene.ts) ---------- */
+.scene { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; contain: strict; background: var(--sky, none); --far-1: #bfe6c9; --far-2: #cdeed4; --near-1: #9bdc78; --near-2: #8bd06c; }
+.scene:empty { display: none; }
+.scene .land-hill { background: radial-gradient(60% 100% at 22% 100%, var(--near-1) 98%, transparent), radial-gradient(56% 84% at 82% 100%, var(--near-2) 98%, transparent); }
+.scene .land-hill.is-far { background: radial-gradient(44% 100% at 12% 100%, var(--far-1) 98%, transparent), radial-gradient(50% 78% at 55% 100%, var(--far-2) 98%, transparent), radial-gradient(40% 96% at 94% 100%, var(--far-1) 98%, transparent); }
+.scene .land-near .painted { width: calc(var(--s) * 1.15vmin); }
+.scene .land-far .painted { opacity: .5; }
+.scene[data-place='sea'] { --sky: linear-gradient(#8fe0f5, #4db5e6); --far-1: #7ccdec; --far-2: #8ad6f0; --near-1: #f3dfa8; --near-2: #ead193; }
+.scene[data-place='night'] { --sky: radial-gradient(circle at 90% 27%, #fff6cf 0 3.4vmin, transparent 3.7vmin), linear-gradient(#5868b8, #aab6ec); --far-1: #7d8fce; --far-2: #8b9cd8; --near-1: #6f9f8c; --near-2: #659280; }
+.scene[data-place='night'] .painted { filter: brightness(.72) saturate(.85) hue-rotate(14deg); }
+.scene[data-place='tet'] { --sky: linear-gradient(#ffd9a8, #fff1d8); --far-1: #ffe0b0; --far-2: #ffe8c2; }
+.scene[data-place='magic'] { --sky: linear-gradient(#bda8ff, #f3e8ff 72%); --far-1: #d6c6ff; --far-2: #e0d3ff; --near-1: #b9a4f5; --near-2: #ad97ee; }
+.scene[data-place='lab'] { --sky: linear-gradient(#d9f3e8, #eefaf4); --far-1: #cdebdd; --far-2: #d8f1e5; --near-1: #b4e0c9; --near-2: #a9d8bf; }
+/* rooms that had a plain colour: the place shows instead */
+.has-scene .magic, .has-scene .mg-game, .has-scene .teach, .has-scene .qs-map, .has-scene .quest, .has-scene .cards, .has-scene .grow, .has-scene .echo, .has-scene .make, .has-scene .dub, .has-scene .garden { background: none; }
+.has-scene .lab { background-color: transparent; }
+/* the clouds drift behind words there: paler, and none under water or indoors */
+.has-scene::before, .has-scene::after { opacity: .45; }
+.has-scene:has(.scene:is([data-place='sea'], [data-place='lab'], [data-place='magic']))::before, .has-scene:has(.scene:is([data-place='sea'], [data-place='lab'], [data-place='magic']))::after { display: none; }
+.duo-menu > .duo-vi { background: rgba(255, 255, 255, .85); border-radius: 12px; padding: 5px 14px; }
+.book-top { box-shadow: 0 3px 10px rgba(30, 60, 110, .14); }
+
+/* story pages: the things of the page stand in a place */
+.story-scene[data-place] { position: relative; overflow: hidden; }
+.story-scene[data-place] > * { position: relative; }
+.story-scene[data-place]::before { content: ''; position: absolute; inset: auto 0 0; height: 34%; background-size: 240px; opacity: .9; }
+.story-scene[data-place='meadow'] { background: linear-gradient(#a9dcff, #e6f6ff 66%, #8fd069 66%); }
+.story-scene[data-place='meadow']::before { background-image: url(/art/grass.webp); opacity: .35; }
+.story-scene[data-place='sea'] { background: linear-gradient(#b5e4ff, #e9f8ff 66%, #57b6e4 66%); }
+.story-scene[data-place='sea']::before { background-image: url(/art/water.webp); opacity: .55; }
+.story-scene[data-place='snow'] { background: linear-gradient(#b4d3f2, #eef7ff 66%, #fff 66%); }
+.story-scene[data-place='snow']::before { background-image: url(/art/snow.webp); opacity: .5; }
+.story-scene[data-place='night'] { background: linear-gradient(#4453a0, #8796da 66%, #55806f 66%); }
+.story-scene[data-place='night']::before { background: linear-gradient(rgba(20, 20, 70, .3), transparent); }
+.story-scene[data-place='room'] { background: linear-gradient(#fff3dc, #ffe9c6 66%, #dba873 66%); }
+.story-scene[data-place='room']::before { background: linear-gradient(rgba(120, 70, 20, .25), transparent 35%); }
